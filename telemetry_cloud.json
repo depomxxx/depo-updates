@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28 21:39:06",
+  "updated_at": "2026-11-28 21:40:29",
   "count": 7,
   "items": [
     {
@@ -1918,13 +1918,13 @@
       "hwid": "1A4A-8625-6A54",
       "last_pc_name": "Cicobey",
       "app_version": "1.5.9",
-      "last_seen_at": "2026-11-28 21:39:06",
-      "last_action": "[Cicobey] Depo Fiyat Sorgulama",
+      "last_seen_at": "2026-11-28 21:40:29",
+      "last_action": "[Cicobey] Depo Sorgu: AUGMENTIN BID 1 GR 10 FTB.",
       "today_date": "2026-11-28",
-      "today_searches": 1,
+      "today_searches": 2,
       "today_cart_adds": 0,
       "today_smart_orders": 1,
-      "total_searches": 274,
+      "total_searches": 275,
       "total_cart_adds": 898,
       "total_days_used": 19,
       "total_smart_orders": 719,
@@ -2105,22 +2105,17 @@
           "desk_name": "Cicobey",
           "local_ip": "192.168.1.40",
           "app_version": "1.5.9",
-          "last_seen_at": "2026-11-28 21:39:06",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-11-28 21:40:29",
+          "last_action": "Depo Sorgu: AUGMENTIN BID 1 GR 10 FTB.",
           "today_date": "2026-11-28",
-          "today_searches": 1,
+          "today_searches": 2,
           "today_cart_adds": 0,
           "today_smart_orders": 1,
-          "total_searches": 69,
+          "total_searches": 70,
           "total_cart_adds": 118,
           "total_smart_orders": 191,
           "total_days_used": 17,
           "recent_actions": [
-            {
-              "t": "2026-11-26 14:54:47",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (30 Ürün)"
-            },
             {
               "t": "2026-11-26 15:35:11",
               "type": "critical_stock",
@@ -2190,6 +2185,11 @@
               "t": "2026-11-28 21:39:06",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-11-28 21:39:20",
+              "type": "search",
+              "detail": "Depo Sorgu: AUGMENTIN BID 1 GR 10 FTB."
             }
           ],
           "health": {
