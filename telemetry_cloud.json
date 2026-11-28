@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28 17:50:45",
+  "updated_at": "2026-11-28 17:52:01",
   "count": 7,
   "items": [
     {
@@ -805,18 +805,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.24",
-      "last_seen_at": "2026-11-28 17:50:45",
-      "last_action": "[DESKTOP-M530BBB] Eczatrend Katılım: ZALAIN KREM %2 20g tüp/kutu x4",
+      "last_seen_at": "2026-11-28 17:52:01",
+      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları Yenileme (TRIA • 23 Kalem)",
       "today_date": "2026-11-28",
       "today_searches": 6,
       "today_cart_adds": 6,
-      "today_smart_orders": 10,
+      "today_smart_orders": 12,
       "total_searches": 947,
       "total_cart_adds": 1596,
-      "total_smart_orders": 2075,
+      "total_smart_orders": 2077,
       "total_days_used": 22,
       "pc_count": 9,
       "devices": {
@@ -920,27 +920,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-11-28 17:50:20",
-          "last_action": "Günün Çıkışları Yenileme (TRIA • 11 Kalem)",
+          "last_seen_at": "2026-11-28 17:52:01",
+          "last_action": "Günün Çıkışları Yenileme (TRIA • 23 Kalem)",
           "today_date": "2026-11-28",
           "today_searches": 0,
           "today_cart_adds": 0,
-          "today_smart_orders": 7,
+          "today_smart_orders": 9,
           "total_searches": 297,
           "total_cart_adds": 700,
-          "total_smart_orders": 1058,
+          "total_smart_orders": 1060,
           "total_days_used": 21,
           "recent_actions": [
-            {
-              "t": "2026-11-27 17:01:20",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-11-27 17:01:20",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 52 Kalem)"
-            },
             {
               "t": "2026-11-27 17:01:29",
               "type": "search",
@@ -1005,6 +995,16 @@
               "t": "2026-11-28 15:26:51",
               "type": "critical_stock",
               "detail": "Günün Çıkışları Yenileme (TRIA • 11 Kalem)"
+            },
+            {
+              "t": "2026-11-28 17:50:20",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-11-28 17:50:20",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 23 Kalem)"
             }
           ],
           "health": {}
