@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 16:59:38",
+  "updated_at": "2026-11-30 16:59:49",
   "count": 7,
   "items": [
     {
@@ -897,22 +897,22 @@
       "pharmacist_name": "EDA BİLGİN",
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
-      "gln_no": "8680001112258",
+      "gln_no": "8680001000000",
       "otomasyon": "TRIA",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "3E26-ADC2-F167",
-      "last_pc_name": "DESKTOP-EFDHAI4",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.24",
-      "last_seen_at": "2026-11-30 16:59:38",
-      "last_action": "[DESKTOP-EFDHAI4] Canlı MF Sorgulama (30 Ürün)",
+      "last_seen_at": "2026-11-30 16:59:49",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-11-30",
-      "today_searches": 160,
-      "today_cart_adds": 247,
+      "today_searches": 161,
+      "today_cart_adds": 248,
       "today_smart_orders": 19640,
-      "total_searches": 1107,
-      "total_cart_adds": 1843,
+      "total_searches": 1108,
+      "total_cart_adds": 1844,
       "total_smart_orders": 21717,
       "total_days_used": 23,
       "pc_count": 10,
@@ -1017,27 +1017,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-11-30 16:59:24",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-11-30 16:59:49",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-11-30",
-          "today_searches": 146,
-          "today_cart_adds": 139,
+          "today_searches": 147,
+          "today_cart_adds": 140,
           "today_smart_orders": 72,
-          "total_searches": 443,
-          "total_cart_adds": 839,
+          "total_searches": 444,
+          "total_cart_adds": 840,
           "total_smart_orders": 1132,
           "total_days_used": 22,
           "recent_actions": [
-            {
-              "t": "2026-11-30 16:44:02",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-11-30 16:44:06",
-              "type": "search",
-              "detail": "Depo Sorgu: PAROL 120 MG 150 ML SUSP."
-            },
             {
               "t": "2026-11-30 16:44:17",
               "type": "cart",
@@ -1102,6 +1092,16 @@
               "t": "2026-11-30 16:59:24",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-11-30 16:59:25",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): SELECTRA 100 MG 28 TB x5"
+            },
+            {
+              "t": "2026-11-30 16:59:49",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
@@ -1302,7 +1302,7 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-11-30 16:58:31",
+          "last_seen_at": "2026-11-30 16:59:26",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-11-30",
           "today_searches": 0,
