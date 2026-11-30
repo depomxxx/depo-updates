@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 11:38:16",
+  "updated_at": "2026-11-30 11:38:19",
   "count": 7,
   "items": [
     {
@@ -897,23 +897,23 @@
       "pharmacist_name": "EDA BİLGİN",
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
-      "gln_no": "8680001112258",
+      "gln_no": "8680001000000",
       "otomasyon": "TRIA",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "8FD3-5823-91F4",
-      "last_pc_name": "Eda-Bilgin",
+      "hwid": "B446-9737-94C4",
+      "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.24",
-      "last_seen_at": "2026-11-30 11:38:13",
-      "last_action": "[Eda-Bilgin] Toplu Sipariş Planlama",
+      "last_seen_at": "2026-11-30 11:38:19",
+      "last_action": "[DESKTOP-5PFFU5S] Depo Sorgu: ARVELES 25 MG 20 FTB.",
       "today_date": "2026-11-30",
       "today_searches": 6,
       "today_cart_adds": 109,
-      "today_smart_orders": 66,
+      "today_smart_orders": 68,
       "total_searches": 953,
       "total_cart_adds": 1705,
-      "total_smart_orders": 2143,
+      "total_smart_orders": 2145,
       "total_days_used": 23,
       "pc_count": 9,
       "devices": {
@@ -1112,27 +1112,17 @@
           "desk_name": "Eda-Bilgin",
           "local_ip": "192.168.1.117",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-11-30 11:38:13",
-          "last_action": "Toplu Sipariş Planlama",
+          "last_seen_at": "2026-11-30 11:38:14",
+          "last_action": "Canlı MF Taraması",
           "today_date": "2026-11-30",
           "today_searches": 0,
           "today_cart_adds": 7,
-          "today_smart_orders": 8,
+          "today_smart_orders": 10,
           "total_searches": 82,
           "total_cart_adds": 46,
-          "total_smart_orders": 105,
+          "total_smart_orders": 107,
           "total_days_used": 16,
           "recent_actions": [
-            {
-              "t": "2026-11-27 12:44:45",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (5 Ürün)"
-            },
-            {
-              "t": "2026-11-30 10:15:56",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-11-30 10:15:56",
               "type": "mf_resolve",
@@ -1197,6 +1187,16 @@
               "t": "2026-11-30 11:38:13",
               "type": "smart_order",
               "detail": "Toplu Sipariş Planlama"
+            },
+            {
+              "t": "2026-11-30 11:38:14",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş (TRIA • 246 Kalem)"
+            },
+            {
+              "t": "2026-11-30 11:38:14",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
             }
           ],
           "health": {}
@@ -1207,7 +1207,7 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-11-30 11:37:20",
+          "last_seen_at": "2026-11-30 11:38:19",
           "last_action": "Depo Sorgu: ARVELES 25 MG 20 FTB.",
           "today_date": "2026-11-30",
           "today_searches": 4,
@@ -1585,7 +1585,7 @@
           "desk_name": "DESKTOP-1N3LQF0",
           "local_ip": "192.168.1.123",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-11-30 11:38:07",
+          "last_seen_at": "2026-11-30 11:38:16",
           "last_action": "Canlı MF Sorgulama (1 Ürün)",
           "today_date": "2026-11-30",
           "today_searches": 2,
