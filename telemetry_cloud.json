@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 11:09:43",
+  "updated_at": "2026-11-30 11:09:54",
   "count": 7,
   "items": [
     {
@@ -900,17 +900,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D2E4-AA57-C021",
-      "last_pc_name": "DESKTOP-1N3LQF0",
+      "hwid": "D719-CEB2-1542",
+      "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.24",
-      "last_seen_at": "2026-11-30 11:09:43",
-      "last_action": "[DESKTOP-1N3LQF0] Sepete Ekle (NEVZAT): ALDACTAZIDE 50 MG/50 MG 30 T x3",
+      "last_seen_at": "2026-11-30 11:09:54",
+      "last_action": "[DESKTOP-M530BBB] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-11-30",
       "today_searches": 2,
-      "today_cart_adds": 80,
+      "today_cart_adds": 81,
       "today_smart_orders": 44,
       "total_searches": 949,
-      "total_cart_adds": 1676,
+      "total_cart_adds": 1677,
       "total_smart_orders": 2121,
       "total_days_used": 23,
       "pc_count": 9,
@@ -1205,7 +1205,7 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-11-30 11:09:28",
+          "last_seen_at": "2026-11-30 11:09:45",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-11-30",
           "today_searches": 2,
@@ -1488,7 +1488,7 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-11-30 11:09:30",
+          "last_seen_at": "2026-11-30 11:09:54",
           "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-11-30",
           "today_searches": 0,
@@ -1584,21 +1584,16 @@
           "local_ip": "192.168.1.123",
           "app_version": "1.9.24",
           "last_seen_at": "2026-11-30 11:09:43",
-          "last_action": "Sepete Ekle (NEVZAT): ALDACTAZIDE 50 MG/50 MG 30 T x3",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-11-30",
           "today_searches": 0,
-          "today_cart_adds": 66,
+          "today_cart_adds": 67,
           "today_smart_orders": 27,
           "total_searches": 92,
-          "total_cart_adds": 114,
+          "total_cart_adds": 115,
           "total_smart_orders": 171,
           "total_days_used": 15,
           "recent_actions": [
-            {
-              "t": "2026-11-30 11:03:48",
-              "type": "cart",
-              "detail": "Sepete Ekle (NEVZAT): PREDNOL 16 MG 20 TABLET x4"
-            },
             {
               "t": "2026-11-30 11:03:56",
               "type": "cart",
@@ -1668,6 +1663,11 @@
               "t": "2026-11-30 11:08:18",
               "type": "cart",
               "detail": "Sepete Ekle (NEVZAT): ALDACTAZIDE 50 MG/50 MG 30 T x3"
+            },
+            {
+              "t": "2026-11-30 11:09:43",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
