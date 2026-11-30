@@ -902,17 +902,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D2E4-AA57-C021",
-      "last_pc_name": "DESKTOP-1N3LQF0",
+      "hwid": "E6B1-5698-273E",
+      "last_pc_name": "DESKTOP-6KFO8IF",
       "app_version": "1.9.24",
-      "last_seen_at": "2026-11-30 16:12:56",
-      "last_action": "[DESKTOP-1N3LQF0] Canlı MF Sorgulama (1 Ürün)",
+      "last_seen_at": "2026-11-30 16:13:02",
+      "last_action": "[DESKTOP-6KFO8IF] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-11-30",
-      "today_searches": 39,
-      "today_cart_adds": 125,
+      "today_searches": 41,
+      "today_cart_adds": 127,
       "today_smart_orders": 14366,
-      "total_searches": 986,
-      "total_cart_adds": 1721,
+      "total_searches": 988,
+      "total_cart_adds": 1723,
       "total_smart_orders": 16443,
       "total_days_used": 23,
       "pc_count": 10,
@@ -1017,37 +1017,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-11-30 16:12:25",
+          "last_seen_at": "2026-11-30 16:13:02",
           "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-11-30",
-          "today_searches": 27,
-          "today_cart_adds": 22,
+          "today_searches": 29,
+          "today_cart_adds": 24,
           "today_smart_orders": 58,
-          "total_searches": 324,
-          "total_cart_adds": 722,
+          "total_searches": 326,
+          "total_cart_adds": 724,
           "total_smart_orders": 1118,
           "total_days_used": 22,
           "recent_actions": [
-            {
-              "t": "2026-11-30 16:09:52",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-11-30 16:09:54",
-              "type": "search",
-              "detail": "Depo Sorgu: TENSART PLUS 32 MG/12.5 MG 28"
-            },
-            {
-              "t": "2026-11-30 16:10:08",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-11-30 16:10:12",
-              "type": "search",
-              "detail": "Depo Sorgu: SORVAGEN SMART SIVI SITIKOLIN"
-            },
             {
               "t": "2026-11-30 16:10:22",
               "type": "search",
@@ -1100,6 +1080,26 @@
             },
             {
               "t": "2026-11-30 16:12:25",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-11-30 16:12:28",
+              "type": "search",
+              "detail": "Depo Sorgu: BRONCHOREST 2,5/4 MG 30 CIG."
+            },
+            {
+              "t": "2026-11-30 16:12:40",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-11-30 16:12:41",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): BRONCHOREST 4MG-2.5MG CIG TA x10"
+            },
+            {
+              "t": "2026-11-30 16:13:02",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
             }
@@ -1302,7 +1302,7 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-11-30 16:12:26",
+          "last_seen_at": "2026-11-30 16:13:02",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-11-30",
           "today_searches": 0,
