@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 16:08:16",
+  "updated_at": "2026-11-30 16:08:21",
   "count": 7,
   "items": [
     {
@@ -902,18 +902,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D2E4-AA57-C021",
-      "last_pc_name": "DESKTOP-1N3LQF0",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.24",
-      "last_seen_at": "2026-11-30 16:08:16",
-      "last_action": "[DESKTOP-1N3LQF0] Canlı MF Sorgulama (1 Ürün)",
+      "last_seen_at": "2026-11-30 16:08:21",
+      "last_action": "[DESKTOP-OTHNDUE] Canlı MF Sorgulama (35 Ürün)",
       "today_date": "2026-11-30",
-      "today_searches": 20,
+      "today_searches": 22,
       "today_cart_adds": 117,
-      "today_smart_orders": 13836,
-      "total_searches": 967,
+      "today_smart_orders": 13839,
+      "total_searches": 969,
       "total_cart_adds": 1713,
-      "total_smart_orders": 15913,
+      "total_smart_orders": 15916,
       "total_days_used": 23,
       "pc_count": 10,
       "devices": {
@@ -1017,42 +1017,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-11-30 16:07:49",
-          "last_action": "Toplu Sipariş Planlama",
+          "last_seen_at": "2026-11-30 16:08:21",
+          "last_action": "Canlı MF Sorgulama (35 Ürün)",
           "today_date": "2026-11-30",
-          "today_searches": 8,
+          "today_searches": 10,
           "today_cart_adds": 14,
-          "today_smart_orders": 49,
-          "total_searches": 305,
+          "today_smart_orders": 52,
+          "total_searches": 307,
           "total_cart_adds": 714,
-          "total_smart_orders": 1109,
+          "total_smart_orders": 1112,
           "total_days_used": 22,
           "recent_actions": [
-            {
-              "t": "2026-11-30 15:33:09",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-11-30 15:33:10",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 57 Kalem)"
-            },
-            {
-              "t": "2026-11-30 15:33:19",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-11-30 15:33:19",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 57 Kalem)"
-            },
-            {
-              "t": "2026-11-30 15:34:09",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-11-30 15:34:09",
               "type": "critical_stock",
@@ -1102,6 +1077,31 @@
               "t": "2026-11-30 16:07:49",
               "type": "smart_order",
               "detail": "Toplu Sipariş Planlama"
+            },
+            {
+              "t": "2026-11-30 16:07:49",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş (TRIA • 125 Kalem)"
+            },
+            {
+              "t": "2026-11-30 16:07:49",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-11-30 16:07:55",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-11-30 16:08:01",
+              "type": "search",
+              "detail": "Depo Sorgu: PLANOR 75 MG 28 FTB."
+            },
+            {
+              "t": "2026-11-30 16:08:21",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (35 Ürün)"
             }
           ],
           "health": {}
