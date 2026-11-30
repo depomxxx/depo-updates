@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 11:06:50",
+  "updated_at": "2026-11-30 11:06:52",
   "count": 7,
   "items": [
     {
@@ -900,18 +900,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D2E4-AA57-C021",
-      "last_pc_name": "DESKTOP-1N3LQF0",
+      "hwid": "D719-CEB2-1542",
+      "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.24",
-      "last_seen_at": "2026-11-30 11:06:50",
-      "last_action": "[DESKTOP-1N3LQF0] Toplu Sipariş Planlama",
+      "last_seen_at": "2026-11-30 11:06:52",
+      "last_action": "[DESKTOP-M530BBB] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-11-30",
       "today_searches": 2,
       "today_cart_adds": 76,
-      "today_smart_orders": 39,
+      "today_smart_orders": 41,
       "total_searches": 949,
       "total_cart_adds": 1672,
-      "total_smart_orders": 2116,
+      "total_smart_orders": 2118,
       "total_days_used": 23,
       "pc_count": 9,
       "devices": {
@@ -1488,7 +1488,7 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-11-30 11:06:30",
+          "last_seen_at": "2026-11-30 11:06:52",
           "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-11-30",
           "today_searches": 0,
@@ -1583,27 +1583,17 @@
           "desk_name": "DESKTOP-1N3LQF0",
           "local_ip": "192.168.1.123",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-11-30 11:06:50",
-          "last_action": "Toplu Sipariş Planlama",
+          "last_seen_at": "2026-11-30 11:06:51",
+          "last_action": "Canlı MF Taraması",
           "today_date": "2026-11-30",
           "today_searches": 0,
           "today_cart_adds": 62,
-          "today_smart_orders": 22,
+          "today_smart_orders": 24,
           "total_searches": 92,
           "total_cart_adds": 110,
-          "total_smart_orders": 166,
+          "total_smart_orders": 168,
           "total_days_used": 15,
           "recent_actions": [
-            {
-              "t": "2026-11-30 11:03:04",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-11-30 11:03:04",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (1 Ürün)"
-            },
             {
               "t": "2026-11-30 11:03:12",
               "type": "cart",
@@ -1668,6 +1658,16 @@
               "t": "2026-11-30 11:06:50",
               "type": "smart_order",
               "detail": "Toplu Sipariş Planlama"
+            },
+            {
+              "t": "2026-11-30 11:06:51",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş (TRIA • 246 Kalem)"
+            },
+            {
+              "t": "2026-11-30 11:06:51",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
             }
           ],
           "health": {}
