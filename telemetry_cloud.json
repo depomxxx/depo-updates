@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 11:01:54",
+  "updated_at": "2026-11-30 11:02:15",
   "count": 7,
   "items": [
     {
@@ -903,15 +903,15 @@
       "hwid": "D2E4-AA57-C021",
       "last_pc_name": "DESKTOP-1N3LQF0",
       "app_version": "1.9.24",
-      "last_seen_at": "2026-11-30 11:01:54",
+      "last_seen_at": "2026-11-30 11:02:15",
       "last_action": "[DESKTOP-1N3LQF0] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-11-30",
       "today_searches": 2,
-      "today_cart_adds": 58,
-      "today_smart_orders": 32,
+      "today_cart_adds": 60,
+      "today_smart_orders": 34,
       "total_searches": 949,
-      "total_cart_adds": 1654,
-      "total_smart_orders": 2109,
+      "total_cart_adds": 1656,
+      "total_smart_orders": 2111,
       "total_days_used": 23,
       "pc_count": 9,
       "devices": {
@@ -1110,7 +1110,7 @@
           "desk_name": "Eda-Bilgin",
           "local_ip": "192.168.1.117",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-11-30 11:01:50",
+          "last_seen_at": "2026-11-30 11:02:11",
           "last_action": "Canlı MF Sorgulama (12 Ürün)",
           "today_date": "2026-11-30",
           "today_searches": 0,
@@ -1583,37 +1583,17 @@
           "desk_name": "DESKTOP-1N3LQF0",
           "local_ip": "192.168.1.123",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-11-30 11:01:54",
+          "last_seen_at": "2026-11-30 11:02:15",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-11-30",
           "today_searches": 0,
-          "today_cart_adds": 44,
-          "today_smart_orders": 15,
+          "today_cart_adds": 46,
+          "today_smart_orders": 17,
           "total_searches": 92,
-          "total_cart_adds": 92,
-          "total_smart_orders": 159,
+          "total_cart_adds": 94,
+          "total_smart_orders": 161,
           "total_days_used": 15,
           "recent_actions": [
-            {
-              "t": "2026-11-30 10:58:03",
-              "type": "cart",
-              "detail": "Sepete Ekle (NEVZAT): EMEDUR 200 MG 20 TB x6"
-            },
-            {
-              "t": "2026-11-30 10:58:08",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-11-30 10:59:01",
-              "type": "cart",
-              "detail": "Sepete Ekle (NEVZAT): CO-IRDA 150 MG/12.5 MG 28 FI x4"
-            },
-            {
-              "t": "2026-11-30 10:59:06",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-11-30 10:59:39",
               "type": "cart",
@@ -1666,6 +1646,26 @@
             },
             {
               "t": "2026-11-30 11:01:54",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-11-30 11:01:56",
+              "type": "cart",
+              "detail": "Sepete Ekle (NEVZAT): DRAMAMINE 50 MG 12 TABLET x4"
+            },
+            {
+              "t": "2026-11-30 11:02:10",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-11-30 11:02:10",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (1 Ürün)"
+            },
+            {
+              "t": "2026-11-30 11:02:15",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
