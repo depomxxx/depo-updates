@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 17:06:16",
+  "updated_at": "2026-11-30 17:06:17",
   "count": 7,
   "items": [
     {
@@ -902,17 +902,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "3E26-ADC2-F167",
-      "last_pc_name": "DESKTOP-EFDHAI4",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.24",
-      "last_seen_at": "2026-11-30 17:06:06",
-      "last_action": "[DESKTOP-EFDHAI4] Canlı MF Taraması",
+      "last_seen_at": "2026-11-30 17:06:17",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-11-30",
-      "today_searches": 168,
-      "today_cart_adds": 263,
+      "today_searches": 169,
+      "today_cart_adds": 264,
       "today_smart_orders": 20355,
-      "total_searches": 1115,
-      "total_cart_adds": 1859,
+      "total_searches": 1116,
+      "total_cart_adds": 1860,
       "total_smart_orders": 22432,
       "total_days_used": 23,
       "pc_count": 10,
@@ -1017,27 +1017,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-11-30 17:05:21",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-11-30 17:06:17",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-11-30",
-          "today_searches": 154,
-          "today_cart_adds": 155,
+          "today_searches": 155,
+          "today_cart_adds": 156,
           "today_smart_orders": 72,
-          "total_searches": 451,
-          "total_cart_adds": 855,
+          "total_searches": 452,
+          "total_cart_adds": 856,
           "total_smart_orders": 1132,
           "total_days_used": 22,
           "recent_actions": [
-            {
-              "t": "2026-11-30 17:01:12",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): ÜRESAL FORTE MERHEM 50G TÜP/ x1"
-            },
-            {
-              "t": "2026-11-30 17:01:13",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-11-30 17:01:15",
               "type": "cart",
@@ -1102,6 +1092,16 @@
               "t": "2026-11-30 17:05:21",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-11-30 17:05:23",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): INFEX 200 MG 20 FILM TABLET x2"
+            },
+            {
+              "t": "2026-11-30 17:06:17",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
@@ -1302,7 +1302,7 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-11-30 17:04:34",
+          "last_seen_at": "2026-11-30 17:06:06",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-11-30",
           "today_searches": 0,
