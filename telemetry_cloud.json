@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 16:43:01",
+  "updated_at": "2026-11-30 16:43:16",
   "count": 7,
   "items": [
     {
@@ -897,22 +897,22 @@
       "pharmacist_name": "EDA BİLGİN",
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
-      "gln_no": "8680001112258",
+      "gln_no": "8680001000000",
       "otomasyon": "TRIA",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "3E26-ADC2-F167",
-      "last_pc_name": "DESKTOP-EFDHAI4",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.24",
-      "last_seen_at": "2026-11-30 16:43:01",
-      "last_action": "[DESKTOP-EFDHAI4] Canlı MF Taraması",
+      "last_seen_at": "2026-11-30 16:43:16",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-11-30",
-      "today_searches": 147,
-      "today_cart_adds": 231,
+      "today_searches": 149,
+      "today_cart_adds": 233,
       "today_smart_orders": 17766,
-      "total_searches": 1094,
-      "total_cart_adds": 1827,
+      "total_searches": 1096,
+      "total_cart_adds": 1829,
       "total_smart_orders": 19843,
       "total_days_used": 23,
       "pc_count": 10,
@@ -1017,37 +1017,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-11-30 16:42:50",
+          "last_seen_at": "2026-11-30 16:43:16",
           "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-11-30",
-          "today_searches": 135,
-          "today_cart_adds": 128,
+          "today_searches": 137,
+          "today_cart_adds": 130,
           "today_smart_orders": 72,
-          "total_searches": 432,
-          "total_cart_adds": 828,
+          "total_searches": 434,
+          "total_cart_adds": 830,
           "total_smart_orders": 1132,
           "total_days_used": 22,
           "recent_actions": [
-            {
-              "t": "2026-11-30 16:40:40",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-11-30 16:40:41",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): COVERSYL PLUS FİLM KAPLI TAB x2"
-            },
-            {
-              "t": "2026-11-30 16:41:30",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-11-30 16:41:32",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): TRAJENTA FİLM KAPLI TABLET 5 x3"
-            },
             {
               "t": "2026-11-30 16:41:40",
               "type": "cart",
@@ -1100,6 +1080,26 @@
             },
             {
               "t": "2026-11-30 16:42:50",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-11-30 16:42:53",
+              "type": "search",
+              "detail": "Depo Sorgu: BILAXTEN 20 MG 20 TB."
+            },
+            {
+              "t": "2026-11-30 16:42:59",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-11-30 16:43:00",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): BILAXTEN 20 MG 20 TB x10"
+            },
+            {
+              "t": "2026-11-30 16:43:16",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
             }
