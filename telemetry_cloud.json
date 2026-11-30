@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 13:59:41",
+  "updated_at": "2026-11-30 13:59:48",
   "count": 7,
   "items": [
     {
@@ -902,18 +902,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.24",
-      "last_seen_at": "2026-11-30 13:59:32",
-      "last_action": "[DESKTOP-5PFFU5S] Depo Sorgu: ARVELES 25 MG 20 FTB.",
+      "last_seen_at": "2026-11-30 13:59:48",
+      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları Yenileme (TRIA • 40 Kalem)",
       "today_date": "2026-11-30",
       "today_searches": 18,
       "today_cart_adds": 113,
-      "today_smart_orders": 88,
+      "today_smart_orders": 89,
       "total_searches": 965,
       "total_cart_adds": 1709,
-      "total_smart_orders": 2165,
+      "total_smart_orders": 2166,
       "total_days_used": 23,
       "pc_count": 9,
       "devices": {
@@ -1017,22 +1017,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-11-30 13:58:15",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-11-30 13:59:48",
+          "last_action": "Günün Çıkışları Yenileme (TRIA • 40 Kalem)",
           "today_date": "2026-11-30",
           "today_searches": 6,
           "today_cart_adds": 10,
-          "today_smart_orders": 15,
+          "today_smart_orders": 16,
           "total_searches": 303,
           "total_cart_adds": 710,
-          "total_smart_orders": 1075,
+          "total_smart_orders": 1076,
           "total_days_used": 22,
           "recent_actions": [
-            {
-              "t": "2026-11-30 12:09:20",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-11-30 12:09:20",
               "type": "critical_stock",
@@ -1102,6 +1097,11 @@
               "t": "2026-11-30 13:58:15",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-11-30 13:58:15",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 40 Kalem)"
             }
           ],
           "health": {}
@@ -1302,7 +1302,7 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-11-30 13:58:08",
+          "last_seen_at": "2026-11-30 13:59:39",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-11-30",
           "today_searches": 0,
