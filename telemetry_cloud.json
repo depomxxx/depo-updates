@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 17:10:48",
+  "updated_at": "2026-11-30 17:13:07",
   "count": 7,
   "items": [
     {
@@ -2130,16 +2130,16 @@
       "hwid": "4F8E-903D-4844",
       "last_pc_name": "DESKTOP-T4EAUS3",
       "app_version": "1.9.24",
-      "last_seen_at": "2026-11-30 17:11:46",
+      "last_seen_at": "2026-11-30 17:13:07",
       "last_action": "[DESKTOP-T4EAUS3] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-11-30",
       "today_searches": 14,
-      "today_cart_adds": 22,
-      "today_smart_orders": 17,
+      "today_cart_adds": 26,
+      "today_smart_orders": 20,
       "total_searches": 289,
-      "total_cart_adds": 920,
+      "total_cart_adds": 924,
       "total_days_used": 20,
-      "total_smart_orders": 736,
+      "total_smart_orders": 739,
       "pc_count": 3,
       "devices": {
         "9985-0025-3852": {
@@ -2222,47 +2222,17 @@
           "desk_name": "DESKTOP-T4EAUS3",
           "local_ip": "192.168.1.41",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-11-30 17:11:46",
+          "last_seen_at": "2026-11-30 17:13:07",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-11-30",
           "today_searches": 14,
-          "today_cart_adds": 22,
-          "today_smart_orders": 16,
+          "today_cart_adds": 26,
+          "today_smart_orders": 19,
           "total_searches": 185,
-          "total_cart_adds": 606,
-          "total_smart_orders": 532,
+          "total_cart_adds": 610,
+          "total_smart_orders": 535,
           "total_days_used": 20,
           "recent_actions": [
-            {
-              "t": "2026-11-30 16:29:05",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-11-30 16:30:13",
-              "type": "search",
-              "detail": "Depo Sorgu: CARTEOL %2 3 ML STERIL GOZ DAMLASI"
-            },
-            {
-              "t": "2026-11-30 16:31:22",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (30 Ürün)"
-            },
-            {
-              "t": "2026-11-30 16:31:23",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-11-30 16:31:53",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (30 Ürün)"
-            },
-            {
-              "t": "2026-11-30 16:31:53",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-11-30 16:32:16",
               "type": "mf_resolve",
@@ -2305,6 +2275,36 @@
             },
             {
               "t": "2026-11-30 17:11:46",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-11-30 17:11:48",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): LIGONE KIDS ÜZÜM ÇEKİRDEĞİ 1 x1"
+            },
+            {
+              "t": "2026-11-30 17:11:48",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (30 Ürün)"
+            },
+            {
+              "t": "2026-11-30 17:11:49",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-11-30 17:11:51",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-11-30 17:11:53",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (6 Ürün)"
+            },
+            {
+              "t": "2026-11-30 17:13:07",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
