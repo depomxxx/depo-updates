@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 11:39:32",
+  "updated_at": "2026-11-30 11:39:38",
   "count": 7,
   "items": [
     {
@@ -897,21 +897,21 @@
       "pharmacist_name": "EDA BİLGİN",
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
-      "gln_no": "8680001112258",
+      "gln_no": "8680001000000",
       "otomasyon": "TRIA",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "8FD3-5823-91F4",
-      "last_pc_name": "Eda-Bilgin",
+      "hwid": "D2E4-AA57-C021",
+      "last_pc_name": "DESKTOP-1N3LQF0",
       "app_version": "1.9.24",
-      "last_seen_at": "2026-11-30 11:39:32",
-      "last_action": "[Eda-Bilgin] Depo Fiyat Sorgulama",
+      "last_seen_at": "2026-11-30 11:39:38",
+      "last_action": "[DESKTOP-1N3LQF0] Canlı MF Sorgulama (1 Ürün)",
       "today_date": "2026-11-30",
-      "today_searches": 9,
+      "today_searches": 10,
       "today_cart_adds": 111,
       "today_smart_orders": 73,
-      "total_searches": 956,
+      "total_searches": 957,
       "total_cart_adds": 1707,
       "total_smart_orders": 2150,
       "total_days_used": 23,
@@ -1112,22 +1112,17 @@
           "desk_name": "Eda-Bilgin",
           "local_ip": "192.168.1.117",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-11-30 11:39:32",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-11-30 11:39:34",
+          "last_action": "Depo Sorgu: GYNOFERON 80/0.35 MG 30 FTB.",
           "today_date": "2026-11-30",
-          "today_searches": 3,
+          "today_searches": 4,
           "today_cart_adds": 9,
           "today_smart_orders": 15,
-          "total_searches": 85,
+          "total_searches": 86,
           "total_cart_adds": 48,
           "total_smart_orders": 112,
           "total_days_used": 16,
           "recent_actions": [
-            {
-              "t": "2026-11-30 11:37:42",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-11-30 11:37:44",
               "type": "cart",
@@ -1197,6 +1192,11 @@
               "t": "2026-11-30 11:39:32",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-11-30 11:39:34",
+              "type": "search",
+              "detail": "Depo Sorgu: GYNOFERON 80/0.35 MG 30 FTB."
             }
           ],
           "health": {}
@@ -1585,7 +1585,7 @@
           "desk_name": "DESKTOP-1N3LQF0",
           "local_ip": "192.168.1.123",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-11-30 11:39:16",
+          "last_seen_at": "2026-11-30 11:39:38",
           "last_action": "Canlı MF Sorgulama (1 Ürün)",
           "today_date": "2026-11-30",
           "today_searches": 2,
