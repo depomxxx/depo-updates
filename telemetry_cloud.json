@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 16:39:02",
+  "updated_at": "2026-11-30 16:39:20",
   "count": 7,
   "items": [
     {
@@ -897,22 +897,22 @@
       "pharmacist_name": "EDA BİLGİN",
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
-      "gln_no": "8680001112258",
+      "gln_no": "8680001000000",
       "otomasyon": "TRIA",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "3E26-ADC2-F167",
-      "last_pc_name": "DESKTOP-EFDHAI4",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.24",
-      "last_seen_at": "2026-11-30 16:39:02",
-      "last_action": "[DESKTOP-EFDHAI4] Canlı MF Taraması",
+      "last_seen_at": "2026-11-30 16:39:20",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-11-30",
-      "today_searches": 138,
-      "today_cart_adds": 212,
+      "today_searches": 140,
+      "today_cart_adds": 214,
       "today_smart_orders": 17324,
-      "total_searches": 1085,
-      "total_cart_adds": 1808,
+      "total_searches": 1087,
+      "total_cart_adds": 1810,
       "total_smart_orders": 19401,
       "total_days_used": 23,
       "pc_count": 10,
@@ -1017,37 +1017,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-11-30 16:38:55",
+          "last_seen_at": "2026-11-30 16:39:20",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-11-30",
-          "today_searches": 126,
-          "today_cart_adds": 109,
+          "today_searches": 128,
+          "today_cart_adds": 111,
           "today_smart_orders": 72,
-          "total_searches": 423,
-          "total_cart_adds": 809,
+          "total_searches": 425,
+          "total_cart_adds": 811,
           "total_smart_orders": 1132,
           "total_days_used": 22,
           "recent_actions": [
-            {
-              "t": "2026-11-30 16:37:01",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-11-30 16:37:05",
-              "type": "search",
-              "detail": "Depo Sorgu: ALLERSET 1 MG 200 ML SRP."
-            },
-            {
-              "t": "2026-11-30 16:37:19",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-11-30 16:37:20",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): ALLERSET 200 ML SURUP x20"
-            },
             {
               "t": "2026-11-30 16:37:32",
               "type": "search",
@@ -1100,6 +1080,26 @@
             },
             {
               "t": "2026-11-30 16:38:55",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-11-30 16:38:56",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): IBUCOLD C 30 FILM TB x10"
+            },
+            {
+              "t": "2026-11-30 16:39:06",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-11-30 16:39:09",
+              "type": "search",
+              "detail": "Depo Sorgu: FLAGYL 500 MG 20 FTB."
+            },
+            {
+              "t": "2026-11-30 16:39:20",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
