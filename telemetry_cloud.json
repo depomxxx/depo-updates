@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 11:13:34",
+  "updated_at": "2026-11-30 11:13:54",
   "count": 7,
   "items": [
     {
@@ -900,17 +900,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D2E4-AA57-C021",
-      "last_pc_name": "DESKTOP-1N3LQF0",
+      "hwid": "D719-CEB2-1542",
+      "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.24",
-      "last_seen_at": "2026-11-30 11:13:34",
-      "last_action": "[DESKTOP-1N3LQF0] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-11-30 11:13:54",
+      "last_action": "[DESKTOP-M530BBB] Eczatrend Katılım: DIPROSPAN 5/2 MG 1 ML 1 AMP. x5",
       "today_date": "2026-11-30",
       "today_searches": 4,
-      "today_cart_adds": 93,
+      "today_cart_adds": 94,
       "today_smart_orders": 50,
       "total_searches": 951,
-      "total_cart_adds": 1689,
+      "total_cart_adds": 1690,
       "total_smart_orders": 2127,
       "total_days_used": 23,
       "pc_count": 9,
@@ -1488,7 +1488,7 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-11-30 11:13:29",
+          "last_seen_at": "2026-11-30 11:13:54",
           "last_action": "Eczatrend Katılım: DIPROSPAN 5/2 MG 1 ML 1 AMP. x5",
           "today_date": "2026-11-30",
           "today_searches": 0,
@@ -1583,22 +1583,17 @@
           "desk_name": "DESKTOP-1N3LQF0",
           "local_ip": "192.168.1.123",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-11-30 11:13:34",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-11-30 11:13:53",
+          "last_action": "Sepete Ekle (ALLIANCE): TOUJEO 300 IU/ML SOLOSTAR SC x10",
           "today_date": "2026-11-30",
           "today_searches": 2,
-          "today_cart_adds": 77,
+          "today_cart_adds": 78,
           "today_smart_orders": 33,
           "total_searches": 94,
-          "total_cart_adds": 125,
+          "total_cart_adds": 126,
           "total_smart_orders": 177,
           "total_days_used": 15,
           "recent_actions": [
-            {
-              "t": "2026-11-30 11:11:07",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): NOVORAPID FLEXPEN 100 IU/ML  x1"
-            },
             {
               "t": "2026-11-30 11:11:17",
               "type": "cart",
@@ -1668,6 +1663,11 @@
               "t": "2026-11-30 11:13:34",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-11-30 11:13:36",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): TOUJEO 300 IU/ML SOLOSTAR SC x10"
             }
           ],
           "health": {}
