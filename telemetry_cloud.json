@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 19:17:33",
+  "updated_at": "2026-11-30 19:18:30",
   "count": 7,
   "items": [
     {
@@ -571,10 +571,10 @@
       "plan": "PRO_YILLIK",
       "expires_at": "2027-11-11",
       "status": "AKTIF",
-      "hwid": "02C6-F4BB-F656",
-      "last_pc_name": "DESKTOP-NPTIN4D",
-      "app_version": "1.9.24",
-      "last_seen_at": "2026-11-30 18:32:04",
+      "hwid": "9165-06D5-DD9D",
+      "last_pc_name": "DESKTOP-4OF47NP",
+      "app_version": "1.9.5",
+      "last_seen_at": "2026-11-30 19:18:30",
       "last_action": "[DESKTOP-NPTIN4D] Canlı MF Sorgulama (13 Ürün)",
       "today_date": "2026-11-30",
       "today_searches": 8,
@@ -584,7 +584,7 @@
       "total_cart_adds": 819,
       "total_days_used": 17,
       "total_smart_orders": 4019,
-      "pc_count": 4,
+      "pc_count": 5,
       "devices": {
         "2781-74E7-11C9": {
           "hwid": "2781-74E7-11C9",
@@ -887,6 +887,24 @@
             }
           ],
           "health": {}
+        },
+        "9165-06D5-DD9D": {
+          "hwid": "9165-06D5-DD9D",
+          "pc_name": "DESKTOP-4OF47NP",
+          "desk_name": "DESKTOP-4OF47NP",
+          "local_ip": "192.168.1.46",
+          "app_version": "1.9.5",
+          "last_seen_at": "2026-11-30 19:18:30",
+          "last_action": "Program Açık (Canlı)",
+          "today_date": "2026-11-30",
+          "today_searches": 0,
+          "today_cart_adds": 0,
+          "today_smart_orders": 0,
+          "total_searches": 0,
+          "total_cart_adds": 0,
+          "total_smart_orders": 0,
+          "total_days_used": 1,
+          "recent_actions": []
         }
       },
       "health": {}
