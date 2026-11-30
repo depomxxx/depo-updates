@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 16:26:36",
+  "updated_at": "2026-11-30 16:26:41",
   "count": 7,
   "items": [
     {
@@ -16,15 +16,15 @@
       "hwid": "E6B1-5698-273E",
       "last_pc_name": "DESKTOP-6KFO8IF",
       "app_version": "1.9.24",
-      "last_seen_at": "2026-11-30 16:25:10",
+      "last_seen_at": "2026-11-30 16:26:41",
       "last_action": "[DESKTOP-6KFO8IF] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-11-30",
       "today_searches": 92,
       "today_cart_adds": 71,
-      "today_smart_orders": 63,
+      "today_smart_orders": 70,
       "total_searches": 542,
       "total_cart_adds": 994,
-      "total_smart_orders": 1699,
+      "total_smart_orders": 1706,
       "total_days_used": 22,
       "pc_count": 3,
       "devices": {
@@ -34,7 +34,7 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-11-30 16:25:10",
+          "last_seen_at": "2026-11-30 16:26:41",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-11-30",
           "today_searches": 0,
@@ -129,52 +129,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-11-30 16:25:01",
-          "last_action": "Toplu Sepet (ALLIANCE): 10 Kalem",
+          "last_seen_at": "2026-11-30 16:26:39",
+          "last_action": "Günün Çıkışları Yenileme (TRIA • 72 Kalem)",
           "today_date": "2026-11-30",
           "today_searches": 92,
           "today_cart_adds": 67,
-          "today_smart_orders": 58,
+          "today_smart_orders": 65,
           "total_searches": 389,
           "total_cart_adds": 767,
-          "total_smart_orders": 1118,
+          "total_smart_orders": 1125,
           "total_days_used": 22,
           "recent_actions": [
-            {
-              "t": "2026-11-30 16:22:02",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): PARAFON 300 MG 20 TB x10"
-            },
-            {
-              "t": "2026-11-30 16:22:07",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-11-30 16:22:09",
-              "type": "search",
-              "detail": "Depo Sorgu: TELVIS PLUS 80/12.5 MG 28 TB."
-            },
-            {
-              "t": "2026-11-30 16:22:29",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-11-30 16:22:32",
-              "type": "search",
-              "detail": "Depo Sorgu: NOVAQUA TEK DOZ 30 FLK."
-            },
-            {
-              "t": "2026-11-30 16:22:39",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-11-30 16:22:42",
-              "type": "search",
-              "detail": "Depo Sorgu: ILIADIN %0.05 10 ML SPR."
-            },
             {
               "t": "2026-11-30 16:22:55",
               "type": "cart",
@@ -214,6 +179,41 @@
               "t": "2026-11-30 16:23:45",
               "type": "cart",
               "detail": "Toplu Sepet (ALLIANCE): 10 Kalem"
+            },
+            {
+              "t": "2026-11-30 16:25:45",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş Planlama"
+            },
+            {
+              "t": "2026-11-30 16:25:46",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş (TRIA • 245 Kalem)"
+            },
+            {
+              "t": "2026-11-30 16:25:46",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-11-30 16:26:14",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (35 Ürün)"
+            },
+            {
+              "t": "2026-11-30 16:26:16",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-11-30 16:26:25",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-11-30 16:26:25",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 72 Kalem)"
             }
           ]
         },
