@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 11:08:09",
+  "updated_at": "2026-11-30 11:08:23",
   "count": 7,
   "items": [
     {
@@ -900,18 +900,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D2E4-AA57-C021",
-      "last_pc_name": "DESKTOP-1N3LQF0",
+      "hwid": "D719-CEB2-1542",
+      "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.24",
-      "last_seen_at": "2026-11-30 11:08:09",
-      "last_action": "[DESKTOP-1N3LQF0] Canlı MF Taraması",
+      "last_seen_at": "2026-11-30 11:08:23",
+      "last_action": "[DESKTOP-M530BBB] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-11-30",
       "today_searches": 2,
-      "today_cart_adds": 78,
-      "today_smart_orders": 43,
+      "today_cart_adds": 80,
+      "today_smart_orders": 44,
       "total_searches": 949,
-      "total_cart_adds": 1674,
-      "total_smart_orders": 2120,
+      "total_cart_adds": 1676,
+      "total_smart_orders": 2121,
       "total_days_used": 23,
       "pc_count": 9,
       "devices": {
@@ -1110,7 +1110,7 @@
           "desk_name": "Eda-Bilgin",
           "local_ip": "192.168.1.117",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-11-30 11:07:54",
+          "last_seen_at": "2026-11-30 11:08:11",
           "last_action": "Canlı MF Sorgulama (12 Ürün)",
           "today_date": "2026-11-30",
           "today_searches": 0,
@@ -1205,7 +1205,7 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-11-30 11:07:57",
+          "last_seen_at": "2026-11-30 11:08:20",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-11-30",
           "today_searches": 2,
@@ -1488,7 +1488,7 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-11-30 11:07:30",
+          "last_seen_at": "2026-11-30 11:08:23",
           "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-11-30",
           "today_searches": 0,
@@ -1583,32 +1583,17 @@
           "desk_name": "DESKTOP-1N3LQF0",
           "local_ip": "192.168.1.123",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-11-30 11:08:09",
-          "last_action": "Canlı MF Taraması",
+          "last_seen_at": "2026-11-30 11:08:18",
+          "last_action": "Sepete Ekle (NEVZAT): ALDACTAZIDE 50 MG/50 MG 30 T x3",
           "today_date": "2026-11-30",
           "today_searches": 0,
-          "today_cart_adds": 64,
-          "today_smart_orders": 26,
+          "today_cart_adds": 66,
+          "today_smart_orders": 27,
           "total_searches": 92,
-          "total_cart_adds": 112,
-          "total_smart_orders": 170,
+          "total_cart_adds": 114,
+          "total_smart_orders": 171,
           "total_days_used": 15,
           "recent_actions": [
-            {
-              "t": "2026-11-30 11:03:32",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-11-30 11:03:34",
-              "type": "cart",
-              "detail": "Sepete Ekle (NEVZAT): DUXET 60 MG 28 KAPSUL x9"
-            },
-            {
-              "t": "2026-11-30 11:03:46",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-11-30 11:03:48",
               "type": "cart",
@@ -1668,6 +1653,21 @@
               "t": "2026-11-30 11:08:09",
               "type": "mf_resolve",
               "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-11-30 11:08:09",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (1 Ürün)"
+            },
+            {
+              "t": "2026-11-30 11:08:16",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-11-30 11:08:18",
+              "type": "cart",
+              "detail": "Sepete Ekle (NEVZAT): ALDACTAZIDE 50 MG/50 MG 30 T x3"
             }
           ],
           "health": {}
