@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 15:34:31",
+  "updated_at": "2026-11-30 15:36:57",
   "count": 7,
   "items": [
     {
@@ -2130,13 +2130,13 @@
       "hwid": "4F8E-903D-4844",
       "last_pc_name": "DESKTOP-T4EAUS3",
       "app_version": "1.9.24",
-      "last_seen_at": "2026-11-30 15:36:28",
-      "last_action": "[DESKTOP-T4EAUS3] Toplu Sepet (ISKOOP): 4 Kalem",
+      "last_seen_at": "2026-11-30 15:36:57",
+      "last_action": "[DESKTOP-T4EAUS3] Depo Fiyat Sorgulama",
       "today_date": "2026-11-30",
-      "today_searches": 0,
+      "today_searches": 1,
       "today_cart_adds": 15,
       "today_smart_orders": 6,
-      "total_searches": 275,
+      "total_searches": 276,
       "total_cart_adds": 913,
       "total_days_used": 20,
       "total_smart_orders": 725,
@@ -2222,22 +2222,17 @@
           "desk_name": "DESKTOP-T4EAUS3",
           "local_ip": "192.168.1.41",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-11-30 15:36:28",
-          "last_action": "Toplu Sepet (ISKOOP): 4 Kalem",
+          "last_seen_at": "2026-11-30 15:36:57",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-11-30",
-          "today_searches": 0,
+          "today_searches": 1,
           "today_cart_adds": 15,
           "today_smart_orders": 5,
-          "total_searches": 171,
+          "total_searches": 172,
           "total_cart_adds": 599,
           "total_smart_orders": 521,
           "total_days_used": 20,
           "recent_actions": [
-            {
-              "t": "2026-11-30 11:16:44",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-11-30 11:16:44",
               "type": "mf_resolve",
@@ -2307,6 +2302,11 @@
               "t": "2026-11-30 11:19:46",
               "type": "cart",
               "detail": "Toplu Sepet (ISKOOP): 4 Kalem"
+            },
+            {
+              "t": "2026-11-30 15:36:57",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
