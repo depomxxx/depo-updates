@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 18:11:38",
+  "updated_at": "2026-11-30 18:11:40",
   "count": 7,
   "items": [
     {
@@ -897,7 +897,7 @@
       "pharmacist_name": "EDA BİLGİN",
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
-      "gln_no": "8680001112258",
+      "gln_no": "8680001000000",
       "otomasyon": "TRIA",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
@@ -905,15 +905,15 @@
       "hwid": "3E26-ADC2-F167",
       "last_pc_name": "DESKTOP-EFDHAI4",
       "app_version": "1.9.24",
-      "last_seen_at": "2026-11-30 18:11:38",
+      "last_seen_at": "2026-11-30 18:11:40",
       "last_action": "[DESKTOP-EFDHAI4] Canlı MF Sorgulama (30 Ürün)",
       "today_date": "2026-11-30",
-      "today_searches": 184,
+      "today_searches": 185,
       "today_cart_adds": 283,
-      "today_smart_orders": 29898,
-      "total_searches": 1131,
+      "today_smart_orders": 29902,
+      "total_searches": 1132,
       "total_cart_adds": 1879,
-      "total_smart_orders": 31975,
+      "total_smart_orders": 31979,
       "total_days_used": 23,
       "pc_count": 10,
       "devices": {
@@ -1490,22 +1490,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-11-30 18:11:37",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-11-30 18:11:40",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-11-30",
-          "today_searches": 2,
+          "today_searches": 3,
           "today_cart_adds": 7,
           "today_smart_orders": 10,
-          "total_searches": 218,
+          "total_searches": 219,
           "total_cart_adds": 181,
           "total_smart_orders": 237,
           "total_days_used": 23,
           "recent_actions": [
-            {
-              "t": "2026-11-30 11:12:11",
-              "type": "cart",
-              "detail": "Eczatrend Katılım: NAZOSTER 50 MCG 18 GR NAS SPR. x10"
-            },
             {
               "t": "2026-11-30 11:12:31",
               "type": "cart",
@@ -1575,6 +1570,11 @@
               "t": "2026-11-30 16:55:32",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-11-30 18:11:40",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
@@ -1749,38 +1749,18 @@
           "desk_name": "DESKTOP-EFDHAI4",
           "local_ip": "192.168.1.177",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-11-30 18:11:38",
+          "last_seen_at": "2026-11-30 18:11:40",
           "last_action": "Canlı MF Sorgulama (30 Ürün)",
           "today_date": "2026-11-30",
           "today_searches": 0,
           "today_cart_adds": 0,
-          "today_smart_orders": 29744,
+          "today_smart_orders": 29748,
           "total_searches": 0,
           "total_cart_adds": 0,
-          "total_smart_orders": 29744,
+          "total_smart_orders": 29748,
           "total_days_used": 1,
           "recent_actions": [
             {
-              "t": "2026-11-30 18:11:31",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (30 Ürün)"
-            },
-            {
-              "t": "2026-11-30 18:11:32",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-11-30 18:11:32",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (30 Ürün)"
-            },
-            {
-              "t": "2026-11-30 18:11:33",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
               "t": "2026-11-30 18:11:33",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (30 Ürün)"
@@ -1832,6 +1812,26 @@
             },
             {
               "t": "2026-11-30 18:11:38",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (30 Ürün)"
+            },
+            {
+              "t": "2026-11-30 18:11:39",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-11-30 18:11:39",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (30 Ürün)"
+            },
+            {
+              "t": "2026-11-30 18:11:40",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-11-30 18:11:40",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (30 Ürün)"
             }
