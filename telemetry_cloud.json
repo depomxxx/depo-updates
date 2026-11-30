@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 10:55:41",
+  "updated_at": "2026-11-30 10:55:46",
   "count": 7,
   "items": [
     {
@@ -895,7 +895,7 @@
       "pharmacist_name": "EDA BİLGİN",
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
-      "gln_no": "8680001000000",
+      "gln_no": "8680001112258",
       "otomasyon": "TRIA",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
@@ -903,15 +903,15 @@
       "hwid": "D2E4-AA57-C021",
       "last_pc_name": "DESKTOP-1N3LQF0",
       "app_version": "1.9.24",
-      "last_seen_at": "2026-11-30 10:55:41",
-      "last_action": "[DESKTOP-1N3LQF0] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-11-30 10:55:46",
+      "last_action": "[DESKTOP-1N3LQF0] Canlı MF Taraması",
       "today_date": "2026-11-30",
       "today_searches": 2,
       "today_cart_adds": 18,
-      "today_smart_orders": 24,
+      "today_smart_orders": 27,
       "total_searches": 949,
       "total_cart_adds": 1614,
-      "total_smart_orders": 2101,
+      "total_smart_orders": 2104,
       "total_days_used": 23,
       "pc_count": 9,
       "devices": {
@@ -1110,7 +1110,7 @@
           "desk_name": "Eda-Bilgin",
           "local_ip": "192.168.1.117",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-11-30 10:55:11",
+          "last_seen_at": "2026-11-30 10:55:46",
           "last_action": "Canlı MF Sorgulama (12 Ürün)",
           "today_date": "2026-11-30",
           "today_searches": 0,
@@ -1583,32 +1583,17 @@
           "desk_name": "DESKTOP-1N3LQF0",
           "local_ip": "192.168.1.123",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-11-30 10:55:41",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-11-30 10:55:46",
+          "last_action": "Canlı MF Taraması",
           "today_date": "2026-11-30",
           "today_searches": 0,
           "today_cart_adds": 4,
-          "today_smart_orders": 7,
+          "today_smart_orders": 10,
           "total_searches": 92,
           "total_cart_adds": 52,
-          "total_smart_orders": 151,
+          "total_smart_orders": 154,
           "total_days_used": 15,
           "recent_actions": [
-            {
-              "t": "2026-11-27 13:35:52",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-11-27 13:35:52",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-11-27 13:36:14",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-11-27 13:36:14",
               "type": "mf_resolve",
@@ -1668,6 +1653,21 @@
               "t": "2026-11-30 10:55:28",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-11-30 10:55:45",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (20 Ürün)"
+            },
+            {
+              "t": "2026-11-30 10:55:46",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (19 Ürün)"
+            },
+            {
+              "t": "2026-11-30 10:55:46",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
             }
           ],
           "health": {}
