@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 16:18:39",
+  "updated_at": "2026-11-30 16:18:41",
   "count": 7,
   "items": [
     {
@@ -897,22 +897,22 @@
       "pharmacist_name": "EDA BİLGİN",
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
-      "gln_no": "8680001112258",
+      "gln_no": "8680001000000",
       "otomasyon": "TRIA",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "3E26-ADC2-F167",
-      "last_pc_name": "DESKTOP-EFDHAI4",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.24",
-      "last_seen_at": "2026-11-30 16:18:37",
-      "last_action": "[DESKTOP-EFDHAI4] Canlı MF Sorgulama (30 Ürün)",
+      "last_seen_at": "2026-11-30 16:18:41",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Sorgu: NEOVEN 225 MG 60 CAP.",
       "today_date": "2026-11-30",
-      "today_searches": 70,
-      "today_cart_adds": 151,
+      "today_searches": 74,
+      "today_cart_adds": 152,
       "today_smart_orders": 15017,
-      "total_searches": 1017,
-      "total_cart_adds": 1747,
+      "total_searches": 1021,
+      "total_cart_adds": 1748,
       "total_smart_orders": 17094,
       "total_days_used": 23,
       "pc_count": 10,
@@ -1017,42 +1017,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-11-30 16:18:21",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-11-30 16:18:41",
+          "last_action": "Depo Sorgu: NEOVEN 225 MG 60 CAP.",
           "today_date": "2026-11-30",
-          "today_searches": 58,
-          "today_cart_adds": 48,
+          "today_searches": 62,
+          "today_cart_adds": 49,
           "today_smart_orders": 58,
-          "total_searches": 355,
-          "total_cart_adds": 748,
+          "total_searches": 359,
+          "total_cart_adds": 749,
           "total_smart_orders": 1118,
           "total_days_used": 22,
           "recent_actions": [
-            {
-              "t": "2026-11-30 16:16:38",
-              "type": "search",
-              "detail": "Depo Sorgu: LUSTRAL 50 MG 28 TB."
-            },
-            {
-              "t": "2026-11-30 16:16:44",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-11-30 16:17:05",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-11-30 16:17:07",
-              "type": "search",
-              "detail": "Depo Sorgu: REPARIL GEL N %1+5 50 GR JEL"
-            },
-            {
-              "t": "2026-11-30 16:17:22",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-11-30 16:17:23",
               "type": "cart",
@@ -1102,6 +1077,31 @@
               "t": "2026-11-30 16:18:21",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-11-30 16:18:23",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): SIPROGUT 5 ML KULAK DAMLASI x3"
+            },
+            {
+              "t": "2026-11-30 16:18:26",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-11-30 16:18:28",
+              "type": "search",
+              "detail": "Depo Sorgu: CEFTINEX 600 MG 14 FTB."
+            },
+            {
+              "t": "2026-11-30 16:18:35",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-11-30 16:18:41",
+              "type": "search",
+              "detail": "Depo Sorgu: NEOVEN 225 MG 60 CAP."
             }
           ],
           "health": {}
@@ -1302,7 +1302,7 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-11-30 16:17:35",
+          "last_seen_at": "2026-11-30 16:18:26",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-11-30",
           "today_searches": 0,
