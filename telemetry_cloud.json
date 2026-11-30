@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 14:22:32",
+  "updated_at": "2026-11-30 14:22:37",
   "count": 7,
   "items": [
     {
@@ -897,23 +897,23 @@
       "pharmacist_name": "EDA BİLGİN",
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
-      "gln_no": "8680001000000",
+      "gln_no": "8680001112258",
       "otomasyon": "TRIA",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "5834-FAC9-B71F",
-      "last_pc_name": "DESKTOP-OTHNDUE",
+      "hwid": "3E26-ADC2-F167",
+      "last_pc_name": "DESKTOP-EFDHAI4",
       "app_version": "1.9.24",
-      "last_seen_at": "2026-11-30 14:22:32",
-      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları Yenileme (TRIA • 45 Kalem)",
+      "last_seen_at": "2026-11-30 14:22:37",
+      "last_action": "[DESKTOP-EFDHAI4] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-11-30",
       "today_searches": 18,
       "today_cart_adds": 117,
-      "today_smart_orders": 93,
+      "today_smart_orders": 94,
       "total_searches": 965,
       "total_cart_adds": 1713,
-      "total_smart_orders": 2170,
+      "total_smart_orders": 2171,
       "total_days_used": 23,
       "pc_count": 10,
       "devices": {
@@ -1207,7 +1207,7 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-11-30 14:22:18",
+          "last_seen_at": "2026-11-30 14:22:20",
           "last_action": "Depo Sorgu: ARVELES 25 MG 20 FTB.",
           "today_date": "2026-11-30",
           "today_searches": 4,
@@ -1749,15 +1749,15 @@
           "desk_name": "DESKTOP-EFDHAI4",
           "local_ip": "192.168.1.177",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-11-30 14:22:19",
+          "last_seen_at": "2026-11-30 14:22:37",
           "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-11-30",
           "today_searches": 0,
           "today_cart_adds": 0,
-          "today_smart_orders": 2,
+          "today_smart_orders": 3,
           "total_searches": 0,
           "total_cart_adds": 0,
-          "total_smart_orders": 2,
+          "total_smart_orders": 3,
           "total_days_used": 1,
           "recent_actions": [
             {
@@ -1774,12 +1774,37 @@
               "t": "2026-11-30 14:21:21",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-11-30 14:22:37",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ],
-          "health": {}
+          "health": {
+            "overall": "ERROR",
+            "otomasyon": "TRIA",
+            "otomasyon_ok": false,
+            "otomasyon_ms": 0.7,
+            "depots_ok": 0,
+            "depots_total": 0,
+            "depots_failed": [],
+            "last_error": "Otomasyon (TRIA): TRIA kullanıcı adı veya şifre geçersiz. Ayarlar > Ecza Depoları bölümünden kontrol edin.",
+            "checked_at": "2026-11-30 14:21:32"
+          }
         }
       },
-      "health": {}
+      "health": {
+        "overall": "ERROR",
+        "otomasyon": "TRIA",
+        "otomasyon_ok": false,
+        "otomasyon_ms": 0.7,
+        "depots_ok": 0,
+        "depots_total": 0,
+        "depots_failed": [],
+        "last_error": "Otomasyon (TRIA): TRIA kullanıcı adı veya şifre geçersiz. Ayarlar > Ecza Depoları bölümünden kontrol edin.",
+        "checked_at": "2026-11-30 14:21:32"
+      }
     },
     {
       "id": "16F1CA89",
