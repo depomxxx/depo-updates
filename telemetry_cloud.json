@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 17:43:32",
+  "updated_at": "2026-11-30 17:43:29",
   "count": 7,
   "items": [
     {
@@ -897,7 +897,7 @@
       "pharmacist_name": "EDA BİLGİN",
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
-      "gln_no": "8680001000000",
+      "gln_no": "8680001112258",
       "otomasyon": "TRIA",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
@@ -1761,12 +1761,7 @@
           "total_days_used": 1,
           "recent_actions": [
             {
-              "t": "2026-11-30 17:43:14",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-11-30 17:43:14",
+              "t": "2026-11-30 17:43:22",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (30 Ürün)"
             },
@@ -1774,6 +1769,11 @@
               "t": "2026-11-30 17:43:23",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (30 Ürün)"
+            },
+            {
+              "t": "2026-11-30 17:43:23",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
             },
             {
               "t": "2026-11-30 17:43:24",
