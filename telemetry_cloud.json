@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 17:09:17",
+  "updated_at": "2026-11-30 17:11:46",
   "count": 7,
   "items": [
     {
@@ -2130,16 +2130,16 @@
       "hwid": "4F8E-903D-4844",
       "last_pc_name": "DESKTOP-T4EAUS3",
       "app_version": "1.9.24",
-      "last_seen_at": "2026-11-30 17:11:21",
-      "last_action": "[DESKTOP-T4EAUS3] Canlı MF Sorgulama (30 Ürün)",
+      "last_seen_at": "2026-11-30 17:11:46",
+      "last_action": "[DESKTOP-T4EAUS3] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-11-30",
       "today_searches": 14,
-      "today_cart_adds": 21,
-      "today_smart_orders": 16,
+      "today_cart_adds": 22,
+      "today_smart_orders": 17,
       "total_searches": 289,
-      "total_cart_adds": 919,
+      "total_cart_adds": 920,
       "total_days_used": 20,
-      "total_smart_orders": 735,
+      "total_smart_orders": 736,
       "pc_count": 3,
       "devices": {
         "9985-0025-3852": {
@@ -2222,27 +2222,17 @@
           "desk_name": "DESKTOP-T4EAUS3",
           "local_ip": "192.168.1.41",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-11-30 17:11:21",
-          "last_action": "Canlı MF Sorgulama (30 Ürün)",
+          "last_seen_at": "2026-11-30 17:11:46",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-11-30",
           "today_searches": 14,
-          "today_cart_adds": 21,
-          "today_smart_orders": 15,
+          "today_cart_adds": 22,
+          "today_smart_orders": 16,
           "total_searches": 185,
-          "total_cart_adds": 605,
-          "total_smart_orders": 531,
+          "total_cart_adds": 606,
+          "total_smart_orders": 532,
           "total_days_used": 20,
           "recent_actions": [
-            {
-              "t": "2026-11-30 16:28:35",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-11-30 16:28:35",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-11-30 16:29:05",
               "type": "search",
@@ -2307,6 +2297,16 @@
               "t": "2026-11-30 17:11:21",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (30 Ürün)"
+            },
+            {
+              "t": "2026-11-30 17:11:22",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-11-30 17:11:46",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
