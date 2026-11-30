@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 16:37:17",
+  "updated_at": "2026-11-30 16:37:20",
   "count": 7,
   "items": [
     {
@@ -902,17 +902,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D2E4-AA57-C021",
-      "last_pc_name": "DESKTOP-1N3LQF0",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.24",
-      "last_seen_at": "2026-11-30 16:37:14",
-      "last_action": "[DESKTOP-1N3LQF0] Canlı MF Sorgulama (1 Ürün)",
+      "last_seen_at": "2026-11-30 16:37:20",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ekle (ALLIANCE): ALLERSET 200 ML SURUP x20",
       "today_date": "2026-11-30",
-      "today_searches": 131,
-      "today_cart_adds": 205,
+      "today_searches": 132,
+      "today_cart_adds": 207,
       "today_smart_orders": 17119,
-      "total_searches": 1078,
-      "total_cart_adds": 1801,
+      "total_searches": 1079,
+      "total_cart_adds": 1803,
       "total_smart_orders": 19196,
       "total_days_used": 23,
       "pc_count": 10,
@@ -1017,32 +1017,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-11-30 16:37:01",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-11-30 16:37:20",
+          "last_action": "Sepete Ekle (ALLIANCE): ALLERSET 200 ML SURUP x20",
           "today_date": "2026-11-30",
-          "today_searches": 119,
-          "today_cart_adds": 102,
+          "today_searches": 120,
+          "today_cart_adds": 104,
           "today_smart_orders": 72,
-          "total_searches": 416,
-          "total_cart_adds": 802,
+          "total_searches": 417,
+          "total_cart_adds": 804,
           "total_smart_orders": 1132,
           "total_days_used": 22,
           "recent_actions": [
-            {
-              "t": "2026-11-30 16:35:04",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-11-30 16:35:10",
-              "type": "search",
-              "detail": "Depo Sorgu: BEPANTHOL DUDAK BAKIM KREMİ 7.5ML"
-            },
-            {
-              "t": "2026-11-30 16:35:25",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-11-30 16:35:27",
               "type": "cart",
@@ -1102,6 +1087,21 @@
               "t": "2026-11-30 16:37:01",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-11-30 16:37:05",
+              "type": "search",
+              "detail": "Depo Sorgu: ALLERSET 1 MG 200 ML SRP."
+            },
+            {
+              "t": "2026-11-30 16:37:19",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-11-30 16:37:20",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): ALLERSET 200 ML SURUP x20"
             }
           ],
           "health": {}
@@ -1302,7 +1302,7 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-11-30 16:36:26",
+          "last_seen_at": "2026-11-30 16:37:17",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-11-30",
           "today_searches": 0,
