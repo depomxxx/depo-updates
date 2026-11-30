@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 16:26:42",
+  "updated_at": "2026-11-30 16:29:05",
   "count": 7,
   "items": [
     {
@@ -2130,16 +2130,16 @@
       "hwid": "4F8E-903D-4844",
       "last_pc_name": "DESKTOP-T4EAUS3",
       "app_version": "1.9.24",
-      "last_seen_at": "2026-11-30 16:28:26",
+      "last_seen_at": "2026-11-30 16:29:05",
       "last_action": "[DESKTOP-T4EAUS3] Depo Fiyat Sorgulama",
       "today_date": "2026-11-30",
-      "today_searches": 4,
+      "today_searches": 8,
       "today_cart_adds": 19,
-      "today_smart_orders": 6,
-      "total_searches": 279,
+      "today_smart_orders": 8,
+      "total_searches": 283,
       "total_cart_adds": 917,
       "total_days_used": 20,
-      "total_smart_orders": 725,
+      "total_smart_orders": 727,
       "pc_count": 3,
       "devices": {
         "9985-0025-3852": {
@@ -2222,37 +2222,17 @@
           "desk_name": "DESKTOP-T4EAUS3",
           "local_ip": "192.168.1.41",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-11-30 16:28:26",
+          "last_seen_at": "2026-11-30 16:29:05",
           "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-11-30",
-          "today_searches": 4,
+          "today_searches": 8,
           "today_cart_adds": 19,
-          "today_smart_orders": 5,
-          "total_searches": 175,
+          "today_smart_orders": 7,
+          "total_searches": 179,
           "total_cart_adds": 603,
-          "total_smart_orders": 521,
+          "total_smart_orders": 523,
           "total_days_used": 20,
           "recent_actions": [
-            {
-              "t": "2026-11-30 11:17:36",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (30 Ürün)"
-            },
-            {
-              "t": "2026-11-30 11:17:36",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-11-30 11:17:56",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (17 Ürün)"
-            },
-            {
-              "t": "2026-11-30 11:18:17",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-11-30 11:18:33",
               "type": "cart",
@@ -2305,6 +2285,26 @@
             },
             {
               "t": "2026-11-30 16:28:26",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-11-30 16:28:26",
+              "type": "search",
+              "detail": "Depo Sorgu: CARTEOL %1 3 ML STERIL GOZ DAMLASI"
+            },
+            {
+              "t": "2026-11-30 16:28:35",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-11-30 16:28:35",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-11-30 16:29:05",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
             }
