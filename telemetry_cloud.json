@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 16:43:56",
+  "updated_at": "2026-11-30 16:44:02",
   "count": 7,
   "items": [
     {
@@ -897,22 +897,22 @@
       "pharmacist_name": "EDA BİLGİN",
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
-      "gln_no": "8680001112258",
+      "gln_no": "8680001000000",
       "otomasyon": "TRIA",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "3E26-ADC2-F167",
-      "last_pc_name": "DESKTOP-EFDHAI4",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.24",
-      "last_seen_at": "2026-11-30 16:43:56",
-      "last_action": "[DESKTOP-EFDHAI4] Canlı MF Taraması",
+      "last_seen_at": "2026-11-30 16:44:02",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-11-30",
-      "today_searches": 149,
-      "today_cart_adds": 233,
+      "today_searches": 151,
+      "today_cart_adds": 235,
       "today_smart_orders": 17874,
-      "total_searches": 1096,
-      "total_cart_adds": 1829,
+      "total_searches": 1098,
+      "total_cart_adds": 1831,
       "total_smart_orders": 19951,
       "total_days_used": 23,
       "pc_count": 10,
@@ -1017,37 +1017,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-11-30 16:43:16",
+          "last_seen_at": "2026-11-30 16:44:02",
           "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-11-30",
-          "today_searches": 137,
-          "today_cart_adds": 130,
+          "today_searches": 139,
+          "today_cart_adds": 132,
           "today_smart_orders": 72,
-          "total_searches": 434,
-          "total_cart_adds": 830,
+          "total_searches": 436,
+          "total_cart_adds": 832,
           "total_smart_orders": 1132,
           "total_days_used": 22,
           "recent_actions": [
-            {
-              "t": "2026-11-30 16:41:40",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-11-30 16:41:41",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): PLAVIX 75 MG 28 FILM TABLET x4"
-            },
-            {
-              "t": "2026-11-30 16:41:49",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-11-30 16:41:51",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): BIKTARVY FİLM KAPLI TABLET 5 x3"
-            },
             {
               "t": "2026-11-30 16:42:09",
               "type": "cart",
@@ -1100,6 +1080,26 @@
             },
             {
               "t": "2026-11-30 16:43:16",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-11-30 16:43:20",
+              "type": "search",
+              "detail": "Depo Sorgu: DECA-TABS D3 DAMLA 10 ML"
+            },
+            {
+              "t": "2026-11-30 16:43:25",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-11-30 16:43:26",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): DECA-TABS D3 DAMLA 10 ML x5"
+            },
+            {
+              "t": "2026-11-30 16:44:02",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
             }
@@ -1302,7 +1302,7 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-11-30 16:42:26",
+          "last_seen_at": "2026-11-30 16:43:26",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-11-30",
           "today_searches": 0,
