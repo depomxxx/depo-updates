@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 14:09:47",
+  "updated_at": "2026-11-30 14:09:50",
   "count": 7,
   "items": [
     {
@@ -897,23 +897,23 @@
       "pharmacist_name": "EDA BİLGİN",
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
-      "gln_no": "8680001112258",
+      "gln_no": "8680001000000",
       "otomasyon": "TRIA",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "8FD3-5823-91F4",
-      "last_pc_name": "Eda-Bilgin",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.24",
-      "last_seen_at": "2026-11-30 14:09:47",
-      "last_action": "[Eda-Bilgin] Depo Sorgu: MOUNJARO 15 MG 0.5 ML 4 FLK.",
+      "last_seen_at": "2026-11-30 14:09:50",
+      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-11-30",
       "today_searches": 18,
-      "today_cart_adds": 113,
-      "today_smart_orders": 89,
+      "today_cart_adds": 117,
+      "today_smart_orders": 90,
       "total_searches": 965,
-      "total_cart_adds": 1709,
-      "total_smart_orders": 2166,
+      "total_cart_adds": 1713,
+      "total_smart_orders": 2167,
       "total_days_used": 23,
       "pc_count": 9,
       "devices": {
@@ -1017,37 +1017,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-11-30 14:08:46",
-          "last_action": "Günün Çıkışları Yenileme (TRIA • 40 Kalem)",
+          "last_seen_at": "2026-11-30 14:09:50",
+          "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-11-30",
           "today_searches": 6,
-          "today_cart_adds": 10,
-          "today_smart_orders": 16,
+          "today_cart_adds": 14,
+          "today_smart_orders": 17,
           "total_searches": 303,
-          "total_cart_adds": 710,
-          "total_smart_orders": 1076,
+          "total_cart_adds": 714,
+          "total_smart_orders": 1077,
           "total_days_used": 22,
           "recent_actions": [
-            {
-              "t": "2026-11-30 12:09:20",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 23 Kalem)"
-            },
-            {
-              "t": "2026-11-30 12:09:46",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-11-30 12:09:52",
-              "type": "search",
-              "detail": "Depo Sorgu: TENSART PLUS 32 MG/12.5 MG 28"
-            },
-            {
-              "t": "2026-11-30 12:10:02",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-11-30 12:10:05",
               "type": "search",
@@ -1102,6 +1082,26 @@
               "t": "2026-11-30 13:58:15",
               "type": "critical_stock",
               "detail": "Günün Çıkışları Yenileme (TRIA • 40 Kalem)"
+            },
+            {
+              "t": "2026-11-30 14:08:50",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-11-30 14:08:53",
+              "type": "cart",
+              "detail": "Toplu Sepet (ALLIANCE): 1 Kalem"
+            },
+            {
+              "t": "2026-11-30 14:08:55",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-11-30 14:09:50",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ],
           "health": {}
@@ -1302,7 +1302,7 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-11-30 14:08:45",
+          "last_seen_at": "2026-11-30 14:09:26",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-11-30",
           "today_searches": 0,
