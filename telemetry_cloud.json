@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 13:12:39",
+  "updated_at": "2026-11-30 13:12:45",
   "count": 7,
   "items": [
     {
@@ -574,16 +574,16 @@
       "hwid": "F602-A07E-E462",
       "last_pc_name": "elçin",
       "app_version": "1.9.24",
-      "last_seen_at": "2026-11-30 13:12:17",
-      "last_action": "[DESKTOP-NPTIN4D] Canlı MF Sorgulama (13 Ürün)",
+      "last_seen_at": "2026-11-30 13:12:45",
+      "last_action": "[elçin] Depo Sorgu: SOLIQUA 100 U/33 MCG 3 ML 3 PE",
       "today_date": "2026-11-30",
-      "today_searches": 0,
+      "today_searches": 3,
       "today_cart_adds": 4,
-      "today_smart_orders": 1659,
-      "total_searches": 365,
+      "today_smart_orders": 1661,
+      "total_searches": 368,
       "total_cart_adds": 815,
       "total_days_used": 17,
-      "total_smart_orders": 4005,
+      "total_smart_orders": 4007,
       "pc_count": 4,
       "devices": {
         "2781-74E7-11C9": {
@@ -610,37 +610,17 @@
           "desk_name": "elçin",
           "local_ip": "192.168.1.51",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-11-30 13:12:17",
-          "last_action": "Program Açık (Canlı)",
+          "last_seen_at": "2026-11-30 13:12:45",
+          "last_action": "Depo Sorgu: SOLIQUA 100 U/33 MCG 3 ML 3 PE",
           "today_date": "2026-11-30",
-          "today_searches": 0,
+          "today_searches": 3,
           "today_cart_adds": 0,
-          "today_smart_orders": 0,
-          "total_searches": 13,
+          "today_smart_orders": 2,
+          "total_searches": 16,
           "total_cart_adds": 24,
-          "total_smart_orders": 1895,
+          "total_smart_orders": 1897,
           "total_days_used": 3,
           "recent_actions": [
-            {
-              "t": "2026-11-26 15:07:05",
-              "type": "search",
-              "detail": "Depo Sorgu: NOVAQUA TEK DOZ 30 FLK."
-            },
-            {
-              "t": "2026-11-26 16:01:17",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-11-26 16:01:18",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (BOTANIK • 68 Kalem)"
-            },
-            {
-              "t": "2026-11-26 16:01:18",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-11-26 16:01:40",
               "type": "critical_stock",
@@ -695,6 +675,26 @@
               "t": "2026-11-27 13:07:20",
               "type": "mf_resolve",
               "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-11-30 13:12:23",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-11-30 13:12:23",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-11-30 13:12:27",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-11-30 13:12:45",
+              "type": "search",
+              "detail": "Depo Sorgu: SOLIQUA 100 U/33 MCG 3 ML 3 PE"
             }
           ],
           "health": {}
