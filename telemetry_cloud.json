@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 17:01:05",
+  "updated_at": "2026-11-30 17:01:06",
   "count": 7,
   "items": [
     {
@@ -897,22 +897,22 @@
       "pharmacist_name": "EDA BİLGİN",
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
-      "gln_no": "8680001112258",
+      "gln_no": "8680001000000",
       "otomasyon": "TRIA",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "3E26-ADC2-F167",
-      "last_pc_name": "DESKTOP-EFDHAI4",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.24",
-      "last_seen_at": "2026-11-30 17:00:51",
-      "last_action": "[DESKTOP-EFDHAI4] Canlı MF Taraması",
+      "last_seen_at": "2026-11-30 17:01:06",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-11-30",
-      "today_searches": 163,
-      "today_cart_adds": 248,
+      "today_searches": 164,
+      "today_cart_adds": 249,
       "today_smart_orders": 19775,
-      "total_searches": 1110,
-      "total_cart_adds": 1844,
+      "total_searches": 1111,
+      "total_cart_adds": 1845,
       "total_smart_orders": 21852,
       "total_days_used": 23,
       "pc_count": 10,
@@ -1017,27 +1017,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-11-30 17:00:40",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-11-30 17:01:06",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-11-30",
-          "today_searches": 149,
-          "today_cart_adds": 140,
+          "today_searches": 150,
+          "today_cart_adds": 141,
           "today_smart_orders": 72,
-          "total_searches": 446,
-          "total_cart_adds": 840,
+          "total_searches": 447,
+          "total_cart_adds": 841,
           "total_smart_orders": 1132,
           "total_days_used": 22,
           "recent_actions": [
-            {
-              "t": "2026-11-30 16:44:58",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-11-30 16:45:01",
-              "type": "search",
-              "detail": "Depo Sorgu: CITOLES 20 MG 28 FTB."
-            },
             {
               "t": "2026-11-30 16:46:04",
               "type": "search",
@@ -1102,6 +1092,16 @@
               "t": "2026-11-30 17:00:40",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-11-30 17:00:44",
+              "type": "search",
+              "detail": "Depo Sorgu: STAFINE 500 MG 15 FTB."
+            },
+            {
+              "t": "2026-11-30 17:01:06",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
