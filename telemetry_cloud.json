@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 16:34:15",
+  "updated_at": "2026-11-30 16:34:17",
   "count": 7,
   "items": [
     {
@@ -902,17 +902,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D2E4-AA57-C021",
-      "last_pc_name": "DESKTOP-1N3LQF0",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.24",
-      "last_seen_at": "2026-11-30 16:34:12",
-      "last_action": "[DESKTOP-1N3LQF0] Canlı MF Sorgulama (1 Ürün)",
+      "last_seen_at": "2026-11-30 16:34:17",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-11-30",
-      "today_searches": 122,
-      "today_cart_adds": 191,
+      "today_searches": 124,
+      "today_cart_adds": 192,
       "today_smart_orders": 16773,
-      "total_searches": 1069,
-      "total_cart_adds": 1787,
+      "total_searches": 1071,
+      "total_cart_adds": 1788,
       "total_smart_orders": 18850,
       "total_days_used": 23,
       "pc_count": 10,
@@ -1017,32 +1017,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-11-30 16:33:57",
-          "last_action": "Sepete Ekle (ALLIANCE): SILVERDIN 40 GR KREM x3",
+          "last_seen_at": "2026-11-30 16:34:17",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-11-30",
-          "today_searches": 110,
-          "today_cart_adds": 88,
+          "today_searches": 112,
+          "today_cart_adds": 89,
           "today_smart_orders": 72,
-          "total_searches": 407,
-          "total_cart_adds": 788,
+          "total_searches": 409,
+          "total_cart_adds": 789,
           "total_smart_orders": 1132,
           "total_days_used": 22,
           "recent_actions": [
-            {
-              "t": "2026-11-30 16:31:28",
-              "type": "search",
-              "detail": "Depo Sorgu: ABILIFY MAINTENA 400 MG 1 FLK."
-            },
-            {
-              "t": "2026-11-30 16:31:43",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-11-30 16:31:44",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): ABILIFY MAINTENA 400 MG 1 FL x1"
-            },
             {
               "t": "2026-11-30 16:31:50",
               "type": "search",
@@ -1102,6 +1087,21 @@
               "t": "2026-11-30 16:33:57",
               "type": "cart",
               "detail": "Sepete Ekle (ALLIANCE): SILVERDIN 40 GR KREM x3"
+            },
+            {
+              "t": "2026-11-30 16:34:09",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-11-30 16:34:12",
+              "type": "search",
+              "detail": "Depo Sorgu: ULTRACEF 500 MG 20 FTB."
+            },
+            {
+              "t": "2026-11-30 16:34:17",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
@@ -1302,7 +1302,7 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-11-30 16:33:26",
+          "last_seen_at": "2026-11-30 16:34:15",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-11-30",
           "today_searches": 0,
