@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 14:55:32",
+  "updated_at": "2026-11-30 14:53:21",
   "count": 7,
   "items": [
     {
@@ -2135,11 +2135,11 @@
       "today_date": "2026-11-30",
       "today_searches": 0,
       "today_cart_adds": 15,
-      "today_smart_orders": 5,
+      "today_smart_orders": 6,
       "total_searches": 275,
       "total_cart_adds": 913,
       "total_days_used": 20,
-      "total_smart_orders": 724,
+      "total_smart_orders": 725,
       "pc_count": 3,
       "devices": {
         "9985-0025-3852": {
@@ -2317,22 +2317,17 @@
           "desk_name": "Cicobey",
           "local_ip": "192.168.1.128",
           "app_version": "1.5.9",
-          "last_seen_at": "2026-11-30 14:51:17",
-          "last_action": "Program Açık (Canlı)",
+          "last_seen_at": "2026-11-30 14:53:21",
+          "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-11-30",
           "today_searches": 0,
           "today_cart_adds": 0,
-          "today_smart_orders": 0,
+          "today_smart_orders": 1,
           "total_searches": 70,
           "total_cart_adds": 118,
-          "total_smart_orders": 191,
+          "total_smart_orders": 192,
           "total_days_used": 18,
           "recent_actions": [
-            {
-              "t": "2026-11-26 15:35:11",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-11-26 15:47:32",
               "type": "critical_stock",
@@ -2402,6 +2397,11 @@
               "t": "2026-11-28 21:39:20",
               "type": "search",
               "detail": "Depo Sorgu: AUGMENTIN BID 1 GR 10 FTB."
+            },
+            {
+              "t": "2026-11-30 14:51:22",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ],
           "health": {
