@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 16:40:20",
+  "updated_at": "2026-11-30 16:40:24",
   "count": 7,
   "items": [
     {
@@ -902,17 +902,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "3E26-ADC2-F167",
-      "last_pc_name": "DESKTOP-EFDHAI4",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.24",
-      "last_seen_at": "2026-11-30 16:40:20",
-      "last_action": "[DESKTOP-EFDHAI4] Canlı MF Sorgulama (30 Ürün)",
+      "last_seen_at": "2026-11-30 16:40:24",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-11-30",
-      "today_searches": 142,
-      "today_cart_adds": 216,
+      "today_searches": 144,
+      "today_cart_adds": 218,
       "today_smart_orders": 17473,
-      "total_searches": 1089,
-      "total_cart_adds": 1812,
+      "total_searches": 1091,
+      "total_cart_adds": 1814,
       "total_smart_orders": 19550,
       "total_days_used": 23,
       "pc_count": 10,
@@ -1017,37 +1017,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-11-30 16:39:53",
+          "last_seen_at": "2026-11-30 16:40:24",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-11-30",
-          "today_searches": 130,
-          "today_cart_adds": 113,
+          "today_searches": 132,
+          "today_cart_adds": 115,
           "today_smart_orders": 72,
-          "total_searches": 427,
-          "total_cart_adds": 813,
+          "total_searches": 429,
+          "total_cart_adds": 815,
           "total_smart_orders": 1132,
           "total_days_used": 22,
           "recent_actions": [
-            {
-              "t": "2026-11-30 16:38:01",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-11-30 16:38:04",
-              "type": "search",
-              "detail": "Depo Sorgu: LANSOR 30 MG 28 CAP."
-            },
-            {
-              "t": "2026-11-30 16:38:12",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-11-30 16:38:14",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): LANSOR 30 MG 28 KAP x10"
-            },
             {
               "t": "2026-11-30 16:38:36",
               "type": "search",
@@ -1100,6 +1080,26 @@
             },
             {
               "t": "2026-11-30 16:39:53",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-11-30 16:39:54",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): BI-PROFENID 150 MG 10 TB x3"
+            },
+            {
+              "t": "2026-11-30 16:40:07",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-11-30 16:40:09",
+              "type": "search",
+              "detail": "Depo Sorgu: COLEDAN-D3 FORTE 50.000 IU 8 F"
+            },
+            {
+              "t": "2026-11-30 16:40:24",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
@@ -1302,7 +1302,7 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-11-30 16:39:26",
+          "last_seen_at": "2026-11-30 16:40:19",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-11-30",
           "today_searches": 0,
