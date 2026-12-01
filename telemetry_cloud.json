@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 15:46:06",
+  "updated_at": "2026-12-01 15:46:04",
   "count": 7,
   "items": [
     {
@@ -990,10 +990,10 @@
       "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları Yenileme (TRIA • 49 Kalem)",
       "today_date": "2026-12-01",
       "today_searches": 24,
-      "today_cart_adds": 31,
+      "today_cart_adds": 32,
       "today_smart_orders": 28,
       "total_searches": 1157,
-      "total_cart_adds": 1912,
+      "total_cart_adds": 1913,
       "total_smart_orders": 34624,
       "total_days_used": 24,
       "pc_count": 10,
@@ -1571,22 +1571,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-12-01 15:45:23",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-01 15:46:04",
+          "last_action": "Eczatrend Katılım: BEKUNİS DRAJE 30 draje/kutu x5",
           "today_date": "2026-12-01",
           "today_searches": 8,
-          "today_cart_adds": 8,
+          "today_cart_adds": 9,
           "today_smart_orders": 6,
           "total_searches": 228,
-          "total_cart_adds": 191,
+          "total_cart_adds": 192,
           "total_smart_orders": 243,
           "total_days_used": 24,
           "recent_actions": [
-            {
-              "t": "2026-12-01 14:07:53",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-01 14:07:54",
               "type": "search",
@@ -1656,6 +1651,11 @@
               "t": "2026-12-01 15:31:34",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-01 15:46:04",
+              "type": "cart",
+              "detail": "Eczatrend Katılım: BEKUNİS DRAJE 30 draje/kutu x5"
             }
           ],
           "health": {}
