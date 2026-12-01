@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 10:09:08",
+  "updated_at": "2026-12-01 10:10:23",
   "count": 7,
   "items": [
     {
@@ -574,16 +574,16 @@
       "hwid": "9165-06D5-DD9D",
       "last_pc_name": "DESKTOP-4OF47NP",
       "app_version": "1.9.24",
-      "last_seen_at": "2026-12-01 10:07:44",
-      "last_action": "[DESKTOP-4OF47NP] Canlı MF Taraması",
+      "last_seen_at": "2026-12-01 10:10:23",
+      "last_action": "[DESKTOP-4OF47NP] Canlı MF Sorgulama (4 Ürün)",
       "today_date": "2026-12-01",
       "today_searches": 0,
       "today_cart_adds": 0,
-      "today_smart_orders": 100,
+      "today_smart_orders": 103,
       "total_searches": 373,
       "total_cart_adds": 819,
       "total_days_used": 17,
-      "total_smart_orders": 4120,
+      "total_smart_orders": 4123,
       "pc_count": 5,
       "devices": {
         "2781-74E7-11C9": {
@@ -894,15 +894,15 @@
           "desk_name": "DESKTOP-4OF47NP",
           "local_ip": "192.168.1.169",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-12-01 10:07:44",
-          "last_action": "Canlı MF Taraması",
+          "last_seen_at": "2026-12-01 10:10:23",
+          "last_action": "Canlı MF Sorgulama (4 Ürün)",
           "today_date": "2026-12-01",
           "today_searches": 0,
           "today_cart_adds": 0,
-          "today_smart_orders": 100,
+          "today_smart_orders": 103,
           "total_searches": 0,
           "total_cart_adds": 0,
-          "total_smart_orders": 101,
+          "total_smart_orders": 104,
           "total_days_used": 2,
           "recent_actions": [
             {
@@ -952,6 +952,16 @@
             },
             {
               "t": "2026-12-01 10:07:44",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (4 Ürün)"
+            },
+            {
+              "t": "2026-12-01 10:07:45",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-01 10:07:45",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (4 Ürün)"
             }
