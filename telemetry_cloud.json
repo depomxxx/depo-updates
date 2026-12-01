@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 14:29:54",
+  "updated_at": "2026-12-01 14:27:53",
   "count": 7,
   "items": [
     {
@@ -986,15 +986,15 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.24",
-      "last_seen_at": "2026-12-01 14:27:33",
-      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-01 14:27:53",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-01",
-      "today_searches": 6,
+      "today_searches": 7,
       "today_cart_adds": 12,
-      "today_smart_orders": 25,
-      "total_searches": 1139,
+      "today_smart_orders": 26,
+      "total_searches": 1140,
       "total_cart_adds": 1893,
-      "total_smart_orders": 34621,
+      "total_smart_orders": 34622,
       "total_days_used": 24,
       "pc_count": 10,
       "devices": {
@@ -1098,27 +1098,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-12-01 14:27:33",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-01 14:27:53",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-01",
-          "today_searches": 0,
+          "today_searches": 1,
           "today_cart_adds": 0,
-          "today_smart_orders": 2,
-          "total_searches": 467,
+          "today_smart_orders": 3,
+          "total_searches": 468,
           "total_cart_adds": 875,
-          "total_smart_orders": 1134,
+          "total_smart_orders": 1135,
           "total_days_used": 23,
           "recent_actions": [
-            {
-              "t": "2026-11-30 17:10:51",
-              "type": "search",
-              "detail": "Depo Sorgu: SELECTRA 25 MG 28 FTB."
-            },
-            {
-              "t": "2026-11-30 17:10:57",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-11-30 17:11:09",
               "type": "cart",
@@ -1183,6 +1173,16 @@
               "t": "2026-12-01 14:27:00",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-01 14:27:33",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 42 Kalem)"
+            },
+            {
+              "t": "2026-12-01 14:27:53",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
