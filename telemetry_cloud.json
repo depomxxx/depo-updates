@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 11:21:38",
+  "updated_at": "2026-12-01 11:24:07",
   "count": 7,
   "items": [
     {
@@ -2211,16 +2211,16 @@
       "hwid": "4F8E-903D-4844",
       "last_pc_name": "DESKTOP-T4EAUS3",
       "app_version": "1.9.24",
-      "last_seen_at": "2026-12-01 11:23:30",
-      "last_action": "[DESKTOP-T4EAUS3] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-01 11:24:07",
+      "last_action": "[DESKTOP-T4EAUS3] Toplu Sipariş Planlama",
       "today_date": "2026-12-01",
       "today_searches": 0,
       "today_cart_adds": 8,
-      "today_smart_orders": 31,
+      "today_smart_orders": 32,
       "total_searches": 289,
       "total_cart_adds": 940,
       "total_days_used": 21,
-      "total_smart_orders": 770,
+      "total_smart_orders": 771,
       "pc_count": 3,
       "devices": {
         "9985-0025-3852": {
@@ -2303,22 +2303,17 @@
           "desk_name": "DESKTOP-T4EAUS3",
           "local_ip": "192.168.1.41",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-12-01 11:23:30",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-01 11:24:07",
+          "last_action": "Toplu Sipariş Planlama",
           "today_date": "2026-12-01",
           "today_searches": 0,
           "today_cart_adds": 8,
-          "today_smart_orders": 31,
+          "today_smart_orders": 32,
           "total_searches": 185,
           "total_cart_adds": 626,
-          "total_smart_orders": 566,
+          "total_smart_orders": 567,
           "total_days_used": 21,
           "recent_actions": [
-            {
-              "t": "2026-12-01 10:58:41",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (35 Ürün)"
-            },
             {
               "t": "2026-12-01 10:58:41",
               "type": "mf_resolve",
@@ -2388,6 +2383,11 @@
               "t": "2026-12-01 11:15:10",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-01 11:24:07",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş Planlama"
             }
           ],
           "health": {}
