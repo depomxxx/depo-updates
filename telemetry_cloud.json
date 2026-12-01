@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 14:31:12",
+  "updated_at": "2026-12-01 14:31:20",
   "count": 7,
   "items": [
     {
@@ -978,22 +978,22 @@
       "pharmacist_name": "EDA BİLGİN",
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
-      "gln_no": "8680001112258",
+      "gln_no": "8680001000000",
       "otomasyon": "TRIA",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "8FD3-5823-91F4",
-      "last_pc_name": "Eda-Bilgin",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.24",
-      "last_seen_at": "2026-12-01 14:31:12",
-      "last_action": "[Eda-Bilgin] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-01 14:31:20",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Sorgu: ATOR 40 MG 30 FTB.",
       "today_date": "2026-12-01",
-      "today_searches": 18,
-      "today_cart_adds": 24,
+      "today_searches": 20,
+      "today_cart_adds": 25,
       "today_smart_orders": 26,
-      "total_searches": 1151,
-      "total_cart_adds": 1905,
+      "total_searches": 1153,
+      "total_cart_adds": 1906,
       "total_smart_orders": 34622,
       "total_days_used": 24,
       "pc_count": 10,
@@ -1098,32 +1098,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-12-01 14:31:00",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-01 14:31:20",
+          "last_action": "Depo Sorgu: ATOR 40 MG 30 FTB.",
           "today_date": "2026-12-01",
-          "today_searches": 12,
-          "today_cart_adds": 12,
+          "today_searches": 14,
+          "today_cart_adds": 13,
           "today_smart_orders": 3,
-          "total_searches": 479,
-          "total_cart_adds": 887,
+          "total_searches": 481,
+          "total_cart_adds": 888,
           "total_smart_orders": 1135,
           "total_days_used": 23,
           "recent_actions": [
-            {
-              "t": "2026-12-01 14:29:04",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-01 14:29:06",
-              "type": "search",
-              "detail": "Depo Sorgu: CALIRA-MET XR 10/1000 MG 28 FT"
-            },
-            {
-              "t": "2026-12-01 14:29:21",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-01 14:29:35",
               "type": "search",
@@ -1183,6 +1168,21 @@
               "t": "2026-12-01 14:31:00",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-01 14:31:01",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): NEXSTEP 40 MG 28 TB x5"
+            },
+            {
+              "t": "2026-12-01 14:31:12",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-01 14:31:20",
+              "type": "search",
+              "detail": "Depo Sorgu: ATOR 40 MG 30 FTB."
             }
           ],
           "health": {}
