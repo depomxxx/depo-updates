@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 16:41:26",
+  "updated_at": "2026-12-01 16:41:36",
   "count": 7,
   "items": [
     {
@@ -983,16 +983,16 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.24",
-      "last_seen_at": "2026-12-01 16:41:26",
-      "last_action": "[DESKTOP-M530BBB] Eczatrend Katılım: DISAVER 50 MG 80 FTB. x5",
+      "last_seen_at": "2026-12-01 16:41:36",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-01",
-      "today_searches": 49,
+      "today_searches": 51,
       "today_cart_adds": 50,
       "today_smart_orders": 39,
-      "total_searches": 1182,
+      "total_searches": 1184,
       "total_cart_adds": 1931,
       "total_smart_orders": 34635,
       "total_days_used": 24,
@@ -1098,27 +1098,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-12-01 16:40:51",
+          "last_seen_at": "2026-12-01 16:41:36",
           "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-01",
-          "today_searches": 35,
+          "today_searches": 37,
           "today_cart_adds": 21,
           "today_smart_orders": 9,
-          "total_searches": 502,
+          "total_searches": 504,
           "total_cart_adds": 896,
           "total_smart_orders": 1141,
           "total_days_used": 23,
           "recent_actions": [
-            {
-              "t": "2026-12-01 16:38:55",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-01 16:38:59",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-01 16:39:07",
               "type": "cart",
@@ -1181,6 +1171,16 @@
             },
             {
               "t": "2026-12-01 16:40:51",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-01 16:41:05",
+              "type": "search",
+              "detail": "Depo Sorgu: FOLBIOL 5 MG 50 TB."
+            },
+            {
+              "t": "2026-12-01 16:41:36",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
             }
