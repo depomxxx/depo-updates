@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 16:46:12",
+  "updated_at": "2026-12-01 16:46:29",
   "count": 7,
   "items": [
     {
@@ -978,22 +978,22 @@
       "pharmacist_name": "EDA BİLGİN",
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
-      "gln_no": "8680001112258",
+      "gln_no": "8680001000000",
       "otomasyon": "TRIA",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "8FD3-5823-91F4",
-      "last_pc_name": "Eda-Bilgin",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.24",
-      "last_seen_at": "2026-12-01 16:46:12",
-      "last_action": "[Eda-Bilgin] Eczatrend Katılım: THİNCAL KAPSÜL 120 mg 84 kapsü x3",
+      "last_seen_at": "2026-12-01 16:46:29",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-01",
-      "today_searches": 62,
-      "today_cart_adds": 61,
+      "today_searches": 65,
+      "today_cart_adds": 62,
       "today_smart_orders": 39,
-      "total_searches": 1195,
-      "total_cart_adds": 1942,
+      "total_searches": 1198,
+      "total_cart_adds": 1943,
       "total_smart_orders": 34635,
       "total_days_used": 24,
       "pc_count": 10,
@@ -1098,37 +1098,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-12-01 16:46:03",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-01 16:46:29",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-01",
-          "today_searches": 48,
-          "today_cart_adds": 32,
+          "today_searches": 51,
+          "today_cart_adds": 33,
           "today_smart_orders": 9,
-          "total_searches": 515,
-          "total_cart_adds": 907,
+          "total_searches": 518,
+          "total_cart_adds": 908,
           "total_smart_orders": 1141,
           "total_days_used": 23,
           "recent_actions": [
-            {
-              "t": "2026-12-01 16:42:31",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-01 16:42:31",
-              "type": "cart",
-              "detail": "Sepete Ekle (SELCUK): KARUM 75 MG 28 FTB. x7"
-            },
-            {
-              "t": "2026-12-01 16:42:43",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-01 16:42:46",
-              "type": "search",
-              "detail": "Depo Sorgu: CANTAB PLUS 32/12.5 MG 28 TB."
-            },
             {
               "t": "2026-12-01 16:43:34",
               "type": "cart",
@@ -1183,6 +1163,26 @@
               "t": "2026-12-01 16:46:03",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-01 16:46:05",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): ZINCO 25 MG 5 ML 100 ML SURU x10"
+            },
+            {
+              "t": "2026-12-01 16:46:09",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-01 16:46:11",
+              "type": "search",
+              "detail": "Depo Sorgu: REXULTI 0.5 MG 28 FTB"
+            },
+            {
+              "t": "2026-12-01 16:46:29",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
