@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 16:45:59",
+  "updated_at": "2026-12-01 16:46:03",
   "count": 7,
   "items": [
     {
@@ -983,17 +983,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.24",
-      "last_seen_at": "2026-12-01 16:45:59",
-      "last_action": "[DESKTOP-M530BBB] Eczatrend Katılım: DISAVER 50 MG 80 FTB. x5",
+      "last_seen_at": "2026-12-01 16:46:03",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-01",
-      "today_searches": 61,
-      "today_cart_adds": 60,
+      "today_searches": 62,
+      "today_cart_adds": 61,
       "today_smart_orders": 39,
-      "total_searches": 1194,
-      "total_cart_adds": 1941,
+      "total_searches": 1195,
+      "total_cart_adds": 1942,
       "total_smart_orders": 34635,
       "total_days_used": 24,
       "pc_count": 10,
@@ -1098,27 +1098,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-12-01 16:45:16",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-01 16:46:03",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-01",
-          "today_searches": 47,
-          "today_cart_adds": 31,
+          "today_searches": 48,
+          "today_cart_adds": 32,
           "today_smart_orders": 9,
-          "total_searches": 514,
-          "total_cart_adds": 906,
+          "total_searches": 515,
+          "total_cart_adds": 907,
           "total_smart_orders": 1141,
           "total_days_used": 23,
           "recent_actions": [
-            {
-              "t": "2026-12-01 16:42:17",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-01 16:42:18",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): KARUM 75 MG 28 TB x20"
-            },
             {
               "t": "2026-12-01 16:42:31",
               "type": "cart",
@@ -1183,6 +1173,16 @@
               "t": "2026-12-01 16:45:16",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-01 16:45:19",
+              "type": "search",
+              "detail": "Depo Sorgu: ZINCO 25 MG 100 ML SRP"
+            },
+            {
+              "t": "2026-12-01 16:46:03",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
