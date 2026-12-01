@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 10:27:59",
+  "updated_at": "2026-12-01 10:28:39",
   "count": 7,
   "items": [
     {
@@ -985,15 +985,15 @@
       "hwid": "B446-9737-94C4",
       "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.24",
-      "last_seen_at": "2026-12-01 10:27:59",
-      "last_action": "[DESKTOP-5PFFU5S] Canlı MF Sorgulama (35 Ürün)",
+      "last_seen_at": "2026-12-01 10:28:39",
+      "last_action": "[DESKTOP-5PFFU5S] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-01",
       "today_searches": 0,
-      "today_cart_adds": 1,
-      "today_smart_orders": 16,
+      "today_cart_adds": 2,
+      "today_smart_orders": 18,
       "total_searches": 1133,
-      "total_cart_adds": 1882,
-      "total_smart_orders": 34612,
+      "total_cart_adds": 1883,
+      "total_smart_orders": 34614,
       "total_days_used": 24,
       "pc_count": 10,
       "devices": {
@@ -1192,7 +1192,7 @@
           "desk_name": "Eda-Bilgin",
           "local_ip": "192.168.1.117",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-12-01 10:27:20",
+          "last_seen_at": "2026-12-01 10:28:12",
           "last_action": "Program Açık (Canlı)",
           "today_date": "2026-12-01",
           "today_searches": 0,
@@ -1287,32 +1287,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-12-01 10:27:59",
-          "last_action": "Canlı MF Sorgulama (35 Ürün)",
+          "last_seen_at": "2026-12-01 10:28:39",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-01",
           "today_searches": 0,
-          "today_cart_adds": 1,
-          "today_smart_orders": 15,
+          "today_cart_adds": 2,
+          "today_smart_orders": 17,
           "total_searches": 117,
-          "total_cart_adds": 449,
-          "total_smart_orders": 248,
+          "total_cart_adds": 450,
+          "total_smart_orders": 250,
           "total_days_used": 14,
           "recent_actions": [
-            {
-              "t": "2026-12-01 10:25:03",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-01 10:25:03",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş Planlama"
-            },
-            {
-              "t": "2026-12-01 10:25:04",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş (TRIA • 25 Kalem)"
-            },
             {
               "t": "2026-12-01 10:25:04",
               "type": "mf_resolve",
@@ -1372,6 +1357,21 @@
               "t": "2026-12-01 10:27:59",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (35 Ürün)"
+            },
+            {
+              "t": "2026-12-01 10:28:00",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-01 10:28:08",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (3 Ürün)"
+            },
+            {
+              "t": "2026-12-01 10:28:39",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
