@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 16:06:54",
+  "updated_at": "2026-12-01 16:05:00",
   "count": 7,
   "items": [
     {
@@ -983,18 +983,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D2E4-AA57-C021",
-      "last_pc_name": "DESKTOP-1N3LQF0",
+      "hwid": "D719-CEB2-1542",
+      "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.24",
-      "last_seen_at": "2026-12-01 16:04:25",
-      "last_action": "[DESKTOP-1N3LQF0] Canlı MF Sorgulama (30 Ürün)",
+      "last_seen_at": "2026-12-01 16:05:00",
+      "last_action": "[DESKTOP-M530BBB] Eczatrend Katılım: DISAVER 50 MG 80 FTB. x5",
       "today_date": "2026-12-01",
       "today_searches": 28,
       "today_cart_adds": 37,
-      "today_smart_orders": 33,
+      "today_smart_orders": 35,
       "total_searches": 1161,
       "total_cart_adds": 1918,
-      "total_smart_orders": 34629,
+      "total_smart_orders": 34631,
       "total_days_used": 24,
       "pc_count": 10,
       "devices": {
@@ -1571,7 +1571,7 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-12-01 16:04:00",
+          "last_seen_at": "2026-12-01 16:05:00",
           "last_action": "Eczatrend Katılım: DISAVER 50 MG 80 FTB. x5",
           "today_date": "2026-12-01",
           "today_searches": 8,
@@ -1666,27 +1666,17 @@
           "desk_name": "DESKTOP-1N3LQF0",
           "local_ip": "192.168.1.123",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-12-01 16:04:25",
-          "last_action": "Canlı MF Sorgulama (30 Ürün)",
+          "last_seen_at": "2026-12-01 16:04:55",
+          "last_action": "Canlı MF Sorgulama (19 Ürün)",
           "today_date": "2026-12-01",
           "today_searches": 4,
           "today_cart_adds": 0,
-          "today_smart_orders": 5,
+          "today_smart_orders": 7,
           "total_searches": 98,
           "total_cart_adds": 130,
-          "total_smart_orders": 188,
+          "total_smart_orders": 190,
           "total_days_used": 16,
           "recent_actions": [
-            {
-              "t": "2026-11-30 11:14:12",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-11-30 11:16:45",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-11-30 11:16:45",
               "type": "critical_stock",
@@ -1751,6 +1741,16 @@
               "t": "2026-12-01 16:04:25",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (30 Ürün)"
+            },
+            {
+              "t": "2026-12-01 16:04:25",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-01 16:04:37",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (19 Ürün)"
             }
           ],
           "health": {}
