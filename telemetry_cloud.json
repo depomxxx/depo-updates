@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 11:11:12",
+  "updated_at": "2026-12-01 11:13:45",
   "count": 7,
   "items": [
     {
@@ -2211,14 +2211,14 @@
       "hwid": "4F8E-903D-4844",
       "last_pc_name": "DESKTOP-T4EAUS3",
       "app_version": "1.9.24",
-      "last_seen_at": "2026-12-01 11:12:54",
-      "last_action": "[DESKTOP-T4EAUS3] Canlı MF Sorgulama (1 Ürün)",
+      "last_seen_at": "2026-12-01 11:13:45",
+      "last_action": "[DESKTOP-T4EAUS3] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-01",
       "today_searches": 0,
-      "today_cart_adds": 0,
+      "today_cart_adds": 1,
       "today_smart_orders": 27,
       "total_searches": 289,
-      "total_cart_adds": 932,
+      "total_cart_adds": 933,
       "total_days_used": 21,
       "total_smart_orders": 766,
       "pc_count": 3,
@@ -2303,22 +2303,17 @@
           "desk_name": "DESKTOP-T4EAUS3",
           "local_ip": "192.168.1.41",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-12-01 11:12:54",
-          "last_action": "Canlı MF Sorgulama (1 Ürün)",
+          "last_seen_at": "2026-12-01 11:13:45",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-01",
           "today_searches": 0,
-          "today_cart_adds": 0,
+          "today_cart_adds": 1,
           "today_smart_orders": 27,
           "total_searches": 185,
-          "total_cart_adds": 618,
+          "total_cart_adds": 619,
           "total_smart_orders": 562,
           "total_days_used": 21,
           "recent_actions": [
-            {
-              "t": "2026-12-01 10:55:44",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş (BOTANIK • 250 Kalem)"
-            },
             {
               "t": "2026-12-01 10:55:44",
               "type": "smart_order",
@@ -2388,6 +2383,11 @@
               "t": "2026-12-01 10:59:31",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (1 Ürün)"
+            },
+            {
+              "t": "2026-12-01 11:13:45",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
