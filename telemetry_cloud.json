@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 16:03:31",
+  "updated_at": "2026-12-01 16:03:36",
   "count": 7,
   "items": [
     {
@@ -983,16 +983,16 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "D2E4-AA57-C021",
+      "last_pc_name": "DESKTOP-1N3LQF0",
       "app_version": "1.9.24",
-      "last_seen_at": "2026-12-01 16:03:31",
-      "last_action": "[DESKTOP-M530BBB] Eczatrend Katılım: DISAVER 50 MG 80 FTB. x5",
+      "last_seen_at": "2026-12-01 16:03:36",
+      "last_action": "[DESKTOP-1N3LQF0] Depo Sorgu: CALIRA-MET XR 5/1000 MG 56 FTB",
       "today_date": "2026-12-01",
-      "today_searches": 25,
+      "today_searches": 26,
       "today_cart_adds": 37,
       "today_smart_orders": 30,
-      "total_searches": 1158,
+      "total_searches": 1159,
       "total_cart_adds": 1918,
       "total_smart_orders": 34626,
       "total_days_used": 24,
@@ -1666,22 +1666,17 @@
           "desk_name": "DESKTOP-1N3LQF0",
           "local_ip": "192.168.1.123",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-12-01 16:03:18",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-01 16:03:36",
+          "last_action": "Depo Sorgu: CALIRA-MET XR 5/1000 MG 56 FTB",
           "today_date": "2026-12-01",
-          "today_searches": 1,
+          "today_searches": 2,
           "today_cart_adds": 0,
           "today_smart_orders": 2,
-          "total_searches": 95,
+          "total_searches": 96,
           "total_cart_adds": 130,
           "total_smart_orders": 185,
           "total_days_used": 16,
           "recent_actions": [
-            {
-              "t": "2026-11-30 11:12:26",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (3 Ürün)"
-            },
             {
               "t": "2026-11-30 11:12:33",
               "type": "cart",
@@ -1751,6 +1746,11 @@
               "t": "2026-12-01 16:03:18",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-01 16:03:36",
+              "type": "search",
+              "detail": "Depo Sorgu: CALIRA-MET XR 5/1000 MG 56 FTB"
             }
           ],
           "health": {}
