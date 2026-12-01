@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 10:39:59",
+  "updated_at": "2026-12-01 10:40:12",
   "count": 7,
   "items": [
     {
@@ -15,16 +15,16 @@
       "status": "AKTIF",
       "hwid": "E4F7-229A-BABD",
       "last_pc_name": "ChagriBeg",
-      "app_version": "1.9.23",
-      "last_seen_at": "2026-12-01 10:39:59",
-      "last_action": "Program Açık (Canlı)",
+      "app_version": "1.9.24",
+      "last_seen_at": "2026-12-01 10:40:12",
+      "last_action": "[ChagriBeg] Canlı MF Taraması",
       "today_date": "2026-12-01",
       "today_searches": 0,
       "today_cart_adds": 0,
-      "today_smart_orders": 0,
+      "today_smart_orders": 2,
       "total_searches": 620,
       "total_cart_adds": 1102,
-      "total_smart_orders": 1713,
+      "total_smart_orders": 1715,
       "total_days_used": 22,
       "pc_count": 3,
       "devices": {
@@ -222,28 +222,18 @@
           "pc_name": "ChagriBeg",
           "desk_name": "ChagriBeg",
           "local_ip": "192.168.1.11",
-          "app_version": "1.9.23",
-          "last_seen_at": "2026-12-01 10:39:59",
-          "last_action": "Program Açık (Canlı)",
+          "app_version": "1.9.24",
+          "last_seen_at": "2026-12-01 10:40:12",
+          "last_action": "Canlı MF Taraması",
           "today_date": "2026-12-01",
           "today_searches": 0,
           "today_cart_adds": 0,
-          "today_smart_orders": 0,
+          "today_smart_orders": 2,
           "total_searches": 115,
           "total_cart_adds": 126,
-          "total_smart_orders": 390,
+          "total_smart_orders": 392,
           "total_days_used": 17,
           "recent_actions": [
-            {
-              "t": "2026-11-25 16:28:30",
-              "type": "search",
-              "detail": "Piyasa Fiyat Kıyaslama: 8690595228808"
-            },
-            {
-              "t": "2026-11-25 16:28:35",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (35 Ürün)"
-            },
             {
               "t": "2026-11-25 16:28:35",
               "type": "mf_resolve",
@@ -308,8 +298,19 @@
               "t": "2026-11-25 16:33:43",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (2 Ürün)"
+            },
+            {
+              "t": "2026-12-01 10:40:02",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-01 10:40:02",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
             }
-          ]
+          ],
+          "health": {}
         }
       },
       "health": {}
