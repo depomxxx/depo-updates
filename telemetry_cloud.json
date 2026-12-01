@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 16:41:37",
+  "updated_at": "2026-12-01 16:41:54",
   "count": 7,
   "items": [
     {
@@ -983,17 +983,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D2E4-AA57-C021",
-      "last_pc_name": "DESKTOP-1N3LQF0",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.24",
-      "last_seen_at": "2026-12-01 16:41:37",
-      "last_action": "[DESKTOP-1N3LQF0] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-01 16:41:54",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-01",
-      "today_searches": 51,
-      "today_cart_adds": 50,
+      "today_searches": 53,
+      "today_cart_adds": 52,
       "today_smart_orders": 39,
-      "total_searches": 1184,
-      "total_cart_adds": 1931,
+      "total_searches": 1186,
+      "total_cart_adds": 1933,
       "total_smart_orders": 34635,
       "total_days_used": 24,
       "pc_count": 10,
@@ -1098,37 +1098,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-12-01 16:41:36",
+          "last_seen_at": "2026-12-01 16:41:54",
           "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-01",
-          "today_searches": 37,
-          "today_cart_adds": 21,
+          "today_searches": 39,
+          "today_cart_adds": 23,
           "today_smart_orders": 9,
-          "total_searches": 504,
-          "total_cart_adds": 896,
+          "total_searches": 506,
+          "total_cart_adds": 898,
           "total_smart_orders": 1141,
           "total_days_used": 23,
           "recent_actions": [
-            {
-              "t": "2026-12-01 16:39:07",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): KLAMOKS ES 600/42.9 MG 150 M x4"
-            },
-            {
-              "t": "2026-12-01 16:39:09",
-              "type": "search",
-              "detail": "Depo Sorgu: VASOXEN 5 MG 28 TB."
-            },
-            {
-              "t": "2026-12-01 16:39:17",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-01 16:39:18",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): VASOXEN 5 MG 28 TB x2"
-            },
             {
               "t": "2026-12-01 16:39:54",
               "type": "search",
@@ -1181,6 +1161,26 @@
             },
             {
               "t": "2026-12-01 16:41:36",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-01 16:41:39",
+              "type": "search",
+              "detail": "Depo Sorgu: RHINFANT %0.01 10 ML PED SPR."
+            },
+            {
+              "t": "2026-12-01 16:41:47",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-01 16:41:49",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): RHINFANT %0.01 BURUN SPREYI x2"
+            },
+            {
+              "t": "2026-12-01 16:41:54",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
             }
