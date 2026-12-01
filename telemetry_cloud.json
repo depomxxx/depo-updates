@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 16:05:16",
+  "updated_at": "2026-12-01 16:05:33",
   "count": 7,
   "items": [
     {
@@ -983,17 +983,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D2E4-AA57-C021",
-      "last_pc_name": "DESKTOP-1N3LQF0",
+      "hwid": "B446-9737-94C4",
+      "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.24",
-      "last_seen_at": "2026-12-01 16:05:16",
-      "last_action": "[DESKTOP-1N3LQF0] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-01 16:05:33",
+      "last_action": "[DESKTOP-5PFFU5S] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-01",
       "today_searches": 28,
-      "today_cart_adds": 38,
+      "today_cart_adds": 41,
       "today_smart_orders": 35,
       "total_searches": 1161,
-      "total_cart_adds": 1919,
+      "total_cart_adds": 1922,
       "total_smart_orders": 34631,
       "total_days_used": 24,
       "pc_count": 10,
@@ -1193,7 +1193,7 @@
           "desk_name": "Eda-Bilgin",
           "local_ip": "192.168.1.117",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-12-01 16:05:11",
+          "last_seen_at": "2026-12-01 16:05:20",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-01",
           "today_searches": 2,
@@ -1288,7 +1288,7 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-12-01 16:04:20",
+          "last_seen_at": "2026-12-01 16:05:33",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-01",
           "today_searches": 0,
@@ -1666,27 +1666,17 @@
           "desk_name": "DESKTOP-1N3LQF0",
           "local_ip": "192.168.1.123",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-12-01 16:05:16",
+          "last_seen_at": "2026-12-01 16:05:30",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-01",
           "today_searches": 4,
-          "today_cart_adds": 1,
+          "today_cart_adds": 4,
           "today_smart_orders": 7,
           "total_searches": 98,
-          "total_cart_adds": 131,
+          "total_cart_adds": 134,
           "total_smart_orders": 190,
           "total_days_used": 16,
           "recent_actions": [
-            {
-              "t": "2026-11-30 11:16:45",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-11-30 11:16:46",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-11-30 11:16:46",
               "type": "critical_stock",
@@ -1749,6 +1739,16 @@
             },
             {
               "t": "2026-12-01 16:05:16",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-01 16:05:18",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): CALIRA MET XR 5 1000 MG 56 T x4"
+            },
+            {
+              "t": "2026-12-01 16:05:23",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
