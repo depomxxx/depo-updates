@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 16:47:30",
+  "updated_at": "2026-12-01 16:47:33",
   "count": 7,
   "items": [
     {
@@ -983,16 +983,16 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.24",
-      "last_seen_at": "2026-12-01 16:47:30",
-      "last_action": "[DESKTOP-M530BBB] Eczatrend Katılım: DISAVER 50 MG 80 FTB. x5",
+      "last_seen_at": "2026-12-01 16:47:33",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-01",
-      "today_searches": 65,
+      "today_searches": 67,
       "today_cart_adds": 62,
       "today_smart_orders": 39,
-      "total_searches": 1198,
+      "total_searches": 1200,
       "total_cart_adds": 1943,
       "total_smart_orders": 34635,
       "total_days_used": 24,
@@ -1098,27 +1098,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-12-01 16:46:29",
+          "last_seen_at": "2026-12-01 16:47:33",
           "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-01",
-          "today_searches": 51,
+          "today_searches": 53,
           "today_cart_adds": 33,
           "today_smart_orders": 9,
-          "total_searches": 518,
+          "total_searches": 520,
           "total_cart_adds": 908,
           "total_smart_orders": 1141,
           "total_days_used": 23,
           "recent_actions": [
-            {
-              "t": "2026-12-01 16:43:34",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-01 16:43:36",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): CANTAB PLUS 32 MG/12.5MG 28  x6"
-            },
             {
               "t": "2026-12-01 16:43:47",
               "type": "search",
@@ -1181,6 +1171,16 @@
             },
             {
               "t": "2026-12-01 16:46:29",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-01 16:46:43",
+              "type": "search",
+              "detail": "Depo Sorgu: BESTİRON DEMİR VE VİTAMİN C İÇEREN DAM"
+            },
+            {
+              "t": "2026-12-01 16:47:33",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
             }
