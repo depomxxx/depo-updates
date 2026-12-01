@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 15:50:20",
+  "updated_at": "2026-12-01 15:50:28",
   "count": 7,
   "items": [
     {
@@ -983,17 +983,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "D719-CEB2-1542",
+      "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.24",
-      "last_seen_at": "2026-12-01 15:50:20",
-      "last_action": "[DESKTOP-5PFFU5S] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-01 15:50:28",
+      "last_action": "[DESKTOP-M530BBB] Eczatrend Katılım: DISAVER 50 MG 80 FTB. x5",
       "today_date": "2026-12-01",
       "today_searches": 24,
-      "today_cart_adds": 36,
+      "today_cart_adds": 37,
       "today_smart_orders": 28,
       "total_searches": 1157,
-      "total_cart_adds": 1917,
+      "total_cart_adds": 1918,
       "total_smart_orders": 34624,
       "total_days_used": 24,
       "pc_count": 10,
@@ -1288,7 +1288,7 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-12-01 15:50:20",
+          "last_seen_at": "2026-12-01 15:50:28",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-01",
           "today_searches": 0,
@@ -1571,22 +1571,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-12-01 15:49:58",
-          "last_action": "Eczatrend Katılım: AIRCOMB 5/10 MG 30 FTB. x5",
+          "last_seen_at": "2026-12-01 15:50:28",
+          "last_action": "Eczatrend Katılım: DISAVER 50 MG 80 FTB. x5",
           "today_date": "2026-12-01",
           "today_searches": 8,
-          "today_cart_adds": 13,
+          "today_cart_adds": 14,
           "today_smart_orders": 6,
           "total_searches": 228,
-          "total_cart_adds": 196,
+          "total_cart_adds": 197,
           "total_smart_orders": 243,
           "total_days_used": 24,
           "recent_actions": [
-            {
-              "t": "2026-12-01 14:08:33",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-01 14:08:43",
               "type": "mf_resolve",
@@ -1656,6 +1651,11 @@
               "t": "2026-12-01 15:49:20",
               "type": "cart",
               "detail": "Eczatrend Katılım: AIRCOMB 5/10 MG 30 FTB. x5"
+            },
+            {
+              "t": "2026-12-01 15:50:28",
+              "type": "cart",
+              "detail": "Eczatrend Katılım: DISAVER 50 MG 80 FTB. x5"
             }
           ],
           "health": {}
