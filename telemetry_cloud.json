@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 16:52:34",
+  "updated_at": "2026-12-01 16:50:26",
   "count": 7,
   "items": [
     {
@@ -983,17 +983,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.24",
-      "last_seen_at": "2026-12-01 16:49:35",
-      "last_action": "[DESKTOP-5PFFU5S] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-01 16:50:26",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-01",
       "today_searches": 72,
-      "today_cart_adds": 66,
+      "today_cart_adds": 69,
       "today_smart_orders": 39,
       "total_searches": 1205,
-      "total_cart_adds": 1947,
+      "total_cart_adds": 1950,
       "total_smart_orders": 34635,
       "total_days_used": 24,
       "pc_count": 10,
@@ -1098,27 +1098,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-12-01 16:49:28",
-          "last_action": "Toplu Sepet (ISKOOP): 1 Kalem",
+          "last_seen_at": "2026-12-01 16:50:26",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-01",
           "today_searches": 58,
-          "today_cart_adds": 37,
+          "today_cart_adds": 40,
           "today_smart_orders": 9,
           "total_searches": 525,
-          "total_cart_adds": 912,
+          "total_cart_adds": 915,
           "total_smart_orders": 1141,
           "total_days_used": 23,
           "recent_actions": [
-            {
-              "t": "2026-12-01 16:46:05",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): ZINCO 25 MG 5 ML 100 ML SURU x10"
-            },
-            {
-              "t": "2026-12-01 16:46:09",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-01 16:46:11",
               "type": "search",
@@ -1183,6 +1173,16 @@
               "t": "2026-12-01 16:49:28",
               "type": "cart",
               "detail": "Toplu Sepet (ISKOOP): 1 Kalem"
+            },
+            {
+              "t": "2026-12-01 16:49:30",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-01 16:50:26",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
