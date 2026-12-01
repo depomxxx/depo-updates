@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 15:46:04",
+  "updated_at": "2026-12-01 15:46:32",
   "count": 7,
   "items": [
     {
@@ -983,17 +983,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "5834-FAC9-B71F",
-      "last_pc_name": "DESKTOP-OTHNDUE",
+      "hwid": "D719-CEB2-1542",
+      "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.24",
-      "last_seen_at": "2026-12-01 15:46:06",
-      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları Yenileme (TRIA • 49 Kalem)",
+      "last_seen_at": "2026-12-01 15:46:32",
+      "last_action": "[DESKTOP-M530BBB] Eczatrend Katılım: ZINCO 15 MG 100 ML SRP. x4",
       "today_date": "2026-12-01",
       "today_searches": 24,
-      "today_cart_adds": 32,
+      "today_cart_adds": 34,
       "today_smart_orders": 28,
       "total_searches": 1157,
-      "total_cart_adds": 1913,
+      "total_cart_adds": 1915,
       "total_smart_orders": 34624,
       "total_days_used": 24,
       "pc_count": 10,
@@ -1193,7 +1193,7 @@
           "desk_name": "Eda-Bilgin",
           "local_ip": "192.168.1.117",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-12-01 15:45:38",
+          "last_seen_at": "2026-12-01 15:46:12",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-01",
           "today_searches": 2,
@@ -1288,7 +1288,7 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-12-01 15:45:48",
+          "last_seen_at": "2026-12-01 15:46:20",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-01",
           "today_searches": 0,
@@ -1571,27 +1571,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-12-01 15:46:04",
-          "last_action": "Eczatrend Katılım: BEKUNİS DRAJE 30 draje/kutu x5",
+          "last_seen_at": "2026-12-01 15:46:32",
+          "last_action": "Eczatrend Katılım: ZINCO 15 MG 100 ML SRP. x4",
           "today_date": "2026-12-01",
           "today_searches": 8,
-          "today_cart_adds": 9,
+          "today_cart_adds": 11,
           "today_smart_orders": 6,
           "total_searches": 228,
-          "total_cart_adds": 192,
+          "total_cart_adds": 194,
           "total_smart_orders": 243,
           "total_days_used": 24,
           "recent_actions": [
-            {
-              "t": "2026-12-01 14:07:54",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-01 14:08:08",
-              "type": "search",
-              "detail": "Depo Sorgu: HYONAT %0.15 TEK DOZ 20 FLK."
-            },
             {
               "t": "2026-12-01 14:08:33",
               "type": "mf_resolve",
@@ -1656,6 +1646,16 @@
               "t": "2026-12-01 15:46:04",
               "type": "cart",
               "detail": "Eczatrend Katılım: BEKUNİS DRAJE 30 draje/kutu x5"
+            },
+            {
+              "t": "2026-12-01 15:46:18",
+              "type": "cart",
+              "detail": "Eczatrend Katılım: DELODAY 0.5 MG 150 ML SRP. x3"
+            },
+            {
+              "t": "2026-12-01 15:46:32",
+              "type": "cart",
+              "detail": "Eczatrend Katılım: ZINCO 15 MG 100 ML SRP. x4"
             }
           ],
           "health": {}
