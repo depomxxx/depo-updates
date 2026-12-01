@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 14:30:15",
+  "updated_at": "2026-12-01 14:30:37",
   "count": 7,
   "items": [
     {
@@ -986,14 +986,14 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.24",
-      "last_seen_at": "2026-12-01 14:30:15",
+      "last_seen_at": "2026-12-01 14:30:37",
       "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-01",
       "today_searches": 16,
-      "today_cart_adds": 20,
+      "today_cart_adds": 22,
       "today_smart_orders": 26,
       "total_searches": 1149,
-      "total_cart_adds": 1901,
+      "total_cart_adds": 1903,
       "total_smart_orders": 34622,
       "total_days_used": 24,
       "pc_count": 10,
@@ -1098,27 +1098,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-12-01 14:30:15",
+          "last_seen_at": "2026-12-01 14:30:37",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-01",
           "today_searches": 10,
-          "today_cart_adds": 8,
+          "today_cart_adds": 10,
           "today_smart_orders": 3,
           "total_searches": 477,
-          "total_cart_adds": 883,
+          "total_cart_adds": 885,
           "total_smart_orders": 1135,
           "total_days_used": 23,
           "recent_actions": [
-            {
-              "t": "2026-12-01 14:27:53",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-01 14:28:07",
-              "type": "search",
-              "detail": "Depo Sorgu: CALIRA-MET XR 10/1000 MG 28 FT"
-            },
             {
               "t": "2026-12-01 14:28:20",
               "type": "search",
@@ -1181,6 +1171,16 @@
             },
             {
               "t": "2026-12-01 14:30:15",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-01 14:30:16",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): APFECTO OFTALMIK %0.3 SUSP x1"
+            },
+            {
+              "t": "2026-12-01 14:30:37",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
