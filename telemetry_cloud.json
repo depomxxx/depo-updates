@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 10:40:58",
+  "updated_at": "2026-12-01 10:41:36",
   "count": 7,
   "items": [
     {
@@ -16,14 +16,14 @@
       "hwid": "E4F7-229A-BABD",
       "last_pc_name": "ChagriBeg",
       "app_version": "1.9.24",
-      "last_seen_at": "2026-12-01 10:40:59",
-      "last_action": "[ChagriBeg] Toplu Sepet (ALLIANCE): 4 Kalem",
+      "last_seen_at": "2026-12-01 10:41:36",
+      "last_action": "[ChagriBeg] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-01",
       "today_searches": 0,
-      "today_cart_adds": 2,
+      "today_cart_adds": 8,
       "today_smart_orders": 5,
       "total_searches": 620,
-      "total_cart_adds": 1104,
+      "total_cart_adds": 1110,
       "total_smart_orders": 1718,
       "total_days_used": 22,
       "pc_count": 3,
@@ -223,32 +223,17 @@
           "desk_name": "ChagriBeg",
           "local_ip": "192.168.1.11",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-12-01 10:40:59",
-          "last_action": "Toplu Sepet (ALLIANCE): 4 Kalem",
+          "last_seen_at": "2026-12-01 10:41:36",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-01",
           "today_searches": 0,
-          "today_cart_adds": 2,
+          "today_cart_adds": 8,
           "today_smart_orders": 5,
           "total_searches": 115,
-          "total_cart_adds": 128,
+          "total_cart_adds": 134,
           "total_smart_orders": 395,
           "total_days_used": 17,
           "recent_actions": [
-            {
-              "t": "2026-11-25 16:29:53",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-11-25 16:29:55",
-              "type": "search",
-              "detail": "Depo Sorgu: PAROL 500 MG 30 TB."
-            },
-            {
-              "t": "2026-11-25 16:31:01",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-11-25 16:31:01",
               "type": "mf_resolve",
@@ -308,6 +293,21 @@
               "t": "2026-12-01 10:40:59",
               "type": "cart",
               "detail": "Toplu Sepet (ALLIANCE): 4 Kalem"
+            },
+            {
+              "t": "2026-12-01 10:41:01",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-01 10:41:08",
+              "type": "cart",
+              "detail": "Toplu Sepet (ISKOOP): 1 Kalem"
+            },
+            {
+              "t": "2026-12-01 10:41:13",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
