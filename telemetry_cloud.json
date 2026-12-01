@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 16:38:35",
+  "updated_at": "2026-12-01 16:38:44",
   "count": 7,
   "items": [
     {
@@ -983,16 +983,16 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D2E4-AA57-C021",
-      "last_pc_name": "DESKTOP-1N3LQF0",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.24",
-      "last_seen_at": "2026-12-01 16:38:35",
-      "last_action": "[DESKTOP-1N3LQF0] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-01 16:38:44",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-01",
-      "today_searches": 38,
+      "today_searches": 41,
       "today_cart_adds": 42,
       "today_smart_orders": 39,
-      "total_searches": 1171,
+      "total_searches": 1174,
       "total_cart_adds": 1923,
       "total_smart_orders": 34635,
       "total_days_used": 24,
@@ -1098,32 +1098,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-12-01 16:38:19",
-          "last_action": "Depo Sorgu: ECOPIRIN PRO 81 MG 30 TB.",
+          "last_seen_at": "2026-12-01 16:38:44",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-01",
-          "today_searches": 24,
+          "today_searches": 27,
           "today_cart_adds": 13,
           "today_smart_orders": 9,
-          "total_searches": 491,
+          "total_searches": 494,
           "total_cart_adds": 888,
           "total_smart_orders": 1141,
           "total_days_used": 23,
           "recent_actions": [
-            {
-              "t": "2026-12-01 14:57:54",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 49 Kalem)"
-            },
-            {
-              "t": "2026-12-01 16:17:35",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-01 16:17:35",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 64 Kalem)"
-            },
             {
               "t": "2026-12-01 16:17:42",
               "type": "search",
@@ -1183,6 +1168,21 @@
               "t": "2026-12-01 16:38:19",
               "type": "search",
               "detail": "Depo Sorgu: ECOPIRIN PRO 81 MG 30 TB."
+            },
+            {
+              "t": "2026-12-01 16:38:28",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-01 16:38:32",
+              "type": "search",
+              "detail": "Depo Sorgu: MAGOSIT 365 MG 30 TB."
+            },
+            {
+              "t": "2026-12-01 16:38:44",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
