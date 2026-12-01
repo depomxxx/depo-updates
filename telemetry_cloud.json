@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 16:40:26",
+  "updated_at": "2026-12-01 16:38:19",
   "count": 7,
   "items": [
     {
@@ -978,21 +978,21 @@
       "pharmacist_name": "EDA BİLGİN",
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
-      "gln_no": "8680001112258",
+      "gln_no": "8680001000000",
       "otomasyon": "TRIA",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "8FD3-5823-91F4",
-      "last_pc_name": "Eda-Bilgin",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.24",
-      "last_seen_at": "2026-12-01 16:38:02",
-      "last_action": "[Eda-Bilgin] Eczatrend Katılım: THİNCAL KAPSÜL 120 mg 84 kapsü x3",
+      "last_seen_at": "2026-12-01 16:38:19",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Sorgu: ECOPIRIN PRO 81 MG 30 TB.",
       "today_date": "2026-12-01",
-      "today_searches": 35,
+      "today_searches": 38,
       "today_cart_adds": 42,
       "today_smart_orders": 39,
-      "total_searches": 1168,
+      "total_searches": 1171,
       "total_cart_adds": 1923,
       "total_smart_orders": 34635,
       "total_days_used": 24,
@@ -1098,32 +1098,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-12-01 16:37:57",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-01 16:38:19",
+          "last_action": "Depo Sorgu: ECOPIRIN PRO 81 MG 30 TB.",
           "today_date": "2026-12-01",
-          "today_searches": 21,
+          "today_searches": 24,
           "today_cart_adds": 13,
           "today_smart_orders": 9,
-          "total_searches": 488,
+          "total_searches": 491,
           "total_cart_adds": 888,
           "total_smart_orders": 1141,
           "total_days_used": 23,
           "recent_actions": [
-            {
-              "t": "2026-12-01 14:31:12",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-01 14:31:20",
-              "type": "search",
-              "detail": "Depo Sorgu: ATOR 40 MG 30 FTB."
-            },
-            {
-              "t": "2026-12-01 14:57:54",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-12-01 14:57:54",
               "type": "critical_stock",
@@ -1183,6 +1168,21 @@
               "t": "2026-12-01 16:37:57",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-01 16:38:00",
+              "type": "search",
+              "detail": "Depo Sorgu: AYRA 16 MG 28 TB."
+            },
+            {
+              "t": "2026-12-01 16:38:05",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-01 16:38:19",
+              "type": "search",
+              "detail": "Depo Sorgu: ECOPIRIN PRO 81 MG 30 TB."
             }
           ],
           "health": {}
