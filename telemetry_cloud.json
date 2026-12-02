@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 16:43:08",
+  "updated_at": "2026-12-02 16:45:36",
   "count": 7,
   "items": [
     {
@@ -2213,16 +2213,16 @@
       "hwid": "4F8E-903D-4844",
       "last_pc_name": "DESKTOP-T4EAUS3",
       "app_version": "1.9.26",
-      "last_seen_at": "2026-12-02 16:44:53",
-      "last_action": "[DESKTOP-T4EAUS3] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-02 16:45:36",
+      "last_action": "[DESKTOP-T4EAUS3] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-02",
       "today_searches": 8,
-      "today_cart_adds": 14,
-      "today_smart_orders": 15,
+      "today_cart_adds": 19,
+      "today_smart_orders": 16,
       "total_searches": 301,
-      "total_cart_adds": 979,
+      "total_cart_adds": 984,
       "total_days_used": 22,
-      "total_smart_orders": 812,
+      "total_smart_orders": 813,
       "pc_count": 3,
       "devices": {
         "9985-0025-3852": {
@@ -2305,27 +2305,17 @@
           "desk_name": "DESKTOP-T4EAUS3",
           "local_ip": "192.168.1.41",
           "app_version": "1.9.26",
-          "last_seen_at": "2026-12-02 16:44:53",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-02 16:45:36",
+          "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-02",
           "today_searches": 8,
-          "today_cart_adds": 14,
-          "today_smart_orders": 13,
+          "today_cart_adds": 19,
+          "today_smart_orders": 14,
           "total_searches": 197,
-          "total_cart_adds": 665,
-          "total_smart_orders": 606,
+          "total_cart_adds": 670,
+          "total_smart_orders": 607,
           "total_days_used": 22,
           "recent_actions": [
-            {
-              "t": "2026-12-02 12:50:05",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-02 12:50:08",
-              "type": "search",
-              "detail": "Depo Sorgu: QLAIRISTA 28 FTB"
-            },
             {
               "t": "2026-12-02 12:50:13",
               "type": "cart",
@@ -2390,6 +2380,16 @@
               "t": "2026-12-02 16:44:53",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-02 16:45:02",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-02 16:45:36",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ],
           "health": {}
