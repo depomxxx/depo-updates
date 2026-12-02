@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 14:35:15",
+  "updated_at": "2026-12-02 14:35:20",
   "count": 7,
   "items": [
     {
@@ -980,21 +980,21 @@
       "pharmacist_name": "EDA BİLGİN",
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
-      "gln_no": "8680001112258",
+      "gln_no": "8680001000000",
       "otomasyon": "TRIA",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "8FD3-5823-91F4",
-      "last_pc_name": "Eda-Bilgin",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.26",
-      "last_seen_at": "2026-12-02 14:35:15",
-      "last_action": "[Eda-Bilgin] Canlı MF Sorgulama (9 Ürün)",
+      "last_seen_at": "2026-12-02 14:35:20",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-02",
-      "today_searches": 11,
+      "today_searches": 13,
       "today_cart_adds": 3,
       "today_smart_orders": 25,
-      "total_searches": 1218,
+      "total_searches": 1220,
       "total_cart_adds": 1961,
       "total_smart_orders": 34672,
       "total_days_used": 25,
@@ -1100,27 +1100,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.26",
-          "last_seen_at": "2026-12-02 14:34:54",
+          "last_seen_at": "2026-12-02 14:35:20",
           "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-02",
-          "today_searches": 9,
+          "today_searches": 11,
           "today_cart_adds": 0,
           "today_smart_orders": 4,
-          "total_searches": 534,
+          "total_searches": 536,
           "total_cart_adds": 919,
           "total_smart_orders": 1157,
           "total_days_used": 24,
           "recent_actions": [
-            {
-              "t": "2026-12-01 18:05:29",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 77 Kalem)"
-            },
-            {
-              "t": "2026-12-01 18:08:15",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-12-01 18:08:15",
               "type": "critical_stock",
@@ -1183,6 +1173,16 @@
             },
             {
               "t": "2026-12-02 14:34:54",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-02 14:34:57",
+              "type": "search",
+              "detail": "Depo Sorgu: M-FURO FA %0.1+2 30 GR KR."
+            },
+            {
+              "t": "2026-12-02 14:35:20",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
             }
