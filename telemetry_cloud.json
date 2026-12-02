@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 14:37:45",
+  "updated_at": "2026-12-02 14:37:58",
   "count": 7,
   "items": [
     {
@@ -980,21 +980,21 @@
       "pharmacist_name": "EDA BİLGİN",
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
-      "gln_no": "8680001112258",
+      "gln_no": "8680001000000",
       "otomasyon": "TRIA",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.26",
-      "last_seen_at": "2026-12-02 14:36:54",
-      "last_action": "[DESKTOP-M530BBB] Canlı MF Sorgulama (3 Ürün)",
+      "last_seen_at": "2026-12-02 14:37:58",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Sorgu: OCEAN VITAMIN D3 SPREY 400 IU 20ML SIS",
       "today_date": "2026-12-02",
-      "today_searches": 21,
+      "today_searches": 22,
       "today_cart_adds": 3,
       "today_smart_orders": 25,
-      "total_searches": 1228,
+      "total_searches": 1229,
       "total_cart_adds": 1961,
       "total_smart_orders": 34672,
       "total_days_used": 25,
@@ -1100,22 +1100,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.26",
-          "last_seen_at": "2026-12-02 14:36:37",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-02 14:37:58",
+          "last_action": "Depo Sorgu: OCEAN VITAMIN D3 SPREY 400 IU 20ML SIS",
           "today_date": "2026-12-02",
-          "today_searches": 19,
+          "today_searches": 20,
           "today_cart_adds": 0,
           "today_smart_orders": 4,
-          "total_searches": 544,
+          "total_searches": 545,
           "total_cart_adds": 919,
           "total_smart_orders": 1157,
           "total_days_used": 24,
           "recent_actions": [
-            {
-              "t": "2026-12-02 14:34:27",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-02 14:34:29",
               "type": "search",
@@ -1185,6 +1180,11 @@
               "t": "2026-12-02 14:36:37",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-02 14:36:44",
+              "type": "search",
+              "detail": "Depo Sorgu: OCEAN VITAMIN D3 SPREY 400 IU 20ML SIS"
             }
           ],
           "health": {}
