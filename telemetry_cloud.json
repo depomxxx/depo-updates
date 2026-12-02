@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 16:42:09",
+  "updated_at": "2026-12-02 16:44:53",
   "count": 7,
   "items": [
     {
@@ -2213,14 +2213,14 @@
       "hwid": "4F8E-903D-4844",
       "last_pc_name": "DESKTOP-T4EAUS3",
       "app_version": "1.9.26",
-      "last_seen_at": "2026-12-02 16:43:39",
-      "last_action": "[DESKTOP-T4EAUS3] Toplu Sepet (ALLIANCE): 5 Kalem",
+      "last_seen_at": "2026-12-02 16:44:53",
+      "last_action": "[DESKTOP-T4EAUS3] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-02",
       "today_searches": 8,
-      "today_cart_adds": 13,
+      "today_cart_adds": 14,
       "today_smart_orders": 15,
       "total_searches": 301,
-      "total_cart_adds": 978,
+      "total_cart_adds": 979,
       "total_days_used": 22,
       "total_smart_orders": 812,
       "pc_count": 3,
@@ -2305,22 +2305,17 @@
           "desk_name": "DESKTOP-T4EAUS3",
           "local_ip": "192.168.1.41",
           "app_version": "1.9.26",
-          "last_seen_at": "2026-12-02 16:43:39",
-          "last_action": "Toplu Sepet (ALLIANCE): 5 Kalem",
+          "last_seen_at": "2026-12-02 16:44:53",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-02",
           "today_searches": 8,
-          "today_cart_adds": 13,
+          "today_cart_adds": 14,
           "today_smart_orders": 13,
           "total_searches": 197,
-          "total_cart_adds": 664,
+          "total_cart_adds": 665,
           "total_smart_orders": 606,
           "total_days_used": 22,
           "recent_actions": [
-            {
-              "t": "2026-12-02 12:08:59",
-              "type": "search",
-              "detail": "Depo Sorgu: OCTACARE GÖZ BANDI"
-            },
             {
               "t": "2026-12-02 12:50:05",
               "type": "search",
@@ -2390,6 +2385,11 @@
               "t": "2026-12-02 16:43:39",
               "type": "cart",
               "detail": "Toplu Sepet (ALLIANCE): 5 Kalem"
+            },
+            {
+              "t": "2026-12-02 16:44:53",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
