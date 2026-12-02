@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 09:29:29",
+  "updated_at": "2026-12-02 09:29:44",
   "count": 7,
   "items": [
     {
@@ -452,16 +452,16 @@
       "status": "AKTIF",
       "hwid": "3C0F-6FF9-862F",
       "last_pc_name": "Berkay",
-      "app_version": "1.9.23",
-      "last_seen_at": "2026-12-02 09:29:29",
-      "last_action": "Program Açık (Canlı)",
+      "app_version": "1.9.24",
+      "last_seen_at": "2026-12-02 09:29:44",
+      "last_action": "Canlı MF Taraması",
       "today_date": "2026-12-02",
       "today_searches": 0,
       "today_cart_adds": 0,
-      "today_smart_orders": 0,
+      "today_smart_orders": 2,
       "total_searches": 58,
       "total_cart_adds": 126,
-      "total_smart_orders": 410,
+      "total_smart_orders": 412,
       "total_days_used": 8,
       "pc_count": 1,
       "devices": {
@@ -470,28 +470,18 @@
           "pc_name": "Berkay",
           "desk_name": "Berkay",
           "local_ip": "192.168.1.103",
-          "app_version": "1.9.23",
-          "last_seen_at": "2026-12-02 09:29:29",
-          "last_action": "Program Açık (Canlı)",
+          "app_version": "1.9.24",
+          "last_seen_at": "2026-12-02 09:29:44",
+          "last_action": "Canlı MF Taraması",
           "today_date": "2026-12-02",
           "today_searches": 0,
           "today_cart_adds": 0,
-          "today_smart_orders": 0,
+          "today_smart_orders": 2,
           "total_searches": 58,
           "total_cart_adds": 126,
-          "total_smart_orders": 410,
+          "total_smart_orders": 412,
           "total_days_used": 8,
           "recent_actions": [
-            {
-              "t": "2026-11-25 16:06:09",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (9 Ürün)"
-            },
-            {
-              "t": "2026-11-25 16:22:44",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş Planlama"
-            },
             {
               "t": "2026-11-25 16:22:44",
               "type": "smart_order",
@@ -556,10 +546,22 @@
               "t": "2026-11-25 16:35:03",
               "type": "cart",
               "detail": "Sepete Ekle (SELCUK): ATOR 80 MG 30 FTB. x1"
+            },
+            {
+              "t": "2026-12-02 09:29:35",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-02 09:29:35",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
             }
-          ]
+          ],
+          "health": {}
         }
-      }
+      },
+      "health": {}
     },
     {
       "id": "106A1333",
