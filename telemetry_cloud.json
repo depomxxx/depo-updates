@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 14:38:21",
+  "updated_at": "2026-12-02 14:36:11",
   "count": 7,
   "items": [
     {
@@ -988,13 +988,13 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.26",
-      "last_seen_at": "2026-12-02 14:35:40",
+      "last_seen_at": "2026-12-02 14:36:11",
       "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-02",
-      "today_searches": 15,
+      "today_searches": 19,
       "today_cart_adds": 3,
       "today_smart_orders": 25,
-      "total_searches": 1222,
+      "total_searches": 1226,
       "total_cart_adds": 1961,
       "total_smart_orders": 34672,
       "total_days_used": 25,
@@ -1100,37 +1100,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.26",
-          "last_seen_at": "2026-12-02 14:35:40",
+          "last_seen_at": "2026-12-02 14:36:11",
           "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-02",
-          "today_searches": 13,
+          "today_searches": 17,
           "today_cart_adds": 0,
           "today_smart_orders": 4,
-          "total_searches": 538,
+          "total_searches": 542,
           "total_cart_adds": 919,
           "total_smart_orders": 1157,
           "total_days_used": 24,
           "recent_actions": [
-            {
-              "t": "2026-12-02 14:33:34",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 59 Kalem)"
-            },
-            {
-              "t": "2026-12-02 14:33:50",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-02 14:33:52",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-02 14:33:59",
-              "type": "search",
-              "detail": "Depo Sorgu: DELIX PLUS 5 MG 28 TB."
-            },
             {
               "t": "2026-12-02 14:34:06",
               "type": "search",
@@ -1183,6 +1163,26 @@
             },
             {
               "t": "2026-12-02 14:35:40",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-02 14:35:43",
+              "type": "search",
+              "detail": "Depo Sorgu: OLADIN %0.1 5 ML GOZ GTT."
+            },
+            {
+              "t": "2026-12-02 14:35:54",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-02 14:35:56",
+              "type": "search",
+              "detail": "Depo Sorgu: AYRA PLUS 16/12.5 MG 90 TB."
+            },
+            {
+              "t": "2026-12-02 14:36:11",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
             }
