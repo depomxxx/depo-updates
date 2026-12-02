@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 14:46:00",
+  "updated_at": "2026-12-02 14:46:13",
   "count": 7,
   "items": [
     {
@@ -985,17 +985,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.26",
-      "last_seen_at": "2026-12-02 14:46:00",
-      "last_action": "[DESKTOP-M530BBB] Canlı MF Sorgulama (3 Ürün)",
+      "last_seen_at": "2026-12-02 14:46:13",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-02",
       "today_searches": 40,
-      "today_cart_adds": 11,
+      "today_cart_adds": 15,
       "today_smart_orders": 25,
       "total_searches": 1247,
-      "total_cart_adds": 1969,
+      "total_cart_adds": 1973,
       "total_smart_orders": 34672,
       "total_days_used": 25,
       "pc_count": 10,
@@ -1100,32 +1100,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.26",
-          "last_seen_at": "2026-12-02 14:45:55",
-          "last_action": "Toplu Sepet (ALLIANCE): 19 Kalem",
+          "last_seen_at": "2026-12-02 14:46:13",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-02",
           "today_searches": 38,
-          "today_cart_adds": 8,
+          "today_cart_adds": 12,
           "today_smart_orders": 4,
           "total_searches": 563,
-          "total_cart_adds": 927,
+          "total_cart_adds": 931,
           "total_smart_orders": 1157,
           "total_days_used": 24,
           "recent_actions": [
-            {
-              "t": "2026-12-02 14:39:18",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): EBAFIT 20 MG 20 TB x10"
-            },
-            {
-              "t": "2026-12-02 14:39:20",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-02 14:39:22",
-              "type": "search",
-              "detail": "Depo Sorgu: ZEDPREX 20 MG 70 ML ORAL SOL."
-            },
             {
               "t": "2026-12-02 14:42:17",
               "type": "search",
@@ -1185,6 +1170,21 @@
               "t": "2026-12-02 14:45:55",
               "type": "cart",
               "detail": "Toplu Sepet (ALLIANCE): 19 Kalem"
+            },
+            {
+              "t": "2026-12-02 14:45:59",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-02 14:46:01",
+              "type": "cart",
+              "detail": "Toplu Sepet (SELCUK): 3 Kalem"
+            },
+            {
+              "t": "2026-12-02 14:46:12",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
