@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 12:48:45",
+  "updated_at": "2026-12-02 12:51:25",
   "count": 7,
   "items": [
     {
@@ -2213,14 +2213,14 @@
       "hwid": "4F8E-903D-4844",
       "last_pc_name": "DESKTOP-T4EAUS3",
       "app_version": "1.9.26",
-      "last_seen_at": "2026-12-02 12:50:05",
-      "last_action": "[DESKTOP-T4EAUS3] Depo Fiyat Sorgulama",
+      "last_seen_at": "2026-12-02 12:51:25",
+      "last_action": "[DESKTOP-T4EAUS3] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-02",
-      "today_searches": 5,
-      "today_cart_adds": 6,
+      "today_searches": 6,
+      "today_cart_adds": 9,
       "today_smart_orders": 10,
-      "total_searches": 298,
-      "total_cart_adds": 971,
+      "total_searches": 299,
+      "total_cart_adds": 974,
       "total_days_used": 22,
       "total_smart_orders": 807,
       "pc_count": 3,
@@ -2305,27 +2305,17 @@
           "desk_name": "DESKTOP-T4EAUS3",
           "local_ip": "192.168.1.41",
           "app_version": "1.9.26",
-          "last_seen_at": "2026-12-02 12:50:05",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-02 12:51:25",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-02",
-          "today_searches": 5,
-          "today_cart_adds": 6,
+          "today_searches": 6,
+          "today_cart_adds": 9,
           "today_smart_orders": 8,
-          "total_searches": 194,
-          "total_cart_adds": 657,
+          "total_searches": 195,
+          "total_cart_adds": 660,
           "total_smart_orders": 601,
           "total_days_used": 22,
           "recent_actions": [
-            {
-              "t": "2026-12-02 11:20:50",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-02 11:21:17",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-02 11:21:22",
               "type": "mf_resolve",
@@ -2390,6 +2380,16 @@
               "t": "2026-12-02 12:50:05",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-02 12:50:08",
+              "type": "search",
+              "detail": "Depo Sorgu: QLAIRISTA 28 FTB"
+            },
+            {
+              "t": "2026-12-02 12:50:13",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
