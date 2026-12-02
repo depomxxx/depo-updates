@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 14:41:23",
+  "updated_at": "2026-12-02 14:39:17",
   "count": 7,
   "items": [
     {
@@ -988,14 +988,14 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.26",
-      "last_seen_at": "2026-12-02 14:38:49",
+      "last_seen_at": "2026-12-02 14:39:17",
       "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-02",
-      "today_searches": 28,
-      "today_cart_adds": 4,
+      "today_searches": 30,
+      "today_cart_adds": 6,
       "today_smart_orders": 25,
-      "total_searches": 1235,
-      "total_cart_adds": 1962,
+      "total_searches": 1237,
+      "total_cart_adds": 1964,
       "total_smart_orders": 34672,
       "total_days_used": 25,
       "pc_count": 10,
@@ -1100,37 +1100,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.26",
-          "last_seen_at": "2026-12-02 14:38:49",
+          "last_seen_at": "2026-12-02 14:39:17",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-02",
-          "today_searches": 26,
-          "today_cart_adds": 1,
+          "today_searches": 28,
+          "today_cart_adds": 3,
           "today_smart_orders": 4,
-          "total_searches": 551,
-          "total_cart_adds": 920,
+          "total_searches": 553,
+          "total_cart_adds": 922,
           "total_smart_orders": 1157,
           "total_days_used": 24,
           "recent_actions": [
-            {
-              "t": "2026-12-02 14:35:40",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-02 14:35:43",
-              "type": "search",
-              "detail": "Depo Sorgu: OLADIN %0.1 5 ML GOZ GTT."
-            },
-            {
-              "t": "2026-12-02 14:35:54",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-02 14:35:56",
-              "type": "search",
-              "detail": "Depo Sorgu: AYRA PLUS 16/12.5 MG 90 TB."
-            },
             {
               "t": "2026-12-02 14:36:11",
               "type": "search",
@@ -1183,6 +1163,26 @@
             },
             {
               "t": "2026-12-02 14:38:49",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-02 14:38:50",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): IBURAMIN COLD TB x15"
+            },
+            {
+              "t": "2026-12-02 14:39:00",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-02 14:39:02",
+              "type": "search",
+              "detail": "Depo Sorgu: EBAFIT 20 MG 20 FTB."
+            },
+            {
+              "t": "2026-12-02 14:39:17",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
