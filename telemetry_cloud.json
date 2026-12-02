@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 14:34:45",
+  "updated_at": "2026-12-02 14:34:54",
   "count": 7,
   "items": [
     {
@@ -988,13 +988,13 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.26",
-      "last_seen_at": "2026-12-02 14:34:27",
+      "last_seen_at": "2026-12-02 14:34:54",
       "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-02",
-      "today_searches": 7,
+      "today_searches": 11,
       "today_cart_adds": 3,
       "today_smart_orders": 25,
-      "total_searches": 1214,
+      "total_searches": 1218,
       "total_cart_adds": 1961,
       "total_smart_orders": 34672,
       "total_days_used": 25,
@@ -1100,37 +1100,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.26",
-          "last_seen_at": "2026-12-02 14:34:27",
+          "last_seen_at": "2026-12-02 14:34:54",
           "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-02",
-          "today_searches": 5,
+          "today_searches": 9,
           "today_cart_adds": 0,
           "today_smart_orders": 4,
-          "total_searches": 530,
+          "total_searches": 534,
           "total_cart_adds": 919,
           "total_smart_orders": 1157,
           "total_days_used": 24,
           "recent_actions": [
-            {
-              "t": "2026-12-01 18:04:33",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 77 Kalem)"
-            },
-            {
-              "t": "2026-12-01 18:04:35",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-01 18:04:35",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 77 Kalem)"
-            },
-            {
-              "t": "2026-12-01 18:05:28",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-12-01 18:05:29",
               "type": "critical_stock",
@@ -1183,6 +1163,26 @@
             },
             {
               "t": "2026-12-02 14:34:27",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-02 14:34:29",
+              "type": "search",
+              "detail": "Depo Sorgu: REXAPIN EASYTAB 5 MG 28 TB."
+            },
+            {
+              "t": "2026-12-02 14:34:39",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-02 14:34:42",
+              "type": "search",
+              "detail": "Depo Sorgu: SPASMEX 30 MG 50 FTB."
+            },
+            {
+              "t": "2026-12-02 14:34:54",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
             }
