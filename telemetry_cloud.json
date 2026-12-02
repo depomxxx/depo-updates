@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 14:44:55",
+  "updated_at": "2026-12-02 14:45:02",
   "count": 7,
   "items": [
     {
@@ -988,14 +988,14 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.26",
-      "last_seen_at": "2026-12-02 14:44:38",
-      "last_action": "[DESKTOP-OTHNDUE] Depo Sorgu: SEROQUEL 25 MG 30 TB.",
+      "last_seen_at": "2026-12-02 14:45:02",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-02",
-      "today_searches": 38,
-      "today_cart_adds": 7,
+      "today_searches": 40,
+      "today_cart_adds": 8,
       "today_smart_orders": 25,
-      "total_searches": 1245,
-      "total_cart_adds": 1965,
+      "total_searches": 1247,
+      "total_cart_adds": 1966,
       "total_smart_orders": 34672,
       "total_days_used": 25,
       "pc_count": 10,
@@ -1100,32 +1100,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.26",
-          "last_seen_at": "2026-12-02 14:44:38",
-          "last_action": "Depo Sorgu: SEROQUEL 25 MG 30 TB.",
+          "last_seen_at": "2026-12-02 14:45:02",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-02",
-          "today_searches": 36,
-          "today_cart_adds": 4,
+          "today_searches": 38,
+          "today_cart_adds": 5,
           "today_smart_orders": 4,
-          "total_searches": 561,
-          "total_cart_adds": 923,
+          "total_searches": 563,
+          "total_cart_adds": 924,
           "total_smart_orders": 1157,
           "total_days_used": 24,
           "recent_actions": [
-            {
-              "t": "2026-12-02 14:38:38",
-              "type": "search",
-              "detail": "Depo Sorgu: IBURAMIN COLD 200/30/2 MG 24 F"
-            },
-            {
-              "t": "2026-12-02 14:38:49",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-02 14:38:50",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): IBURAMIN COLD TB x15"
-            },
             {
               "t": "2026-12-02 14:39:00",
               "type": "search",
@@ -1185,6 +1170,21 @@
               "t": "2026-12-02 14:43:14",
               "type": "search",
               "detail": "Depo Sorgu: SEROQUEL 25 MG 30 TB."
+            },
+            {
+              "t": "2026-12-02 14:44:46",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-02 14:44:55",
+              "type": "search",
+              "detail": "Depo Sorgu: DERMOTROSYD %1 20 GR KR."
+            },
+            {
+              "t": "2026-12-02 14:45:02",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
