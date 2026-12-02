@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 18:16:24",
+  "updated_at": "2026-12-02 18:16:43",
   "count": 7,
   "items": [
     {
@@ -980,22 +980,22 @@
       "pharmacist_name": "EDA BİLGİN",
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
-      "gln_no": "8680001112258",
+      "gln_no": "8680001000000",
       "otomasyon": "TRIA",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "8FD3-5823-91F4",
-      "last_pc_name": "Eda-Bilgin",
+      "hwid": "D719-CEB2-1542",
+      "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.26",
-      "last_seen_at": "2026-12-02 18:16:24",
-      "last_action": "[Eda-Bilgin] Eczatrend Katılım: Elenatal 2 30 Kapsül x3",
+      "last_seen_at": "2026-12-02 18:16:43",
+      "last_action": "[DESKTOP-M530BBB] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-02",
       "today_searches": 44,
-      "today_cart_adds": 36,
+      "today_cart_adds": 37,
       "today_smart_orders": 29,
       "total_searches": 1251,
-      "total_cart_adds": 1994,
+      "total_cart_adds": 1995,
       "total_smart_orders": 34676,
       "total_days_used": 25,
       "pc_count": 10,
@@ -1195,22 +1195,17 @@
           "desk_name": "Eda-Bilgin",
           "local_ip": "192.168.1.117",
           "app_version": "1.9.26",
-          "last_seen_at": "2026-12-02 18:16:24",
-          "last_action": "Eczatrend Katılım: Elenatal 2 30 Kapsül x3",
+          "last_seen_at": "2026-12-02 18:16:40",
+          "last_action": "Eczatrend Katılım: MİNOSET PLUS TABLET 30 tablet/ x10",
           "today_date": "2026-12-02",
           "today_searches": 0,
-          "today_cart_adds": 6,
+          "today_cart_adds": 7,
           "today_smart_orders": 6,
           "total_searches": 90,
-          "total_cart_adds": 61,
+          "total_cart_adds": 62,
           "total_smart_orders": 124,
           "total_days_used": 18,
           "recent_actions": [
-            {
-              "t": "2026-12-01 12:28:22",
-              "type": "cart",
-              "detail": "Sepete Ekle (NEVZAT): IBURAMIN ZERO 200MG.24FILM T x50"
-            },
             {
               "t": "2026-12-01 12:28:34",
               "type": "cart",
@@ -1280,6 +1275,11 @@
               "t": "2026-12-02 18:16:24",
               "type": "cart",
               "detail": "Eczatrend Katılım: Elenatal 2 30 Kapsül x3"
+            },
+            {
+              "t": "2026-12-02 18:16:35",
+              "type": "cart",
+              "detail": "Eczatrend Katılım: MİNOSET PLUS TABLET 30 tablet/ x10"
             }
           ],
           "health": {}
@@ -1573,7 +1573,7 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.26",
-          "last_seen_at": "2026-12-02 18:16:22",
+          "last_seen_at": "2026-12-02 18:16:43",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-02",
           "today_searches": 6,
