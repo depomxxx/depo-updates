@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 18:13:57",
+  "updated_at": "2026-12-02 18:15:01",
   "count": 7,
   "items": [
     {
@@ -988,14 +988,14 @@
       "hwid": "8FD3-5823-91F4",
       "last_pc_name": "Eda-Bilgin",
       "app_version": "1.9.26",
-      "last_seen_at": "2026-12-02 18:13:57",
-      "last_action": "[Eda-Bilgin] Eczatrend Katılım: THIOCILLINE 30 GR POM. x7",
+      "last_seen_at": "2026-12-02 18:15:01",
+      "last_action": "[Eda-Bilgin] Eczatrend Katılım: PANTO ENTERİK KAPLI TABLET 40  x60",
       "today_date": "2026-12-02",
       "today_searches": 44,
-      "today_cart_adds": 33,
+      "today_cart_adds": 34,
       "today_smart_orders": 29,
       "total_searches": 1251,
-      "total_cart_adds": 1991,
+      "total_cart_adds": 1992,
       "total_smart_orders": 34676,
       "total_days_used": 25,
       "pc_count": 10,
@@ -1195,22 +1195,17 @@
           "desk_name": "Eda-Bilgin",
           "local_ip": "192.168.1.117",
           "app_version": "1.9.26",
-          "last_seen_at": "2026-12-02 18:13:57",
-          "last_action": "Eczatrend Katılım: THIOCILLINE 30 GR POM. x7",
+          "last_seen_at": "2026-12-02 18:15:01",
+          "last_action": "Eczatrend Katılım: PANTO ENTERİK KAPLI TABLET 40  x60",
           "today_date": "2026-12-02",
           "today_searches": 0,
-          "today_cart_adds": 3,
+          "today_cart_adds": 4,
           "today_smart_orders": 6,
           "total_searches": 90,
-          "total_cart_adds": 58,
+          "total_cart_adds": 59,
           "total_smart_orders": 124,
           "total_days_used": 18,
           "recent_actions": [
-            {
-              "t": "2026-12-01 12:27:50",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-01 12:28:02",
               "type": "search",
@@ -1280,6 +1275,11 @@
               "t": "2026-12-02 18:13:57",
               "type": "cart",
               "detail": "Eczatrend Katılım: THIOCILLINE 30 GR POM. x7"
+            },
+            {
+              "t": "2026-12-02 18:15:01",
+              "type": "cart",
+              "detail": "Eczatrend Katılım: PANTO ENTERİK KAPLI TABLET 40  x60"
             }
           ],
           "health": {}
@@ -1573,7 +1573,7 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.26",
-          "last_seen_at": "2026-12-02 18:13:41",
+          "last_seen_at": "2026-12-02 18:14:22",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-02",
           "today_searches": 6,
