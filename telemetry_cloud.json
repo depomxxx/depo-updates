@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 14:44:29",
+  "updated_at": "2026-12-02 14:44:38",
   "count": 7,
   "items": [
     {
@@ -980,21 +980,21 @@
       "pharmacist_name": "EDA BİLGİN",
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
-      "gln_no": "8680001112258",
+      "gln_no": "8680001000000",
       "otomasyon": "TRIA",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "8FD3-5823-91F4",
-      "last_pc_name": "Eda-Bilgin",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.26",
-      "last_seen_at": "2026-12-02 14:44:29",
-      "last_action": "[Eda-Bilgin] Canlı MF Sorgulama (9 Ürün)",
+      "last_seen_at": "2026-12-02 14:44:38",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Sorgu: SEROQUEL 25 MG 30 TB.",
       "today_date": "2026-12-02",
-      "today_searches": 37,
+      "today_searches": 38,
       "today_cart_adds": 7,
       "today_smart_orders": 25,
-      "total_searches": 1244,
+      "total_searches": 1245,
       "total_cart_adds": 1965,
       "total_smart_orders": 34672,
       "total_days_used": 25,
@@ -1100,22 +1100,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.26",
-          "last_seen_at": "2026-12-02 14:43:12",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-02 14:44:38",
+          "last_action": "Depo Sorgu: SEROQUEL 25 MG 30 TB.",
           "today_date": "2026-12-02",
-          "today_searches": 35,
+          "today_searches": 36,
           "today_cart_adds": 4,
           "today_smart_orders": 4,
-          "total_searches": 560,
+          "total_searches": 561,
           "total_cart_adds": 923,
           "total_smart_orders": 1157,
           "total_days_used": 24,
           "recent_actions": [
-            {
-              "t": "2026-12-02 14:38:35",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-02 14:38:38",
               "type": "search",
@@ -1185,6 +1180,11 @@
               "t": "2026-12-02 14:43:12",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-02 14:43:14",
+              "type": "search",
+              "detail": "Depo Sorgu: SEROQUEL 25 MG 30 TB."
             }
           ],
           "health": {}
