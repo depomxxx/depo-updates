@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 14:42:58",
+  "updated_at": "2026-12-02 14:43:12",
   "count": 7,
   "items": [
     {
@@ -985,16 +985,16 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.26",
-      "last_seen_at": "2026-12-02 14:42:58",
-      "last_action": "[DESKTOP-M530BBB] Canlı MF Sorgulama (3 Ürün)",
+      "last_seen_at": "2026-12-02 14:43:12",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-02",
-      "today_searches": 33,
+      "today_searches": 37,
       "today_cart_adds": 7,
       "today_smart_orders": 25,
-      "total_searches": 1240,
+      "total_searches": 1244,
       "total_cart_adds": 1965,
       "total_smart_orders": 34672,
       "total_days_used": 25,
@@ -1100,37 +1100,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.26",
-          "last_seen_at": "2026-12-02 14:42:17",
+          "last_seen_at": "2026-12-02 14:43:12",
           "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-02",
-          "today_searches": 31,
+          "today_searches": 35,
           "today_cart_adds": 4,
           "today_smart_orders": 4,
-          "total_searches": 556,
+          "total_searches": 560,
           "total_cart_adds": 923,
           "total_smart_orders": 1157,
           "total_days_used": 24,
           "recent_actions": [
-            {
-              "t": "2026-12-02 14:38:07",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-02 14:38:11",
-              "type": "search",
-              "detail": "Depo Sorgu: MATOFIN 1000 MG 100 FTB."
-            },
-            {
-              "t": "2026-12-02 14:38:23",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-02 14:38:26",
-              "type": "search",
-              "detail": "Depo Sorgu: DIDERAL 40 MG 50 TB."
-            },
             {
               "t": "2026-12-02 14:38:35",
               "type": "search",
@@ -1183,6 +1163,26 @@
             },
             {
               "t": "2026-12-02 14:42:17",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-02 14:42:19",
+              "type": "search",
+              "detail": "Depo Sorgu: ABIZOL 5 MG 28 TB."
+            },
+            {
+              "t": "2026-12-02 14:42:29",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-02 14:42:31",
+              "type": "search",
+              "detail": "Depo Sorgu: DUXET 60 MG 28 CAP."
+            },
+            {
+              "t": "2026-12-02 14:43:12",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
             }
