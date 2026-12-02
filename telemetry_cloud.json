@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 14:38:23",
+  "updated_at": "2026-12-02 14:38:49",
   "count": 7,
   "items": [
     {
@@ -988,14 +988,14 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.26",
-      "last_seen_at": "2026-12-02 14:38:23",
-      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
+      "last_seen_at": "2026-12-02 14:38:49",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-02",
-      "today_searches": 25,
-      "today_cart_adds": 3,
+      "today_searches": 28,
+      "today_cart_adds": 4,
       "today_smart_orders": 25,
-      "total_searches": 1232,
-      "total_cart_adds": 1961,
+      "total_searches": 1235,
+      "total_cart_adds": 1962,
       "total_smart_orders": 34672,
       "total_days_used": 25,
       "pc_count": 10,
@@ -1100,37 +1100,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.26",
-          "last_seen_at": "2026-12-02 14:38:23",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-02 14:38:49",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-02",
-          "today_searches": 23,
-          "today_cart_adds": 0,
+          "today_searches": 26,
+          "today_cart_adds": 1,
           "today_smart_orders": 4,
-          "total_searches": 548,
-          "total_cart_adds": 919,
+          "total_searches": 551,
+          "total_cart_adds": 920,
           "total_smart_orders": 1157,
           "total_days_used": 24,
           "recent_actions": [
-            {
-              "t": "2026-12-02 14:34:54",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-02 14:34:57",
-              "type": "search",
-              "detail": "Depo Sorgu: M-FURO FA %0.1+2 30 GR KR."
-            },
-            {
-              "t": "2026-12-02 14:35:20",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-02 14:35:26",
-              "type": "search",
-              "detail": "Depo Sorgu: VEGAFERON FORT 100/0.35 MG 30"
-            },
             {
               "t": "2026-12-02 14:35:40",
               "type": "search",
@@ -1185,6 +1165,26 @@
               "t": "2026-12-02 14:38:23",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-02 14:38:26",
+              "type": "search",
+              "detail": "Depo Sorgu: DIDERAL 40 MG 50 TB."
+            },
+            {
+              "t": "2026-12-02 14:38:35",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-02 14:38:38",
+              "type": "search",
+              "detail": "Depo Sorgu: IBURAMIN COLD 200/30/2 MG 24 F"
+            },
+            {
+              "t": "2026-12-02 14:38:49",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
