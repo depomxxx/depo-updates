@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 15:13:13",
+  "updated_at": "2026-12-02 15:11:10",
   "count": 7,
   "items": [
     {
@@ -988,14 +988,14 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.26",
-      "last_seen_at": "2026-12-02 15:10:49",
-      "last_action": "[DESKTOP-OTHNDUE] Sepete Ekle (ALLIANCE): BİZMOPEN ÇİĞNEME TABLETİ 262 x2",
+      "last_seen_at": "2026-12-02 15:11:10",
+      "last_action": "[DESKTOP-OTHNDUE] Toplu Sepet (ALLIANCE): 1 Kalem",
       "today_date": "2026-12-02",
       "today_searches": 40,
-      "today_cart_adds": 19,
+      "today_cart_adds": 21,
       "today_smart_orders": 27,
       "total_searches": 1247,
-      "total_cart_adds": 1977,
+      "total_cart_adds": 1979,
       "total_smart_orders": 34674,
       "total_days_used": 25,
       "pc_count": 10,
@@ -1100,27 +1100,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.26",
-          "last_seen_at": "2026-12-02 15:10:49",
-          "last_action": "Sepete Ekle (ALLIANCE): BİZMOPEN ÇİĞNEME TABLETİ 262 x2",
+          "last_seen_at": "2026-12-02 15:11:10",
+          "last_action": "Toplu Sepet (ALLIANCE): 1 Kalem",
           "today_date": "2026-12-02",
           "today_searches": 38,
-          "today_cart_adds": 16,
+          "today_cart_adds": 18,
           "today_smart_orders": 6,
           "total_searches": 563,
-          "total_cart_adds": 935,
+          "total_cart_adds": 937,
           "total_smart_orders": 1159,
           "total_days_used": 24,
           "recent_actions": [
-            {
-              "t": "2026-12-02 14:43:14",
-              "type": "search",
-              "detail": "Depo Sorgu: SEROQUEL 25 MG 30 TB."
-            },
-            {
-              "t": "2026-12-02 14:44:46",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-02 14:44:55",
               "type": "search",
@@ -1185,6 +1175,16 @@
               "t": "2026-12-02 15:10:49",
               "type": "cart",
               "detail": "Sepete Ekle (ALLIANCE): BİZMOPEN ÇİĞNEME TABLETİ 262 x2"
+            },
+            {
+              "t": "2026-12-02 15:11:06",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-02 15:11:10",
+              "type": "cart",
+              "detail": "Toplu Sepet (ALLIANCE): 1 Kalem"
             }
           ],
           "health": {}
