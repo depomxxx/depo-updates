@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 16:52:08",
+  "updated_at": "2026-12-02 16:52:29",
   "count": 7,
   "items": [
     {
@@ -2213,14 +2213,14 @@
       "hwid": "4F8E-903D-4844",
       "last_pc_name": "DESKTOP-T4EAUS3",
       "app_version": "1.9.26",
-      "last_seen_at": "2026-12-02 16:52:08",
-      "last_action": "[DESKTOP-T4EAUS3] Toplu Sepet (ISKOOP): 5 Kalem",
+      "last_seen_at": "2026-12-02 16:52:29",
+      "last_action": "[DESKTOP-T4EAUS3] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-02",
       "today_searches": 8,
-      "today_cart_adds": 24,
+      "today_cart_adds": 27,
       "today_smart_orders": 21,
       "total_searches": 301,
-      "total_cart_adds": 989,
+      "total_cart_adds": 992,
       "total_days_used": 22,
       "total_smart_orders": 818,
       "pc_count": 3,
@@ -2305,32 +2305,17 @@
           "desk_name": "DESKTOP-T4EAUS3",
           "local_ip": "192.168.1.41",
           "app_version": "1.9.26",
-          "last_seen_at": "2026-12-02 16:52:08",
-          "last_action": "Toplu Sepet (ISKOOP): 5 Kalem",
+          "last_seen_at": "2026-12-02 16:52:29",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-02",
           "today_searches": 8,
-          "today_cart_adds": 24,
+          "today_cart_adds": 27,
           "today_smart_orders": 19,
           "total_searches": 197,
-          "total_cart_adds": 675,
+          "total_cart_adds": 678,
           "total_smart_orders": 612,
           "total_days_used": 22,
           "recent_actions": [
-            {
-              "t": "2026-12-02 16:43:22",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-02 16:43:29",
-              "type": "cart",
-              "detail": "Toplu Sepet (ISKOOP): 2 Kalem"
-            },
-            {
-              "t": "2026-12-02 16:43:30",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-02 16:43:39",
               "type": "cart",
@@ -2390,6 +2375,21 @@
               "t": "2026-12-02 16:52:08",
               "type": "cart",
               "detail": "Toplu Sepet (ISKOOP): 5 Kalem"
+            },
+            {
+              "t": "2026-12-02 16:52:08",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-02 16:52:23",
+              "type": "cart",
+              "detail": "Toplu Sepet (ALLIANCE): 8 Kalem"
+            },
+            {
+              "t": "2026-12-02 16:52:29",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
