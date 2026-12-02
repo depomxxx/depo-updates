@@ -1,11 +1,11 @@
 {
-  "version": "1.9.25",
+  "version": "1.9.26",
   "app_name": "Farma Radar",
-  "release_date": "2026-12-02 10:09:29",
+  "release_date": "2026-12-02 10:30:54",
   "mandatory": true,
-  "download_url": "https://raw.githubusercontent.com/depomxxx/depo-updates/main/update_v1.9.25.zip?t=1796195370",
+  "download_url": "https://raw.githubusercontent.com/depomxxx/depo-updates/main/update_v1.9.26.zip?t=1796196655",
   "sha256": "",
-  "package_sha256": "608d7481d233008cfb0292d836fd746872584c152d83f7f1ed8d6ba4f53593ec",
-  "size_kb": 1016.5,
-  "changelog": "v1.9.25: Toplu Sipariş ekranı baştan sona yenilendi — ayrı Birim Fiyat sütunu (son fatura alış / depo / PSF + satır tutarı) ve tıklanabilir tablo başlıklarıyla Birim Fiyata göre (Pahalı→Ucuz / Ucuz→Pahalı), PSF, Satır Tutarı, Stok Günü, Çıkış Hızı ve İlaç Adına göre sıralama (tercih hafızalı) eklendi; bağımsız ve birleştirilebilir yeni filtre çubuğu (Kategori: İlaç/Dermo-OTC/Medikal, Trend, MF: Tümü/MFli/Canlı MF/MF Yok, Sipariş Durumu: Bekleyenler/Sepette/Siparişli/Yoksay, Min-Maks ₺ Birim Fiyat Aralığı + hızlı dilimler, Depo, İhtiyaç >0, ≤7G & ≤30G stok günleri, Türkçe duyarsız çok kelimeli arama ve tek tıkla Filtreleri Sıfırla) ile seçim çubuğuna Tahmini Toplam Tutar (₺) özeti eklendi."
+  "package_sha256": "abcc37c46f305c386c65cd2e0d19792e6e9b2cfbcb9192f17456ba1c3131c4c8",
+  "size_kb": 1023.4,
+  "changelog": "v1.9.26: Toplu Siparişte 250 adetlik eski sınır 1.000 ürüne çıkarıldı ve adet bazlı kesilme yüzünden görünmeyen tek kutuluk/pahalı sıfır stoklu ilaçlar (örn. Jakavi 20mg gibi) artık %100 görünür hale getirildi; yeni \"🚨 Tükenenler (0)\" ve \"30 Gün\" kapsamları eklendi (Botanik, TRIA & TEBEOS — MS SQL 400lü bloklu sorgu + son çıkış tarihi dahil); filtreleme paneli tamamen yenilendi: canlı sayaçlı Stok/Kategori/Durum/Trend hapları, tek tıkla ₺ Pahalı↓ / ₺ Ucuz↑ sıralama ve ≤150₺ / 150-500₺ / 500₺+ / 1.500₺+ fiyat çipleri, kaldırılabilir Aktif Filtre Çipleri şeridi, DB Ara butonu ve akıllı \"Tüm Tükenenleri Getir\" yönlendirmesi eklendi."
 }
