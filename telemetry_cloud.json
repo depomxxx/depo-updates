@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 14:33:52",
+  "updated_at": "2026-12-02 14:34:06",
   "count": 7,
   "items": [
     {
@@ -980,23 +980,23 @@
       "pharmacist_name": "EDA BİLGİN",
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
-      "gln_no": "8680001112258",
+      "gln_no": "8680001000000",
       "otomasyon": "TRIA",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.26",
-      "last_seen_at": "2026-12-02 14:33:52",
-      "last_action": "[DESKTOP-M530BBB] Canlı MF Sorgulama (3 Ürün)",
+      "last_seen_at": "2026-12-02 14:34:06",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-02",
-      "today_searches": 2,
+      "today_searches": 5,
       "today_cart_adds": 3,
-      "today_smart_orders": 24,
-      "total_searches": 1209,
+      "today_smart_orders": 25,
+      "total_searches": 1212,
       "total_cart_adds": 1961,
-      "total_smart_orders": 34671,
+      "total_smart_orders": 34672,
       "total_days_used": 25,
       "pc_count": 10,
       "devices": {
@@ -1100,37 +1100,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.26",
-          "last_seen_at": "2026-12-02 14:33:43",
-          "last_action": "Günün Çıkışları Yenileme (TRIA • 59 Kalem)",
+          "last_seen_at": "2026-12-02 14:34:06",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-02",
-          "today_searches": 0,
+          "today_searches": 3,
           "today_cart_adds": 0,
-          "today_smart_orders": 3,
-          "total_searches": 525,
+          "today_smart_orders": 4,
+          "total_searches": 528,
           "total_cart_adds": 919,
-          "total_smart_orders": 1156,
+          "total_smart_orders": 1157,
           "total_days_used": 24,
           "recent_actions": [
-            {
-              "t": "2026-12-01 16:51:08",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-01 16:51:25",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-01 16:51:25",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 72 Kalem)"
-            },
-            {
-              "t": "2026-12-01 16:59:12",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-12-01 16:59:12",
               "type": "critical_stock",
@@ -1185,6 +1165,26 @@
               "t": "2026-12-02 14:33:34",
               "type": "critical_stock",
               "detail": "Günün Çıkışları Yenileme (TRIA • 59 Kalem)"
+            },
+            {
+              "t": "2026-12-02 14:33:50",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-02 14:33:52",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-02 14:33:59",
+              "type": "search",
+              "detail": "Depo Sorgu: DELIX PLUS 5 MG 28 TB."
+            },
+            {
+              "t": "2026-12-02 14:34:06",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
