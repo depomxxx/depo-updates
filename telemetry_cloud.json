@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 09:05:55",
+  "updated_at": "2026-12-02 09:06:35",
   "count": 7,
   "items": [
     {
@@ -978,22 +978,22 @@
       "pharmacist_name": "EDA BİLGİN",
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
-      "gln_no": "8680001112258",
+      "gln_no": "8680001000000",
       "otomasyon": "TRIA",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "8FD3-5823-91F4",
-      "last_pc_name": "Eda-Bilgin",
+      "hwid": "D719-CEB2-1542",
+      "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.24",
-      "last_seen_at": "2026-12-02 09:05:55",
-      "last_action": "[DESKTOP-M530BBB] Eczatrend Katılım: MOXAİ FİLM KAPLI TABLET 400 mg x5",
+      "last_seen_at": "2026-12-02 09:06:35",
+      "last_action": "[DESKTOP-M530BBB] Eczatrend Katılım: DODEX 1000 MCG 1 ML 5 AMP. x10",
       "today_date": "2026-12-02",
       "today_searches": 0,
-      "today_cart_adds": 1,
+      "today_cart_adds": 2,
       "today_smart_orders": 1,
       "total_searches": 1207,
-      "total_cart_adds": 1959,
+      "total_cart_adds": 1960,
       "total_smart_orders": 34648,
       "total_days_used": 25,
       "pc_count": 10,
@@ -1193,7 +1193,7 @@
           "desk_name": "Eda-Bilgin",
           "local_ip": "192.168.1.117",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-12-02 09:05:55",
+          "last_seen_at": "2026-12-02 09:06:15",
           "last_action": "Program Açık (Canlı)",
           "today_date": "2026-12-02",
           "today_searches": 0,
@@ -1571,22 +1571,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-12-02 09:05:38",
-          "last_action": "Eczatrend Katılım: MOXAİ FİLM KAPLI TABLET 400 mg x5",
+          "last_seen_at": "2026-12-02 09:06:35",
+          "last_action": "Eczatrend Katılım: DODEX 1000 MCG 1 ML 5 AMP. x10",
           "today_date": "2026-12-02",
           "today_searches": 0,
-          "today_cart_adds": 1,
+          "today_cart_adds": 2,
           "today_smart_orders": 1,
           "total_searches": 228,
-          "total_cart_adds": 198,
+          "total_cart_adds": 199,
           "total_smart_orders": 244,
           "total_days_used": 25,
           "recent_actions": [
-            {
-              "t": "2026-12-01 14:09:04",
-              "type": "search",
-              "detail": "Depo Sorgu: FULLFRESH TEK DOZ 30 FLK."
-            },
             {
               "t": "2026-12-01 15:30:07",
               "type": "search",
@@ -1656,6 +1651,11 @@
               "t": "2026-12-02 09:04:11",
               "type": "cart",
               "detail": "Eczatrend Katılım: MOXAİ FİLM KAPLI TABLET 400 mg x5"
+            },
+            {
+              "t": "2026-12-02 09:06:35",
+              "type": "cart",
+              "detail": "Eczatrend Katılım: DODEX 1000 MCG 1 ML 5 AMP. x10"
             }
           ],
           "health": {}
