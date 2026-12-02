@@ -1,11 +1,11 @@
 {
-  "version": "1.9.24",
+  "version": "1.9.25",
   "app_name": "Farma Radar",
-  "release_date": "2026-11-26 15:59:32",
+  "release_date": "2026-12-02 10:09:29",
   "mandatory": true,
-  "download_url": "https://raw.githubusercontent.com/depomxxx/depo-updates/main/update_v1.9.24.zip?t=1795697973",
+  "download_url": "https://raw.githubusercontent.com/depomxxx/depo-updates/main/update_v1.9.25.zip?t=1796195370",
   "sha256": "",
-  "package_sha256": "401d881328cae229d498a7b93dc7bb932a001ac6711dfa32e20de258d1bb3d1d",
-  "size_kb": 1006.5,
-  "changelog": "v1.9.24: Depo Sorgu, Kritik Stok ve 6 Aylık Akıllı Sipariş ekranlarına gerçek fatura bazlı Son Alış Birim Maliyeti karşılaştırması (Botanik & TRIA) eklendi; Atıl Stok içine 3/6/9/12 aylık Yakın Miad (SKT) Radarı ve tek tıkla SKT dolu EczaneTakas/Eczatrend teklif açma eklendi; EczaneTakas penceresine Tekliflerim yönetim sekmesi (Aktif/Pasif/Sil) eklendi; Gün Sonu Özetine günlük/aylık Farma Radar Tasarruf Özeti sekmesi eklendi; Ayarlara tek tıkla Sistem & Depo Teşhis (yeniden bağlan & destek raporu) ve merkezi CRM sağlık görünümü eklendi."
+  "package_sha256": "608d7481d233008cfb0292d836fd746872584c152d83f7f1ed8d6ba4f53593ec",
+  "size_kb": 1016.5,
+  "changelog": "v1.9.25: Toplu Sipariş ekranı baştan sona yenilendi — ayrı Birim Fiyat sütunu (son fatura alış / depo / PSF + satır tutarı) ve tıklanabilir tablo başlıklarıyla Birim Fiyata göre (Pahalı→Ucuz / Ucuz→Pahalı), PSF, Satır Tutarı, Stok Günü, Çıkış Hızı ve İlaç Adına göre sıralama (tercih hafızalı) eklendi; bağımsız ve birleştirilebilir yeni filtre çubuğu (Kategori: İlaç/Dermo-OTC/Medikal, Trend, MF: Tümü/MFli/Canlı MF/MF Yok, Sipariş Durumu: Bekleyenler/Sepette/Siparişli/Yoksay, Min-Maks ₺ Birim Fiyat Aralığı + hızlı dilimler, Depo, İhtiyaç >0, ≤7G & ≤30G stok günleri, Türkçe duyarsız çok kelimeli arama ve tek tıkla Filtreleri Sıfırla) ile seçim çubuğuna Tahmini Toplam Tutar (₺) özeti eklendi."
 }
