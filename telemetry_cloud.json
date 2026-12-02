@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 11:18:20",
+  "updated_at": "2026-12-02 11:20:45",
   "count": 7,
   "items": [
     {
@@ -2212,17 +2212,17 @@
       "status": "AKTIF",
       "hwid": "4F8E-903D-4844",
       "last_pc_name": "DESKTOP-T4EAUS3",
-      "app_version": "1.9.24",
-      "last_seen_at": "2026-12-02 11:20:28",
-      "last_action": "[Cicobey] Toplu Sipariş Planlama",
+      "app_version": "1.9.26",
+      "last_seen_at": "2026-12-02 11:20:45",
+      "last_action": "[DESKTOP-T4EAUS3] Canlı MF Taraması",
       "today_date": "2026-12-02",
       "today_searches": 0,
       "today_cart_adds": 0,
-      "today_smart_orders": 2,
+      "today_smart_orders": 4,
       "total_searches": 293,
       "total_cart_adds": 965,
       "total_days_used": 22,
-      "total_smart_orders": 799,
+      "total_smart_orders": 801,
       "pc_count": 3,
       "devices": {
         "9985-0025-3852": {
@@ -2304,28 +2304,18 @@
           "pc_name": "DESKTOP-T4EAUS3",
           "desk_name": "DESKTOP-T4EAUS3",
           "local_ip": "192.168.1.41",
-          "app_version": "1.9.24",
-          "last_seen_at": "2026-12-02 11:20:28",
-          "last_action": "Program Açık (Canlı)",
+          "app_version": "1.9.26",
+          "last_seen_at": "2026-12-02 11:20:45",
+          "last_action": "Canlı MF Taraması",
           "today_date": "2026-12-02",
           "today_searches": 0,
           "today_cart_adds": 0,
-          "today_smart_orders": 0,
+          "today_smart_orders": 2,
           "total_searches": 189,
           "total_cart_adds": 651,
-          "total_smart_orders": 593,
+          "total_smart_orders": 595,
           "total_days_used": 22,
           "recent_actions": [
-            {
-              "t": "2026-12-01 11:50:13",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-01 11:50:23",
-              "type": "search",
-              "detail": "Depo Sorgu: CARTEOL LP. %2 3 ML GOZ GTT"
-            },
             {
               "t": "2026-12-01 11:52:17",
               "type": "cart",
@@ -2390,6 +2380,16 @@
               "t": "2026-12-01 17:34:10",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-02 11:20:35",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-02 11:20:35",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
             }
           ],
           "health": {}
