@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 10:08:09",
+  "updated_at": "2026-12-02 10:09:00",
   "count": 7,
   "items": [
     {
@@ -2213,7 +2213,7 @@
       "hwid": "1A4A-8625-6A54",
       "last_pc_name": "Cicobey",
       "app_version": "1.5.9",
-      "last_seen_at": "2026-12-02 10:07:29",
+      "last_seen_at": "2026-12-02 10:09:00",
       "last_action": "[Cicobey] Toplu Sipariş Planlama",
       "today_date": "2026-12-02",
       "today_searches": 0,
@@ -2400,7 +2400,7 @@
           "desk_name": "Cicobey",
           "local_ip": "192.168.1.11",
           "app_version": "1.5.9",
-          "last_seen_at": "2026-12-02 10:07:29",
+          "last_seen_at": "2026-12-02 10:09:00",
           "last_action": "Toplu Sipariş Planlama",
           "today_date": "2026-12-02",
           "today_searches": 0,
@@ -2488,28 +2488,38 @@
             }
           ],
           "health": {
-            "overall": "OK",
+            "overall": "ERROR",
             "otomasyon": "BOTANIK",
-            "otomasyon_ok": true,
-            "otomasyon_ms": 0.2,
-            "depots_ok": 6,
+            "otomasyon_ok": false,
+            "otomasyon_ms": 4996.6,
+            "depots_ok": 2,
             "depots_total": 6,
-            "depots_failed": [],
-            "last_error": "",
-            "checked_at": "2026-11-26 15:35:59"
+            "depots_failed": [
+              "ECZATREND",
+              "ECZANETAKAS",
+              "FARMAZON",
+              "ECZA1"
+            ],
+            "last_error": "Otomasyon (BOTANIK): BOTANIK sunucusuna erişilemiyor (Botanik SQL bağlantı hatası: ('08001', '[08001] [Microsoft][ODBC SQL Server Driver][DBNETLIB]SQL Server yok veya erişim ).",
+            "checked_at": "2026-12-02 10:08:53"
           }
         }
       },
       "health": {
-        "overall": "OK",
+        "overall": "ERROR",
         "otomasyon": "BOTANIK",
-        "otomasyon_ok": true,
-        "otomasyon_ms": 0.2,
-        "depots_ok": 6,
+        "otomasyon_ok": false,
+        "otomasyon_ms": 4996.6,
+        "depots_ok": 2,
         "depots_total": 6,
-        "depots_failed": [],
-        "last_error": "",
-        "checked_at": "2026-11-26 15:35:59"
+        "depots_failed": [
+          "ECZATREND",
+          "ECZANETAKAS",
+          "FARMAZON",
+          "ECZA1"
+        ],
+        "last_error": "Otomasyon (BOTANIK): BOTANIK sunucusuna erişilemiyor (Botanik SQL bağlantı hatası: ('08001', '[08001] [Microsoft][ODBC SQL Server Driver][DBNETLIB]SQL Server yok veya erişim ).",
+        "checked_at": "2026-12-02 10:08:53"
       }
     }
   ]
