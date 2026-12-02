@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 12:08:35",
+  "updated_at": "2026-12-02 12:08:54",
   "count": 7,
   "items": [
     {
@@ -2213,16 +2213,16 @@
       "hwid": "4F8E-903D-4844",
       "last_pc_name": "DESKTOP-T4EAUS3",
       "app_version": "1.9.26",
-      "last_seen_at": "2026-12-02 12:08:35",
+      "last_seen_at": "2026-12-02 12:08:54",
       "last_action": "[DESKTOP-T4EAUS3] Depo Fiyat Sorgulama",
       "today_date": "2026-12-02",
-      "today_searches": 1,
+      "today_searches": 3,
       "today_cart_adds": 6,
-      "today_smart_orders": 9,
-      "total_searches": 294,
+      "today_smart_orders": 10,
+      "total_searches": 296,
       "total_cart_adds": 971,
       "total_days_used": 22,
-      "total_smart_orders": 806,
+      "total_smart_orders": 807,
       "pc_count": 3,
       "devices": {
         "9985-0025-3852": {
@@ -2305,32 +2305,17 @@
           "desk_name": "DESKTOP-T4EAUS3",
           "local_ip": "192.168.1.41",
           "app_version": "1.9.26",
-          "last_seen_at": "2026-12-02 12:08:35",
+          "last_seen_at": "2026-12-02 12:08:54",
           "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-02",
-          "today_searches": 1,
+          "today_searches": 3,
           "today_cart_adds": 6,
-          "today_smart_orders": 7,
-          "total_searches": 190,
+          "today_smart_orders": 8,
+          "total_searches": 192,
           "total_cart_adds": 657,
-          "total_smart_orders": 600,
+          "total_smart_orders": 601,
           "total_days_used": 22,
           "recent_actions": [
-            {
-              "t": "2026-12-01 17:29:22",
-              "type": "cart",
-              "detail": "Toplu Sepet (ALLIANCE): 8 Kalem"
-            },
-            {
-              "t": "2026-12-01 17:34:10",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-02 11:20:35",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-12-02 11:20:35",
               "type": "mf_resolve",
@@ -2388,6 +2373,21 @@
             },
             {
               "t": "2026-12-02 12:08:35",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-02 12:08:40",
+              "type": "search",
+              "detail": "Depo Sorgu: OCTACARE GÖZ BANDI"
+            },
+            {
+              "t": "2026-12-02 12:08:49",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (16 Ürün)"
+            },
+            {
+              "t": "2026-12-02 12:08:54",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
             }
