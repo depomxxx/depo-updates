@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 14:49:53",
+  "updated_at": "2026-12-03 14:49:59",
   "count": 7,
   "items": [
     {
@@ -985,17 +985,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.26",
-      "last_seen_at": "2026-12-03 14:49:53",
-      "last_action": "[DESKTOP-5PFFU5S] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-03 14:49:59",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-03",
-      "today_searches": 36,
-      "today_cart_adds": 44,
+      "today_searches": 39,
+      "today_cart_adds": 45,
       "today_smart_orders": 38,
-      "total_searches": 1287,
-      "total_cart_adds": 2041,
+      "total_searches": 1290,
+      "total_cart_adds": 2042,
       "total_smart_orders": 34714,
       "total_days_used": 26,
       "pc_count": 10,
@@ -1100,37 +1100,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.26",
-          "last_seen_at": "2026-12-03 14:49:39",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-03 14:49:59",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-03",
-          "today_searches": 34,
-          "today_cart_adds": 36,
+          "today_searches": 37,
+          "today_cart_adds": 37,
           "today_smart_orders": 33,
-          "total_searches": 597,
-          "total_cart_adds": 978,
+          "total_searches": 600,
+          "total_cart_adds": 979,
           "total_smart_orders": 1194,
           "total_days_used": 25,
           "recent_actions": [
-            {
-              "t": "2026-12-03 14:47:42",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-03 14:47:45",
-              "type": "search",
-              "detail": "Depo Sorgu: AFERIN SINUS 500/30/1.25 MG 20"
-            },
-            {
-              "t": "2026-12-03 14:48:01",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-03 14:48:02",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): A-FERIN SINUS 20 TB x10"
-            },
             {
               "t": "2026-12-03 14:48:14",
               "type": "search",
@@ -1185,6 +1165,26 @@
               "t": "2026-12-03 14:49:39",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-03 14:49:40",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): CLEOCIN-T 30 ML SOL x2"
+            },
+            {
+              "t": "2026-12-03 14:49:42",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-03 14:49:46",
+              "type": "search",
+              "detail": "Depo Sorgu: COLDAWAY C 200/30/300 MG 30 FT"
+            },
+            {
+              "t": "2026-12-03 14:49:59",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
