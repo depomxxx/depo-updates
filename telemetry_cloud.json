@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 11:43:46",
+  "updated_at": "2026-12-03 11:44:18",
   "count": 7,
   "items": [
     {
@@ -988,14 +988,14 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.26",
-      "last_seen_at": "2026-12-03 11:43:46",
+      "last_seen_at": "2026-12-03 11:44:18",
       "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-03",
       "today_searches": 16,
-      "today_cart_adds": 13,
+      "today_cart_adds": 15,
       "today_smart_orders": 20,
       "total_searches": 1267,
-      "total_cart_adds": 2010,
+      "total_cart_adds": 2012,
       "total_smart_orders": 34696,
       "total_days_used": 26,
       "pc_count": 10,
@@ -1100,27 +1100,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.26",
-          "last_seen_at": "2026-12-03 11:43:46",
+          "last_seen_at": "2026-12-03 11:44:18",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-03",
           "today_searches": 14,
-          "today_cart_adds": 5,
+          "today_cart_adds": 7,
           "today_smart_orders": 15,
           "total_searches": 577,
-          "total_cart_adds": 947,
+          "total_cart_adds": 949,
           "total_smart_orders": 1176,
           "total_days_used": 25,
           "recent_actions": [
-            {
-              "t": "2026-12-03 11:41:54",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-03 11:41:57",
-              "type": "search",
-              "detail": "Depo Sorgu: ERDOBIL 175 MG/5 SUSP 100 ML."
-            },
             {
               "t": "2026-12-03 11:42:00",
               "type": "search",
@@ -1183,6 +1173,16 @@
             },
             {
               "t": "2026-12-03 11:43:46",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-03 11:43:46",
+              "type": "cart",
+              "detail": "Toplu Sepet (SELCUK): 1 Kalem"
+            },
+            {
+              "t": "2026-12-03 11:44:18",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
