@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 14:45:52",
+  "updated_at": "2026-12-03 14:46:33",
   "count": 7,
   "items": [
     {
@@ -988,15 +988,15 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.26",
-      "last_seen_at": "2026-12-03 14:45:52",
-      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-03 14:46:33",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-03",
-      "today_searches": 20,
+      "today_searches": 21,
       "today_cart_adds": 37,
-      "today_smart_orders": 36,
-      "total_searches": 1271,
+      "today_smart_orders": 38,
+      "total_searches": 1272,
       "total_cart_adds": 2034,
-      "total_smart_orders": 34712,
+      "total_smart_orders": 34714,
       "total_days_used": 26,
       "pc_count": 10,
       "devices": {
@@ -1100,32 +1100,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.26",
-          "last_seen_at": "2026-12-03 14:45:52",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-03 14:46:33",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-03",
-          "today_searches": 18,
+          "today_searches": 19,
           "today_cart_adds": 29,
-          "today_smart_orders": 31,
-          "total_searches": 581,
+          "today_smart_orders": 33,
+          "total_searches": 582,
           "total_cart_adds": 971,
-          "total_smart_orders": 1192,
+          "total_smart_orders": 1194,
           "total_days_used": 25,
           "recent_actions": [
-            {
-              "t": "2026-12-03 12:22:28",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (35 Ürün)"
-            },
-            {
-              "t": "2026-12-03 12:22:29",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-03 12:22:30",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-03 12:22:46",
               "type": "mf_resolve",
@@ -1185,6 +1170,21 @@
               "t": "2026-12-03 14:27:34",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-03 14:45:59",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-03 14:45:59",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 45 Kalem)"
+            },
+            {
+              "t": "2026-12-03 14:46:33",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
