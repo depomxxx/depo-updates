@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 15:21:25",
+  "updated_at": "2026-12-03 15:19:24",
   "count": 7,
   "items": [
     {
@@ -985,18 +985,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.26",
-      "last_seen_at": "2026-12-03 15:19:05",
-      "last_action": "[DESKTOP-5PFFU5S] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-03 15:19:24",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Sorgu: ATOR 40 MG 30 FTB.",
       "today_date": "2026-12-03",
-      "today_searches": 40,
+      "today_searches": 42,
       "today_cart_adds": 49,
-      "today_smart_orders": 43,
-      "total_searches": 1291,
+      "today_smart_orders": 44,
+      "total_searches": 1293,
       "total_cart_adds": 2046,
-      "total_smart_orders": 34719,
+      "total_smart_orders": 34720,
       "total_days_used": 26,
       "pc_count": 10,
       "devices": {
@@ -1100,32 +1100,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.26",
-          "last_seen_at": "2026-12-03 15:18:01",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-03 15:19:24",
+          "last_action": "Depo Sorgu: ATOR 40 MG 30 FTB.",
           "today_date": "2026-12-03",
-          "today_searches": 38,
+          "today_searches": 40,
           "today_cart_adds": 41,
-          "today_smart_orders": 38,
-          "total_searches": 601,
+          "today_smart_orders": 39,
+          "total_searches": 603,
           "total_cart_adds": 983,
-          "total_smart_orders": 1199,
+          "total_smart_orders": 1200,
           "total_days_used": 25,
           "recent_actions": [
-            {
-              "t": "2026-12-03 14:49:03",
-              "type": "search",
-              "detail": "Depo Sorgu: CLEOCIN %1 30 ML TOP. SOL."
-            },
-            {
-              "t": "2026-12-03 14:49:39",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-03 14:49:40",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): CLEOCIN-T 30 ML SOL x2"
-            },
             {
               "t": "2026-12-03 14:49:42",
               "type": "search",
@@ -1185,6 +1170,21 @@
               "t": "2026-12-03 15:18:01",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-03 15:18:01",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 46 Kalem)"
+            },
+            {
+              "t": "2026-12-03 15:18:04",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-03 15:18:08",
+              "type": "search",
+              "detail": "Depo Sorgu: ATOR 40 MG 30 FTB."
             }
           ],
           "health": {}
