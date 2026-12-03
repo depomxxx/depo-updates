@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 14:48:22",
+  "updated_at": "2026-12-03 14:48:23",
   "count": 7,
   "items": [
     {
@@ -985,17 +985,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.26",
-      "last_seen_at": "2026-12-03 14:48:22",
-      "last_action": "[DESKTOP-5PFFU5S] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-03 14:48:23",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-03",
-      "today_searches": 28,
-      "today_cart_adds": 40,
+      "today_searches": 30,
+      "today_cart_adds": 42,
       "today_smart_orders": 38,
-      "total_searches": 1279,
-      "total_cart_adds": 2037,
+      "total_searches": 1281,
+      "total_cart_adds": 2039,
       "total_smart_orders": 34714,
       "total_days_used": 26,
       "pc_count": 10,
@@ -1100,37 +1100,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.26",
-          "last_seen_at": "2026-12-03 14:48:01",
+          "last_seen_at": "2026-12-03 14:48:23",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-03",
-          "today_searches": 26,
-          "today_cart_adds": 32,
+          "today_searches": 28,
+          "today_cart_adds": 34,
           "today_smart_orders": 33,
-          "total_searches": 589,
-          "total_cart_adds": 974,
+          "total_searches": 591,
+          "total_cart_adds": 976,
           "total_smart_orders": 1194,
           "total_days_used": 25,
           "recent_actions": [
-            {
-              "t": "2026-12-03 14:26:47",
-              "type": "cart",
-              "detail": "Toplu Sepet (ALLIANCE): 1 Kalem"
-            },
-            {
-              "t": "2026-12-03 14:27:34",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-03 14:45:59",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-03 14:45:59",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 45 Kalem)"
-            },
             {
               "t": "2026-12-03 14:46:33",
               "type": "search",
@@ -1183,6 +1163,26 @@
             },
             {
               "t": "2026-12-03 14:48:01",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-03 14:48:02",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): A-FERIN SINUS 20 TB x10"
+            },
+            {
+              "t": "2026-12-03 14:48:14",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-03 14:48:16",
+              "type": "search",
+              "detail": "Depo Sorgu: ZESTAT 15 MG 30 TB"
+            },
+            {
+              "t": "2026-12-03 14:48:23",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
