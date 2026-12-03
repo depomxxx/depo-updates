@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 09:34:07",
+  "updated_at": "2026-12-03 09:34:34",
   "count": 7,
   "items": [
     {
@@ -985,17 +985,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "D719-CEB2-1542",
+      "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.26",
-      "last_seen_at": "2026-12-03 09:34:07",
-      "last_action": "[DESKTOP-5PFFU5S] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-03 09:34:34",
+      "last_action": "[DESKTOP-M530BBB] Eczatrend Katılım: ANZYL FİLM TABLET 10 mg 28 tab x3",
       "today_date": "2026-12-03",
       "today_searches": 0,
-      "today_cart_adds": 2,
+      "today_cart_adds": 3,
       "today_smart_orders": 6,
       "total_searches": 1251,
-      "total_cart_adds": 1999,
+      "total_cart_adds": 2000,
       "total_smart_orders": 34682,
       "total_days_used": 26,
       "pc_count": 10,
@@ -1573,22 +1573,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.26",
-          "last_seen_at": "2026-12-03 09:33:59",
-          "last_action": "Eczatrend Katılım: IBURAMIN ZERO 200 MG/2 MG 24 F x10",
+          "last_seen_at": "2026-12-03 09:34:34",
+          "last_action": "Eczatrend Katılım: ANZYL FİLM TABLET 10 mg 28 tab x3",
           "today_date": "2026-12-03",
           "today_searches": 0,
-          "today_cart_adds": 2,
+          "today_cart_adds": 3,
           "today_smart_orders": 4,
           "total_searches": 234,
-          "total_cart_adds": 206,
+          "total_cart_adds": 207,
           "total_smart_orders": 262,
           "total_days_used": 26,
           "recent_actions": [
-            {
-              "t": "2026-12-02 13:48:16",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (30 Ürün)"
-            },
             {
               "t": "2026-12-02 13:48:16",
               "type": "mf_resolve",
@@ -1658,6 +1653,11 @@
               "t": "2026-12-03 09:33:54",
               "type": "cart",
               "detail": "Eczatrend Katılım: IBURAMIN ZERO 200 MG/2 MG 24 F x10"
+            },
+            {
+              "t": "2026-12-03 09:34:34",
+              "type": "cart",
+              "detail": "Eczatrend Katılım: ANZYL FİLM TABLET 10 mg 28 tab x3"
             }
           ],
           "health": {}
