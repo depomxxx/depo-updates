@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 11:42:23",
+  "updated_at": "2026-12-03 11:42:42",
   "count": 7,
   "items": [
     {
@@ -988,14 +988,14 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.26",
-      "last_seen_at": "2026-12-03 11:42:23",
-      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
+      "last_seen_at": "2026-12-03 11:42:42",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Sorgu: REFLOR 250 MG 10 SASE",
       "today_date": "2026-12-03",
-      "today_searches": 13,
-      "today_cart_adds": 8,
+      "today_searches": 16,
+      "today_cart_adds": 10,
       "today_smart_orders": 20,
-      "total_searches": 1264,
-      "total_cart_adds": 2005,
+      "total_searches": 1267,
+      "total_cart_adds": 2007,
       "total_smart_orders": 34696,
       "total_days_used": 26,
       "pc_count": 10,
@@ -1100,42 +1100,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.26",
-          "last_seen_at": "2026-12-03 11:42:23",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-03 11:42:42",
+          "last_action": "Depo Sorgu: REFLOR 250 MG 10 SASE",
           "today_date": "2026-12-03",
-          "today_searches": 11,
-          "today_cart_adds": 0,
+          "today_searches": 14,
+          "today_cart_adds": 2,
           "today_smart_orders": 15,
-          "total_searches": 574,
-          "total_cart_adds": 942,
+          "total_searches": 577,
+          "total_cart_adds": 944,
           "total_smart_orders": 1176,
           "total_days_used": 25,
           "recent_actions": [
-            {
-              "t": "2026-12-03 09:36:07",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-03 09:36:28",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (35 Ürün)"
-            },
-            {
-              "t": "2026-12-03 11:33:02",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-03 11:33:02",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 22 Kalem)"
-            },
-            {
-              "t": "2026-12-03 11:40:18",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-03 11:40:25",
               "type": "search",
@@ -1185,6 +1160,31 @@
               "t": "2026-12-03 11:42:23",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-03 11:42:26",
+              "type": "search",
+              "detail": "Depo Sorgu: IBURAMIN COLD 100/15/1 MG 100"
+            },
+            {
+              "t": "2026-12-03 11:42:33",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-03 11:42:36",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): IBURAMIN COLD 100 ML SRP x10"
+            },
+            {
+              "t": "2026-12-03 11:42:38",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-03 11:42:42",
+              "type": "search",
+              "detail": "Depo Sorgu: REFLOR 250 MG 10 SASE"
             }
           ],
           "health": {}
