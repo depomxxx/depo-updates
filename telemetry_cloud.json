@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 11:43:18",
+  "updated_at": "2026-12-03 11:43:21",
   "count": 7,
   "items": [
     {
@@ -985,17 +985,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.26",
-      "last_seen_at": "2026-12-03 11:43:18",
-      "last_action": "[DESKTOP-M530BBB] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-03 11:43:21",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-03",
       "today_searches": 16,
-      "today_cart_adds": 10,
+      "today_cart_adds": 11,
       "today_smart_orders": 20,
       "total_searches": 1267,
-      "total_cart_adds": 2007,
+      "total_cart_adds": 2008,
       "total_smart_orders": 34696,
       "total_days_used": 26,
       "pc_count": 10,
@@ -1100,22 +1100,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.26",
-          "last_seen_at": "2026-12-03 11:42:42",
-          "last_action": "Depo Sorgu: REFLOR 250 MG 10 SASE",
+          "last_seen_at": "2026-12-03 11:43:21",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-03",
           "today_searches": 14,
-          "today_cart_adds": 2,
+          "today_cart_adds": 3,
           "today_smart_orders": 15,
           "total_searches": 577,
-          "total_cart_adds": 944,
+          "total_cart_adds": 945,
           "total_smart_orders": 1176,
           "total_days_used": 25,
           "recent_actions": [
-            {
-              "t": "2026-12-03 11:40:25",
-              "type": "search",
-              "detail": "Depo Sorgu: Referans Magniref Sport 30 Saşe"
-            },
             {
               "t": "2026-12-03 11:41:35",
               "type": "search",
@@ -1185,6 +1180,11 @@
               "t": "2026-12-03 11:42:42",
               "type": "search",
               "detail": "Depo Sorgu: REFLOR 250 MG 10 SASE"
+            },
+            {
+              "t": "2026-12-03 11:43:21",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
