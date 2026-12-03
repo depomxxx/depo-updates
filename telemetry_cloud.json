@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 14:48:49",
+  "updated_at": "2026-12-03 14:49:39",
   "count": 7,
   "items": [
     {
@@ -988,14 +988,14 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.26",
-      "last_seen_at": "2026-12-03 14:48:49",
-      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
+      "last_seen_at": "2026-12-03 14:49:39",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-03",
-      "today_searches": 33,
-      "today_cart_adds": 43,
+      "today_searches": 36,
+      "today_cart_adds": 44,
       "today_smart_orders": 38,
-      "total_searches": 1284,
-      "total_cart_adds": 2040,
+      "total_searches": 1287,
+      "total_cart_adds": 2041,
       "total_smart_orders": 34714,
       "total_days_used": 26,
       "pc_count": 10,
@@ -1100,37 +1100,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.26",
-          "last_seen_at": "2026-12-03 14:48:49",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-03 14:49:39",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-03",
-          "today_searches": 31,
-          "today_cart_adds": 35,
+          "today_searches": 34,
+          "today_cart_adds": 36,
           "today_smart_orders": 33,
-          "total_searches": 594,
-          "total_cart_adds": 977,
+          "total_searches": 597,
+          "total_cart_adds": 978,
           "total_smart_orders": 1194,
           "total_days_used": 25,
           "recent_actions": [
-            {
-              "t": "2026-12-03 14:47:07",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-03 14:47:09",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): SELECTRA 50 MG 28 TB x15"
-            },
-            {
-              "t": "2026-12-03 14:47:32",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-03 14:47:35",
-              "type": "search",
-              "detail": "Depo Sorgu: DEVIT 3 50.000 IU 15 ML GTT."
-            },
             {
               "t": "2026-12-03 14:47:42",
               "type": "search",
@@ -1185,6 +1165,26 @@
               "t": "2026-12-03 14:48:49",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-03 14:48:52",
+              "type": "search",
+              "detail": "Depo Sorgu: NAPROSYN PLUS %10+5 50 GR JEL"
+            },
+            {
+              "t": "2026-12-03 14:49:00",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-03 14:49:03",
+              "type": "search",
+              "detail": "Depo Sorgu: CLEOCIN %1 30 ML TOP. SOL."
+            },
+            {
+              "t": "2026-12-03 14:49:39",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
