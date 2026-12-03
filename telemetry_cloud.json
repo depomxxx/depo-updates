@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 14:36:13",
+  "updated_at": "2026-12-03 14:38:45",
   "count": 7,
   "items": [
     {
@@ -2213,10 +2213,10 @@
       "hwid": "4F8E-903D-4844",
       "last_pc_name": "DESKTOP-T4EAUS3",
       "app_version": "1.9.26",
-      "last_seen_at": "2026-12-03 14:38:00",
+      "last_seen_at": "2026-12-03 14:38:45",
       "last_action": "[DESKTOP-T4EAUS3] Depo Fiyat Sorgulama",
       "today_date": "2026-12-03",
-      "today_searches": 1,
+      "today_searches": 3,
       "today_cart_adds": 20,
       "today_smart_orders": 7,
       "total_searches": 307,
@@ -2305,10 +2305,10 @@
           "desk_name": "DESKTOP-T4EAUS3",
           "local_ip": "192.168.1.41",
           "app_version": "1.9.26",
-          "last_seen_at": "2026-12-03 14:38:00",
+          "last_seen_at": "2026-12-03 14:38:45",
           "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-03",
-          "today_searches": 1,
+          "today_searches": 3,
           "today_cart_adds": 20,
           "today_smart_orders": 7,
           "total_searches": 203,
@@ -2316,16 +2316,6 @@
           "total_smart_orders": 612,
           "total_days_used": 23,
           "recent_actions": [
-            {
-              "t": "2026-12-03 11:51:17",
-              "type": "cart",
-              "detail": "Toplu Sepet (ALLIANCE): 2 Kalem"
-            },
-            {
-              "t": "2026-12-03 11:51:18",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-03 11:54:15",
               "type": "cart",
@@ -2388,6 +2378,16 @@
             },
             {
               "t": "2026-12-03 14:38:00",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-03 14:38:06",
+              "type": "search",
+              "detail": "Depo Sorgu: LANTUS 100 IU 3 ML 5 PEN"
+            },
+            {
+              "t": "2026-12-03 14:38:45",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
             }
