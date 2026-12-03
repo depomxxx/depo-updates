@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 14:49:35",
+  "updated_at": "2026-12-03 14:47:32",
   "count": 7,
   "items": [
     {
@@ -988,14 +988,14 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.26",
-      "last_seen_at": "2026-12-03 14:47:07",
-      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-03 14:47:32",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-03",
-      "today_searches": 24,
-      "today_cart_adds": 38,
+      "today_searches": 25,
+      "today_cart_adds": 39,
       "today_smart_orders": 38,
-      "total_searches": 1275,
-      "total_cart_adds": 2035,
+      "total_searches": 1276,
+      "total_cart_adds": 2036,
       "total_smart_orders": 34714,
       "total_days_used": 26,
       "pc_count": 10,
@@ -1100,27 +1100,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.26",
-          "last_seen_at": "2026-12-03 14:47:07",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-03 14:47:32",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-03",
-          "today_searches": 22,
-          "today_cart_adds": 30,
+          "today_searches": 23,
+          "today_cart_adds": 31,
           "today_smart_orders": 33,
-          "total_searches": 585,
-          "total_cart_adds": 972,
+          "total_searches": 586,
+          "total_cart_adds": 973,
           "total_smart_orders": 1194,
           "total_days_used": 25,
           "recent_actions": [
-            {
-              "t": "2026-12-03 13:02:51",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 28 Kalem)"
-            },
-            {
-              "t": "2026-12-03 14:24:27",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-03 14:24:29",
               "type": "search",
@@ -1185,6 +1175,16 @@
               "t": "2026-12-03 14:47:07",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-03 14:47:09",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): SELECTRA 50 MG 28 TB x15"
+            },
+            {
+              "t": "2026-12-03 14:47:32",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
