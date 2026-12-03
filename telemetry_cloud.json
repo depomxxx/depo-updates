@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 15:31:51",
+  "updated_at": "2026-12-03 15:32:10",
   "count": 7,
   "items": [
     {
@@ -988,15 +988,15 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.26",
-      "last_seen_at": "2026-12-03 15:31:51",
-      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-03 15:32:10",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-03",
-      "today_searches": 42,
-      "today_cart_adds": 49,
-      "today_smart_orders": 45,
-      "total_searches": 1293,
-      "total_cart_adds": 2046,
-      "total_smart_orders": 34721,
+      "today_searches": 45,
+      "today_cart_adds": 51,
+      "today_smart_orders": 46,
+      "total_searches": 1296,
+      "total_cart_adds": 2048,
+      "total_smart_orders": 34722,
       "total_days_used": 26,
       "pc_count": 10,
       "devices": {
@@ -1100,47 +1100,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.26",
-          "last_seen_at": "2026-12-03 15:31:51",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-03 15:32:10",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-03",
-          "today_searches": 40,
-          "today_cart_adds": 41,
-          "today_smart_orders": 40,
-          "total_searches": 603,
-          "total_cart_adds": 983,
-          "total_smart_orders": 1201,
+          "today_searches": 43,
+          "today_cart_adds": 43,
+          "today_smart_orders": 41,
+          "total_searches": 606,
+          "total_cart_adds": 985,
+          "total_smart_orders": 1202,
           "total_days_used": 25,
           "recent_actions": [
-            {
-              "t": "2026-12-03 14:49:46",
-              "type": "search",
-              "detail": "Depo Sorgu: COLDAWAY C 200/30/300 MG 30 FT"
-            },
-            {
-              "t": "2026-12-03 14:49:59",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-03 14:50:02",
-              "type": "search",
-              "detail": "Depo Sorgu: MONUROL 3 GR 1 SASE"
-            },
-            {
-              "t": "2026-12-03 14:50:16",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-03 14:50:24",
-              "type": "cart",
-              "detail": "Toplu Sepet (ALLIANCE): 3 Kalem"
-            },
-            {
-              "t": "2026-12-03 14:50:26",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-03 14:50:53",
               "type": "critical_stock",
@@ -1185,6 +1155,36 @@
               "t": "2026-12-03 15:31:51",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-03 15:31:51",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 48 Kalem)"
+            },
+            {
+              "t": "2026-12-03 15:31:57",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-03 15:32:01",
+              "type": "search",
+              "detail": "Depo Sorgu: ATOR 40 MG 30 FTB."
+            },
+            {
+              "t": "2026-12-03 15:32:05",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-03 15:32:07",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): ATOR 40 MG 30 TB x2"
+            },
+            {
+              "t": "2026-12-03 15:32:10",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
