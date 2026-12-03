@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 14:46:51",
+  "updated_at": "2026-12-03 14:47:07",
   "count": 7,
   "items": [
     {
@@ -985,17 +985,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.26",
-      "last_seen_at": "2026-12-03 14:46:51",
-      "last_action": "[DESKTOP-5PFFU5S] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-03 14:47:07",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-03",
-      "today_searches": 21,
-      "today_cart_adds": 37,
+      "today_searches": 24,
+      "today_cart_adds": 38,
       "today_smart_orders": 38,
-      "total_searches": 1272,
-      "total_cart_adds": 2034,
+      "total_searches": 1275,
+      "total_cart_adds": 2035,
       "total_smart_orders": 34714,
       "total_days_used": 26,
       "pc_count": 10,
@@ -1100,37 +1100,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.26",
-          "last_seen_at": "2026-12-03 14:46:33",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-03 14:47:07",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-03",
-          "today_searches": 19,
-          "today_cart_adds": 29,
+          "today_searches": 22,
+          "today_cart_adds": 30,
           "today_smart_orders": 33,
-          "total_searches": 582,
-          "total_cart_adds": 971,
+          "total_searches": 585,
+          "total_cart_adds": 972,
           "total_smart_orders": 1194,
           "total_days_used": 25,
           "recent_actions": [
-            {
-              "t": "2026-12-03 12:22:46",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (35 Ürün)"
-            },
-            {
-              "t": "2026-12-03 12:24:18",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-03 12:25:52",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-03 13:02:51",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-12-03 13:02:51",
               "type": "critical_stock",
@@ -1185,6 +1165,26 @@
               "t": "2026-12-03 14:46:33",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-03 14:46:37",
+              "type": "search",
+              "detail": "Depo Sorgu: ONZYD 4 MG 10 TB."
+            },
+            {
+              "t": "2026-12-03 14:46:45",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-03 14:46:48",
+              "type": "search",
+              "detail": "Depo Sorgu: SELECTRA 50 MG 28 FTB"
+            },
+            {
+              "t": "2026-12-03 14:47:07",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
