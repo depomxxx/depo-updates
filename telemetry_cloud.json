@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 16:18:22",
+  "updated_at": "2026-12-03 16:18:20",
   "count": 7,
   "items": [
     {
@@ -985,17 +985,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.26",
-      "last_seen_at": "2026-12-03 16:18:19",
-      "last_action": "[DESKTOP-5PFFU5S] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-03 16:18:20",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-03",
       "today_searches": 66,
-      "today_cart_adds": 52,
+      "today_cart_adds": 58,
       "today_smart_orders": 48,
       "total_searches": 1317,
-      "total_cart_adds": 2049,
+      "total_cart_adds": 2055,
       "total_smart_orders": 34724,
       "total_days_used": 26,
       "pc_count": 10,
@@ -1100,37 +1100,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.26",
-          "last_seen_at": "2026-12-03 16:17:49",
+          "last_seen_at": "2026-12-03 16:18:20",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-03",
           "today_searches": 64,
-          "today_cart_adds": 44,
+          "today_cart_adds": 50,
           "today_smart_orders": 43,
           "total_searches": 627,
-          "total_cart_adds": 986,
+          "total_cart_adds": 992,
           "total_smart_orders": 1204,
           "total_days_used": 25,
           "recent_actions": [
-            {
-              "t": "2026-12-03 16:16:02",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-03 16:16:04",
-              "type": "search",
-              "detail": "Depo Sorgu: RHINFANT %0.01 10 ML PED SPR."
-            },
-            {
-              "t": "2026-12-03 16:16:15",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-03 16:16:17",
-              "type": "search",
-              "detail": "Depo Sorgu: CORTAIR 0.25 MG 2 ML 20 FLK."
-            },
             {
               "t": "2026-12-03 16:16:26",
               "type": "search",
@@ -1183,6 +1163,26 @@
             },
             {
               "t": "2026-12-03 16:17:49",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-03 16:17:54",
+              "type": "cart",
+              "detail": "Toplu Sepet (ALLIANCE): 2 Kalem"
+            },
+            {
+              "t": "2026-12-03 16:17:56",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-03 16:17:57",
+              "type": "cart",
+              "detail": "Toplu Sepet (SELCUK): 1 Kalem"
+            },
+            {
+              "t": "2026-12-03 16:18:00",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
