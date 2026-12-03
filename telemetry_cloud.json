@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 11:41:54",
+  "updated_at": "2026-12-03 11:42:23",
   "count": 7,
   "items": [
     {
@@ -988,13 +988,13 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.26",
-      "last_seen_at": "2026-12-03 11:41:54",
+      "last_seen_at": "2026-12-03 11:42:23",
       "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-03",
-      "today_searches": 7,
+      "today_searches": 13,
       "today_cart_adds": 8,
       "today_smart_orders": 20,
-      "total_searches": 1258,
+      "total_searches": 1264,
       "total_cart_adds": 2005,
       "total_smart_orders": 34696,
       "total_days_used": 26,
@@ -1100,47 +1100,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.26",
-          "last_seen_at": "2026-12-03 11:41:54",
+          "last_seen_at": "2026-12-03 11:42:23",
           "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-03",
-          "today_searches": 5,
+          "today_searches": 11,
           "today_cart_adds": 0,
           "today_smart_orders": 15,
-          "total_searches": 568,
+          "total_searches": 574,
           "total_cart_adds": 942,
           "total_smart_orders": 1176,
           "total_days_used": 25,
           "recent_actions": [
-            {
-              "t": "2026-12-03 09:35:39",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-03 09:35:41",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (2 Ürün)"
-            },
-            {
-              "t": "2026-12-03 09:35:41",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş Planlama"
-            },
-            {
-              "t": "2026-12-03 09:35:45",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş (TRIA • 590 Kalem)"
-            },
-            {
-              "t": "2026-12-03 09:35:46",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-03 09:36:06",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (35 Ürün)"
-            },
             {
               "t": "2026-12-03 09:36:07",
               "type": "mf_resolve",
@@ -1183,6 +1153,36 @@
             },
             {
               "t": "2026-12-03 11:41:54",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-03 11:41:57",
+              "type": "search",
+              "detail": "Depo Sorgu: ERDOBIL 175 MG/5 SUSP 100 ML."
+            },
+            {
+              "t": "2026-12-03 11:42:00",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-03 11:42:03",
+              "type": "search",
+              "detail": "Depo Sorgu: LUCENTIS 10 MG 1 ENJ."
+            },
+            {
+              "t": "2026-12-03 11:42:09",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-03 11:42:11",
+              "type": "search",
+              "detail": "Depo Sorgu: ERDOBIL 175 MG/5 SUSP 100 ML."
+            },
+            {
+              "t": "2026-12-03 11:42:23",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
             }
