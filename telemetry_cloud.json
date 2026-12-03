@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 09:38:59",
+  "updated_at": "2026-12-03 09:39:37",
   "count": 7,
   "items": [
     {
@@ -988,14 +988,14 @@
       "hwid": "D719-CEB2-1542",
       "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.26",
-      "last_seen_at": "2026-12-03 09:38:59",
-      "last_action": "[DESKTOP-M530BBB] Eczatrend Katılım: ANZYL FİLM TABLET 10 mg 28 tab x3",
+      "last_seen_at": "2026-12-03 09:39:37",
+      "last_action": "[DESKTOP-M530BBB] Eczatrend Katılım: D-COLEFOR 5.000 I.U 50 CAP. x5",
       "today_date": "2026-12-03",
       "today_searches": 0,
-      "today_cart_adds": 3,
+      "today_cart_adds": 4,
       "today_smart_orders": 18,
       "total_searches": 1251,
-      "total_cart_adds": 2000,
+      "total_cart_adds": 2001,
       "total_smart_orders": 34694,
       "total_days_used": 26,
       "pc_count": 10,
@@ -1573,22 +1573,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.26",
-          "last_seen_at": "2026-12-03 09:38:59",
-          "last_action": "Eczatrend Katılım: ANZYL FİLM TABLET 10 mg 28 tab x3",
+          "last_seen_at": "2026-12-03 09:39:37",
+          "last_action": "Eczatrend Katılım: D-COLEFOR 5.000 I.U 50 CAP. x5",
           "today_date": "2026-12-03",
           "today_searches": 0,
-          "today_cart_adds": 3,
+          "today_cart_adds": 4,
           "today_smart_orders": 4,
           "total_searches": 234,
-          "total_cart_adds": 207,
+          "total_cart_adds": 208,
           "total_smart_orders": 262,
           "total_days_used": 26,
           "recent_actions": [
-            {
-              "t": "2026-12-02 13:48:16",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-02 13:48:20",
               "type": "mf_resolve",
@@ -1658,6 +1653,11 @@
               "t": "2026-12-03 09:34:34",
               "type": "cart",
               "detail": "Eczatrend Katılım: ANZYL FİLM TABLET 10 mg 28 tab x3"
+            },
+            {
+              "t": "2026-12-03 09:39:37",
+              "type": "cart",
+              "detail": "Eczatrend Katılım: D-COLEFOR 5.000 I.U 50 CAP. x5"
             }
           ],
           "health": {}
