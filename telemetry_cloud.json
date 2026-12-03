@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 11:40:16",
+  "updated_at": "2026-12-03 11:41:35",
   "count": 7,
   "items": [
     {
@@ -988,13 +988,13 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.26",
-      "last_seen_at": "2026-12-03 11:40:18",
+      "last_seen_at": "2026-12-03 11:41:35",
       "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-03",
-      "today_searches": 3,
+      "today_searches": 5,
       "today_cart_adds": 8,
       "today_smart_orders": 20,
-      "total_searches": 1254,
+      "total_searches": 1256,
       "total_cart_adds": 2005,
       "total_smart_orders": 34696,
       "total_days_used": 26,
@@ -1100,27 +1100,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.26",
-          "last_seen_at": "2026-12-03 11:40:18",
+          "last_seen_at": "2026-12-03 11:41:35",
           "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-03",
-          "today_searches": 1,
+          "today_searches": 3,
           "today_cart_adds": 0,
           "today_smart_orders": 15,
-          "total_searches": 564,
+          "total_searches": 566,
           "total_cart_adds": 942,
           "total_smart_orders": 1176,
           "total_days_used": 25,
           "recent_actions": [
-            {
-              "t": "2026-12-03 09:35:34",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-03 09:35:34",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 3 Kalem)"
-            },
             {
               "t": "2026-12-03 09:35:39",
               "type": "smart_order",
@@ -1183,6 +1173,16 @@
             },
             {
               "t": "2026-12-03 11:40:18",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-03 11:40:25",
+              "type": "search",
+              "detail": "Depo Sorgu: Referans Magniref Sport 30 Saşe"
+            },
+            {
+              "t": "2026-12-03 11:41:35",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
             }
