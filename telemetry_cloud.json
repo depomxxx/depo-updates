@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 14:51:06",
+  "updated_at": "2026-12-03 14:48:49",
   "count": 7,
   "items": [
     {
@@ -988,14 +988,14 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.26",
-      "last_seen_at": "2026-12-03 14:48:23",
-      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-03 14:48:49",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-03",
-      "today_searches": 30,
-      "today_cart_adds": 42,
+      "today_searches": 33,
+      "today_cart_adds": 43,
       "today_smart_orders": 38,
-      "total_searches": 1281,
-      "total_cart_adds": 2039,
+      "total_searches": 1284,
+      "total_cart_adds": 2040,
       "total_smart_orders": 34714,
       "total_days_used": 26,
       "pc_count": 10,
@@ -1100,37 +1100,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.26",
-          "last_seen_at": "2026-12-03 14:48:23",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-03 14:48:49",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-03",
-          "today_searches": 28,
-          "today_cart_adds": 34,
+          "today_searches": 31,
+          "today_cart_adds": 35,
           "today_smart_orders": 33,
-          "total_searches": 591,
-          "total_cart_adds": 976,
+          "total_searches": 594,
+          "total_cart_adds": 977,
           "total_smart_orders": 1194,
           "total_days_used": 25,
           "recent_actions": [
-            {
-              "t": "2026-12-03 14:46:33",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-03 14:46:37",
-              "type": "search",
-              "detail": "Depo Sorgu: ONZYD 4 MG 10 TB."
-            },
-            {
-              "t": "2026-12-03 14:46:45",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-03 14:46:48",
-              "type": "search",
-              "detail": "Depo Sorgu: SELECTRA 50 MG 28 FTB"
-            },
             {
               "t": "2026-12-03 14:47:07",
               "type": "cart",
@@ -1185,6 +1165,26 @@
               "t": "2026-12-03 14:48:23",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-03 14:48:25",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): ZESTAT 15 MG A. ERIYEN 30 TB x1"
+            },
+            {
+              "t": "2026-12-03 14:48:38",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-03 14:48:40",
+              "type": "search",
+              "detail": "Depo Sorgu: AZEKAZ 137+50 MCG 23 GR NAS SP"
+            },
+            {
+              "t": "2026-12-03 14:48:49",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
