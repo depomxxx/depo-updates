@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 14:52:37",
+  "updated_at": "2026-12-03 14:50:24",
   "count": 7,
   "items": [
     {
@@ -988,14 +988,14 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.26",
-      "last_seen_at": "2026-12-03 14:49:59",
-      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
+      "last_seen_at": "2026-12-03 14:50:24",
+      "last_action": "[DESKTOP-OTHNDUE] Toplu Sepet (ALLIANCE): 3 Kalem",
       "today_date": "2026-12-03",
-      "today_searches": 39,
-      "today_cart_adds": 45,
+      "today_searches": 40,
+      "today_cart_adds": 47,
       "today_smart_orders": 38,
-      "total_searches": 1290,
-      "total_cart_adds": 2042,
+      "total_searches": 1291,
+      "total_cart_adds": 2044,
       "total_smart_orders": 34714,
       "total_days_used": 26,
       "pc_count": 10,
@@ -1100,32 +1100,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.26",
-          "last_seen_at": "2026-12-03 14:49:59",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-03 14:50:24",
+          "last_action": "Toplu Sepet (ALLIANCE): 3 Kalem",
           "today_date": "2026-12-03",
-          "today_searches": 37,
-          "today_cart_adds": 37,
+          "today_searches": 38,
+          "today_cart_adds": 39,
           "today_smart_orders": 33,
-          "total_searches": 600,
-          "total_cart_adds": 979,
+          "total_searches": 601,
+          "total_cart_adds": 981,
           "total_smart_orders": 1194,
           "total_days_used": 25,
           "recent_actions": [
-            {
-              "t": "2026-12-03 14:48:14",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-03 14:48:16",
-              "type": "search",
-              "detail": "Depo Sorgu: ZESTAT 15 MG 30 TB"
-            },
-            {
-              "t": "2026-12-03 14:48:23",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-03 14:48:25",
               "type": "cart",
@@ -1185,6 +1170,21 @@
               "t": "2026-12-03 14:49:59",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-03 14:50:02",
+              "type": "search",
+              "detail": "Depo Sorgu: MONUROL 3 GR 1 SASE"
+            },
+            {
+              "t": "2026-12-03 14:50:16",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-03 14:50:24",
+              "type": "cart",
+              "detail": "Toplu Sepet (ALLIANCE): 3 Kalem"
             }
           ],
           "health": {}
