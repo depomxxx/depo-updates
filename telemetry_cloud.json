@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 13:06:29",
+  "updated_at": "2026-12-03 13:04:22",
   "count": 7,
   "items": [
     {
@@ -985,18 +985,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.26",
-      "last_seen_at": "2026-12-03 13:03:36",
-      "last_action": "[DESKTOP-5PFFU5S] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-03 13:04:22",
+      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları Yenileme (TRIA • 28 Kalem)",
       "today_date": "2026-12-03",
       "today_searches": 18,
       "today_cart_adds": 31,
-      "today_smart_orders": 34,
+      "today_smart_orders": 36,
       "total_searches": 1269,
       "total_cart_adds": 2028,
-      "total_smart_orders": 34710,
+      "total_smart_orders": 34712,
       "total_days_used": 26,
       "pc_count": 10,
       "devices": {
@@ -1100,27 +1100,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.26",
-          "last_seen_at": "2026-12-03 13:02:51",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-03 13:04:22",
+          "last_action": "Günün Çıkışları Yenileme (TRIA • 28 Kalem)",
           "today_date": "2026-12-03",
           "today_searches": 16,
           "today_cart_adds": 23,
-          "today_smart_orders": 29,
+          "today_smart_orders": 31,
           "total_searches": 579,
           "total_cart_adds": 965,
-          "total_smart_orders": 1190,
+          "total_smart_orders": 1192,
           "total_days_used": 25,
           "recent_actions": [
-            {
-              "t": "2026-12-03 12:21:28",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-03 12:22:09",
-              "type": "cart",
-              "detail": "Toplu Sepet (ALLIANCE): 20 Kalem"
-            },
             {
               "t": "2026-12-03 12:22:09",
               "type": "smart_order",
@@ -1185,6 +1175,16 @@
               "t": "2026-12-03 12:25:52",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-03 13:02:51",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-03 13:02:51",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 28 Kalem)"
             }
           ],
           "health": {}
