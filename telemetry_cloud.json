@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 14:47:32",
+  "updated_at": "2026-12-03 14:48:01",
   "count": 7,
   "items": [
     {
@@ -988,14 +988,14 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.26",
-      "last_seen_at": "2026-12-03 14:47:32",
-      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
+      "last_seen_at": "2026-12-03 14:48:01",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-03",
-      "today_searches": 25,
-      "today_cart_adds": 39,
+      "today_searches": 28,
+      "today_cart_adds": 40,
       "today_smart_orders": 38,
-      "total_searches": 1276,
-      "total_cart_adds": 2036,
+      "total_searches": 1279,
+      "total_cart_adds": 2037,
       "total_smart_orders": 34714,
       "total_days_used": 26,
       "pc_count": 10,
@@ -1100,37 +1100,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.26",
-          "last_seen_at": "2026-12-03 14:47:32",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-03 14:48:01",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-03",
-          "today_searches": 23,
-          "today_cart_adds": 31,
+          "today_searches": 26,
+          "today_cart_adds": 32,
           "today_smart_orders": 33,
-          "total_searches": 586,
-          "total_cart_adds": 973,
+          "total_searches": 589,
+          "total_cart_adds": 974,
           "total_smart_orders": 1194,
           "total_days_used": 25,
           "recent_actions": [
-            {
-              "t": "2026-12-03 14:24:29",
-              "type": "search",
-              "detail": "Depo Sorgu: BENZYDEX %0.15 30 ML SPR."
-            },
-            {
-              "t": "2026-12-03 14:26:11",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-03 14:26:13",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): BENZYDEX %0.15 SPREY. 30 ML x20"
-            },
-            {
-              "t": "2026-12-03 14:26:45",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-03 14:26:47",
               "type": "cart",
@@ -1185,6 +1165,26 @@
               "t": "2026-12-03 14:47:32",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-03 14:47:35",
+              "type": "search",
+              "detail": "Depo Sorgu: DEVIT 3 50.000 IU 15 ML GTT."
+            },
+            {
+              "t": "2026-12-03 14:47:42",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-03 14:47:45",
+              "type": "search",
+              "detail": "Depo Sorgu: AFERIN SINUS 500/30/1.25 MG 20"
+            },
+            {
+              "t": "2026-12-03 14:48:01",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
