@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 17:15:03",
+  "updated_at": "2026-12-03 17:15:39",
   "count": 7,
   "items": [
     {
@@ -985,18 +985,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.26",
-      "last_seen_at": "2026-12-03 17:14:29",
-      "last_action": "[DESKTOP-5PFFU5S] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-03 17:15:39",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Sorgu: TRANKO BUSKAS 10/10 MG 20 TB.*",
       "today_date": "2026-12-03",
-      "today_searches": 66,
+      "today_searches": 68,
       "today_cart_adds": 59,
-      "today_smart_orders": 53,
-      "total_searches": 1317,
+      "today_smart_orders": 54,
+      "total_searches": 1319,
       "total_cart_adds": 2056,
-      "total_smart_orders": 34729,
+      "total_smart_orders": 34730,
       "total_days_used": 26,
       "pc_count": 10,
       "devices": {
@@ -1100,32 +1100,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.26",
-          "last_seen_at": "2026-12-03 17:14:03",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-03 17:15:39",
+          "last_action": "Depo Sorgu: TRANKO BUSKAS 10/10 MG 20 TB.*",
           "today_date": "2026-12-03",
-          "today_searches": 64,
+          "today_searches": 66,
           "today_cart_adds": 51,
-          "today_smart_orders": 48,
-          "total_searches": 627,
+          "today_smart_orders": 49,
+          "total_searches": 629,
           "total_cart_adds": 993,
-          "total_smart_orders": 1209,
+          "total_smart_orders": 1210,
           "total_days_used": 25,
           "recent_actions": [
-            {
-              "t": "2026-12-03 16:17:03",
-              "type": "search",
-              "detail": "Depo Sorgu: COLDAWAY C 200/30/300 MG 30 FT"
-            },
-            {
-              "t": "2026-12-03 16:17:16",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-03 16:17:19",
-              "type": "search",
-              "detail": "Depo Sorgu: NUROFEN COLD FLU 200/30 MG 24"
-            },
             {
               "t": "2026-12-03 16:17:23",
               "type": "search",
@@ -1185,6 +1170,21 @@
               "t": "2026-12-03 17:14:03",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-03 17:14:03",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 55 Kalem)"
+            },
+            {
+              "t": "2026-12-03 17:14:08",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-03 17:14:11",
+              "type": "search",
+              "detail": "Depo Sorgu: TRANKO BUSKAS 10/10 MG 20 TB.*"
             }
           ],
           "health": {}
