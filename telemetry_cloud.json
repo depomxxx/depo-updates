@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 11:09:44",
+  "updated_at": "2026-12-03 11:09:59",
   "count": 7,
   "items": [
     {
@@ -985,17 +985,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "D719-CEB2-1542",
+      "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.26",
-      "last_seen_at": "2026-12-03 11:09:44",
-      "last_action": "[DESKTOP-5PFFU5S] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-03 11:09:59",
+      "last_action": "[DESKTOP-M530BBB] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-03",
       "today_searches": 2,
-      "today_cart_adds": 4,
+      "today_cart_adds": 5,
       "today_smart_orders": 18,
       "total_searches": 1253,
-      "total_cart_adds": 2001,
+      "total_cart_adds": 2002,
       "total_smart_orders": 34694,
       "total_days_used": 26,
       "pc_count": 10,
@@ -1573,22 +1573,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.26",
-          "last_seen_at": "2026-12-03 11:09:24",
-          "last_action": "Depo Sorgu: REGAPEN 25 MG 56 CAP. **",
+          "last_seen_at": "2026-12-03 11:09:59",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-03",
           "today_searches": 2,
-          "today_cart_adds": 4,
+          "today_cart_adds": 5,
           "today_smart_orders": 4,
           "total_searches": 236,
-          "total_cart_adds": 208,
+          "total_cart_adds": 209,
           "total_smart_orders": 262,
           "total_days_used": 26,
           "recent_actions": [
-            {
-              "t": "2026-12-02 15:49:41",
-              "type": "search",
-              "detail": "Depo Sorgu: NASACORT NAZAL SPREY"
-            },
             {
               "t": "2026-12-02 16:59:36",
               "type": "search",
@@ -1658,6 +1653,11 @@
               "t": "2026-12-03 11:09:24",
               "type": "search",
               "detail": "Depo Sorgu: REGAPEN 25 MG 56 CAP. **"
+            },
+            {
+              "t": "2026-12-03 11:09:59",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
