@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 15:31:20",
+  "updated_at": "2026-12-03 15:31:51",
   "count": 7,
   "items": [
     {
@@ -988,15 +988,15 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.26",
-      "last_seen_at": "2026-12-03 15:31:20",
-      "last_action": "[DESKTOP-OTHNDUE] Depo Sorgu: ATOR 40 MG 30 FTB.",
+      "last_seen_at": "2026-12-03 15:31:51",
+      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-03",
       "today_searches": 42,
       "today_cart_adds": 49,
-      "today_smart_orders": 44,
+      "today_smart_orders": 45,
       "total_searches": 1293,
       "total_cart_adds": 2046,
-      "total_smart_orders": 34720,
+      "total_smart_orders": 34721,
       "total_days_used": 26,
       "pc_count": 10,
       "devices": {
@@ -1100,22 +1100,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.26",
-          "last_seen_at": "2026-12-03 15:31:20",
-          "last_action": "Depo Sorgu: ATOR 40 MG 30 FTB.",
+          "last_seen_at": "2026-12-03 15:31:51",
+          "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-03",
           "today_searches": 40,
           "today_cart_adds": 41,
-          "today_smart_orders": 39,
+          "today_smart_orders": 40,
           "total_searches": 603,
           "total_cart_adds": 983,
-          "total_smart_orders": 1200,
+          "total_smart_orders": 1201,
           "total_days_used": 25,
           "recent_actions": [
-            {
-              "t": "2026-12-03 14:49:42",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-03 14:49:46",
               "type": "search",
@@ -1185,6 +1180,11 @@
               "t": "2026-12-03 15:18:08",
               "type": "search",
               "detail": "Depo Sorgu: ATOR 40 MG 30 FTB."
+            },
+            {
+              "t": "2026-12-03 15:31:51",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ],
           "health": {}
