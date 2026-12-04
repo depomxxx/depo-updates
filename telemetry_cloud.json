@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 15:09:11",
+  "updated_at": "2026-12-04 15:09:21",
   "count": 7,
   "items": [
     {
@@ -453,15 +453,15 @@
       "hwid": "3C0F-6FF9-862F",
       "last_pc_name": "Berkay",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-04 15:08:48",
-      "last_action": "Toplu Sipariş Planlama",
+      "last_seen_at": "2026-12-04 15:09:21",
+      "last_action": "Canlı MF Sorgulama (35 Ürün)",
       "today_date": "2026-12-04",
       "today_searches": 0,
       "today_cart_adds": 3,
-      "today_smart_orders": 42,
+      "today_smart_orders": 47,
       "total_searches": 60,
       "total_cart_adds": 129,
-      "total_smart_orders": 531,
+      "total_smart_orders": 536,
       "total_days_used": 10,
       "pc_count": 1,
       "devices": {
@@ -471,37 +471,17 @@
           "desk_name": "Berkay",
           "local_ip": "192.168.1.103",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-04 15:08:48",
-          "last_action": "Toplu Sipariş Planlama",
+          "last_seen_at": "2026-12-04 15:09:21",
+          "last_action": "Canlı MF Sorgulama (35 Ürün)",
           "today_date": "2026-12-04",
           "today_searches": 0,
           "today_cart_adds": 3,
-          "today_smart_orders": 42,
+          "today_smart_orders": 47,
           "total_searches": 60,
           "total_cart_adds": 129,
-          "total_smart_orders": 531,
+          "total_smart_orders": 536,
           "total_days_used": 10,
           "recent_actions": [
-            {
-              "t": "2026-12-04 14:32:18",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-04 14:32:34",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (4 Ürün)"
-            },
-            {
-              "t": "2026-12-04 14:35:24",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş Planlama"
-            },
-            {
-              "t": "2026-12-04 14:35:35",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş (BOTANIK • 1000 Kalem)"
-            },
             {
               "t": "2026-12-04 14:35:36",
               "type": "mf_resolve",
@@ -556,6 +536,26 @@
               "t": "2026-12-04 15:08:48",
               "type": "smart_order",
               "detail": "Toplu Sipariş Planlama"
+            },
+            {
+              "t": "2026-12-04 15:08:54",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş (BOTANIK • 846 Kalem)"
+            },
+            {
+              "t": "2026-12-04 15:08:54",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş Planlama"
+            },
+            {
+              "t": "2026-12-04 15:08:55",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-04 15:09:21",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (35 Ürün)"
             }
           ],
           "health": {}
