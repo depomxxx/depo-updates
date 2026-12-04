@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 11:20:15",
+  "updated_at": "2026-12-04 11:20:16",
   "count": 7,
   "items": [
     {
@@ -988,15 +988,15 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.26",
-      "last_seen_at": "2026-12-04 11:19:36",
-      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-04 11:20:16",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-04",
-      "today_searches": 10,
+      "today_searches": 11,
       "today_cart_adds": 11,
-      "today_smart_orders": 8,
-      "total_searches": 1331,
+      "today_smart_orders": 10,
+      "total_searches": 1332,
       "total_cart_adds": 2067,
-      "total_smart_orders": 34740,
+      "total_smart_orders": 34742,
       "total_days_used": 27,
       "pc_count": 10,
       "devices": {
@@ -1100,32 +1100,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.26",
-          "last_seen_at": "2026-12-04 11:19:36",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-04 11:20:16",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-04",
-          "today_searches": 8,
+          "today_searches": 9,
           "today_cart_adds": 8,
-          "today_smart_orders": 7,
-          "total_searches": 639,
+          "today_smart_orders": 9,
+          "total_searches": 640,
           "total_cart_adds": 1001,
-          "total_smart_orders": 1219,
+          "total_smart_orders": 1221,
           "total_days_used": 26,
           "recent_actions": [
-            {
-              "t": "2026-12-04 09:51:45",
-              "type": "search",
-              "detail": "Depo Sorgu: IBUCOLD C 200/30/300 MG 30 FTB"
-            },
-            {
-              "t": "2026-12-04 09:51:49",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-04 09:51:52",
-              "type": "search",
-              "detail": "Depo Sorgu: HAMAZINC 30 GR KR."
-            },
             {
               "t": "2026-12-04 09:52:03",
               "type": "cart",
@@ -1185,6 +1170,21 @@
               "t": "2026-12-04 10:58:11",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-04 11:19:39",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-04 11:19:39",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 17 Kalem)"
+            },
+            {
+              "t": "2026-12-04 11:20:16",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
