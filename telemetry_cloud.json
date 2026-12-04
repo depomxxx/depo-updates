@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 13:45:33",
+  "updated_at": "2026-12-04 13:45:36",
   "count": 7,
   "items": [
     {
@@ -1082,15 +1082,15 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-04 13:45:16",
-      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları Yenileme (TRIA • 18 Kalem)",
+      "last_seen_at": "2026-12-04 13:45:36",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Sorgu: OPILOX 80 MG TIRNAK CILASI SET",
       "today_date": "2026-12-04",
-      "today_searches": 18,
+      "today_searches": 20,
       "today_cart_adds": 23,
-      "today_smart_orders": 39,
-      "total_searches": 1339,
+      "today_smart_orders": 41,
+      "total_searches": 1341,
       "total_cart_adds": 2079,
-      "total_smart_orders": 34771,
+      "total_smart_orders": 34773,
       "total_days_used": 27,
       "pc_count": 10,
       "devices": {
@@ -1194,37 +1194,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-04 13:45:16",
-          "last_action": "Günün Çıkışları Yenileme (TRIA • 18 Kalem)",
+          "last_seen_at": "2026-12-04 13:45:36",
+          "last_action": "Depo Sorgu: OPILOX 80 MG TIRNAK CILASI SET",
           "today_date": "2026-12-04",
-          "today_searches": 16,
+          "today_searches": 18,
           "today_cart_adds": 20,
-          "today_smart_orders": 38,
-          "total_searches": 647,
+          "today_smart_orders": 40,
+          "total_searches": 649,
           "total_cart_adds": 1013,
-          "total_smart_orders": 1250,
+          "total_smart_orders": 1252,
           "total_days_used": 26,
           "recent_actions": [
-            {
-              "t": "2026-12-04 12:01:53",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-04 12:01:56",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş Planlama"
-            },
-            {
-              "t": "2026-12-04 12:02:00",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş (TRIA • 584 Kalem)"
-            },
-            {
-              "t": "2026-12-04 12:02:05",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (16 Ürün)"
-            },
             {
               "t": "2026-12-04 12:02:05",
               "type": "mf_resolve",
@@ -1279,6 +1259,26 @@
               "t": "2026-12-04 13:10:41",
               "type": "critical_stock",
               "detail": "Günün Çıkışları Yenileme (TRIA • 18 Kalem)"
+            },
+            {
+              "t": "2026-12-04 13:45:28",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-04 13:45:28",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 25 Kalem)"
+            },
+            {
+              "t": "2026-12-04 13:45:31",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-04 13:45:36",
+              "type": "search",
+              "detail": "Depo Sorgu: OPILOX 80 MG TIRNAK CILASI SET"
             }
           ],
           "health": {}
