@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 12:26:36",
+  "updated_at": "2026-12-04 12:26:48",
   "count": 7,
   "items": [
     {
@@ -16,15 +16,15 @@
       "hwid": "E4F7-229A-BABD",
       "last_pc_name": "ChagriBeg",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-04 12:25:06",
-      "last_action": "[ChagriBeg] Toplu Sipariş Planlama",
+      "last_seen_at": "2026-12-04 12:26:48",
+      "last_action": "[ChagriBeg] Toplu Sipariş (TRIA • 35 Kalem)",
       "today_date": "2026-12-04",
       "today_searches": 0,
       "today_cart_adds": 0,
-      "today_smart_orders": 11,
+      "today_smart_orders": 12,
       "total_searches": 620,
       "total_cart_adds": 1132,
-      "total_smart_orders": 1809,
+      "total_smart_orders": 1810,
       "total_days_used": 22,
       "pc_count": 3,
       "devices": {
@@ -223,22 +223,17 @@
           "desk_name": "ChagriBeg",
           "local_ip": "192.168.1.11",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-04 12:25:06",
-          "last_action": "Toplu Sipariş Planlama",
+          "last_seen_at": "2026-12-04 12:26:48",
+          "last_action": "Toplu Sipariş (TRIA • 35 Kalem)",
           "today_date": "2026-12-04",
           "today_searches": 0,
           "today_cart_adds": 0,
-          "today_smart_orders": 11,
+          "today_smart_orders": 12,
           "total_searches": 115,
           "total_cart_adds": 156,
-          "total_smart_orders": 486,
+          "total_smart_orders": 487,
           "total_days_used": 19,
           "recent_actions": [
-            {
-              "t": "2026-12-02 13:31:31",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş (TRIA • 1000 Kalem)"
-            },
             {
               "t": "2026-12-02 13:31:52",
               "type": "mf_resolve",
@@ -308,6 +303,11 @@
               "t": "2026-12-04 12:25:06",
               "type": "smart_order",
               "detail": "Toplu Sipariş Planlama"
+            },
+            {
+              "t": "2026-12-04 12:25:06",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş (TRIA • 35 Kalem)"
             }
           ],
           "health": {}
