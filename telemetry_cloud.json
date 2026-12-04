@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 11:25:48",
+  "updated_at": "2026-12-04 11:23:31",
   "count": 7,
   "items": [
     {
@@ -16,15 +16,15 @@
       "hwid": "E4F7-229A-BABD",
       "last_pc_name": "ChagriBeg",
       "app_version": "1.9.26",
-      "last_seen_at": "2026-12-04 11:23:09",
-      "last_action": "Program Açık (Canlı)",
+      "last_seen_at": "2026-12-04 11:23:31",
+      "last_action": "[ChagriBeg] Canlı MF Sorgulama (15 Ürün)",
       "today_date": "2026-12-04",
       "today_searches": 0,
       "today_cart_adds": 0,
-      "today_smart_orders": 0,
+      "today_smart_orders": 6,
       "total_searches": 620,
       "total_cart_adds": 1132,
-      "total_smart_orders": 1798,
+      "total_smart_orders": 1804,
       "total_days_used": 22,
       "pc_count": 3,
       "devices": {
@@ -223,47 +223,17 @@
           "desk_name": "ChagriBeg",
           "local_ip": "192.168.1.11",
           "app_version": "1.9.26",
-          "last_seen_at": "2026-12-04 11:23:09",
-          "last_action": "Program Açık (Canlı)",
+          "last_seen_at": "2026-12-04 11:23:31",
+          "last_action": "Canlı MF Sorgulama (15 Ürün)",
           "today_date": "2026-12-04",
           "today_searches": 0,
           "today_cart_adds": 0,
-          "today_smart_orders": 0,
+          "today_smart_orders": 6,
           "total_searches": 115,
           "total_cart_adds": 156,
-          "total_smart_orders": 475,
+          "total_smart_orders": 481,
           "total_days_used": 19,
           "recent_actions": [
-            {
-              "t": "2026-12-02 13:26:39",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş (TRIA • 1000 Kalem)"
-            },
-            {
-              "t": "2026-12-02 13:26:40",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-02 13:30:58",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-02 13:30:59",
-              "type": "cart",
-              "detail": "Toplu Sepet (SELCUK): 1 Kalem"
-            },
-            {
-              "t": "2026-12-02 13:30:59",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş Planlama"
-            },
-            {
-              "t": "2026-12-02 13:30:59",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş (TRIA • 1000 Kalem)"
-            },
             {
               "t": "2026-12-02 13:31:01",
               "type": "cart",
@@ -308,6 +278,36 @@
               "t": "2026-12-02 13:32:09",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (35 Ürün)"
+            },
+            {
+              "t": "2026-12-04 11:23:12",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-04 11:23:13",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-04 11:23:17",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş Planlama"
+            },
+            {
+              "t": "2026-12-04 11:23:17",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş (TRIA • 29 Kalem)"
+            },
+            {
+              "t": "2026-12-04 11:23:18",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-04 11:23:31",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (15 Ürün)"
             }
           ],
           "health": {}
