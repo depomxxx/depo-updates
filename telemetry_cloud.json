@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 18:13:06",
+  "updated_at": "2026-12-04 18:13:08",
   "count": 7,
   "items": [
     {
@@ -1089,17 +1089,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-04 18:13:06",
-      "last_action": "[DESKTOP-M530BBB] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-04 18:13:08",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-04",
       "today_searches": 80,
-      "today_cart_adds": 57,
+      "today_cart_adds": 61,
       "today_smart_orders": 74,
       "total_searches": 1401,
-      "total_cart_adds": 2113,
+      "total_cart_adds": 2117,
       "total_smart_orders": 34806,
       "total_days_used": 27,
       "pc_count": 10,
@@ -1204,27 +1204,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-04 18:12:18",
-          "last_action": "Toplu Sepet (ALLIANCE): 16 Kalem",
+          "last_seen_at": "2026-12-04 18:13:08",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-04",
           "today_searches": 70,
-          "today_cart_adds": 52,
+          "today_cart_adds": 56,
           "today_smart_orders": 66,
           "total_searches": 701,
-          "total_cart_adds": 1045,
+          "total_cart_adds": 1049,
           "total_smart_orders": 1278,
           "total_days_used": 26,
           "recent_actions": [
-            {
-              "t": "2026-12-04 18:10:02",
-              "type": "search",
-              "detail": "Depo Sorgu: PSOBETAZOL %0.05 50 GR KOPUK"
-            },
-            {
-              "t": "2026-12-04 18:10:11",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-04 18:10:13",
               "type": "search",
@@ -1289,6 +1279,16 @@
               "t": "2026-12-04 18:12:18",
               "type": "cart",
               "detail": "Toplu Sepet (ALLIANCE): 16 Kalem"
+            },
+            {
+              "t": "2026-12-04 18:12:19",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-04 18:13:08",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
