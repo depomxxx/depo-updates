@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 18:09:09",
+  "updated_at": "2026-12-04 18:09:12",
   "count": 7,
   "items": [
     {
@@ -1092,13 +1092,13 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-04 18:08:53",
-      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
+      "last_seen_at": "2026-12-04 18:09:12",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Sorgu: VISINE %0.05 5 ML GOZ GTT.",
       "today_date": "2026-12-04",
-      "today_searches": 59,
+      "today_searches": 62,
       "today_cart_adds": 55,
       "today_smart_orders": 74,
-      "total_searches": 1380,
+      "total_searches": 1383,
       "total_cart_adds": 2111,
       "total_smart_orders": 34806,
       "total_days_used": 27,
@@ -1204,32 +1204,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-04 18:08:53",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-04 18:09:12",
+          "last_action": "Depo Sorgu: VISINE %0.05 5 ML GOZ GTT.",
           "today_date": "2026-12-04",
-          "today_searches": 49,
+          "today_searches": 52,
           "today_cart_adds": 50,
           "today_smart_orders": 66,
-          "total_searches": 680,
+          "total_searches": 683,
           "total_cart_adds": 1043,
           "total_smart_orders": 1278,
           "total_days_used": 26,
           "recent_actions": [
-            {
-              "t": "2026-12-04 15:11:44",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-04 15:11:47",
-              "type": "search",
-              "detail": "Depo Sorgu: ZESTAT 15 MG 30 TB"
-            },
-            {
-              "t": "2026-12-04 15:11:50",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-04 15:11:53",
               "type": "search",
@@ -1289,6 +1274,21 @@
               "t": "2026-12-04 18:08:53",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-04 18:08:56",
+              "type": "search",
+              "detail": "Depo Sorgu: VISINE %0.05 5 ML GOZ GTT."
+            },
+            {
+              "t": "2026-12-04 18:09:09",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-04 18:09:12",
+              "type": "search",
+              "detail": "Depo Sorgu: VISINE %0.05 5 ML GOZ GTT."
             }
           ],
           "health": {}
