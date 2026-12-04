@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 09:03:23",
+  "updated_at": "2026-12-04 09:04:44",
   "count": 7,
   "items": [
     {
@@ -988,15 +988,15 @@
       "hwid": "D719-CEB2-1542",
       "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.26",
-      "last_seen_at": "2026-12-04 09:03:23",
-      "last_action": "Program Açık (Canlı)",
+      "last_seen_at": "2026-12-04 09:04:44",
+      "last_action": "[DESKTOP-M530BBB] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-04",
       "today_searches": 0,
       "today_cart_adds": 0,
-      "today_smart_orders": 0,
+      "today_smart_orders": 1,
       "total_searches": 1321,
       "total_cart_adds": 2056,
-      "total_smart_orders": 34732,
+      "total_smart_orders": 34733,
       "total_days_used": 27,
       "pc_count": 10,
       "devices": {
@@ -1573,22 +1573,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.26",
-          "last_seen_at": "2026-12-04 09:03:23",
-          "last_action": "Program Açık (Canlı)",
+          "last_seen_at": "2026-12-04 09:04:44",
+          "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-04",
           "today_searches": 0,
           "today_cart_adds": 0,
-          "today_smart_orders": 0,
+          "today_smart_orders": 1,
           "total_searches": 236,
           "total_cart_adds": 212,
-          "total_smart_orders": 262,
+          "total_smart_orders": 263,
           "total_days_used": 27,
           "recent_actions": [
-            {
-              "t": "2026-12-02 16:59:43",
-              "type": "search",
-              "detail": "Depo Sorgu: NETIZON 5 MG+15 MG 5 ML GOZ GT"
-            },
             {
               "t": "2026-12-02 17:00:43",
               "type": "cart",
@@ -1658,6 +1653,11 @@
               "t": "2026-12-03 11:10:03",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-04 09:03:29",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ],
           "health": {}
