@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 18:10:04",
+  "updated_at": "2026-12-04 18:10:11",
   "count": 7,
   "items": [
     {
@@ -1089,16 +1089,16 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-04 18:10:04",
-      "last_action": "[DESKTOP-M530BBB] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-04 18:10:11",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-04",
-      "today_searches": 65,
+      "today_searches": 69,
       "today_cart_adds": 55,
       "today_smart_orders": 74,
-      "total_searches": 1386,
+      "total_searches": 1390,
       "total_cart_adds": 2111,
       "total_smart_orders": 34806,
       "total_days_used": 27,
@@ -1204,37 +1204,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-04 18:09:48",
+          "last_seen_at": "2026-12-04 18:10:11",
           "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-04",
-          "today_searches": 55,
+          "today_searches": 59,
           "today_cart_adds": 50,
           "today_smart_orders": 66,
-          "total_searches": 686,
+          "total_searches": 690,
           "total_cart_adds": 1043,
           "total_smart_orders": 1278,
           "total_days_used": 26,
           "recent_actions": [
-            {
-              "t": "2026-12-04 15:12:21",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-04 15:12:23",
-              "type": "search",
-              "detail": "Depo Sorgu: NEXIUM 40 MG 28 TB."
-            },
-            {
-              "t": "2026-12-04 17:04:52",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-04 17:04:52",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 53 Kalem)"
-            },
             {
               "t": "2026-12-04 18:08:08",
               "type": "critical_stock",
@@ -1287,6 +1267,26 @@
             },
             {
               "t": "2026-12-04 18:09:48",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-04 18:09:52",
+              "type": "search",
+              "detail": "Depo Sorgu: İHTİYOL POMAD %10 20G TÜP/KUTU"
+            },
+            {
+              "t": "2026-12-04 18:09:59",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-04 18:10:02",
+              "type": "search",
+              "detail": "Depo Sorgu: PSOBETAZOL %0.05 50 GR KOPUK"
+            },
+            {
+              "t": "2026-12-04 18:10:11",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
             }
