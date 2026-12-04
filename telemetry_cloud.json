@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 18:11:43",
+  "updated_at": "2026-12-04 18:11:48",
   "count": 7,
   "items": [
     {
@@ -1089,17 +1089,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-04 18:11:35",
-      "last_action": "[DESKTOP-M530BBB] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-04 18:11:48",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-04",
-      "today_searches": 77,
-      "today_cart_adds": 55,
+      "today_searches": 80,
+      "today_cart_adds": 56,
       "today_smart_orders": 74,
-      "total_searches": 1398,
-      "total_cart_adds": 2111,
+      "total_searches": 1401,
+      "total_cart_adds": 2112,
       "total_smart_orders": 34806,
       "total_days_used": 27,
       "pc_count": 10,
@@ -1204,37 +1204,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-04 18:11:22",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-04 18:11:48",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-04",
-          "today_searches": 67,
-          "today_cart_adds": 50,
+          "today_searches": 70,
+          "today_cart_adds": 51,
           "today_smart_orders": 66,
-          "total_searches": 698,
-          "total_cart_adds": 1043,
+          "total_searches": 701,
+          "total_cart_adds": 1044,
           "total_smart_orders": 1278,
           "total_days_used": 26,
           "recent_actions": [
-            {
-              "t": "2026-12-04 18:09:26",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-04 18:09:28",
-              "type": "search",
-              "detail": "Depo Sorgu: ZIMAKS 400 MG 10 TB."
-            },
-            {
-              "t": "2026-12-04 18:09:48",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-04 18:09:52",
-              "type": "search",
-              "detail": "Depo Sorgu: İHTİYOL POMAD %10 20G TÜP/KUTU"
-            },
             {
               "t": "2026-12-04 18:09:59",
               "type": "search",
@@ -1289,6 +1269,26 @@
               "t": "2026-12-04 18:11:22",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-04 18:11:26",
+              "type": "search",
+              "detail": "Depo Sorgu: FERTIVIA FOR WOMEN 30 SASE"
+            },
+            {
+              "t": "2026-12-04 18:11:32",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-04 18:11:34",
+              "type": "search",
+              "detail": "Depo Sorgu: FERTIVIA FOR WOMEN 30 SASE"
+            },
+            {
+              "t": "2026-12-04 18:11:48",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
