@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 15:14:17",
+  "updated_at": "2026-12-04 15:14:24",
   "count": 7,
   "items": [
     {
@@ -16,15 +16,15 @@
       "hwid": "E4F7-229A-BABD",
       "last_pc_name": "ChagriBeg",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-04 15:13:04",
-      "last_action": "[ChagriBeg] Toplu Sipariş (TRIA • 67 Kalem)",
+      "last_seen_at": "2026-12-04 15:14:24",
+      "last_action": "[ChagriBeg] Toplu Sipariş Planlama",
       "today_date": "2026-12-04",
       "today_searches": 0,
       "today_cart_adds": 4,
-      "today_smart_orders": 22,
+      "today_smart_orders": 23,
       "total_searches": 620,
       "total_cart_adds": 1136,
-      "total_smart_orders": 1820,
+      "total_smart_orders": 1821,
       "total_days_used": 22,
       "pc_count": 3,
       "devices": {
@@ -223,22 +223,17 @@
           "desk_name": "ChagriBeg",
           "local_ip": "192.168.1.11",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-04 15:13:04",
-          "last_action": "Toplu Sipariş (TRIA • 67 Kalem)",
+          "last_seen_at": "2026-12-04 15:14:24",
+          "last_action": "Toplu Sipariş Planlama",
           "today_date": "2026-12-04",
           "today_searches": 0,
           "today_cart_adds": 4,
-          "today_smart_orders": 22,
+          "today_smart_orders": 23,
           "total_searches": 115,
           "total_cart_adds": 160,
-          "total_smart_orders": 497,
+          "total_smart_orders": 498,
           "total_days_used": 19,
           "recent_actions": [
-            {
-              "t": "2026-12-04 12:25:06",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş (TRIA • 35 Kalem)"
-            },
             {
               "t": "2026-12-04 14:58:08",
               "type": "cart",
@@ -308,6 +303,11 @@
               "t": "2026-12-04 14:59:05",
               "type": "smart_order",
               "detail": "Toplu Sipariş (TRIA • 67 Kalem)"
+            },
+            {
+              "t": "2026-12-04 15:14:24",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş Planlama"
             }
           ],
           "health": {}
