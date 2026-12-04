@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 09:51:36",
+  "updated_at": "2026-12-04 09:52:03",
   "count": 7,
   "items": [
     {
@@ -988,14 +988,14 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.26",
-      "last_seen_at": "2026-12-04 09:51:36",
-      "last_action": "[DESKTOP-OTHNDUE] Depo Sorgu: NOTUSS SR 50 MG 20 TB",
+      "last_seen_at": "2026-12-04 09:52:03",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-04",
-      "today_searches": 2,
-      "today_cart_adds": 3,
+      "today_searches": 6,
+      "today_cart_adds": 4,
       "today_smart_orders": 4,
-      "total_searches": 1323,
-      "total_cart_adds": 2059,
+      "total_searches": 1327,
+      "total_cart_adds": 2060,
       "total_smart_orders": 34736,
       "total_days_used": 27,
       "pc_count": 10,
@@ -1100,42 +1100,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.26",
-          "last_seen_at": "2026-12-04 09:51:36",
-          "last_action": "Depo Sorgu: NOTUSS SR 50 MG 20 TB",
+          "last_seen_at": "2026-12-04 09:52:03",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-04",
-          "today_searches": 2,
-          "today_cart_adds": 0,
+          "today_searches": 6,
+          "today_cart_adds": 1,
           "today_smart_orders": 3,
-          "total_searches": 633,
-          "total_cart_adds": 993,
+          "total_searches": 637,
+          "total_cart_adds": 994,
           "total_smart_orders": 1215,
           "total_days_used": 26,
           "recent_actions": [
-            {
-              "t": "2026-12-03 16:51:16",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 54 Kalem)"
-            },
-            {
-              "t": "2026-12-03 16:53:49",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-03 16:53:49",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 54 Kalem)"
-            },
-            {
-              "t": "2026-12-03 17:14:03",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-03 17:14:03",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 55 Kalem)"
-            },
             {
               "t": "2026-12-03 17:14:08",
               "type": "search",
@@ -1185,6 +1160,31 @@
               "t": "2026-12-04 09:51:36",
               "type": "search",
               "detail": "Depo Sorgu: NOTUSS SR 50 MG 20 TB"
+            },
+            {
+              "t": "2026-12-04 09:51:42",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-04 09:51:45",
+              "type": "search",
+              "detail": "Depo Sorgu: IBUCOLD C 200/30/300 MG 30 FTB"
+            },
+            {
+              "t": "2026-12-04 09:51:49",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-04 09:51:52",
+              "type": "search",
+              "detail": "Depo Sorgu: HAMAZINC 30 GR KR."
+            },
+            {
+              "t": "2026-12-04 09:52:03",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
