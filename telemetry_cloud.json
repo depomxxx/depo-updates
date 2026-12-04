@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 15:11:15",
+  "updated_at": "2026-12-04 15:11:19",
   "count": 7,
   "items": [
     {
@@ -1089,18 +1089,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-04 15:11:15",
-      "last_action": "[DESKTOP-M530BBB] Canlı MF Sorgulama (26 Ürün)",
+      "last_seen_at": "2026-12-04 15:11:19",
+      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-04",
       "today_searches": 40,
-      "today_cart_adds": 52,
-      "today_smart_orders": 68,
+      "today_cart_adds": 53,
+      "today_smart_orders": 69,
       "total_searches": 1361,
-      "total_cart_adds": 2108,
-      "total_smart_orders": 34800,
+      "total_cart_adds": 2109,
+      "total_smart_orders": 34801,
       "total_days_used": 27,
       "pc_count": 10,
       "devices": {
@@ -1204,22 +1204,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-04 15:09:55",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-04 15:11:19",
+          "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-04",
           "today_searches": 36,
-          "today_cart_adds": 49,
-          "today_smart_orders": 60,
+          "today_cart_adds": 50,
+          "today_smart_orders": 61,
           "total_searches": 667,
-          "total_cart_adds": 1042,
-          "total_smart_orders": 1272,
+          "total_cart_adds": 1043,
+          "total_smart_orders": 1273,
           "total_days_used": 26,
           "recent_actions": [
-            {
-              "t": "2026-12-04 15:08:06",
-              "type": "search",
-              "detail": "Depo Sorgu: EXFORGE 10/160 MG 28 FTB."
-            },
             {
               "t": "2026-12-04 15:08:13",
               "type": "cart",
@@ -1289,6 +1284,11 @@
               "t": "2026-12-04 15:09:28",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-04 15:11:19",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ],
           "health": {}
