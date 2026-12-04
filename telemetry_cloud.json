@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 13:45:52",
+  "updated_at": "2026-12-04 13:45:55",
   "count": 7,
   "items": [
     {
@@ -1079,17 +1079,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-04 13:45:52",
-      "last_action": "[DESKTOP-M530BBB] Canlı MF Taraması",
+      "last_seen_at": "2026-12-04 13:45:55",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Sorgu: NADIXA %1 30 GR KR.",
       "today_date": "2026-12-04",
-      "today_searches": 20,
-      "today_cart_adds": 23,
+      "today_searches": 22,
+      "today_cart_adds": 25,
       "today_smart_orders": 43,
-      "total_searches": 1341,
-      "total_cart_adds": 2079,
+      "total_searches": 1343,
+      "total_cart_adds": 2081,
       "total_smart_orders": 34775,
       "total_days_used": 27,
       "pc_count": 10,
@@ -1194,37 +1194,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-04 13:45:36",
-          "last_action": "Depo Sorgu: OPILOX 80 MG TIRNAK CILASI SET",
+          "last_seen_at": "2026-12-04 13:45:55",
+          "last_action": "Depo Sorgu: NADIXA %1 30 GR KR.",
           "today_date": "2026-12-04",
-          "today_searches": 18,
-          "today_cart_adds": 20,
+          "today_searches": 20,
+          "today_cart_adds": 22,
           "today_smart_orders": 40,
-          "total_searches": 649,
-          "total_cart_adds": 1013,
+          "total_searches": 651,
+          "total_cart_adds": 1015,
           "total_smart_orders": 1252,
           "total_days_used": 26,
           "recent_actions": [
-            {
-              "t": "2026-12-04 12:02:05",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-04 12:02:30",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (35 Ürün)"
-            },
-            {
-              "t": "2026-12-04 12:13:10",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-04 12:13:10",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 19 Kalem)"
-            },
             {
               "t": "2026-12-04 12:24:53",
               "type": "critical_stock",
@@ -1279,6 +1259,26 @@
               "t": "2026-12-04 13:45:36",
               "type": "search",
               "detail": "Depo Sorgu: OPILOX 80 MG TIRNAK CILASI SET"
+            },
+            {
+              "t": "2026-12-04 13:45:48",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-04 13:45:50",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): OPILOX TIRNAK CILASI x4"
+            },
+            {
+              "t": "2026-12-04 13:45:53",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-04 13:45:55",
+              "type": "search",
+              "detail": "Depo Sorgu: NADIXA %1 30 GR KR."
             }
           ],
           "health": {}
