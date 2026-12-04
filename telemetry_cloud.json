@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 12:12:30",
+  "updated_at": "2026-12-04 12:12:44",
   "count": 7,
   "items": [
     {
@@ -570,24 +570,24 @@
       "phone": "05065963918",
       "city": "SİNOP/SARAYDÜZÜ",
       "gln_no": "8680001429554",
-      "otomasyon": "TRIA",
+      "otomasyon": "BOTANIK",
       "plan": "PRO_YILLIK",
       "expires_at": "2027-11-11",
       "status": "AKTIF",
-      "hwid": "9165-06D5-DD9D",
-      "last_pc_name": "DESKTOP-4OF47NP",
-      "app_version": "1.9.24",
-      "last_seen_at": "2026-12-01 10:13:25",
-      "last_action": "[DESKTOP-4OF47NP] Canlı MF Sorgulama (4 Ürün)",
-      "today_date": "2026-12-01",
+      "hwid": "4F8E-903D-4844",
+      "last_pc_name": "DESKTOP-L6GG7P6",
+      "app_version": "1.9.5",
+      "last_seen_at": "2026-12-04 12:12:44",
+      "last_action": "Program Açık (Canlı)",
+      "today_date": "2026-12-04",
       "today_searches": 0,
       "today_cart_adds": 0,
-      "today_smart_orders": 103,
+      "today_smart_orders": 0,
       "total_searches": 373,
       "total_cart_adds": 819,
       "total_days_used": 17,
       "total_smart_orders": 4123,
-      "pc_count": 5,
+      "pc_count": 6,
       "devices": {
         "2781-74E7-11C9": {
           "hwid": "2781-74E7-11C9",
@@ -970,6 +970,24 @@
             }
           ],
           "health": {}
+        },
+        "4F8E-903D-4844": {
+          "hwid": "4F8E-903D-4844",
+          "pc_name": "DESKTOP-L6GG7P6",
+          "desk_name": "DESKTOP-L6GG7P6",
+          "local_ip": "192.168.1.40",
+          "app_version": "1.9.5",
+          "last_seen_at": "2026-12-04 12:12:44",
+          "last_action": "Program Açık (Canlı)",
+          "today_date": "2026-12-04",
+          "today_searches": 0,
+          "today_cart_adds": 0,
+          "today_smart_orders": 0,
+          "total_searches": 0,
+          "total_cart_adds": 0,
+          "total_smart_orders": 0,
+          "total_days_used": 1,
+          "recent_actions": []
         }
       },
       "health": {}
