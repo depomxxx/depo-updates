@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 15:03:59",
+  "updated_at": "2026-12-04 15:04:01",
   "count": 7,
   "items": [
     {
@@ -1089,17 +1089,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-04 15:03:41",
-      "last_action": "[DESKTOP-M530BBB] Canlı MF Sorgulama (26 Ürün)",
+      "last_seen_at": "2026-12-04 15:04:01",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-04",
-      "today_searches": 29,
-      "today_cart_adds": 37,
+      "today_searches": 31,
+      "today_cart_adds": 39,
       "today_smart_orders": 66,
-      "total_searches": 1350,
-      "total_cart_adds": 2093,
+      "total_searches": 1352,
+      "total_cart_adds": 2095,
       "total_smart_orders": 34798,
       "total_days_used": 27,
       "pc_count": 10,
@@ -1204,37 +1204,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-04 15:03:41",
+          "last_seen_at": "2026-12-04 15:04:01",
           "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-04",
-          "today_searches": 25,
-          "today_cart_adds": 34,
+          "today_searches": 27,
+          "today_cart_adds": 36,
           "today_smart_orders": 58,
-          "total_searches": 656,
-          "total_cart_adds": 1027,
+          "total_searches": 658,
+          "total_cart_adds": 1029,
           "total_smart_orders": 1270,
           "total_days_used": 26,
           "recent_actions": [
-            {
-              "t": "2026-12-04 13:57:40",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-04 13:58:04",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (35 Ürün)"
-            },
-            {
-              "t": "2026-12-04 14:00:06",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-04 14:00:06",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 28 Kalem)"
-            },
             {
               "t": "2026-12-04 14:00:42",
               "type": "critical_stock",
@@ -1287,6 +1267,26 @@
             },
             {
               "t": "2026-12-04 15:03:41",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-04 15:03:45",
+              "type": "search",
+              "detail": "Depo Sorgu: ATOR 40 MG 30 FTB."
+            },
+            {
+              "t": "2026-12-04 15:03:57",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-04 15:03:59",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): ATOR FİLM TABLET 40 MG 30 TA x3"
+            },
+            {
+              "t": "2026-12-04 15:04:01",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
             }
