@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 12:02:15",
+  "updated_at": "2026-12-04 12:02:30",
   "count": 7,
   "items": [
     {
@@ -988,15 +988,15 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.26",
-      "last_seen_at": "2026-12-04 12:01:51",
-      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-04 12:02:30",
+      "last_action": "[DESKTOP-OTHNDUE] Canlı MF Sorgulama (35 Ürün)",
       "today_date": "2026-12-04",
       "today_searches": 18,
       "today_cart_adds": 23,
-      "today_smart_orders": 20,
+      "today_smart_orders": 30,
       "total_searches": 1339,
       "total_cart_adds": 2079,
-      "total_smart_orders": 34752,
+      "total_smart_orders": 34762,
       "total_days_used": 27,
       "pc_count": 10,
       "devices": {
@@ -1100,67 +1100,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.26",
-          "last_seen_at": "2026-12-04 12:01:51",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-04 12:02:30",
+          "last_action": "Canlı MF Sorgulama (35 Ürün)",
           "today_date": "2026-12-04",
           "today_searches": 16,
           "today_cart_adds": 20,
-          "today_smart_orders": 19,
+          "today_smart_orders": 29,
           "total_searches": 647,
           "total_cart_adds": 1013,
-          "total_smart_orders": 1231,
+          "total_smart_orders": 1241,
           "total_days_used": 26,
           "recent_actions": [
-            {
-              "t": "2026-12-04 11:22:42",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-04 11:22:44",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): DIDERAL 40 MG 50 TB x3"
-            },
-            {
-              "t": "2026-12-04 11:34:26",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-04 11:34:26",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 17 Kalem)"
-            },
-            {
-              "t": "2026-12-04 11:36:36",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-04 11:36:36",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 17 Kalem)"
-            },
-            {
-              "t": "2026-12-04 11:53:36",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-04 11:53:36",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 19 Kalem)"
-            },
-            {
-              "t": "2026-12-04 11:53:43",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-04 11:54:00",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-04 11:57:53",
               "type": "critical_stock",
@@ -1185,6 +1135,56 @@
               "t": "2026-12-04 12:00:38",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-04 12:01:51",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-04 12:01:51",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 19 Kalem)"
+            },
+            {
+              "t": "2026-12-04 12:01:53",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş Planlama"
+            },
+            {
+              "t": "2026-12-04 12:01:53",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş (TRIA • 33 Kalem)"
+            },
+            {
+              "t": "2026-12-04 12:01:53",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-04 12:01:56",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş Planlama"
+            },
+            {
+              "t": "2026-12-04 12:02:00",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş (TRIA • 584 Kalem)"
+            },
+            {
+              "t": "2026-12-04 12:02:05",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (16 Ürün)"
+            },
+            {
+              "t": "2026-12-04 12:02:05",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-04 12:02:30",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (35 Ürün)"
             }
           ],
           "health": {}
