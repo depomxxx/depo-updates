@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 18:07:38",
+  "updated_at": "2026-12-04 18:08:08",
   "count": 7,
   "items": [
     {
@@ -1092,15 +1092,15 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-04 18:07:26",
-      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları Yenileme (TRIA • 53 Kalem)",
+      "last_seen_at": "2026-12-04 18:08:08",
+      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-04",
       "today_searches": 56,
       "today_cart_adds": 55,
-      "today_smart_orders": 72,
+      "today_smart_orders": 73,
       "total_searches": 1377,
       "total_cart_adds": 2111,
-      "total_smart_orders": 34804,
+      "total_smart_orders": 34805,
       "total_days_used": 27,
       "pc_count": 10,
       "devices": {
@@ -1204,22 +1204,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-04 18:07:26",
-          "last_action": "Günün Çıkışları Yenileme (TRIA • 53 Kalem)",
+          "last_seen_at": "2026-12-04 18:08:08",
+          "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-04",
           "today_searches": 46,
           "today_cart_adds": 50,
-          "today_smart_orders": 64,
+          "today_smart_orders": 65,
           "total_searches": 677,
           "total_cart_adds": 1043,
-          "total_smart_orders": 1276,
+          "total_smart_orders": 1277,
           "total_days_used": 26,
           "recent_actions": [
-            {
-              "t": "2026-12-04 15:09:28",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-04 15:11:19",
               "type": "critical_stock",
@@ -1289,6 +1284,11 @@
               "t": "2026-12-04 17:04:52",
               "type": "critical_stock",
               "detail": "Günün Çıkışları Yenileme (TRIA • 53 Kalem)"
+            },
+            {
+              "t": "2026-12-04 18:08:08",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ],
           "health": {}
