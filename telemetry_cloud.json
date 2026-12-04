@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 18:08:43",
+  "updated_at": "2026-12-04 18:08:53",
   "count": 7,
   "items": [
     {
@@ -1089,18 +1089,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-04 18:08:33",
-      "last_action": "[DESKTOP-M530BBB] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-04 18:08:53",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-04",
-      "today_searches": 56,
+      "today_searches": 59,
       "today_cart_adds": 55,
-      "today_smart_orders": 73,
-      "total_searches": 1377,
+      "today_smart_orders": 74,
+      "total_searches": 1380,
       "total_cart_adds": 2111,
-      "total_smart_orders": 34805,
+      "total_smart_orders": 34806,
       "total_days_used": 27,
       "pc_count": 10,
       "devices": {
@@ -1204,37 +1204,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-04 18:08:08",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-04 18:08:53",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-04",
-          "today_searches": 46,
+          "today_searches": 49,
           "today_cart_adds": 50,
-          "today_smart_orders": 65,
-          "total_searches": 677,
+          "today_smart_orders": 66,
+          "total_searches": 680,
           "total_cart_adds": 1043,
-          "total_smart_orders": 1277,
+          "total_smart_orders": 1278,
           "total_days_used": 26,
           "recent_actions": [
-            {
-              "t": "2026-12-04 15:11:19",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-04 15:11:19",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 36 Kalem)"
-            },
-            {
-              "t": "2026-12-04 15:11:28",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-04 15:11:32",
-              "type": "search",
-              "detail": "Depo Sorgu: LOTEBRA %0.5+0.3 5 ML GOZ GTT."
-            },
             {
               "t": "2026-12-04 15:11:44",
               "type": "search",
@@ -1289,6 +1269,26 @@
               "t": "2026-12-04 18:08:08",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-04 18:08:08",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 61 Kalem)"
+            },
+            {
+              "t": "2026-12-04 18:08:09",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-04 18:08:13",
+              "type": "search",
+              "detail": "Depo Sorgu: HIPERSAR 40 MG 28 FTB."
+            },
+            {
+              "t": "2026-12-04 18:08:53",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
