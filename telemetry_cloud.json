@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 15:08:58",
+  "updated_at": "2026-12-04 15:09:11",
   "count": 7,
   "items": [
     {
@@ -1092,14 +1092,14 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-04 15:08:49",
-      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
+      "last_seen_at": "2026-12-04 15:09:11",
+      "last_action": "[DESKTOP-OTHNDUE] Toplu Sepet (ALLIANCE): 2 Kalem",
       "today_date": "2026-12-04",
-      "today_searches": 39,
-      "today_cart_adds": 40,
+      "today_searches": 40,
+      "today_cart_adds": 42,
       "today_smart_orders": 68,
-      "total_searches": 1360,
-      "total_cart_adds": 2096,
+      "total_searches": 1361,
+      "total_cart_adds": 2098,
       "total_smart_orders": 34800,
       "total_days_used": 27,
       "pc_count": 10,
@@ -1204,32 +1204,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-04 15:08:49",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-04 15:09:11",
+          "last_action": "Toplu Sepet (ALLIANCE): 2 Kalem",
           "today_date": "2026-12-04",
-          "today_searches": 35,
-          "today_cart_adds": 37,
+          "today_searches": 36,
+          "today_cart_adds": 39,
           "today_smart_orders": 60,
-          "total_searches": 666,
-          "total_cart_adds": 1030,
+          "total_searches": 667,
+          "total_cart_adds": 1032,
           "total_smart_orders": 1272,
           "total_days_used": 26,
           "recent_actions": [
-            {
-              "t": "2026-12-04 15:03:45",
-              "type": "search",
-              "detail": "Depo Sorgu: ATOR 40 MG 30 FTB."
-            },
-            {
-              "t": "2026-12-04 15:03:57",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-04 15:03:59",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): ATOR FİLM TABLET 40 MG 30 TA x3"
-            },
             {
               "t": "2026-12-04 15:04:01",
               "type": "search",
@@ -1289,6 +1274,21 @@
               "t": "2026-12-04 15:08:49",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-04 15:08:52",
+              "type": "search",
+              "detail": "Depo Sorgu: DUXET 60 MG 28 CAP."
+            },
+            {
+              "t": "2026-12-04 15:09:06",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-04 15:09:11",
+              "type": "cart",
+              "detail": "Toplu Sepet (ALLIANCE): 2 Kalem"
             }
           ],
           "health": {}
