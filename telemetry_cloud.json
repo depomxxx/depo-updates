@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 09:52:03",
+  "updated_at": "2026-12-04 09:52:24",
   "count": 7,
   "items": [
     {
@@ -988,15 +988,15 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.26",
-      "last_seen_at": "2026-12-04 09:52:03",
-      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-04 09:52:24",
+      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-04",
       "today_searches": 6,
-      "today_cart_adds": 4,
-      "today_smart_orders": 4,
+      "today_cart_adds": 7,
+      "today_smart_orders": 5,
       "total_searches": 1327,
-      "total_cart_adds": 2060,
-      "total_smart_orders": 34736,
+      "total_cart_adds": 2063,
+      "total_smart_orders": 34737,
       "total_days_used": 27,
       "pc_count": 10,
       "devices": {
@@ -1100,32 +1100,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.26",
-          "last_seen_at": "2026-12-04 09:52:03",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-04 09:52:24",
+          "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-04",
           "today_searches": 6,
-          "today_cart_adds": 1,
-          "today_smart_orders": 3,
+          "today_cart_adds": 4,
+          "today_smart_orders": 4,
           "total_searches": 637,
-          "total_cart_adds": 994,
-          "total_smart_orders": 1215,
+          "total_cart_adds": 997,
+          "total_smart_orders": 1216,
           "total_days_used": 26,
           "recent_actions": [
-            {
-              "t": "2026-12-03 17:14:08",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-03 17:14:11",
-              "type": "search",
-              "detail": "Depo Sorgu: TRANKO BUSKAS 10/10 MG 20 TB.*"
-            },
-            {
-              "t": "2026-12-03 18:18:41",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-12-03 18:18:41",
               "type": "critical_stock",
@@ -1185,6 +1170,21 @@
               "t": "2026-12-04 09:52:03",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-04 09:52:07",
+              "type": "cart",
+              "detail": "Toplu Sepet (ALLIANCE): 2 Kalem"
+            },
+            {
+              "t": "2026-12-04 09:52:11",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-04 09:52:24",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ],
           "health": {}
