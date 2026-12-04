@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 13:46:58",
+  "updated_at": "2026-12-04 13:47:25",
   "count": 7,
   "items": [
     {
@@ -1082,15 +1082,15 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-04 13:46:51",
-      "last_action": "[DESKTOP-OTHNDUE] Toplu Sepet (ALLIANCE): 5 Kalem",
+      "last_seen_at": "2026-12-04 13:47:25",
+      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-04",
       "today_searches": 28,
-      "today_cart_adds": 27,
-      "today_smart_orders": 46,
+      "today_cart_adds": 29,
+      "today_smart_orders": 47,
       "total_searches": 1349,
-      "total_cart_adds": 2083,
-      "total_smart_orders": 34778,
+      "total_cart_adds": 2085,
+      "total_smart_orders": 34779,
       "total_days_used": 27,
       "pc_count": 10,
       "devices": {
@@ -1194,27 +1194,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-04 13:46:51",
-          "last_action": "Toplu Sepet (ALLIANCE): 5 Kalem",
+          "last_seen_at": "2026-12-04 13:47:25",
+          "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-04",
           "today_searches": 24,
-          "today_cart_adds": 24,
-          "today_smart_orders": 40,
+          "today_cart_adds": 26,
+          "today_smart_orders": 41,
           "total_searches": 655,
-          "total_cart_adds": 1017,
-          "total_smart_orders": 1252,
+          "total_cart_adds": 1019,
+          "total_smart_orders": 1253,
           "total_days_used": 26,
           "recent_actions": [
-            {
-              "t": "2026-12-04 13:10:41",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 18 Kalem)"
-            },
-            {
-              "t": "2026-12-04 13:45:28",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-12-04 13:45:28",
               "type": "critical_stock",
@@ -1279,6 +1269,16 @@
               "t": "2026-12-04 13:46:51",
               "type": "cart",
               "detail": "Toplu Sepet (ALLIANCE): 5 Kalem"
+            },
+            {
+              "t": "2026-12-04 13:46:53",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-04 13:47:25",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ],
           "health": {}
