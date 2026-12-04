@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 10:20:30",
+  "updated_at": "2026-12-04 10:21:50",
   "count": 7,
   "items": [
     {
@@ -985,16 +985,16 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "5834-FAC9-B71F",
-      "last_pc_name": "DESKTOP-OTHNDUE",
+      "hwid": "D719-CEB2-1542",
+      "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.26",
-      "last_seen_at": "2026-12-04 10:20:30",
-      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları Yenileme (TRIA • 4 Kalem)",
+      "last_seen_at": "2026-12-04 10:21:50",
+      "last_action": "[DESKTOP-M530BBB] Depo Sorgu: BELHALER 50/500 MCG 60 DOZ",
       "today_date": "2026-12-04",
-      "today_searches": 7,
+      "today_searches": 8,
       "today_cart_adds": 7,
       "today_smart_orders": 6,
-      "total_searches": 1328,
+      "total_searches": 1329,
       "total_cart_adds": 2063,
       "total_smart_orders": 34738,
       "total_days_used": 27,
@@ -1573,22 +1573,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.26",
-          "last_seen_at": "2026-12-04 10:20:21",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-04 10:21:50",
+          "last_action": "Depo Sorgu: BELHALER 50/500 MCG 60 DOZ",
           "today_date": "2026-12-04",
-          "today_searches": 1,
+          "today_searches": 2,
           "today_cart_adds": 3,
           "today_smart_orders": 1,
-          "total_searches": 237,
+          "total_searches": 238,
           "total_cart_adds": 215,
           "total_smart_orders": 263,
           "total_days_used": 27,
           "recent_actions": [
-            {
-              "t": "2026-12-03 09:17:20",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-03 09:17:26",
               "type": "mf_resolve",
@@ -1658,6 +1653,11 @@
               "t": "2026-12-04 10:20:21",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-04 10:20:29",
+              "type": "search",
+              "detail": "Depo Sorgu: BELHALER 50/500 MCG 60 DOZ"
             }
           ],
           "health": {}
