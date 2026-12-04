@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 14:13:30",
+  "updated_at": "2026-12-04 14:11:12",
   "count": 7,
   "items": [
     {
@@ -576,17 +576,17 @@
       "status": "AKTIF",
       "hwid": "F602-A07E-E462",
       "last_pc_name": "elçin",
-      "app_version": "1.9.24",
-      "last_seen_at": "2026-12-04 14:10:46",
-      "last_action": "[DESKTOP-L6GG7P6] Depo Sorgu: HIPP 3 ORGANİK COMBIOTIC DEVAM SÜTÜ 80",
+      "app_version": "1.9.27",
+      "last_seen_at": "2026-12-04 14:11:11",
+      "last_action": "[elçin] Depo Fiyat Sorgulama",
       "today_date": "2026-12-04",
-      "today_searches": 2,
+      "today_searches": 4,
       "today_cart_adds": 4,
-      "today_smart_orders": 7,
-      "total_searches": 375,
+      "today_smart_orders": 9,
+      "total_searches": 377,
       "total_cart_adds": 823,
       "total_days_used": 17,
-      "total_smart_orders": 4130,
+      "total_smart_orders": 4132,
       "pc_count": 6,
       "devices": {
         "2781-74E7-11C9": {
@@ -612,33 +612,18 @@
           "pc_name": "elçin",
           "desk_name": "elçin",
           "local_ip": "192.168.1.50",
-          "app_version": "1.9.24",
-          "last_seen_at": "2026-12-04 14:10:46",
-          "last_action": "Program Açık (Canlı)",
+          "app_version": "1.9.27",
+          "last_seen_at": "2026-12-04 14:11:11",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-04",
-          "today_searches": 0,
+          "today_searches": 2,
           "today_cart_adds": 0,
-          "today_smart_orders": 0,
-          "total_searches": 21,
+          "today_smart_orders": 2,
+          "total_searches": 23,
           "total_cart_adds": 28,
-          "total_smart_orders": 1909,
+          "total_smart_orders": 1911,
           "total_days_used": 4,
           "recent_actions": [
-            {
-              "t": "2026-11-30 13:12:47",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-11-30 13:12:49",
-              "type": "search",
-              "detail": "Depo Sorgu: SOLIQUA 100 U/33 MCG 3 ML 3 PE"
-            },
-            {
-              "t": "2026-11-30 13:13:07",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-11-30 13:13:31",
               "type": "mf_resolve",
@@ -698,6 +683,21 @@
               "t": "2026-11-30 17:12:04",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (14 Ürün)"
+            },
+            {
+              "t": "2026-12-04 14:10:52",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-04 14:10:52",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-04 14:10:56",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
@@ -977,7 +977,7 @@
           "desk_name": "DESKTOP-L6GG7P6",
           "local_ip": "192.168.1.40",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-04 14:10:07",
+          "last_seen_at": "2026-12-04 14:11:07",
           "last_action": "Depo Sorgu: HIPP 3 ORGANİK COMBIOTIC DEVAM SÜTÜ 80",
           "today_date": "2026-12-04",
           "today_searches": 2,
