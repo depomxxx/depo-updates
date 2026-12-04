@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 10:52:58",
+  "updated_at": "2026-12-04 10:53:48",
   "count": 7,
   "items": [
     {
@@ -985,16 +985,16 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.26",
-      "last_seen_at": "2026-12-04 10:52:58",
-      "last_action": "[DESKTOP-M530BBB] Depo Sorgu: BELHALER 50/500 MCG 60 DOZ",
+      "last_seen_at": "2026-12-04 10:53:48",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-04",
-      "today_searches": 8,
+      "today_searches": 9,
       "today_cart_adds": 7,
       "today_smart_orders": 8,
-      "total_searches": 1329,
+      "total_searches": 1330,
       "total_cart_adds": 2063,
       "total_smart_orders": 34740,
       "total_days_used": 27,
@@ -1100,22 +1100,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.26",
-          "last_seen_at": "2026-12-04 10:52:57",
-          "last_action": "Günün Çıkışları Yenileme (TRIA • 13 Kalem)",
+          "last_seen_at": "2026-12-04 10:53:48",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-04",
-          "today_searches": 6,
+          "today_searches": 7,
           "today_cart_adds": 4,
           "today_smart_orders": 7,
-          "total_searches": 637,
+          "total_searches": 638,
           "total_cart_adds": 997,
           "total_smart_orders": 1219,
           "total_days_used": 26,
           "recent_actions": [
-            {
-              "t": "2026-12-04 09:51:20",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-12-04 09:51:20",
               "type": "critical_stock",
@@ -1185,6 +1180,11 @@
               "t": "2026-12-04 10:49:44",
               "type": "critical_stock",
               "detail": "Günün Çıkışları Yenileme (TRIA • 13 Kalem)"
+            },
+            {
+              "t": "2026-12-04 10:53:48",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
