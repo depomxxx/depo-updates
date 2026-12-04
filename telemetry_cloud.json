@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 09:06:51",
+  "updated_at": "2026-12-04 09:07:28",
   "count": 7,
   "items": [
     {
@@ -988,14 +988,14 @@
       "hwid": "D719-CEB2-1542",
       "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.26",
-      "last_seen_at": "2026-12-04 09:06:51",
-      "last_action": "[DESKTOP-M530BBB] Eczatrend Katılım: D-COLEFOR 2.000 IU 60 CAP. x5",
+      "last_seen_at": "2026-12-04 09:07:28",
+      "last_action": "[DESKTOP-M530BBB] Eczatrend Katılım: ZYRTEC FİLM TABLET 10 mg 20 ta x5",
       "today_date": "2026-12-04",
       "today_searches": 0,
-      "today_cart_adds": 2,
+      "today_cart_adds": 3,
       "today_smart_orders": 1,
       "total_searches": 1321,
-      "total_cart_adds": 2058,
+      "total_cart_adds": 2059,
       "total_smart_orders": 34733,
       "total_days_used": 27,
       "pc_count": 10,
@@ -1573,22 +1573,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.26",
-          "last_seen_at": "2026-12-04 09:06:51",
-          "last_action": "Eczatrend Katılım: D-COLEFOR 2.000 IU 60 CAP. x5",
+          "last_seen_at": "2026-12-04 09:07:28",
+          "last_action": "Eczatrend Katılım: ZYRTEC FİLM TABLET 10 mg 20 ta x5",
           "today_date": "2026-12-04",
           "today_searches": 0,
-          "today_cart_adds": 2,
+          "today_cart_adds": 3,
           "today_smart_orders": 1,
           "total_searches": 236,
-          "total_cart_adds": 214,
+          "total_cart_adds": 215,
           "total_smart_orders": 263,
           "total_days_used": 27,
           "recent_actions": [
-            {
-              "t": "2026-12-03 08:50:47",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-12-03 09:17:18",
               "type": "critical_stock",
@@ -1658,6 +1653,11 @@
               "t": "2026-12-04 09:06:51",
               "type": "cart",
               "detail": "Eczatrend Katılım: D-COLEFOR 2.000 IU 60 CAP. x5"
+            },
+            {
+              "t": "2026-12-04 09:07:28",
+              "type": "cart",
+              "detail": "Eczatrend Katılım: ZYRTEC FİLM TABLET 10 mg 20 ta x5"
             }
           ],
           "health": {}
