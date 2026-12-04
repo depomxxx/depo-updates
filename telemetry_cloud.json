@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 12:30:24",
+  "updated_at": "2026-12-04 12:28:13",
   "count": 7,
   "items": [
     {
@@ -577,16 +577,16 @@
       "hwid": "4F8E-903D-4844",
       "last_pc_name": "DESKTOP-L6GG7P6",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-04 12:26:36",
-      "last_action": "[DESKTOP-L6GG7P6] Canlı MF Taraması",
+      "last_seen_at": "2026-12-04 12:28:13",
+      "last_action": "[DESKTOP-L6GG7P6] Canlı MF Sorgulama (1 Ürün)",
       "today_date": "2026-12-04",
       "today_searches": 0,
       "today_cart_adds": 0,
-      "today_smart_orders": 6,
+      "today_smart_orders": 7,
       "total_searches": 373,
       "total_cart_adds": 819,
       "total_days_used": 17,
-      "total_smart_orders": 4129,
+      "total_smart_orders": 4130,
       "pc_count": 6,
       "devices": {
         "2781-74E7-11C9": {
@@ -977,15 +977,15 @@
           "desk_name": "DESKTOP-L6GG7P6",
           "local_ip": "192.168.1.40",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-04 12:26:36",
-          "last_action": "Canlı MF Taraması",
+          "last_seen_at": "2026-12-04 12:28:13",
+          "last_action": "Canlı MF Sorgulama (1 Ürün)",
           "today_date": "2026-12-04",
           "today_searches": 0,
           "today_cart_adds": 0,
-          "today_smart_orders": 6,
+          "today_smart_orders": 7,
           "total_searches": 0,
           "total_cart_adds": 0,
-          "total_smart_orders": 6,
+          "total_smart_orders": 7,
           "total_days_used": 1,
           "recent_actions": [
             {
@@ -1017,6 +1017,11 @@
               "t": "2026-12-04 12:26:08",
               "type": "mf_resolve",
               "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-04 12:26:44",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (1 Ürün)"
             }
           ],
           "health": {
