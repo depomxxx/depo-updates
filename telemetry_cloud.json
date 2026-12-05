@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 08:50:37",
+  "updated_at": "2026-12-05 08:51:00",
   "count": 7,
   "items": [
     {
@@ -1092,14 +1092,14 @@
       "hwid": "B446-9737-94C4",
       "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-05 08:50:37",
+      "last_seen_at": "2026-12-05 08:51:00",
       "last_action": "[DESKTOP-5PFFU5S] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-05",
       "today_searches": 3,
-      "today_cart_adds": 16,
+      "today_cart_adds": 21,
       "today_smart_orders": 14,
       "total_searches": 1404,
-      "total_cart_adds": 2140,
+      "total_cart_adds": 2145,
       "total_smart_orders": 34822,
       "total_days_used": 27,
       "pc_count": 10,
@@ -1394,27 +1394,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-05 08:50:37",
+          "last_seen_at": "2026-12-05 08:51:00",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-05",
           "today_searches": 3,
-          "today_cart_adds": 16,
+          "today_cart_adds": 21,
           "today_smart_orders": 14,
           "total_searches": 122,
-          "total_cart_adds": 474,
+          "total_cart_adds": 479,
           "total_smart_orders": 265,
           "total_days_used": 16,
           "recent_actions": [
-            {
-              "t": "2026-12-05 08:49:06",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-05 08:49:14",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-05 08:49:14",
               "type": "cart",
@@ -1477,6 +1467,16 @@
             },
             {
               "t": "2026-12-05 08:50:37",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-05 08:50:49",
+              "type": "cart",
+              "detail": "Sepete Ekle (NEVZAT): NOROGRIZOVIM I.M. 5 + 5 AMPU x5"
+            },
+            {
+              "t": "2026-12-05 08:51:00",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
