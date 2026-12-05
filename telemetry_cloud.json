@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 09:24:55",
+  "updated_at": "2026-12-05 09:25:24",
   "count": 7,
   "items": [
     {
@@ -1092,14 +1092,14 @@
       "hwid": "D719-CEB2-1542",
       "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-05 09:24:55",
-      "last_action": "[DESKTOP-M530BBB] Depo Sorgu: NOROGRIZOVIM 1000 MG 5 AMP.",
+      "last_seen_at": "2026-12-05 09:25:24",
+      "last_action": "[DESKTOP-M530BBB] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-05",
       "today_searches": 11,
-      "today_cart_adds": 48,
+      "today_cart_adds": 50,
       "today_smart_orders": 17,
       "total_searches": 1412,
-      "total_cart_adds": 2172,
+      "total_cart_adds": 2174,
       "total_smart_orders": 34825,
       "total_days_used": 28,
       "pc_count": 10,
@@ -1394,7 +1394,7 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-05 09:24:12",
+          "last_seen_at": "2026-12-05 09:25:12",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-05",
           "today_searches": 3,
@@ -1677,22 +1677,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-05 09:24:55",
-          "last_action": "Depo Sorgu: NOROGRIZOVIM 1000 MG 5 AMP.",
+          "last_seen_at": "2026-12-05 09:25:24",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-05",
           "today_searches": 8,
-          "today_cart_adds": 0,
+          "today_cart_adds": 2,
           "today_smart_orders": 3,
           "total_searches": 254,
-          "total_cart_adds": 217,
+          "total_cart_adds": 219,
           "total_smart_orders": 273,
           "total_days_used": 28,
           "recent_actions": [
-            {
-              "t": "2026-12-04 16:28:14",
-              "type": "search",
-              "detail": "Depo Sorgu: CARDOPAN 160 MG 28 FTB."
-            },
             {
               "t": "2026-12-04 16:58:05",
               "type": "search",
@@ -1762,6 +1757,11 @@
               "t": "2026-12-05 09:23:37",
               "type": "search",
               "detail": "Depo Sorgu: NOROGRIZOVIM 1000 MG 5 AMP."
+            },
+            {
+              "t": "2026-12-05 09:25:08",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
