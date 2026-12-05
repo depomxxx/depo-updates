@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 16:35:26",
+  "updated_at": "2026-12-05 16:36:05",
   "count": 7,
   "items": [
     {
@@ -1092,14 +1092,14 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-05 16:35:26",
-      "last_action": "[DESKTOP-OTHNDUE] Toplu Sepet (ALLIANCE): 7 Kalem",
+      "last_seen_at": "2026-12-05 16:36:05",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-05",
       "today_searches": 29,
-      "today_cart_adds": 64,
+      "today_cart_adds": 65,
       "today_smart_orders": 20,
       "total_searches": 1430,
-      "total_cart_adds": 2188,
+      "total_cart_adds": 2189,
       "total_smart_orders": 34828,
       "total_days_used": 28,
       "pc_count": 10,
@@ -1204,22 +1204,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-05 16:35:26",
-          "last_action": "Toplu Sepet (ALLIANCE): 7 Kalem",
+          "last_seen_at": "2026-12-05 16:36:05",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-05",
           "today_searches": 14,
-          "today_cart_adds": 4,
+          "today_cart_adds": 5,
           "today_smart_orders": 3,
           "total_searches": 715,
-          "total_cart_adds": 1060,
+          "total_cart_adds": 1061,
           "total_smart_orders": 1283,
           "total_days_used": 27,
           "recent_actions": [
-            {
-              "t": "2026-12-05 16:28:08",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): NEXSTEP 40 MG 28 TB x10"
-            },
             {
               "t": "2026-12-05 16:28:24",
               "type": "search",
@@ -1289,6 +1284,11 @@
               "t": "2026-12-05 16:30:28",
               "type": "cart",
               "detail": "Toplu Sepet (ALLIANCE): 7 Kalem"
+            },
+            {
+              "t": "2026-12-05 16:36:05",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
