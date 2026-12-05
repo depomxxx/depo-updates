@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 16:38:02",
+  "updated_at": "2026-12-05 16:38:16",
   "count": 7,
   "items": [
     {
@@ -1089,18 +1089,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-05 16:38:02",
-      "last_action": "[DESKTOP-5PFFU5S] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-05 16:38:16",
+      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları Yenileme (TRIA • 18 Kalem)",
       "today_date": "2026-12-05",
       "today_searches": 29,
       "today_cart_adds": 66,
-      "today_smart_orders": 21,
+      "today_smart_orders": 22,
       "total_searches": 1430,
       "total_cart_adds": 2190,
-      "total_smart_orders": 34829,
+      "total_smart_orders": 34830,
       "total_days_used": 28,
       "pc_count": 10,
       "devices": {
@@ -1204,22 +1204,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-05 16:36:33",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-05 16:38:16",
+          "last_action": "Günün Çıkışları Yenileme (TRIA • 18 Kalem)",
           "today_date": "2026-12-05",
           "today_searches": 14,
           "today_cart_adds": 6,
-          "today_smart_orders": 4,
+          "today_smart_orders": 5,
           "total_searches": 715,
           "total_cart_adds": 1062,
-          "total_smart_orders": 1284,
+          "total_smart_orders": 1285,
           "total_days_used": 27,
           "recent_actions": [
-            {
-              "t": "2026-12-05 16:28:27",
-              "type": "search",
-              "detail": "Depo Sorgu: NAPROSYN PLUS %10+5 50 GR JEL"
-            },
             {
               "t": "2026-12-05 16:28:53",
               "type": "search",
@@ -1289,6 +1284,11 @@
               "t": "2026-12-05 16:36:33",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-05 16:36:33",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 18 Kalem)"
             }
           ],
           "health": {}
