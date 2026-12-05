@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 09:22:18",
+  "updated_at": "2026-12-05 09:22:28",
   "count": 7,
   "items": [
     {
@@ -1089,18 +1089,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "B446-9737-94C4",
+      "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-05 09:22:18",
+      "last_seen_at": "2026-12-05 09:22:28",
       "last_action": "[DESKTOP-5PFFU5S] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-05",
       "today_searches": 3,
       "today_cart_adds": 48,
-      "today_smart_orders": 14,
+      "today_smart_orders": 16,
       "total_searches": 1404,
       "total_cart_adds": 2172,
-      "total_smart_orders": 34822,
+      "total_smart_orders": 34824,
       "total_days_used": 28,
       "pc_count": 10,
       "devices": {
@@ -1394,7 +1394,7 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-05 09:22:12",
+          "last_seen_at": "2026-12-05 09:22:28",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-05",
           "today_searches": 3,
@@ -1677,27 +1677,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-05 09:22:18",
-          "last_action": "Program Açık (Canlı)",
+          "last_seen_at": "2026-12-05 09:22:26",
+          "last_action": "Canlı MF Taraması",
           "today_date": "2026-12-05",
           "today_searches": 0,
           "today_cart_adds": 0,
-          "today_smart_orders": 0,
+          "today_smart_orders": 2,
           "total_searches": 246,
           "total_cart_adds": 217,
-          "total_smart_orders": 270,
+          "total_smart_orders": 272,
           "total_days_used": 28,
           "recent_actions": [
-            {
-              "t": "2026-12-04 13:45:46",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-04 13:45:57",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-12-04 13:45:58",
               "type": "mf_resolve",
@@ -1762,6 +1752,16 @@
               "t": "2026-12-04 16:59:09",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-05 09:22:25",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-05 09:22:25",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
             }
           ],
           "health": {}
