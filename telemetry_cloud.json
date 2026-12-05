@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 08:46:42",
+  "updated_at": "2026-12-05 08:47:03",
   "count": 7,
   "items": [
     {
@@ -1091,16 +1091,16 @@
       "status": "AKTIF",
       "hwid": "B446-9737-94C4",
       "last_pc_name": "DESKTOP-5PFFU5S",
-      "app_version": "1.9.26",
-      "last_seen_at": "2026-12-05 08:46:42",
-      "last_action": "Program Açık (Canlı)",
+      "app_version": "1.9.27",
+      "last_seen_at": "2026-12-05 08:47:03",
+      "last_action": "[DESKTOP-5PFFU5S] Canlı MF Sorgulama (2 Ürün)",
       "today_date": "2026-12-05",
-      "today_searches": 0,
+      "today_searches": 1,
       "today_cart_adds": 0,
-      "today_smart_orders": 0,
-      "total_searches": 1401,
+      "today_smart_orders": 3,
+      "total_searches": 1402,
       "total_cart_adds": 2124,
-      "total_smart_orders": 34808,
+      "total_smart_orders": 34811,
       "total_days_used": 27,
       "pc_count": 10,
       "devices": {
@@ -1393,38 +1393,18 @@
           "pc_name": "DESKTOP-5PFFU5S",
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
-          "app_version": "1.9.26",
-          "last_seen_at": "2026-12-05 08:46:42",
-          "last_action": "Program Açık (Canlı)",
+          "app_version": "1.9.27",
+          "last_seen_at": "2026-12-05 08:47:03",
+          "last_action": "Canlı MF Sorgulama (2 Ürün)",
           "today_date": "2026-12-05",
-          "today_searches": 0,
+          "today_searches": 1,
           "today_cart_adds": 0,
-          "today_smart_orders": 0,
-          "total_searches": 119,
+          "today_smart_orders": 3,
+          "total_searches": 120,
           "total_cart_adds": 458,
-          "total_smart_orders": 251,
+          "total_smart_orders": 254,
           "total_days_used": 16,
           "recent_actions": [
-            {
-              "t": "2026-12-01 10:27:12",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-01 10:27:59",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (35 Ürün)"
-            },
-            {
-              "t": "2026-12-01 10:28:00",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-01 10:28:08",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (3 Ürün)"
-            },
             {
               "t": "2026-12-01 10:28:39",
               "type": "cart",
@@ -1479,6 +1459,26 @@
               "t": "2026-12-03 09:00:55",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-05 08:46:49",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-05 08:46:49",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-05 08:46:53",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-05 08:46:56",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (2 Ürün)"
             }
           ],
           "health": {}
