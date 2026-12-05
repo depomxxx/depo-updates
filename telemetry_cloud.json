@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 08:49:42",
+  "updated_at": "2026-12-05 08:50:18",
   "count": 7,
   "items": [
     {
@@ -1092,15 +1092,15 @@
       "hwid": "B446-9737-94C4",
       "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-05 08:49:42",
+      "last_seen_at": "2026-12-05 08:50:18",
       "last_action": "[DESKTOP-5PFFU5S] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-05",
       "today_searches": 3,
-      "today_cart_adds": 8,
-      "today_smart_orders": 13,
+      "today_cart_adds": 12,
+      "today_smart_orders": 14,
       "total_searches": 1404,
-      "total_cart_adds": 2132,
-      "total_smart_orders": 34821,
+      "total_cart_adds": 2136,
+      "total_smart_orders": 34822,
       "total_days_used": 27,
       "pc_count": 10,
       "devices": {
@@ -1394,42 +1394,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-05 08:49:42",
+          "last_seen_at": "2026-12-05 08:50:18",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-05",
           "today_searches": 3,
-          "today_cart_adds": 8,
-          "today_smart_orders": 13,
+          "today_cart_adds": 12,
+          "today_smart_orders": 14,
           "total_searches": 122,
-          "total_cart_adds": 466,
-          "total_smart_orders": 264,
+          "total_cart_adds": 470,
+          "total_smart_orders": 265,
           "total_days_used": 16,
           "recent_actions": [
-            {
-              "t": "2026-12-05 08:47:20",
-              "type": "search",
-              "detail": "Depo Sorgu: CONCERTA 27 MG 30 TB .***"
-            },
-            {
-              "t": "2026-12-05 08:47:35",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-05 08:47:41",
-              "type": "cart",
-              "detail": "Sepete Ekle (SELCUK): CONCERTA 27 MG 30 TB. *** x2"
-            },
-            {
-              "t": "2026-12-05 08:48:00",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-05 08:48:02",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): DELTACORTRIL 5 MG 20 TB x50"
-            },
             {
               "t": "2026-12-05 08:48:52",
               "type": "smart_order",
@@ -1477,6 +1452,31 @@
             },
             {
               "t": "2026-12-05 08:49:42",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-05 08:49:42",
+              "type": "cart",
+              "detail": "Sepete Ekle (SELCUK): BRUFEN 600 MG 20 FILM TABLET x5"
+            },
+            {
+              "t": "2026-12-05 08:49:47",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (35 Ürün)"
+            },
+            {
+              "t": "2026-12-05 08:49:57",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-05 08:49:59",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): CITOLES 20 MG 28 FILM TABLET x20"
+            },
+            {
+              "t": "2026-12-05 08:50:18",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
