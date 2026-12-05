@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 17:04:12",
+  "updated_at": "2026-12-05 17:05:01",
   "count": 7,
   "items": [
     {
@@ -16,15 +16,15 @@
       "hwid": "E4F7-229A-BABD",
       "last_pc_name": "ChagriBeg",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-05 17:03:25",
-      "last_action": "[ChagriBeg] Canlı MF Sorgulama (12 Ürün)",
+      "last_seen_at": "2026-12-05 17:05:01",
+      "last_action": "[ChagriBeg] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-05",
       "today_searches": 0,
-      "today_cart_adds": 0,
-      "today_smart_orders": 6,
+      "today_cart_adds": 4,
+      "today_smart_orders": 7,
       "total_searches": 620,
-      "total_cart_adds": 1136,
-      "total_smart_orders": 1838,
+      "total_cart_adds": 1140,
+      "total_smart_orders": 1839,
       "total_days_used": 22,
       "pc_count": 3,
       "devices": {
@@ -223,37 +223,17 @@
           "desk_name": "ChagriBeg",
           "local_ip": "192.168.1.11",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-05 17:03:25",
-          "last_action": "Canlı MF Sorgulama (12 Ürün)",
+          "last_seen_at": "2026-12-05 17:05:01",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-05",
           "today_searches": 0,
-          "today_cart_adds": 0,
-          "today_smart_orders": 6,
+          "today_cart_adds": 4,
+          "today_smart_orders": 7,
           "total_searches": 115,
-          "total_cart_adds": 160,
-          "total_smart_orders": 515,
+          "total_cart_adds": 164,
+          "total_smart_orders": 516,
           "total_days_used": 20,
           "recent_actions": [
-            {
-              "t": "2026-12-04 15:14:24",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş Planlama"
-            },
-            {
-              "t": "2026-12-04 15:14:30",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş (TRIA • 927 Kalem)"
-            },
-            {
-              "t": "2026-12-04 15:14:30",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş Planlama"
-            },
-            {
-              "t": "2026-12-04 15:14:30",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-04 15:14:31",
               "type": "smart_order",
@@ -308,6 +288,26 @@
               "t": "2026-12-05 17:03:25",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (12 Ürün)"
+            },
+            {
+              "t": "2026-12-05 17:03:28",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (24 Ürün)"
+            },
+            {
+              "t": "2026-12-05 17:03:32",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-05 17:03:33",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): DİGOXİN-ASSOS TABLET 0.25 MG x1"
+            },
+            {
+              "t": "2026-12-05 17:03:36",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
