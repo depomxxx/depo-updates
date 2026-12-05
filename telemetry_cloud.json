@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 10:02:09",
+  "updated_at": "2026-12-05 10:02:10",
   "count": 7,
   "items": [
     {
@@ -1089,17 +1089,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "D719-CEB2-1542",
+      "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-05 10:01:23",
-      "last_action": "[DESKTOP-5PFFU5S] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-05 10:02:10",
+      "last_action": "[DESKTOP-M530BBB] Sepete Ekle (NEVZAT): NOROGRIZOVIM 5+5 I.M AMP. x5",
       "today_date": "2026-12-05",
       "today_searches": 13,
-      "today_cart_adds": 53,
+      "today_cart_adds": 56,
       "today_smart_orders": 17,
       "total_searches": 1414,
-      "total_cart_adds": 2177,
+      "total_cart_adds": 2180,
       "total_smart_orders": 34825,
       "total_days_used": 28,
       "pc_count": 10,
@@ -1394,27 +1394,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-05 10:01:23",
+          "last_seen_at": "2026-12-05 10:02:09",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-05",
           "today_searches": 5,
-          "today_cart_adds": 49,
+          "today_cart_adds": 52,
           "today_smart_orders": 14,
           "total_searches": 124,
-          "total_cart_adds": 507,
+          "total_cart_adds": 510,
           "total_smart_orders": 265,
           "total_days_used": 16,
           "recent_actions": [
-            {
-              "t": "2026-12-05 08:51:55",
-              "type": "cart",
-              "detail": "Sepete Ekle (NEVZAT): EXFORGE 5 MG/160MG 28 FILM K x15"
-            },
-            {
-              "t": "2026-12-05 08:52:07",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-05 08:52:08",
               "type": "cart",
@@ -1477,6 +1467,16 @@
             },
             {
               "t": "2026-12-05 10:01:23",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-05 10:01:23",
+              "type": "cart",
+              "detail": "Sepete Ekle (SELCUK): CONCERTA 27 MG 30 TB. *** x3"
+            },
+            {
+              "t": "2026-12-05 10:01:27",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
@@ -1677,7 +1677,7 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-05 10:01:10",
+          "last_seen_at": "2026-12-05 10:02:10",
           "last_action": "Sepete Ekle (NEVZAT): NOROGRIZOVIM 5+5 I.M AMP. x5",
           "today_date": "2026-12-05",
           "today_searches": 8,
