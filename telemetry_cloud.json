@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 08:48:52",
+  "updated_at": "2026-12-05 08:49:14",
   "count": 7,
   "items": [
     {
@@ -1092,15 +1092,15 @@
       "hwid": "B446-9737-94C4",
       "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-05 08:48:52",
-      "last_action": "[DESKTOP-5PFFU5S] Toplu Sipariş Planlama",
+      "last_seen_at": "2026-12-05 08:49:14",
+      "last_action": "[DESKTOP-5PFFU5S] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-05",
       "today_searches": 3,
-      "today_cart_adds": 5,
-      "today_smart_orders": 7,
+      "today_cart_adds": 6,
+      "today_smart_orders": 11,
       "total_searches": 1404,
-      "total_cart_adds": 2129,
-      "total_smart_orders": 34815,
+      "total_cart_adds": 2130,
+      "total_smart_orders": 34819,
       "total_days_used": 27,
       "pc_count": 10,
       "devices": {
@@ -1394,42 +1394,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-05 08:48:52",
-          "last_action": "Toplu Sipariş Planlama",
+          "last_seen_at": "2026-12-05 08:49:14",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-05",
           "today_searches": 3,
-          "today_cart_adds": 5,
-          "today_smart_orders": 7,
+          "today_cart_adds": 6,
+          "today_smart_orders": 11,
           "total_searches": 122,
-          "total_cart_adds": 463,
-          "total_smart_orders": 258,
+          "total_cart_adds": 464,
+          "total_smart_orders": 262,
           "total_days_used": 16,
           "recent_actions": [
-            {
-              "t": "2026-12-03 09:00:55",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-05 08:46:49",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-05 08:46:49",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-05 08:46:53",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-05 08:46:56",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (2 Ürün)"
-            },
             {
               "t": "2026-12-05 08:47:06",
               "type": "critical_stock",
@@ -1479,6 +1454,31 @@
               "t": "2026-12-05 08:48:52",
               "type": "smart_order",
               "detail": "Toplu Sipariş Planlama"
+            },
+            {
+              "t": "2026-12-05 08:48:52",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş (TRIA • 3 Kalem)"
+            },
+            {
+              "t": "2026-12-05 08:48:56",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş Planlama"
+            },
+            {
+              "t": "2026-12-05 08:49:04",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş (TRIA • 1000 Kalem)"
+            },
+            {
+              "t": "2026-12-05 08:49:06",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-05 08:49:14",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
