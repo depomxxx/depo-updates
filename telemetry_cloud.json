@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 09:48:36",
+  "updated_at": "2026-12-05 09:49:22",
   "count": 7,
   "items": [
     {
@@ -577,16 +577,16 @@
       "hwid": "F602-A07E-E462",
       "last_pc_name": "elçin",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-05 09:48:00",
-      "last_action": "Program Açık (Canlı)",
+      "last_seen_at": "2026-12-05 09:49:22",
+      "last_action": "[elçin] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-05",
       "today_searches": 0,
       "today_cart_adds": 0,
-      "today_smart_orders": 0,
+      "today_smart_orders": 1,
       "total_searches": 381,
       "total_cart_adds": 823,
       "total_days_used": 17,
-      "total_smart_orders": 4139,
+      "total_smart_orders": 4140,
       "pc_count": 6,
       "devices": {
         "2781-74E7-11C9": {
@@ -613,22 +613,17 @@
           "desk_name": "elçin",
           "local_ip": "192.168.1.50",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-05 09:48:00",
-          "last_action": "Program Açık (Canlı)",
+          "last_seen_at": "2026-12-05 09:49:22",
+          "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-05",
           "today_searches": 0,
           "today_cart_adds": 0,
-          "today_smart_orders": 0,
+          "today_smart_orders": 1,
           "total_searches": 27,
           "total_cart_adds": 28,
-          "total_smart_orders": 1918,
+          "total_smart_orders": 1919,
           "total_days_used": 5,
           "recent_actions": [
-            {
-              "t": "2026-11-30 17:11:52",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-11-30 17:12:04",
               "type": "mf_resolve",
@@ -698,6 +693,11 @@
               "t": "2026-12-04 14:38:12",
               "type": "search",
               "detail": "Depo Sorgu: FERRUM 100 MG 5 ML 20 FLK."
+            },
+            {
+              "t": "2026-12-05 09:48:07",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ],
           "health": {}
