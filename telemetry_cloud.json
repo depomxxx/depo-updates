@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 08:50:18",
+  "updated_at": "2026-12-05 08:50:37",
   "count": 7,
   "items": [
     {
@@ -1092,14 +1092,14 @@
       "hwid": "B446-9737-94C4",
       "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-05 08:50:18",
+      "last_seen_at": "2026-12-05 08:50:37",
       "last_action": "[DESKTOP-5PFFU5S] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-05",
       "today_searches": 3,
-      "today_cart_adds": 12,
+      "today_cart_adds": 16,
       "today_smart_orders": 14,
       "total_searches": 1404,
-      "total_cart_adds": 2136,
+      "total_cart_adds": 2140,
       "total_smart_orders": 34822,
       "total_days_used": 27,
       "pc_count": 10,
@@ -1394,37 +1394,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-05 08:50:18",
+          "last_seen_at": "2026-12-05 08:50:37",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-05",
           "today_searches": 3,
-          "today_cart_adds": 12,
+          "today_cart_adds": 16,
           "today_smart_orders": 14,
           "total_searches": 122,
-          "total_cart_adds": 470,
+          "total_cart_adds": 474,
           "total_smart_orders": 265,
           "total_days_used": 16,
           "recent_actions": [
-            {
-              "t": "2026-12-05 08:48:52",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş Planlama"
-            },
-            {
-              "t": "2026-12-05 08:48:52",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş (TRIA • 3 Kalem)"
-            },
-            {
-              "t": "2026-12-05 08:48:56",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş Planlama"
-            },
-            {
-              "t": "2026-12-05 08:49:04",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş (TRIA • 1000 Kalem)"
-            },
             {
               "t": "2026-12-05 08:49:06",
               "type": "mf_resolve",
@@ -1477,6 +1457,26 @@
             },
             {
               "t": "2026-12-05 08:50:18",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-05 08:50:19",
+              "type": "cart",
+              "detail": "Sepete Ekle (SELCUK): CITOLES 20 MG 28 FILM TABLET x5"
+            },
+            {
+              "t": "2026-12-05 08:50:27",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-05 08:50:28",
+              "type": "cart",
+              "detail": "Sepete Ekle (NEVZAT): KREVAL FORTE 15 MG/5 ML SURU x10"
+            },
+            {
+              "t": "2026-12-05 08:50:37",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
