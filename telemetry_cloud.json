@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 16:28:51",
+  "updated_at": "2026-12-05 16:28:53",
   "count": 7,
   "items": [
     {
@@ -1092,13 +1092,13 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-05 16:28:27",
-      "last_action": "[DESKTOP-OTHNDUE] Depo Sorgu: NAPROSYN PLUS %10+5 50 GR JEL",
+      "last_seen_at": "2026-12-05 16:28:53",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-05",
-      "today_searches": 19,
+      "today_searches": 20,
       "today_cart_adds": 62,
       "today_smart_orders": 20,
-      "total_searches": 1420,
+      "total_searches": 1421,
       "total_cart_adds": 2186,
       "total_smart_orders": 34828,
       "total_days_used": 28,
@@ -1204,22 +1204,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-05 16:28:27",
-          "last_action": "Depo Sorgu: NAPROSYN PLUS %10+5 50 GR JEL",
+          "last_seen_at": "2026-12-05 16:28:53",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-05",
-          "today_searches": 4,
+          "today_searches": 5,
           "today_cart_adds": 2,
           "today_smart_orders": 3,
-          "total_searches": 705,
+          "total_searches": 706,
           "total_cart_adds": 1058,
           "total_smart_orders": 1283,
           "total_days_used": 27,
           "recent_actions": [
-            {
-              "t": "2026-12-04 18:11:48",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-04 18:12:18",
               "type": "cart",
@@ -1289,6 +1284,11 @@
               "t": "2026-12-05 16:28:27",
               "type": "search",
               "detail": "Depo Sorgu: NAPROSYN PLUS %10+5 50 GR JEL"
+            },
+            {
+              "t": "2026-12-05 16:28:53",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
