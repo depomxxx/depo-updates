@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 16:33:20",
+  "updated_at": "2026-12-07 16:31:38",
   "count": 7,
   "items": [
     {
@@ -1092,14 +1092,14 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-07 16:30:07",
-      "last_action": "[DESKTOP-OTHNDUE] Depo Sorgu: SEROQUEL 100 MG 30 TB.",
+      "last_seen_at": "2026-12-07 16:31:38",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-07",
       "today_searches": 50,
-      "today_cart_adds": 162,
+      "today_cart_adds": 166,
       "today_smart_orders": 95,
       "total_searches": 1480,
-      "total_cart_adds": 2352,
+      "total_cart_adds": 2356,
       "total_smart_orders": 34925,
       "total_days_used": 29,
       "pc_count": 10,
@@ -1204,32 +1204,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-07 16:30:07",
-          "last_action": "Depo Sorgu: SEROQUEL 100 MG 30 TB.",
+          "last_seen_at": "2026-12-07 16:31:38",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-07",
           "today_searches": 36,
-          "today_cart_adds": 64,
+          "today_cart_adds": 68,
           "today_smart_orders": 74,
           "total_searches": 751,
-          "total_cart_adds": 1126,
+          "total_cart_adds": 1130,
           "total_smart_orders": 1359,
           "total_days_used": 28,
           "recent_actions": [
-            {
-              "t": "2026-12-07 16:24:10",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-07 16:24:21",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 63 Kalem)"
-            },
-            {
-              "t": "2026-12-07 16:24:32",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-07 16:24:40",
               "type": "search",
@@ -1289,6 +1274,21 @@
               "t": "2026-12-07 16:30:07",
               "type": "search",
               "detail": "Depo Sorgu: SEROQUEL 100 MG 30 TB."
+            },
+            {
+              "t": "2026-12-07 16:30:15",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-07 16:30:17",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): SEROQUEL 100 MG 30 TB x3"
+            },
+            {
+              "t": "2026-12-07 16:30:23",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
