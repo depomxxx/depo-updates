@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 10:42:25",
+  "updated_at": "2026-12-07 10:45:00",
   "count": 7,
   "items": [
     {
@@ -2317,11 +2317,11 @@
       "hwid": "4F8E-903D-4844",
       "last_pc_name": "DESKTOP-T4EAUS3",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-07 10:44:39",
+      "last_seen_at": "2026-12-07 10:45:00",
       "last_action": "[DESKTOP-T4EAUS3] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-07",
-      "today_searches": 2,
-      "today_cart_adds": 2,
+      "today_searches": 4,
+      "today_cart_adds": 3,
       "today_smart_orders": 3,
       "total_searches": 307,
       "total_cart_adds": 998,
@@ -2409,32 +2409,17 @@
           "desk_name": "DESKTOP-T4EAUS3",
           "local_ip": "192.168.1.41",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-07 10:44:39",
+          "last_seen_at": "2026-12-07 10:45:00",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-07",
-          "today_searches": 2,
-          "today_cart_adds": 2,
+          "today_searches": 4,
+          "today_cart_adds": 3,
           "today_smart_orders": 3,
           "total_searches": 203,
           "total_cart_adds": 684,
           "total_smart_orders": 612,
           "total_days_used": 23,
           "recent_actions": [
-            {
-              "t": "2026-12-04 17:19:38",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (11 Ürün)"
-            },
-            {
-              "t": "2026-12-04 17:19:54",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-04 17:20:26",
-              "type": "cart",
-              "detail": "Toplu Sepet (ISKOOP): 9 Kalem"
-            },
             {
               "t": "2026-12-04 17:20:44",
               "type": "cart",
@@ -2492,6 +2477,21 @@
             },
             {
               "t": "2026-12-07 09:04:47",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-07 10:44:48",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-07 10:44:50",
+              "type": "search",
+              "detail": "Depo Sorgu: IRBECOR PLUS 300/12.5 MG 28 FT"
+            },
+            {
+              "t": "2026-12-07 10:45:00",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
