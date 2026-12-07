@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 11:12:40",
+  "updated_at": "2026-12-07 11:13:01",
   "count": 7,
   "items": [
     {
@@ -1089,18 +1089,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-07 11:12:40",
-      "last_action": "[DESKTOP-M530BBB] Eczatrend Katılım: AUGMENTIN ES 600 MG 100 ML SUS x10",
+      "last_seen_at": "2026-12-07 11:13:01",
+      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları Yenileme (TRIA • 19 Kalem)",
       "today_date": "2026-12-07",
       "today_searches": 10,
       "today_cart_adds": 111,
-      "today_smart_orders": 46,
+      "today_smart_orders": 48,
       "total_searches": 1440,
       "total_cart_adds": 2301,
-      "total_smart_orders": 34876,
+      "total_smart_orders": 34878,
       "total_days_used": 29,
       "pc_count": 10,
       "devices": {
@@ -1204,27 +1204,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-07 11:11:30",
+          "last_seen_at": "2026-12-07 11:13:01",
           "last_action": "Günün Çıkışları Yenileme (TRIA • 19 Kalem)",
           "today_date": "2026-12-07",
           "today_searches": 2,
           "today_cart_adds": 19,
-          "today_smart_orders": 25,
+          "today_smart_orders": 27,
           "total_searches": 717,
           "total_cart_adds": 1081,
-          "total_smart_orders": 1310,
+          "total_smart_orders": 1312,
           "total_days_used": 28,
           "recent_actions": [
-            {
-              "t": "2026-12-07 10:15:37",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-07 10:15:41",
-              "type": "search",
-              "detail": "Depo Sorgu: ANESTOL %5 30 GR POM."
-            },
             {
               "t": "2026-12-07 10:24:07",
               "type": "critical_stock",
@@ -1287,6 +1277,16 @@
             },
             {
               "t": "2026-12-07 11:09:46",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 19 Kalem)"
+            },
+            {
+              "t": "2026-12-07 11:11:38",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-07 11:11:38",
               "type": "critical_stock",
               "detail": "Günün Çıkışları Yenileme (TRIA • 19 Kalem)"
             }
