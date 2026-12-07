@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 17:37:00",
+  "updated_at": "2026-12-07 17:35:23",
   "count": 7,
   "items": [
     {
@@ -1092,15 +1092,15 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-07 17:34:10",
-      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları Yenileme (TRIA • 69 Kalem)",
+      "last_seen_at": "2026-12-07 17:35:23",
+      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-07",
       "today_searches": 56,
       "today_cart_adds": 172,
-      "today_smart_orders": 103,
+      "today_smart_orders": 106,
       "total_searches": 1486,
       "total_cart_adds": 2362,
-      "total_smart_orders": 34933,
+      "total_smart_orders": 34936,
       "total_days_used": 29,
       "pc_count": 10,
       "devices": {
@@ -1204,32 +1204,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-07 17:34:10",
-          "last_action": "Günün Çıkışları Yenileme (TRIA • 69 Kalem)",
+          "last_seen_at": "2026-12-07 17:35:23",
+          "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-07",
           "today_searches": 42,
           "today_cart_adds": 74,
-          "today_smart_orders": 82,
+          "today_smart_orders": 85,
           "total_searches": 757,
           "total_cart_adds": 1136,
-          "total_smart_orders": 1367,
+          "total_smart_orders": 1370,
           "total_days_used": 28,
           "recent_actions": [
-            {
-              "t": "2026-12-07 16:53:32",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): CLINDOXYL JEL 25G TÜP/KUTU x1"
-            },
-            {
-              "t": "2026-12-07 17:19:12",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-07 17:19:12",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 69 Kalem)"
-            },
             {
               "t": "2026-12-07 17:19:16",
               "type": "search",
@@ -1289,6 +1274,21 @@
               "t": "2026-12-07 17:23:22",
               "type": "critical_stock",
               "detail": "Günün Çıkışları Yenileme (TRIA • 69 Kalem)"
+            },
+            {
+              "t": "2026-12-07 17:34:10",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-07 17:34:10",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 69 Kalem)"
+            },
+            {
+              "t": "2026-12-07 17:35:23",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ],
           "health": {}
