@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 17:19:27",
+  "updated_at": "2026-12-07 17:19:39",
   "count": 7,
   "items": [
     {
@@ -1092,14 +1092,14 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-07 17:19:20",
-      "last_action": "[DESKTOP-OTHNDUE] Depo Sorgu: BEKUNIS 3/5 MG 30 FTB.",
+      "last_seen_at": "2026-12-07 17:19:39",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Sorgu: TETRA 500 MG 16 CAP.",
       "today_date": "2026-12-07",
-      "today_searches": 54,
-      "today_cart_adds": 168,
+      "today_searches": 56,
+      "today_cart_adds": 170,
       "today_smart_orders": 99,
-      "total_searches": 1484,
-      "total_cart_adds": 2358,
+      "total_searches": 1486,
+      "total_cart_adds": 2360,
       "total_smart_orders": 34929,
       "total_days_used": 29,
       "pc_count": 10,
@@ -1204,37 +1204,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-07 17:19:20",
-          "last_action": "Depo Sorgu: BEKUNIS 3/5 MG 30 FTB.",
+          "last_seen_at": "2026-12-07 17:19:39",
+          "last_action": "Depo Sorgu: TETRA 500 MG 16 CAP.",
           "today_date": "2026-12-07",
-          "today_searches": 40,
-          "today_cart_adds": 70,
+          "today_searches": 42,
+          "today_cart_adds": 72,
           "today_smart_orders": 78,
-          "total_searches": 755,
-          "total_cart_adds": 1132,
+          "total_searches": 757,
+          "total_cart_adds": 1134,
           "total_smart_orders": 1363,
           "total_days_used": 28,
           "recent_actions": [
-            {
-              "t": "2026-12-07 16:30:00",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-07 16:30:07",
-              "type": "search",
-              "detail": "Depo Sorgu: SEROQUEL 100 MG 30 TB."
-            },
-            {
-              "t": "2026-12-07 16:30:15",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-07 16:30:17",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): SEROQUEL 100 MG 30 TB x3"
-            },
             {
               "t": "2026-12-07 16:30:23",
               "type": "cart",
@@ -1289,6 +1269,26 @@
               "t": "2026-12-07 17:19:20",
               "type": "search",
               "detail": "Depo Sorgu: BEKUNIS 3/5 MG 30 FTB."
+            },
+            {
+              "t": "2026-12-07 17:19:32",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-07 17:19:34",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): BEKUNİS KAPLI TABLET 3 MG/5M x2"
+            },
+            {
+              "t": "2026-12-07 17:19:37",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-07 17:19:39",
+              "type": "search",
+              "detail": "Depo Sorgu: TETRA 500 MG 16 CAP."
             }
           ],
           "health": {}
