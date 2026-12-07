@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 11:38:47",
+  "updated_at": "2026-12-07 11:39:01",
   "count": 7,
   "items": [
     {
@@ -1089,16 +1089,16 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "5834-FAC9-B71F",
-      "last_pc_name": "DESKTOP-OTHNDUE",
+      "hwid": "D719-CEB2-1542",
+      "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-07 11:38:47",
-      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları Yenileme (TRIA • 20 Kalem)",
+      "last_seen_at": "2026-12-07 11:39:01",
+      "last_action": "[DESKTOP-M530BBB] Depo Fiyat Sorgulama",
       "today_date": "2026-12-07",
-      "today_searches": 14,
+      "today_searches": 15,
       "today_cart_adds": 115,
       "today_smart_orders": 52,
-      "total_searches": 1444,
+      "total_searches": 1445,
       "total_cart_adds": 2305,
       "total_smart_orders": 34882,
       "total_days_used": 29,
@@ -1394,7 +1394,7 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-07 11:38:39",
+          "last_seen_at": "2026-12-07 11:38:54",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-07",
           "today_searches": 12,
@@ -1677,22 +1677,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-07 11:38:30",
-          "last_action": "Eczatrend Katılım: AUGMENTIN ES 600 MG 100 ML SUS x10",
+          "last_seen_at": "2026-12-07 11:39:01",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-07",
-          "today_searches": 0,
+          "today_searches": 1,
           "today_cart_adds": 12,
           "today_smart_orders": 4,
-          "total_searches": 254,
+          "total_searches": 255,
           "total_cart_adds": 233,
           "total_smart_orders": 277,
           "total_days_used": 29,
           "recent_actions": [
-            {
-              "t": "2026-12-07 09:36:47",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-12-07 09:36:48",
               "type": "mf_resolve",
@@ -1762,6 +1757,11 @@
               "t": "2026-12-07 09:46:45",
               "type": "cart",
               "detail": "Eczatrend Katılım: AUGMENTIN ES 600 MG 100 ML SUS x10"
+            },
+            {
+              "t": "2026-12-07 11:39:01",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
