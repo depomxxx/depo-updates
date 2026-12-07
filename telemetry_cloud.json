@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 10:15:09",
+  "updated_at": "2026-12-07 10:15:37",
   "count": 7,
   "items": [
     {
@@ -1089,17 +1089,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-07 10:15:12",
-      "last_action": "[DESKTOP-5PFFU5S] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-07 10:15:37",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-07",
-      "today_searches": 0,
-      "today_cart_adds": 38,
+      "today_searches": 1,
+      "today_cart_adds": 39,
       "today_smart_orders": 34,
-      "total_searches": 1430,
-      "total_cart_adds": 2228,
+      "total_searches": 1431,
+      "total_cart_adds": 2229,
       "total_smart_orders": 34864,
       "total_days_used": 29,
       "pc_count": 10,
@@ -1204,22 +1204,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-07 10:15:10",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-07 10:15:37",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-07",
-          "today_searches": 0,
-          "today_cart_adds": 12,
+          "today_searches": 1,
+          "today_cart_adds": 13,
           "today_smart_orders": 17,
-          "total_searches": 715,
-          "total_cart_adds": 1074,
+          "total_searches": 716,
+          "total_cart_adds": 1075,
           "total_smart_orders": 1302,
           "total_days_used": 28,
           "recent_actions": [
-            {
-              "t": "2026-12-07 09:55:43",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-07 09:56:03",
               "type": "critical_stock",
@@ -1289,6 +1284,11 @@
               "t": "2026-12-07 10:15:00",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-07 10:15:37",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
