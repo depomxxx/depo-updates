@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 15:25:32",
+  "updated_at": "2026-12-07 15:25:35",
   "count": 7,
   "items": [
     {
@@ -1092,13 +1092,13 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-07 15:25:10",
-      "last_action": "[DESKTOP-OTHNDUE] Depo Sorgu: ETREXIN %2+0.05 30 GR JEL",
+      "last_seen_at": "2026-12-07 15:25:35",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-07",
-      "today_searches": 40,
+      "today_searches": 41,
       "today_cart_adds": 139,
       "today_smart_orders": 78,
-      "total_searches": 1470,
+      "total_searches": 1471,
       "total_cart_adds": 2329,
       "total_smart_orders": 34908,
       "total_days_used": 29,
@@ -1204,22 +1204,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-07 15:25:10",
-          "last_action": "Depo Sorgu: ETREXIN %2+0.05 30 GR JEL",
+          "last_seen_at": "2026-12-07 15:25:35",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-07",
-          "today_searches": 26,
+          "today_searches": 27,
           "today_cart_adds": 41,
           "today_smart_orders": 57,
-          "total_searches": 741,
+          "total_searches": 742,
           "total_cart_adds": 1103,
           "total_smart_orders": 1342,
           "total_days_used": 28,
           "recent_actions": [
-            {
-              "t": "2026-12-07 15:05:41",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 46 Kalem)"
-            },
             {
               "t": "2026-12-07 15:22:48",
               "type": "critical_stock",
@@ -1289,6 +1284,11 @@
               "t": "2026-12-07 15:25:10",
               "type": "search",
               "detail": "Depo Sorgu: ETREXIN %2+0.05 30 GR JEL"
+            },
+            {
+              "t": "2026-12-07 15:25:35",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
