@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 13:58:12",
+  "updated_at": "2026-12-07 14:00:35",
   "count": 7,
   "items": [
     {
@@ -2317,12 +2317,12 @@
       "hwid": "4F8E-903D-4844",
       "last_pc_name": "DESKTOP-T4EAUS3",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-07 13:59:57",
-      "last_action": "[DESKTOP-T4EAUS3] Canlı MF Sorgulama (30 Ürün)",
+      "last_seen_at": "2026-12-07 14:00:35",
+      "last_action": "[DESKTOP-T4EAUS3] Toplu Sepet (ISKOOP): 8 Kalem",
       "today_date": "2026-12-07",
       "today_searches": 12,
-      "today_cart_adds": 21,
-      "today_smart_orders": 13,
+      "today_cart_adds": 22,
+      "today_smart_orders": 15,
       "total_searches": 307,
       "total_cart_adds": 998,
       "total_days_used": 23,
@@ -2409,32 +2409,17 @@
           "desk_name": "DESKTOP-T4EAUS3",
           "local_ip": "192.168.1.41",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-07 13:59:57",
-          "last_action": "Canlı MF Sorgulama (30 Ürün)",
+          "last_seen_at": "2026-12-07 14:00:35",
+          "last_action": "Toplu Sepet (ISKOOP): 8 Kalem",
           "today_date": "2026-12-07",
           "today_searches": 12,
-          "today_cart_adds": 21,
-          "today_smart_orders": 13,
+          "today_cart_adds": 22,
+          "today_smart_orders": 15,
           "total_searches": 203,
           "total_cart_adds": 684,
           "total_smart_orders": 612,
           "total_days_used": 23,
           "recent_actions": [
-            {
-              "t": "2026-12-07 11:43:29",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-07 11:43:33",
-              "type": "cart",
-              "detail": "Toplu Sepet (ALLIANCE): 1 Kalem"
-            },
-            {
-              "t": "2026-12-07 11:43:36",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-07 11:43:59",
               "type": "mf_resolve",
@@ -2494,6 +2479,21 @@
               "t": "2026-12-07 13:59:57",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (30 Ürün)"
+            },
+            {
+              "t": "2026-12-07 13:59:57",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-07 14:00:12",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (18 Ürün)"
+            },
+            {
+              "t": "2026-12-07 14:00:35",
+              "type": "cart",
+              "detail": "Toplu Sepet (ISKOOP): 8 Kalem"
             }
           ],
           "health": {}
