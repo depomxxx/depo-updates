@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 08:41:00",
+  "updated_at": "2026-12-07 08:41:49",
   "count": 7,
   "items": [
     {
@@ -1092,15 +1092,15 @@
       "hwid": "D719-CEB2-1542",
       "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-07 08:40:26",
-      "last_action": "Program Açık (Canlı)",
+      "last_seen_at": "2026-12-07 08:41:49",
+      "last_action": "[DESKTOP-M530BBB] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-07",
       "today_searches": 0,
       "today_cart_adds": 0,
-      "today_smart_orders": 0,
+      "today_smart_orders": 1,
       "total_searches": 1430,
       "total_cart_adds": 2190,
-      "total_smart_orders": 34830,
+      "total_smart_orders": 34831,
       "total_days_used": 29,
       "pc_count": 10,
       "devices": {
@@ -1677,22 +1677,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-07 08:40:26",
-          "last_action": "Program Açık (Canlı)",
+          "last_seen_at": "2026-12-07 08:41:49",
+          "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-07",
           "today_searches": 0,
           "today_cart_adds": 0,
-          "today_smart_orders": 0,
+          "today_smart_orders": 1,
           "total_searches": 254,
           "total_cart_adds": 221,
-          "total_smart_orders": 273,
+          "total_smart_orders": 274,
           "total_days_used": 29,
           "recent_actions": [
-            {
-              "t": "2026-12-04 16:58:12",
-              "type": "search",
-              "detail": "Depo Sorgu: COLNAR 20 MG 28 FTB."
-            },
             {
               "t": "2026-12-04 16:59:09",
               "type": "cart",
@@ -1762,6 +1757,11 @@
               "t": "2026-12-05 09:25:42",
               "type": "cart",
               "detail": "Sepete Ekle (NEVZAT): NOROGRIZOVIM 5+5 I.M AMP. x5"
+            },
+            {
+              "t": "2026-12-07 08:40:33",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ],
           "health": {}
