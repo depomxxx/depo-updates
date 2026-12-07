@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 12:09:32",
+  "updated_at": "2026-12-07 12:07:15",
   "count": 7,
   "items": [
     {
@@ -1092,15 +1092,15 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-07 12:06:54",
-      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-07 12:07:15",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-07",
-      "today_searches": 16,
-      "today_cart_adds": 117,
-      "today_smart_orders": 53,
-      "total_searches": 1446,
-      "total_cart_adds": 2307,
-      "total_smart_orders": 34883,
+      "today_searches": 18,
+      "today_cart_adds": 118,
+      "today_smart_orders": 54,
+      "total_searches": 1448,
+      "total_cart_adds": 2308,
+      "total_smart_orders": 34884,
       "total_days_used": 29,
       "pc_count": 10,
       "devices": {
@@ -1204,37 +1204,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-07 12:06:54",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-07 12:07:15",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-07",
-          "today_searches": 2,
-          "today_cart_adds": 19,
-          "today_smart_orders": 32,
-          "total_searches": 717,
-          "total_cart_adds": 1081,
-          "total_smart_orders": 1317,
+          "today_searches": 4,
+          "today_cart_adds": 20,
+          "today_smart_orders": 33,
+          "total_searches": 719,
+          "total_cart_adds": 1082,
+          "total_smart_orders": 1318,
           "total_days_used": 28,
           "recent_actions": [
-            {
-              "t": "2026-12-07 10:55:07",
-              "type": "cart",
-              "detail": "Toplu Sepet (ALLIANCE): 1 Kalem"
-            },
-            {
-              "t": "2026-12-07 10:55:09",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-07 11:05:23",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-07 11:05:24",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 18 Kalem)"
-            },
             {
               "t": "2026-12-07 11:05:32",
               "type": "cart",
@@ -1289,6 +1269,26 @@
               "t": "2026-12-07 12:06:54",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-07 12:06:54",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 23 Kalem)"
+            },
+            {
+              "t": "2026-12-07 12:07:00",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-07 12:07:04",
+              "type": "search",
+              "detail": "Depo Sorgu: RICUS 1 MG 20 FTB."
+            },
+            {
+              "t": "2026-12-07 12:07:15",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
