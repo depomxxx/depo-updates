@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 13:47:05",
+  "updated_at": "2026-12-07 13:49:38",
   "count": 7,
   "items": [
     {
@@ -2317,11 +2317,11 @@
       "hwid": "4F8E-903D-4844",
       "last_pc_name": "DESKTOP-T4EAUS3",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-07 13:47:30",
-      "last_action": "[DESKTOP-T4EAUS3] Depo Fiyat Sorgulama",
+      "last_seen_at": "2026-12-07 13:49:38",
+      "last_action": "[DESKTOP-T4EAUS3] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-07",
-      "today_searches": 11,
-      "today_cart_adds": 18,
+      "today_searches": 12,
+      "today_cart_adds": 20,
       "today_smart_orders": 9,
       "total_searches": 307,
       "total_cart_adds": 998,
@@ -2409,27 +2409,17 @@
           "desk_name": "DESKTOP-T4EAUS3",
           "local_ip": "192.168.1.41",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-07 13:47:30",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-07 13:49:38",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-07",
-          "today_searches": 11,
-          "today_cart_adds": 18,
+          "today_searches": 12,
+          "today_cart_adds": 20,
           "today_smart_orders": 9,
           "total_searches": 203,
           "total_cart_adds": 684,
           "total_smart_orders": 612,
           "total_days_used": 23,
           "recent_actions": [
-            {
-              "t": "2026-12-07 11:11:18",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-07 11:31:29",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-07 11:31:32",
               "type": "search",
@@ -2494,6 +2484,16 @@
               "t": "2026-12-07 13:47:30",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-07 13:47:33",
+              "type": "search",
+              "detail": "Depo Sorgu: OCEAN FISH OIL ORANGE 150 ML"
+            },
+            {
+              "t": "2026-12-07 13:47:39",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
