@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 15:29:39",
+  "updated_at": "2026-12-07 15:28:14",
   "count": 7,
   "items": [
     {
@@ -1092,15 +1092,15 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-07 15:26:44",
-      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-07 15:28:14",
+      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları Yenileme (TRIA • 52 Kalem)",
       "today_date": "2026-12-07",
       "today_searches": 42,
       "today_cart_adds": 143,
-      "today_smart_orders": 79,
+      "today_smart_orders": 80,
       "total_searches": 1472,
       "total_cart_adds": 2333,
-      "total_smart_orders": 34909,
+      "total_smart_orders": 34910,
       "total_days_used": 29,
       "pc_count": 10,
       "devices": {
@@ -1204,22 +1204,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-07 15:26:44",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-07 15:28:14",
+          "last_action": "Günün Çıkışları Yenileme (TRIA • 52 Kalem)",
           "today_date": "2026-12-07",
           "today_searches": 28,
           "today_cart_adds": 45,
-          "today_smart_orders": 58,
+          "today_smart_orders": 59,
           "total_searches": 743,
           "total_cart_adds": 1107,
-          "total_smart_orders": 1343,
+          "total_smart_orders": 1344,
           "total_days_used": 28,
           "recent_actions": [
-            {
-              "t": "2026-12-07 15:23:24",
-              "type": "search",
-              "detail": "Depo Sorgu: SELECTRA 100 MG 28 FTB."
-            },
             {
               "t": "2026-12-07 15:24:15",
               "type": "search",
@@ -1289,6 +1284,11 @@
               "t": "2026-12-07 15:26:44",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-07 15:26:44",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 52 Kalem)"
             }
           ],
           "health": {}
