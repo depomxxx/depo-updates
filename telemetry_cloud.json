@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 17:20:54",
+  "updated_at": "2026-12-07 17:21:17",
   "count": 7,
   "items": [
     {
@@ -2317,11 +2317,11 @@
       "hwid": "4F8E-903D-4844",
       "last_pc_name": "DESKTOP-T4EAUS3",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-07 17:20:54",
+      "last_seen_at": "2026-12-07 17:21:17",
       "last_action": "[DESKTOP-T4EAUS3] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-07",
       "today_searches": 12,
-      "today_cart_adds": 38,
+      "today_cart_adds": 39,
       "today_smart_orders": 23,
       "total_searches": 307,
       "total_cart_adds": 998,
@@ -2409,22 +2409,17 @@
           "desk_name": "DESKTOP-T4EAUS3",
           "local_ip": "192.168.1.41",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-07 17:20:54",
+          "last_seen_at": "2026-12-07 17:21:17",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-07",
           "today_searches": 12,
-          "today_cart_adds": 38,
+          "today_cart_adds": 39,
           "today_smart_orders": 23,
           "total_searches": 203,
           "total_cart_adds": 684,
           "total_smart_orders": 612,
           "total_days_used": 23,
           "recent_actions": [
-            {
-              "t": "2026-12-07 17:16:26",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (BOTANIK • 86 Kalem)"
-            },
             {
               "t": "2026-12-07 17:16:26",
               "type": "mf_resolve",
@@ -2492,6 +2487,11 @@
             },
             {
               "t": "2026-12-07 17:20:26",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-07 17:21:17",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
