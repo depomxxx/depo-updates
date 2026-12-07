@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 11:41:24",
+  "updated_at": "2026-12-07 11:43:59",
   "count": 7,
   "items": [
     {
@@ -2317,12 +2317,12 @@
       "hwid": "4F8E-903D-4844",
       "last_pc_name": "DESKTOP-T4EAUS3",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-07 11:43:27",
-      "last_action": "[DESKTOP-T4EAUS3] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-07 11:43:59",
+      "last_action": "[DESKTOP-T4EAUS3] Canlı MF Sorgulama (30 Ürün)",
       "today_date": "2026-12-07",
       "today_searches": 10,
-      "today_cart_adds": 14,
-      "today_smart_orders": 4,
+      "today_cart_adds": 17,
+      "today_smart_orders": 7,
       "total_searches": 307,
       "total_cart_adds": 998,
       "total_days_used": 23,
@@ -2409,47 +2409,17 @@
           "desk_name": "DESKTOP-T4EAUS3",
           "local_ip": "192.168.1.41",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-07 11:43:27",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-07 11:43:59",
+          "last_action": "Canlı MF Sorgulama (30 Ürün)",
           "today_date": "2026-12-07",
           "today_searches": 10,
-          "today_cart_adds": 14,
-          "today_smart_orders": 4,
+          "today_cart_adds": 17,
+          "today_smart_orders": 7,
           "total_searches": 203,
           "total_cart_adds": 684,
           "total_smart_orders": 612,
           "total_days_used": 23,
           "recent_actions": [
-            {
-              "t": "2026-12-07 10:44:50",
-              "type": "search",
-              "detail": "Depo Sorgu: IRBECOR PLUS 300/12.5 MG 28 FT"
-            },
-            {
-              "t": "2026-12-07 10:45:00",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-07 11:05:30",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-07 11:05:33",
-              "type": "search",
-              "detail": "Depo Sorgu: SEF 500 MG 16 TB."
-            },
-            {
-              "t": "2026-12-07 11:05:35",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-07 11:05:38",
-              "type": "search",
-              "detail": "Depo Sorgu: SEF 500 MG 16 TB."
-            },
             {
               "t": "2026-12-07 11:05:43",
               "type": "cart",
@@ -2494,6 +2464,36 @@
               "t": "2026-12-07 11:43:27",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-07 11:43:27",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (BOTANIK • 39 Kalem)"
+            },
+            {
+              "t": "2026-12-07 11:43:27",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-07 11:43:29",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-07 11:43:33",
+              "type": "cart",
+              "detail": "Toplu Sepet (ALLIANCE): 1 Kalem"
+            },
+            {
+              "t": "2026-12-07 11:43:36",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-07 11:43:59",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (30 Ürün)"
             }
           ],
           "health": {}
