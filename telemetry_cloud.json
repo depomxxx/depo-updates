@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 10:13:47",
+  "updated_at": "2026-12-07 10:14:02",
   "count": 7,
   "items": [
     {
@@ -1089,18 +1089,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "5834-FAC9-B71F",
-      "last_pc_name": "DESKTOP-OTHNDUE",
+      "hwid": "B446-9737-94C4",
+      "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-07 10:13:47",
-      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları Yenileme (TRIA • 8 Kalem)",
+      "last_seen_at": "2026-12-07 10:14:02",
+      "last_action": "[DESKTOP-5PFFU5S] Canlı MF Taraması",
       "today_date": "2026-12-07",
       "today_searches": 0,
-      "today_cart_adds": 20,
-      "today_smart_orders": 23,
+      "today_cart_adds": 22,
+      "today_smart_orders": 29,
       "total_searches": 1430,
-      "total_cart_adds": 2210,
-      "total_smart_orders": 34853,
+      "total_cart_adds": 2212,
+      "total_smart_orders": 34859,
       "total_days_used": 29,
       "pc_count": 10,
       "devices": {
@@ -1394,57 +1394,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-07 10:13:43",
-          "last_action": "Toplu Sipariş Planlama",
+          "last_seen_at": "2026-12-07 10:14:02",
+          "last_action": "Canlı MF Taraması",
           "today_date": "2026-12-07",
           "today_searches": 0,
-          "today_cart_adds": 0,
-          "today_smart_orders": 4,
+          "today_cart_adds": 2,
+          "today_smart_orders": 10,
           "total_searches": 126,
-          "total_cart_adds": 514,
-          "total_smart_orders": 269,
+          "total_cart_adds": 516,
+          "total_smart_orders": 275,
           "total_days_used": 17,
           "recent_actions": [
-            {
-              "t": "2026-12-05 08:55:39",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-05 10:00:58",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-05 10:01:05",
-              "type": "search",
-              "detail": "Depo Sorgu: CONCERTA 27 MG 30 TB .***"
-            },
-            {
-              "t": "2026-12-05 10:01:23",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-05 10:01:23",
-              "type": "cart",
-              "detail": "Sepete Ekle (SELCUK): CONCERTA 27 MG 30 TB. *** x3"
-            },
-            {
-              "t": "2026-12-05 10:01:27",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-05 13:50:56",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-05 13:51:03",
-              "type": "search",
-              "detail": "Depo Sorgu: FLIXON 125 MCG 120 DOZ INH."
-            },
             {
               "t": "2026-12-05 13:51:17",
               "type": "cart",
@@ -1479,6 +1439,46 @@
               "t": "2026-12-07 10:13:43",
               "type": "smart_order",
               "detail": "Toplu Sipariş Planlama"
+            },
+            {
+              "t": "2026-12-07 10:13:43",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş (TRIA • 40 Kalem)"
+            },
+            {
+              "t": "2026-12-07 10:13:44",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-07 10:13:46",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (3 Ürün)"
+            },
+            {
+              "t": "2026-12-07 10:13:50",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş Planlama"
+            },
+            {
+              "t": "2026-12-07 10:13:58",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-07 10:14:00",
+              "type": "cart",
+              "detail": "Sepete Ekle (NEVZAT): NAPROSYN CR 750 MG 10 FILM K x10"
+            },
+            {
+              "t": "2026-12-07 10:14:01",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş (TRIA • 1000 Kalem)"
+            },
+            {
+              "t": "2026-12-07 10:14:02",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
             }
           ],
           "health": {}
