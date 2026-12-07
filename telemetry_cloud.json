@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 11:39:48",
+  "updated_at": "2026-12-07 11:39:50",
   "count": 7,
   "items": [
     {
@@ -1092,14 +1092,14 @@
       "hwid": "D719-CEB2-1542",
       "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-07 11:39:01",
-      "last_action": "[DESKTOP-M530BBB] Depo Fiyat Sorgulama",
+      "last_seen_at": "2026-12-07 11:39:50",
+      "last_action": "[DESKTOP-M530BBB] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-07",
-      "today_searches": 15,
-      "today_cart_adds": 115,
+      "today_searches": 16,
+      "today_cart_adds": 116,
       "today_smart_orders": 52,
-      "total_searches": 1445,
-      "total_cart_adds": 2305,
+      "total_searches": 1446,
+      "total_cart_adds": 2306,
       "total_smart_orders": 34882,
       "total_days_used": 29,
       "pc_count": 10,
@@ -1394,7 +1394,7 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-07 11:38:54",
+          "last_seen_at": "2026-12-07 11:39:04",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-07",
           "today_searches": 12,
@@ -1677,27 +1677,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-07 11:39:01",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-07 11:39:50",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-07",
-          "today_searches": 1,
-          "today_cart_adds": 12,
+          "today_searches": 2,
+          "today_cart_adds": 13,
           "today_smart_orders": 4,
-          "total_searches": 255,
-          "total_cart_adds": 233,
+          "total_searches": 256,
+          "total_cart_adds": 234,
           "total_smart_orders": 277,
           "total_days_used": 29,
           "recent_actions": [
-            {
-              "t": "2026-12-07 09:36:48",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-07 09:37:10",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (12 Ürün)"
-            },
             {
               "t": "2026-12-07 09:37:39",
               "type": "cart",
@@ -1762,6 +1752,16 @@
               "t": "2026-12-07 11:39:01",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-07 11:39:09",
+              "type": "search",
+              "detail": "Depo Sorgu: ALVASTIN 40 MG 30 FTB."
+            },
+            {
+              "t": "2026-12-07 11:39:50",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
