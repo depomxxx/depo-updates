@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 17:22:07",
+  "updated_at": "2026-12-07 17:20:16",
   "count": 7,
   "items": [
     {
@@ -1092,15 +1092,15 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-07 17:19:39",
-      "last_action": "[DESKTOP-OTHNDUE] Depo Sorgu: TETRA 500 MG 16 CAP.",
+      "last_seen_at": "2026-12-07 17:20:16",
+      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-07",
       "today_searches": 56,
-      "today_cart_adds": 170,
-      "today_smart_orders": 99,
+      "today_cart_adds": 172,
+      "today_smart_orders": 100,
       "total_searches": 1486,
-      "total_cart_adds": 2360,
-      "total_smart_orders": 34929,
+      "total_cart_adds": 2362,
+      "total_smart_orders": 34930,
       "total_days_used": 29,
       "pc_count": 10,
       "devices": {
@@ -1204,32 +1204,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-07 17:19:39",
-          "last_action": "Depo Sorgu: TETRA 500 MG 16 CAP.",
+          "last_seen_at": "2026-12-07 17:20:16",
+          "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-07",
           "today_searches": 42,
-          "today_cart_adds": 72,
-          "today_smart_orders": 78,
+          "today_cart_adds": 74,
+          "today_smart_orders": 79,
           "total_searches": 757,
-          "total_cart_adds": 1134,
-          "total_smart_orders": 1363,
+          "total_cart_adds": 1136,
+          "total_smart_orders": 1364,
           "total_days_used": 28,
           "recent_actions": [
-            {
-              "t": "2026-12-07 16:30:23",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-07 16:53:09",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-07 16:53:09",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 70 Kalem)"
-            },
             {
               "t": "2026-12-07 16:53:14",
               "type": "search",
@@ -1289,6 +1274,21 @@
               "t": "2026-12-07 17:19:39",
               "type": "search",
               "detail": "Depo Sorgu: TETRA 500 MG 16 CAP."
+            },
+            {
+              "t": "2026-12-07 17:19:44",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-07 17:19:46",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): TETRA KAPSÜL 500 MG 16 KAPSÜ x3"
+            },
+            {
+              "t": "2026-12-07 17:20:16",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ],
           "health": {}
