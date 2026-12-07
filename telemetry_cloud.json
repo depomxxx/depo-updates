@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 10:14:02",
+  "updated_at": "2026-12-07 10:14:22",
   "count": 7,
   "items": [
     {
@@ -1092,15 +1092,15 @@
       "hwid": "B446-9737-94C4",
       "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-07 10:14:02",
-      "last_action": "[DESKTOP-5PFFU5S] Canlı MF Taraması",
+      "last_seen_at": "2026-12-07 10:14:22",
+      "last_action": "[DESKTOP-5PFFU5S] Canlı MF Sorgulama (35 Ürün)",
       "today_date": "2026-12-07",
       "today_searches": 0,
-      "today_cart_adds": 22,
-      "today_smart_orders": 29,
+      "today_cart_adds": 24,
+      "today_smart_orders": 30,
       "total_searches": 1430,
-      "total_cart_adds": 2212,
-      "total_smart_orders": 34859,
+      "total_cart_adds": 2214,
+      "total_smart_orders": 34860,
       "total_days_used": 29,
       "pc_count": 10,
       "devices": {
@@ -1394,32 +1394,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-07 10:14:02",
-          "last_action": "Canlı MF Taraması",
+          "last_seen_at": "2026-12-07 10:14:22",
+          "last_action": "Canlı MF Sorgulama (35 Ürün)",
           "today_date": "2026-12-07",
           "today_searches": 0,
-          "today_cart_adds": 2,
-          "today_smart_orders": 10,
+          "today_cart_adds": 4,
+          "today_smart_orders": 11,
           "total_searches": 126,
-          "total_cart_adds": 516,
-          "total_smart_orders": 275,
+          "total_cart_adds": 518,
+          "total_smart_orders": 276,
           "total_days_used": 17,
           "recent_actions": [
-            {
-              "t": "2026-12-05 13:51:17",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-05 13:51:19",
-              "type": "cart",
-              "detail": "Sepete Ekle (NEVZAT): FLIXON INH.125MCG 120DOZ x4"
-            },
-            {
-              "t": "2026-12-05 13:51:30",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-07 10:11:58",
               "type": "critical_stock",
@@ -1479,6 +1464,21 @@
               "t": "2026-12-07 10:14:02",
               "type": "mf_resolve",
               "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-07 10:14:15",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-07 10:14:17",
+              "type": "cart",
+              "detail": "Sepete Ekle (NEVZAT): FLESSI 5 MG FILM KAPLI TABLE x3"
+            },
+            {
+              "t": "2026-12-07 10:14:22",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (35 Ürün)"
             }
           ],
           "health": {}
