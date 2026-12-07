@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 17:19:10",
+  "updated_at": "2026-12-07 17:19:20",
   "count": 7,
   "items": [
     {
@@ -1092,15 +1092,15 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-07 17:19:02",
-      "last_action": "[DESKTOP-OTHNDUE] Sepete Ekle (ALLIANCE): CLINDOXYL JEL 25G TÜP/KUTU x1",
+      "last_seen_at": "2026-12-07 17:19:20",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Sorgu: BEKUNIS 3/5 MG 30 FTB.",
       "today_date": "2026-12-07",
-      "today_searches": 52,
+      "today_searches": 54,
       "today_cart_adds": 168,
-      "today_smart_orders": 97,
-      "total_searches": 1482,
+      "today_smart_orders": 99,
+      "total_searches": 1484,
       "total_cart_adds": 2358,
-      "total_smart_orders": 34927,
+      "total_smart_orders": 34929,
       "total_days_used": 29,
       "pc_count": 10,
       "devices": {
@@ -1204,37 +1204,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-07 17:19:02",
-          "last_action": "Sepete Ekle (ALLIANCE): CLINDOXYL JEL 25G TÜP/KUTU x1",
+          "last_seen_at": "2026-12-07 17:19:20",
+          "last_action": "Depo Sorgu: BEKUNIS 3/5 MG 30 FTB.",
           "today_date": "2026-12-07",
-          "today_searches": 38,
+          "today_searches": 40,
           "today_cart_adds": 70,
-          "today_smart_orders": 76,
-          "total_searches": 753,
+          "today_smart_orders": 78,
+          "total_searches": 755,
           "total_cart_adds": 1132,
-          "total_smart_orders": 1361,
+          "total_smart_orders": 1363,
           "total_days_used": 28,
           "recent_actions": [
-            {
-              "t": "2026-12-07 16:26:40",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-07 16:26:40",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 64 Kalem)"
-            },
-            {
-              "t": "2026-12-07 16:29:48",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-07 16:29:48",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 66 Kalem)"
-            },
             {
               "t": "2026-12-07 16:30:00",
               "type": "search",
@@ -1289,6 +1269,26 @@
               "t": "2026-12-07 16:53:32",
               "type": "cart",
               "detail": "Sepete Ekle (ALLIANCE): CLINDOXYL JEL 25G TÜP/KUTU x1"
+            },
+            {
+              "t": "2026-12-07 17:19:12",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-07 17:19:12",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 69 Kalem)"
+            },
+            {
+              "t": "2026-12-07 17:19:16",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-07 17:19:20",
+              "type": "search",
+              "detail": "Depo Sorgu: BEKUNIS 3/5 MG 30 FTB."
             }
           ],
           "health": {}
