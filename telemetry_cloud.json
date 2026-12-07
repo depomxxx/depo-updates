@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 16:07:34",
+  "updated_at": "2026-12-07 16:05:34",
   "count": 7,
   "items": [
     {
@@ -1092,14 +1092,14 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-07 16:05:02",
+      "last_seen_at": "2026-12-07 16:05:34",
       "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-07",
       "today_searches": 46,
-      "today_cart_adds": 147,
+      "today_cart_adds": 153,
       "today_smart_orders": 88,
       "total_searches": 1476,
-      "total_cart_adds": 2337,
+      "total_cart_adds": 2343,
       "total_smart_orders": 34918,
       "total_days_used": 29,
       "pc_count": 10,
@@ -1204,37 +1204,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-07 16:05:02",
+          "last_seen_at": "2026-12-07 16:05:34",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-07",
           "today_searches": 32,
-          "today_cart_adds": 49,
+          "today_cart_adds": 55,
           "today_smart_orders": 67,
           "total_searches": 747,
-          "total_cart_adds": 1111,
+          "total_cart_adds": 1117,
           "total_smart_orders": 1352,
           "total_days_used": 28,
           "recent_actions": [
-            {
-              "t": "2026-12-07 15:36:50",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 50 Kalem)"
-            },
-            {
-              "t": "2026-12-07 15:46:51",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-07 15:46:51",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 52 Kalem)"
-            },
-            {
-              "t": "2026-12-07 15:46:55",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-07 15:46:59",
               "type": "search",
@@ -1287,6 +1267,26 @@
             },
             {
               "t": "2026-12-07 16:05:02",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-07 16:05:05",
+              "type": "cart",
+              "detail": "Toplu Sepet (ALLIANCE): 1 Kalem"
+            },
+            {
+              "t": "2026-12-07 16:05:06",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-07 16:05:07",
+              "type": "cart",
+              "detail": "Toplu Sepet (SELCUK): 1 Kalem"
+            },
+            {
+              "t": "2026-12-07 16:05:08",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
