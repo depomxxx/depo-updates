@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 15:49:22",
+  "updated_at": "2026-12-07 15:48:14",
   "count": 7,
   "items": [
     {
@@ -1092,15 +1092,15 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-07 15:46:51",
-      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-07 15:48:14",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ekle (ALLIANCE): MEDIKINET RETARD 40 MG 30 KA x1",
       "today_date": "2026-12-07",
-      "today_searches": 42,
-      "today_cart_adds": 143,
-      "today_smart_orders": 83,
-      "total_searches": 1472,
-      "total_cart_adds": 2333,
-      "total_smart_orders": 34913,
+      "today_searches": 44,
+      "today_cart_adds": 145,
+      "today_smart_orders": 84,
+      "total_searches": 1474,
+      "total_cart_adds": 2335,
+      "total_smart_orders": 34914,
       "total_days_used": 29,
       "pc_count": 10,
       "devices": {
@@ -1204,42 +1204,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-07 15:46:51",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-07 15:48:14",
+          "last_action": "Sepete Ekle (ALLIANCE): MEDIKINET RETARD 40 MG 30 KA x1",
           "today_date": "2026-12-07",
-          "today_searches": 28,
-          "today_cart_adds": 45,
-          "today_smart_orders": 62,
-          "total_searches": 743,
-          "total_cart_adds": 1107,
-          "total_smart_orders": 1347,
+          "today_searches": 30,
+          "today_cart_adds": 47,
+          "today_smart_orders": 63,
+          "total_searches": 745,
+          "total_cart_adds": 1109,
+          "total_smart_orders": 1348,
           "total_days_used": 28,
           "recent_actions": [
-            {
-              "t": "2026-12-07 15:24:52",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): CORTAIR 0.5 MG 2 ML FLK x7"
-            },
-            {
-              "t": "2026-12-07 15:24:57",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-07 15:25:01",
-              "type": "search",
-              "detail": "Depo Sorgu: AVELOX 400 MG 7 FTB."
-            },
-            {
-              "t": "2026-12-07 15:25:07",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-07 15:25:10",
-              "type": "search",
-              "detail": "Depo Sorgu: ETREXIN %2+0.05 30 GR JEL"
-            },
             {
               "t": "2026-12-07 15:25:35",
               "type": "search",
@@ -1289,6 +1264,31 @@
               "t": "2026-12-07 15:46:51",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-07 15:46:51",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 52 Kalem)"
+            },
+            {
+              "t": "2026-12-07 15:46:55",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-07 15:46:59",
+              "type": "search",
+              "detail": "Depo Sorgu: MEDIKINET 40 MG 30 RET. CAP***"
+            },
+            {
+              "t": "2026-12-07 15:47:06",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-07 15:47:08",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): MEDIKINET RETARD 40 MG 30 KA x1"
             }
           ],
           "health": {}
