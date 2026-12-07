@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 15:46:45",
+  "updated_at": "2026-12-07 15:46:51",
   "count": 7,
   "items": [
     {
@@ -1092,15 +1092,15 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-07 15:45:47",
-      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları Yenileme (TRIA • 50 Kalem)",
+      "last_seen_at": "2026-12-07 15:46:51",
+      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-07",
       "today_searches": 42,
       "today_cart_adds": 143,
-      "today_smart_orders": 82,
+      "today_smart_orders": 83,
       "total_searches": 1472,
       "total_cart_adds": 2333,
-      "total_smart_orders": 34912,
+      "total_smart_orders": 34913,
       "total_days_used": 29,
       "pc_count": 10,
       "devices": {
@@ -1204,22 +1204,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-07 15:45:47",
-          "last_action": "Günün Çıkışları Yenileme (TRIA • 50 Kalem)",
+          "last_seen_at": "2026-12-07 15:46:51",
+          "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-07",
           "today_searches": 28,
           "today_cart_adds": 45,
-          "today_smart_orders": 61,
+          "today_smart_orders": 62,
           "total_searches": 743,
           "total_cart_adds": 1107,
-          "total_smart_orders": 1346,
+          "total_smart_orders": 1347,
           "total_days_used": 28,
           "recent_actions": [
-            {
-              "t": "2026-12-07 15:24:50",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-07 15:24:52",
               "type": "cart",
@@ -1289,6 +1284,11 @@
               "t": "2026-12-07 15:36:50",
               "type": "critical_stock",
               "detail": "Günün Çıkışları Yenileme (TRIA • 50 Kalem)"
+            },
+            {
+              "t": "2026-12-07 15:46:51",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ],
           "health": {}
