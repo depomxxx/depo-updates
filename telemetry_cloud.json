@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 12:24:35",
+  "updated_at": "2026-12-07 12:25:01",
   "count": 7,
   "items": [
     {
@@ -1092,15 +1092,15 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-07 12:24:35",
-      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-07 12:25:01",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-07",
-      "today_searches": 18,
+      "today_searches": 21,
       "today_cart_adds": 121,
-      "today_smart_orders": 61,
-      "total_searches": 1448,
+      "today_smart_orders": 62,
+      "total_searches": 1451,
       "total_cart_adds": 2311,
-      "total_smart_orders": 34891,
+      "total_smart_orders": 34892,
       "total_days_used": 29,
       "pc_count": 10,
       "devices": {
@@ -1204,37 +1204,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-07 12:24:35",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-07 12:25:01",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-07",
-          "today_searches": 4,
+          "today_searches": 7,
           "today_cart_adds": 23,
-          "today_smart_orders": 40,
-          "total_searches": 719,
+          "today_smart_orders": 41,
+          "total_searches": 722,
           "total_cart_adds": 1085,
-          "total_smart_orders": 1325,
+          "total_smart_orders": 1326,
           "total_days_used": 28,
           "recent_actions": [
-            {
-              "t": "2026-12-07 11:22:48",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 20 Kalem)"
-            },
-            {
-              "t": "2026-12-07 12:06:54",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-07 12:06:54",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 23 Kalem)"
-            },
-            {
-              "t": "2026-12-07 12:07:00",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-07 12:07:04",
               "type": "search",
@@ -1289,6 +1269,26 @@
               "t": "2026-12-07 12:24:35",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-07 12:24:35",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 27 Kalem)"
+            },
+            {
+              "t": "2026-12-07 12:24:42",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-07 12:24:46",
+              "type": "search",
+              "detail": "Depo Sorgu: SECITA 20 MG 28 FTB"
+            },
+            {
+              "t": "2026-12-07 12:25:01",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
