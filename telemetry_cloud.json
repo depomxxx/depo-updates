@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 15:26:38",
+  "updated_at": "2026-12-07 15:24:50",
   "count": 7,
   "items": [
     {
@@ -1092,14 +1092,14 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-07 15:24:15",
-      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
+      "last_seen_at": "2026-12-07 15:24:50",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-07",
-      "today_searches": 35,
-      "today_cart_adds": 137,
+      "today_searches": 36,
+      "today_cart_adds": 138,
       "today_smart_orders": 78,
-      "total_searches": 1465,
-      "total_cart_adds": 2327,
+      "total_searches": 1466,
+      "total_cart_adds": 2328,
       "total_smart_orders": 34908,
       "total_days_used": 29,
       "pc_count": 10,
@@ -1204,27 +1204,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-07 15:24:15",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-07 15:24:50",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-07",
-          "today_searches": 21,
-          "today_cart_adds": 39,
+          "today_searches": 22,
+          "today_cart_adds": 40,
           "today_smart_orders": 57,
-          "total_searches": 736,
-          "total_cart_adds": 1101,
+          "total_searches": 737,
+          "total_cart_adds": 1102,
           "total_smart_orders": 1342,
           "total_days_used": 28,
           "recent_actions": [
-            {
-              "t": "2026-12-07 14:32:05",
-              "type": "cart",
-              "detail": "Toplu Sepet (ALLIANCE): 5 Kalem"
-            },
-            {
-              "t": "2026-12-07 15:04:19",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-07 15:04:19",
               "type": "cart",
@@ -1289,6 +1279,16 @@
               "t": "2026-12-07 15:24:15",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-07 15:24:18",
+              "type": "search",
+              "detail": "Depo Sorgu: CORTAIR 0.5 MG 2 ML 20 FLK."
+            },
+            {
+              "t": "2026-12-07 15:24:50",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
