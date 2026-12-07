@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 12:19:25",
+  "updated_at": "2026-12-07 12:19:29",
   "count": 7,
   "items": [
     {
@@ -1089,18 +1089,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-07 12:19:25",
-      "last_action": "[DESKTOP-M530BBB] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-07 12:19:29",
+      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları Yenileme (TRIA • 24 Kalem)",
       "today_date": "2026-12-07",
       "today_searches": 18,
       "today_cart_adds": 121,
-      "today_smart_orders": 58,
+      "today_smart_orders": 60,
       "total_searches": 1448,
       "total_cart_adds": 2311,
-      "total_smart_orders": 34888,
+      "total_smart_orders": 34890,
       "total_days_used": 29,
       "pc_count": 10,
       "devices": {
@@ -1204,27 +1204,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-07 12:18:03",
-          "last_action": "Günün Çıkışları Yenileme (TRIA • 23 Kalem)",
+          "last_seen_at": "2026-12-07 12:19:29",
+          "last_action": "Günün Çıkışları Yenileme (TRIA • 24 Kalem)",
           "today_date": "2026-12-07",
           "today_searches": 4,
           "today_cart_adds": 23,
-          "today_smart_orders": 37,
+          "today_smart_orders": 39,
           "total_searches": 719,
           "total_cart_adds": 1085,
-          "total_smart_orders": 1322,
+          "total_smart_orders": 1324,
           "total_days_used": 28,
           "recent_actions": [
-            {
-              "t": "2026-12-07 11:22:43",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-07 11:22:44",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 20 Kalem)"
-            },
             {
               "t": "2026-12-07 11:22:48",
               "type": "critical_stock",
@@ -1289,6 +1279,16 @@
               "t": "2026-12-07 12:07:57",
               "type": "critical_stock",
               "detail": "Günün Çıkışları Yenileme (TRIA • 23 Kalem)"
+            },
+            {
+              "t": "2026-12-07 12:18:03",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-07 12:18:03",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 24 Kalem)"
             }
           ],
           "health": {}
