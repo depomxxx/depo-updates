@@ -1089,17 +1089,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "5834-FAC9-B71F",
-      "last_pc_name": "DESKTOP-OTHNDUE",
+      "hwid": "B446-9737-94C4",
+      "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.27",
       "last_seen_at": "2026-12-07 10:15:37",
-      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
+      "last_action": "[DESKTOP-5PFFU5S] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-07",
       "today_searches": 1,
-      "today_cart_adds": 39,
+      "today_cart_adds": 43,
       "today_smart_orders": 34,
       "total_searches": 1431,
-      "total_cart_adds": 2229,
+      "total_cart_adds": 2233,
       "total_smart_orders": 34864,
       "total_days_used": 29,
       "pc_count": 10,
@@ -1394,37 +1394,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-07 10:15:12",
+          "last_seen_at": "2026-12-07 10:15:37",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-07",
           "today_searches": 0,
-          "today_cart_adds": 14,
+          "today_cart_adds": 18,
           "today_smart_orders": 13,
           "total_searches": 126,
-          "total_cart_adds": 528,
+          "total_cart_adds": 532,
           "total_smart_orders": 278,
           "total_days_used": 17,
           "recent_actions": [
-            {
-              "t": "2026-12-07 10:13:58",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-07 10:14:00",
-              "type": "cart",
-              "detail": "Sepete Ekle (NEVZAT): NAPROSYN CR 750 MG 10 FILM K x10"
-            },
-            {
-              "t": "2026-12-07 10:14:01",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş (TRIA • 1000 Kalem)"
-            },
-            {
-              "t": "2026-12-07 10:14:02",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-07 10:14:15",
               "type": "cart",
@@ -1477,6 +1457,26 @@
             },
             {
               "t": "2026-12-07 10:15:12",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-07 10:15:14",
+              "type": "cart",
+              "detail": "Sepete Ekle (NEVZAT): PANTO 20 MG 28 ENTERIK KAPLI x2"
+            },
+            {
+              "t": "2026-12-07 10:15:27",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-07 10:15:29",
+              "type": "cart",
+              "detail": "Sepete Ekle (NEVZAT): DIDERAL 40 MG 50 TB x30"
+            },
+            {
+              "t": "2026-12-07 10:15:37",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
