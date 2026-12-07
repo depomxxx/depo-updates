@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 09:37:39",
+  "updated_at": "2026-12-07 09:38:24",
   "count": 7,
   "items": [
     {
@@ -1092,14 +1092,14 @@
       "hwid": "D719-CEB2-1542",
       "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-07 09:37:39",
-      "last_action": "[DESKTOP-M530BBB] Eczatrend Katılım: IBU-FORT 200 MG 100 ML SUSP. x10",
+      "last_seen_at": "2026-12-07 09:38:24",
+      "last_action": "[DESKTOP-M530BBB] Eczatrend Katılım: HIRUDOID FORT %0.445 40 GR JEL x10",
       "today_date": "2026-12-07",
       "today_searches": 0,
-      "today_cart_adds": 1,
+      "today_cart_adds": 3,
       "today_smart_orders": 4,
       "total_searches": 1430,
-      "total_cart_adds": 2191,
+      "total_cart_adds": 2193,
       "total_smart_orders": 34834,
       "total_days_used": 29,
       "pc_count": 10,
@@ -1677,27 +1677,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-07 09:37:39",
-          "last_action": "Eczatrend Katılım: IBU-FORT 200 MG 100 ML SUSP. x10",
+          "last_seen_at": "2026-12-07 09:38:24",
+          "last_action": "Eczatrend Katılım: HIRUDOID FORT %0.445 40 GR JEL x10",
           "today_date": "2026-12-07",
           "today_searches": 0,
-          "today_cart_adds": 1,
+          "today_cart_adds": 3,
           "today_smart_orders": 4,
           "total_searches": 254,
-          "total_cart_adds": 222,
+          "total_cart_adds": 224,
           "total_smart_orders": 277,
           "total_days_used": 29,
           "recent_actions": [
-            {
-              "t": "2026-12-05 09:23:26",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-05 09:23:34",
-              "type": "search",
-              "detail": "Depo Sorgu: NOROGRIZOVIM 1000 MG 5 AMP."
-            },
             {
               "t": "2026-12-05 09:23:34",
               "type": "search",
@@ -1762,6 +1752,16 @@
               "t": "2026-12-07 09:37:39",
               "type": "cart",
               "detail": "Eczatrend Katılım: IBU-FORT 200 MG 100 ML SUSP. x10"
+            },
+            {
+              "t": "2026-12-07 09:37:48",
+              "type": "cart",
+              "detail": "Eczatrend Katılım: KLAMOKS BID 400 MG 100 ML SUSP x3"
+            },
+            {
+              "t": "2026-12-07 09:38:24",
+              "type": "cart",
+              "detail": "Eczatrend Katılım: HIRUDOID FORT %0.445 40 GR JEL x10"
             }
           ],
           "health": {}
