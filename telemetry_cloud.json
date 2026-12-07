@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 10:14:22",
+  "updated_at": "2026-12-07 10:14:41",
   "count": 7,
   "items": [
     {
@@ -1092,15 +1092,15 @@
       "hwid": "B446-9737-94C4",
       "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-07 10:14:22",
-      "last_action": "[DESKTOP-5PFFU5S] Canlı MF Sorgulama (35 Ürün)",
+      "last_seen_at": "2026-12-07 10:14:41",
+      "last_action": "[DESKTOP-5PFFU5S] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-07",
       "today_searches": 0,
-      "today_cart_adds": 24,
-      "today_smart_orders": 30,
+      "today_cart_adds": 28,
+      "today_smart_orders": 31,
       "total_searches": 1430,
-      "total_cart_adds": 2214,
-      "total_smart_orders": 34860,
+      "total_cart_adds": 2218,
+      "total_smart_orders": 34861,
       "total_days_used": 29,
       "pc_count": 10,
       "devices": {
@@ -1394,37 +1394,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-07 10:14:22",
-          "last_action": "Canlı MF Sorgulama (35 Ürün)",
+          "last_seen_at": "2026-12-07 10:14:41",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-07",
           "today_searches": 0,
-          "today_cart_adds": 4,
-          "today_smart_orders": 11,
+          "today_cart_adds": 8,
+          "today_smart_orders": 12,
           "total_searches": 126,
-          "total_cart_adds": 518,
-          "total_smart_orders": 276,
+          "total_cart_adds": 522,
+          "total_smart_orders": 277,
           "total_days_used": 17,
           "recent_actions": [
-            {
-              "t": "2026-12-07 10:11:58",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-07 10:11:58",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-07 10:12:31",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (23 Ürün)"
-            },
-            {
-              "t": "2026-12-07 10:13:43",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş Planlama"
-            },
             {
               "t": "2026-12-07 10:13:43",
               "type": "smart_order",
@@ -1479,6 +1459,26 @@
               "t": "2026-12-07 10:14:22",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (35 Ürün)"
+            },
+            {
+              "t": "2026-12-07 10:14:23",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-07 10:14:25",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-07 10:14:26",
+              "type": "cart",
+              "detail": "Sepete Ekle (NEVZAT): TANSIFA PLUS 16 MG/5 MG/12.5 x4"
+            },
+            {
+              "t": "2026-12-07 10:14:34",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
