@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 14:49:26",
+  "updated_at": "2026-12-08 14:49:46",
   "count": 7,
   "items": [
     {
@@ -1092,13 +1092,13 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-08 14:49:26",
-      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
+      "last_seen_at": "2026-12-08 14:49:46",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Sorgu: COLDAWAY C 200/30/300 MG 30 FT",
       "today_date": "2026-12-08",
-      "today_searches": 45,
+      "today_searches": 48,
       "today_cart_adds": 21,
       "today_smart_orders": 39,
-      "total_searches": 1531,
+      "total_searches": 1534,
       "total_cart_adds": 2383,
       "total_smart_orders": 34978,
       "total_days_used": 30,
@@ -1204,32 +1204,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-08 14:49:26",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-08 14:49:46",
+          "last_action": "Depo Sorgu: COLDAWAY C 200/30/300 MG 30 FT",
           "today_date": "2026-12-08",
-          "today_searches": 37,
+          "today_searches": 40,
           "today_cart_adds": 11,
           "today_smart_orders": 34,
-          "total_searches": 794,
+          "total_searches": 797,
           "total_cart_adds": 1147,
           "total_smart_orders": 1407,
           "total_days_used": 29,
           "recent_actions": [
-            {
-              "t": "2026-12-08 14:46:38",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-08 14:46:50",
-              "type": "search",
-              "detail": "Depo Sorgu: XOLAIR 150 MG 1 ML 1 ENJ."
-            },
-            {
-              "t": "2026-12-08 14:46:59",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-08 14:47:08",
               "type": "search",
@@ -1289,6 +1274,21 @@
               "t": "2026-12-08 14:49:26",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-08 14:49:32",
+              "type": "search",
+              "detail": "Depo Sorgu: IBUCOLD C 200/30/300 MG 30 FTB"
+            },
+            {
+              "t": "2026-12-08 14:49:41",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-08 14:49:46",
+              "type": "search",
+              "detail": "Depo Sorgu: COLDAWAY C 200/30/300 MG 30 FT"
             }
           ],
           "health": {}
