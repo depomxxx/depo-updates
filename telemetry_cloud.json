@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 15:08:33",
+  "updated_at": "2026-12-08 15:08:58",
   "count": 7,
   "items": [
     {
@@ -1092,14 +1092,14 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-08 15:07:04",
-      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-08 15:08:58",
+      "last_action": "[DESKTOP-OTHNDUE] Toplu Sepet (ALLIANCE): 3 Kalem",
       "today_date": "2026-12-08",
       "today_searches": 48,
-      "today_cart_adds": 22,
+      "today_cart_adds": 23,
       "today_smart_orders": 45,
       "total_searches": 1534,
-      "total_cart_adds": 2384,
+      "total_cart_adds": 2385,
       "total_smart_orders": 34984,
       "total_days_used": 30,
       "pc_count": 10,
@@ -1204,22 +1204,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-08 15:07:04",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-08 15:08:58",
+          "last_action": "Toplu Sepet (ALLIANCE): 3 Kalem",
           "today_date": "2026-12-08",
           "today_searches": 40,
-          "today_cart_adds": 12,
+          "today_cart_adds": 13,
           "today_smart_orders": 40,
           "total_searches": 797,
-          "total_cart_adds": 1148,
+          "total_cart_adds": 1149,
           "total_smart_orders": 1413,
           "total_days_used": 29,
           "recent_actions": [
-            {
-              "t": "2026-12-08 14:48:29",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-08 14:48:35",
               "type": "search",
@@ -1289,6 +1284,11 @@
               "t": "2026-12-08 15:07:04",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-08 15:07:11",
+              "type": "cart",
+              "detail": "Toplu Sepet (ALLIANCE): 3 Kalem"
             }
           ],
           "health": {}
