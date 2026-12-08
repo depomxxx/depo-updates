@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 17:11:56",
+  "updated_at": "2026-12-08 17:12:28",
   "count": 7,
   "items": [
     {
@@ -1092,15 +1092,15 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-08 17:11:56",
-      "last_action": "[DESKTOP-OTHNDUE] Sepete Ekle (ALLIANCE): OCEAN METHYL B12 SPREY 500 M x1",
+      "last_seen_at": "2026-12-08 17:12:28",
+      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-08",
       "today_searches": 58,
       "today_cart_adds": 39,
-      "today_smart_orders": 70,
+      "today_smart_orders": 71,
       "total_searches": 1546,
       "total_cart_adds": 2401,
-      "total_smart_orders": 35009,
+      "total_smart_orders": 35010,
       "total_days_used": 30,
       "pc_count": 10,
       "devices": {
@@ -1204,22 +1204,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-08 17:11:56",
-          "last_action": "Sepete Ekle (ALLIANCE): OCEAN METHYL B12 SPREY 500 M x1",
+          "last_seen_at": "2026-12-08 17:12:28",
+          "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-08",
           "today_searches": 44,
           "today_cart_adds": 25,
-          "today_smart_orders": 56,
+          "today_smart_orders": 57,
           "total_searches": 801,
           "total_cart_adds": 1161,
-          "total_smart_orders": 1429,
+          "total_smart_orders": 1430,
           "total_days_used": 29,
           "recent_actions": [
-            {
-              "t": "2026-12-08 16:07:36",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 33 Kalem)"
-            },
             {
               "t": "2026-12-08 16:54:11",
               "type": "critical_stock",
@@ -1289,6 +1284,11 @@
               "t": "2026-12-08 17:09:11",
               "type": "cart",
               "detail": "Sepete Ekle (ALLIANCE): OCEAN METHYL B12 SPREY 500 M x1"
+            },
+            {
+              "t": "2026-12-08 17:12:28",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ],
           "health": {}
