@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 14:40:24",
+  "updated_at": "2026-12-08 14:40:42",
   "count": 7,
   "items": [
     {
@@ -1092,13 +1092,13 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-08 14:40:24",
-      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-08 14:40:42",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Sorgu: DOLOREX 50 MG 20 DRG",
       "today_date": "2026-12-08",
-      "today_searches": 22,
+      "today_searches": 24,
       "today_cart_adds": 21,
       "today_smart_orders": 31,
-      "total_searches": 1508,
+      "total_searches": 1510,
       "total_cart_adds": 2383,
       "total_smart_orders": 34970,
       "total_days_used": 30,
@@ -1204,27 +1204,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-08 14:40:24",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-08 14:40:42",
+          "last_action": "Depo Sorgu: DOLOREX 50 MG 20 DRG",
           "today_date": "2026-12-08",
-          "today_searches": 14,
+          "today_searches": 16,
           "today_cart_adds": 11,
           "today_smart_orders": 26,
-          "total_searches": 771,
+          "total_searches": 773,
           "total_cart_adds": 1147,
           "total_smart_orders": 1399,
           "total_days_used": 29,
           "recent_actions": [
-            {
-              "t": "2026-12-08 13:49:40",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 16 Kalem)"
-            },
-            {
-              "t": "2026-12-08 14:13:59",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-12-08 14:13:59",
               "type": "critical_stock",
@@ -1289,6 +1279,16 @@
               "t": "2026-12-08 14:40:24",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-08 14:40:28",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-08 14:40:42",
+              "type": "search",
+              "detail": "Depo Sorgu: DOLOREX 50 MG 20 DRG"
             }
           ],
           "health": {}
