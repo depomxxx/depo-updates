@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 16:59:12",
+  "updated_at": "2026-12-08 16:57:06",
   "count": 7,
   "items": [
     {
@@ -1089,18 +1089,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-08 16:56:37",
-      "last_action": "[DESKTOP-5PFFU5S] Canlı MF Sorgulama (29 Ürün)",
+      "last_seen_at": "2026-12-08 16:57:06",
+      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları Yenileme (TRIA • 38 Kalem)",
       "today_date": "2026-12-08",
       "today_searches": 58,
       "today_cart_adds": 37,
-      "today_smart_orders": 67,
+      "today_smart_orders": 68,
       "total_searches": 1546,
       "total_cart_adds": 2399,
-      "total_smart_orders": 35006,
+      "total_smart_orders": 35007,
       "total_days_used": 30,
       "pc_count": 10,
       "devices": {
@@ -1204,22 +1204,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-08 16:55:32",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-08 16:57:06",
+          "last_action": "Günün Çıkışları Yenileme (TRIA • 38 Kalem)",
           "today_date": "2026-12-08",
           "today_searches": 44,
           "today_cart_adds": 23,
-          "today_smart_orders": 53,
+          "today_smart_orders": 54,
           "total_searches": 801,
           "total_cart_adds": 1159,
-          "total_smart_orders": 1426,
+          "total_smart_orders": 1427,
           "total_days_used": 29,
           "recent_actions": [
-            {
-              "t": "2026-12-08 15:33:51",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-08 15:33:51",
               "type": "cart",
@@ -1289,6 +1284,11 @@
               "t": "2026-12-08 16:55:32",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-08 16:55:32",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 38 Kalem)"
             }
           ],
           "health": {}
