@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 14:46:21",
+  "updated_at": "2026-12-08 14:46:50",
   "count": 7,
   "items": [
     {
@@ -1092,13 +1092,13 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-08 14:46:21",
-      "last_action": "[DESKTOP-OTHNDUE] Depo Sorgu: CITOL 20 MG 28 FTB.",
+      "last_seen_at": "2026-12-08 14:46:50",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Sorgu: XOLAIR 150 MG 1 ML 1 ENJ.",
       "today_date": "2026-12-08",
-      "today_searches": 30,
+      "today_searches": 32,
       "today_cart_adds": 21,
       "today_smart_orders": 39,
-      "total_searches": 1516,
+      "total_searches": 1518,
       "total_cart_adds": 2383,
       "total_smart_orders": 34978,
       "total_days_used": 30,
@@ -1204,27 +1204,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-08 14:46:21",
-          "last_action": "Depo Sorgu: CITOL 20 MG 28 FTB.",
+          "last_seen_at": "2026-12-08 14:46:50",
+          "last_action": "Depo Sorgu: XOLAIR 150 MG 1 ML 1 ENJ.",
           "today_date": "2026-12-08",
-          "today_searches": 22,
+          "today_searches": 24,
           "today_cart_adds": 11,
           "today_smart_orders": 34,
-          "total_searches": 779,
+          "total_searches": 781,
           "total_cart_adds": 1147,
           "total_smart_orders": 1407,
           "total_days_used": 29,
           "recent_actions": [
-            {
-              "t": "2026-12-08 14:40:42",
-              "type": "search",
-              "detail": "Depo Sorgu: DOLOREX 50 MG 20 DRG"
-            },
-            {
-              "t": "2026-12-08 14:42:09",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş Planlama"
-            },
             {
               "t": "2026-12-08 14:42:10",
               "type": "smart_order",
@@ -1289,6 +1279,16 @@
               "t": "2026-12-08 14:46:21",
               "type": "search",
               "detail": "Depo Sorgu: CITOL 20 MG 28 FTB."
+            },
+            {
+              "t": "2026-12-08 14:46:38",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-08 14:46:50",
+              "type": "search",
+              "detail": "Depo Sorgu: XOLAIR 150 MG 1 ML 1 ENJ."
             }
           ],
           "health": {}
