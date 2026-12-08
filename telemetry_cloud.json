@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 12:29:42",
+  "updated_at": "2026-12-08 12:27:23",
   "count": 7,
   "items": [
     {
@@ -1092,13 +1092,13 @@
       "hwid": "D719-CEB2-1542",
       "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-08 12:27:03",
-      "last_action": "[DESKTOP-M530BBB] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-08 12:27:23",
+      "last_action": "[DESKTOP-M530BBB] Depo Sorgu: HIRUDOID FORTE  %0,445 KREM (40 G)",
       "today_date": "2026-12-08",
-      "today_searches": 4,
+      "today_searches": 6,
       "today_cart_adds": 8,
       "today_smart_orders": 20,
-      "total_searches": 1490,
+      "total_searches": 1492,
       "total_cart_adds": 2370,
       "total_smart_orders": 34959,
       "total_days_used": 30,
@@ -1677,27 +1677,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-08 12:27:03",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-08 12:27:23",
+          "last_action": "Depo Sorgu: HIRUDOID FORTE  %0,445 KREM (40 G)",
           "today_date": "2026-12-08",
-          "today_searches": 4,
+          "today_searches": 6,
           "today_cart_adds": 6,
           "today_smart_orders": 5,
-          "total_searches": 260,
+          "total_searches": 262,
           "total_cart_adds": 241,
           "total_smart_orders": 282,
           "total_days_used": 30,
           "recent_actions": [
-            {
-              "t": "2026-12-07 11:39:01",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-07 11:39:09",
-              "type": "search",
-              "detail": "Depo Sorgu: ALVASTIN 40 MG 30 FTB."
-            },
             {
               "t": "2026-12-07 11:39:50",
               "type": "cart",
@@ -1762,6 +1752,16 @@
               "t": "2026-12-08 12:16:17",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-08 12:27:16",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-08 12:27:23",
+              "type": "search",
+              "detail": "Depo Sorgu: HIRUDOID FORTE  %0,445 KREM (40 G)"
             }
           ],
           "health": {}
