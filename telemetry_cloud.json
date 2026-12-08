@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 10:19:13",
+  "updated_at": "2026-12-08 10:19:31",
   "count": 7,
   "items": [
     {
@@ -1092,15 +1092,15 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-08 10:19:13",
-      "last_action": "Program Açık (Canlı)",
+      "last_seen_at": "2026-12-08 10:19:31",
+      "last_action": "[DESKTOP-OTHNDUE] Canlı MF Sorgulama (1 Ürün)",
       "today_date": "2026-12-08",
       "today_searches": 0,
-      "today_cart_adds": 0,
-      "today_smart_orders": 0,
+      "today_cart_adds": 1,
+      "today_smart_orders": 9,
       "total_searches": 1486,
-      "total_cart_adds": 2362,
-      "total_smart_orders": 34939,
+      "total_cart_adds": 2363,
+      "total_smart_orders": 34948,
       "total_days_used": 29,
       "pc_count": 10,
       "devices": {
@@ -1204,62 +1204,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-08 10:19:13",
-          "last_action": "Program Açık (Canlı)",
+          "last_seen_at": "2026-12-08 10:19:31",
+          "last_action": "Canlı MF Sorgulama (1 Ürün)",
           "today_date": "2026-12-08",
           "today_searches": 0,
-          "today_cart_adds": 0,
-          "today_smart_orders": 0,
+          "today_cart_adds": 1,
+          "today_smart_orders": 9,
           "total_searches": 757,
-          "total_cart_adds": 1136,
-          "total_smart_orders": 1373,
+          "total_cart_adds": 1137,
+          "total_smart_orders": 1382,
           "total_days_used": 29,
           "recent_actions": [
-            {
-              "t": "2026-12-07 17:19:34",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): BEKUNİS KAPLI TABLET 3 MG/5M x2"
-            },
-            {
-              "t": "2026-12-07 17:19:37",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-07 17:19:39",
-              "type": "search",
-              "detail": "Depo Sorgu: TETRA 500 MG 16 CAP."
-            },
-            {
-              "t": "2026-12-07 17:19:44",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-07 17:19:46",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): TETRA KAPSÜL 500 MG 16 KAPSÜ x3"
-            },
-            {
-              "t": "2026-12-07 17:20:16",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-07 17:20:16",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 69 Kalem)"
-            },
-            {
-              "t": "2026-12-07 17:23:22",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-07 17:23:22",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 69 Kalem)"
-            },
             {
               "t": "2026-12-07 17:34:10",
               "type": "critical_stock",
@@ -1289,6 +1244,51 @@
               "t": "2026-12-07 18:19:33",
               "type": "critical_stock",
               "detail": "Günün Çıkışları Yenileme (TRIA • 68 Kalem)"
+            },
+            {
+              "t": "2026-12-08 10:19:19",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-08 10:19:19",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 1 Kalem)"
+            },
+            {
+              "t": "2026-12-08 10:19:22",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-08 10:19:22",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 1 Kalem)"
+            },
+            {
+              "t": "2026-12-08 10:19:24",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-08 10:19:30",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş Planlama"
+            },
+            {
+              "t": "2026-12-08 10:19:30",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş (TRIA • 1 Kalem)"
+            },
+            {
+              "t": "2026-12-08 10:19:31",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-08 10:19:31",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (1 Ürün)"
             }
           ],
           "health": {}
