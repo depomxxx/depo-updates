@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 14:54:55",
+  "updated_at": "2026-12-08 14:55:07",
   "count": 7,
   "items": [
     {
@@ -1092,15 +1092,15 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-08 14:53:58",
-      "last_action": "[DESKTOP-OTHNDUE] Depo Sorgu: COLDAWAY C 200/30/300 MG 30 FT",
+      "last_seen_at": "2026-12-08 14:55:07",
+      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-08",
       "today_searches": 48,
       "today_cart_adds": 21,
-      "today_smart_orders": 39,
+      "today_smart_orders": 40,
       "total_searches": 1534,
       "total_cart_adds": 2383,
-      "total_smart_orders": 34978,
+      "total_smart_orders": 34979,
       "total_days_used": 30,
       "pc_count": 10,
       "devices": {
@@ -1204,22 +1204,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-08 14:53:58",
-          "last_action": "Depo Sorgu: COLDAWAY C 200/30/300 MG 30 FT",
+          "last_seen_at": "2026-12-08 14:55:07",
+          "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-08",
           "today_searches": 40,
           "today_cart_adds": 11,
-          "today_smart_orders": 34,
+          "today_smart_orders": 35,
           "total_searches": 797,
           "total_cart_adds": 1147,
-          "total_smart_orders": 1407,
+          "total_smart_orders": 1408,
           "total_days_used": 29,
           "recent_actions": [
-            {
-              "t": "2026-12-08 14:47:08",
-              "type": "search",
-              "detail": "Depo Sorgu: PAROL 500 MG 20 TB."
-            },
             {
               "t": "2026-12-08 14:47:26",
               "type": "search",
@@ -1289,6 +1284,11 @@
               "t": "2026-12-08 14:49:46",
               "type": "search",
               "detail": "Depo Sorgu: COLDAWAY C 200/30/300 MG 30 FT"
+            },
+            {
+              "t": "2026-12-08 14:55:07",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ],
           "health": {}
