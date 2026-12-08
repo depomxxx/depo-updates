@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 12:15:27",
+  "updated_at": "2026-12-08 12:15:45",
   "count": 7,
   "items": [
     {
@@ -1092,13 +1092,13 @@
       "hwid": "D719-CEB2-1542",
       "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-08 12:14:56",
-      "last_action": "[DESKTOP-M530BBB] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-08 12:15:45",
+      "last_action": "[DESKTOP-M530BBB] Depo Fiyat Sorgulama",
       "today_date": "2026-12-08",
-      "today_searches": 2,
+      "today_searches": 3,
       "today_cart_adds": 6,
       "today_smart_orders": 20,
-      "total_searches": 1488,
+      "total_searches": 1489,
       "total_cart_adds": 2368,
       "total_smart_orders": 34959,
       "total_days_used": 30,
@@ -1677,22 +1677,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-08 12:14:56",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-08 12:15:45",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-08",
-          "today_searches": 2,
+          "today_searches": 3,
           "today_cart_adds": 4,
           "today_smart_orders": 5,
-          "total_searches": 258,
+          "total_searches": 259,
           "total_cart_adds": 239,
           "total_smart_orders": 282,
           "total_days_used": 30,
           "recent_actions": [
-            {
-              "t": "2026-12-07 09:45:57",
-              "type": "cart",
-              "detail": "Eczatrend Katılım: AKSEF 500 MG 14 FTB. x5"
-            },
             {
               "t": "2026-12-07 09:46:07",
               "type": "cart",
@@ -1762,6 +1757,11 @@
               "t": "2026-12-08 11:43:06",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-08 12:15:45",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
