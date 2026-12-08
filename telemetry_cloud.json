@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 14:48:51",
+  "updated_at": "2026-12-08 14:49:26",
   "count": 7,
   "items": [
     {
@@ -1092,13 +1092,13 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-08 14:48:35",
-      "last_action": "[DESKTOP-OTHNDUE] Depo Sorgu: MULTICOLD 200/250/50 MG 20 EFF",
+      "last_seen_at": "2026-12-08 14:49:26",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-08",
-      "today_searches": 42,
+      "today_searches": 45,
       "today_cart_adds": 21,
       "today_smart_orders": 39,
-      "total_searches": 1528,
+      "total_searches": 1531,
       "total_cart_adds": 2383,
       "total_smart_orders": 34978,
       "total_days_used": 30,
@@ -1204,32 +1204,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-08 14:48:35",
-          "last_action": "Depo Sorgu: MULTICOLD 200/250/50 MG 20 EFF",
+          "last_seen_at": "2026-12-08 14:49:26",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-08",
-          "today_searches": 34,
+          "today_searches": 37,
           "today_cart_adds": 11,
           "today_smart_orders": 34,
-          "total_searches": 791,
+          "total_searches": 794,
           "total_cart_adds": 1147,
           "total_smart_orders": 1407,
           "total_days_used": 29,
           "recent_actions": [
-            {
-              "t": "2026-12-08 14:46:03",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 22 Kalem)"
-            },
-            {
-              "t": "2026-12-08 14:46:10",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-08 14:46:21",
-              "type": "search",
-              "detail": "Depo Sorgu: CITOL 20 MG 28 FTB."
-            },
             {
               "t": "2026-12-08 14:46:38",
               "type": "search",
@@ -1289,6 +1274,21 @@
               "t": "2026-12-08 14:48:35",
               "type": "search",
               "detail": "Depo Sorgu: MULTICOLD 200/250/50 MG 20 EFF"
+            },
+            {
+              "t": "2026-12-08 14:48:40",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-08 14:48:48",
+              "type": "search",
+              "detail": "Depo Sorgu: PINRAL 25 MG 30 CIGN TB."
+            },
+            {
+              "t": "2026-12-08 14:49:26",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
