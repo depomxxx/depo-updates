@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 15:20:55",
+  "updated_at": "2026-12-08 15:21:20",
   "count": 7,
   "items": [
     {
@@ -1092,15 +1092,15 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-08 15:20:55",
+      "last_seen_at": "2026-12-08 15:21:20",
       "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-08",
       "today_searches": 48,
-      "today_cart_adds": 24,
-      "today_smart_orders": 45,
+      "today_cart_adds": 26,
+      "today_smart_orders": 47,
       "total_searches": 1534,
-      "total_cart_adds": 2386,
-      "total_smart_orders": 34984,
+      "total_cart_adds": 2388,
+      "total_smart_orders": 34986,
       "total_days_used": 30,
       "pc_count": 10,
       "devices": {
@@ -1204,32 +1204,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-08 15:20:55",
+          "last_seen_at": "2026-12-08 15:21:20",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-08",
           "today_searches": 40,
-          "today_cart_adds": 14,
-          "today_smart_orders": 40,
+          "today_cart_adds": 16,
+          "today_smart_orders": 42,
           "total_searches": 797,
-          "total_cart_adds": 1150,
-          "total_smart_orders": 1413,
+          "total_cart_adds": 1152,
+          "total_smart_orders": 1415,
           "total_days_used": 29,
           "recent_actions": [
-            {
-              "t": "2026-12-08 14:48:40",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-08 14:48:48",
-              "type": "search",
-              "detail": "Depo Sorgu: PINRAL 25 MG 30 CIGN TB."
-            },
-            {
-              "t": "2026-12-08 14:49:26",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-08 14:49:32",
               "type": "search",
@@ -1287,6 +1272,21 @@
             },
             {
               "t": "2026-12-08 15:20:55",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-08 15:21:11",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-08 15:21:11",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 28 Kalem)"
+            },
+            {
+              "t": "2026-12-08 15:21:20",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
