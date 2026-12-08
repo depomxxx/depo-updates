@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 16:22:48",
+  "updated_at": "2026-12-08 16:23:07",
   "count": 7,
   "items": [
     {
@@ -1092,15 +1092,15 @@
       "hwid": "B446-9737-94C4",
       "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-08 16:22:40",
-      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları Yenileme (TRIA • 33 Kalem)",
+      "last_seen_at": "2026-12-08 16:23:07",
+      "last_action": "[DESKTOP-5PFFU5S] Depo Sorgu: VISCOTEARS 2 MG 10 GR OFT.JEL",
       "today_date": "2026-12-08",
-      "today_searches": 48,
+      "today_searches": 50,
       "today_cart_adds": 31,
-      "today_smart_orders": 55,
-      "total_searches": 1536,
+      "today_smart_orders": 57,
+      "total_searches": 1538,
       "total_cart_adds": 2393,
-      "total_smart_orders": 34994,
+      "total_smart_orders": 34996,
       "total_days_used": 30,
       "pc_count": 10,
       "devices": {
@@ -1394,37 +1394,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-08 16:22:40",
-          "last_action": "Program Açık (Canlı)",
+          "last_seen_at": "2026-12-08 16:23:07",
+          "last_action": "Depo Sorgu: VISCOTEARS 2 MG 10 GR OFT.JEL",
           "today_date": "2026-12-08",
-          "today_searches": 0,
+          "today_searches": 2,
           "today_cart_adds": 0,
-          "today_smart_orders": 0,
-          "total_searches": 140,
+          "today_smart_orders": 2,
+          "total_searches": 142,
           "total_cart_adds": 598,
-          "total_smart_orders": 282,
+          "total_smart_orders": 284,
           "total_days_used": 18,
           "recent_actions": [
-            {
-              "t": "2026-12-07 11:10:04",
-              "type": "search",
-              "detail": "Depo Sorgu: NIMIDO PLUS %1+5 50 ML SPR."
-            },
-            {
-              "t": "2026-12-07 11:10:04",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-07 11:10:05",
-              "type": "search",
-              "detail": "Depo Sorgu: NIMIDO PLUS %1+5 50 ML SPR."
-            },
-            {
-              "t": "2026-12-07 11:10:10",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-07 11:10:12",
               "type": "cart",
@@ -1477,6 +1457,26 @@
             },
             {
               "t": "2026-12-07 14:59:34",
+              "type": "search",
+              "detail": "Depo Sorgu: VISCOTEARS 2 MG 10 GR OFT.JEL"
+            },
+            {
+              "t": "2026-12-08 16:22:48",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-08 16:22:50",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-08 16:22:51",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-08 16:23:07",
               "type": "search",
               "detail": "Depo Sorgu: VISCOTEARS 2 MG 10 GR OFT.JEL"
             }
