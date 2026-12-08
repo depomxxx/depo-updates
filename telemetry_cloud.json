@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 13:54:58",
+  "updated_at": "2026-12-08 13:57:39",
   "count": 7,
   "items": [
     {
@@ -2317,12 +2317,12 @@
       "hwid": "4F8E-903D-4844",
       "last_pc_name": "DESKTOP-T4EAUS3",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-08 13:56:57",
-      "last_action": "[DESKTOP-T4EAUS3] Depo Fiyat Sorgulama",
+      "last_seen_at": "2026-12-08 13:57:39",
+      "last_action": "[DESKTOP-T4EAUS3] Canlı MF Sorgulama (28 Ürün)",
       "today_date": "2026-12-08",
-      "today_searches": 9,
+      "today_searches": 10,
       "today_cart_adds": 7,
-      "today_smart_orders": 5,
+      "today_smart_orders": 8,
       "total_searches": 307,
       "total_cart_adds": 998,
       "total_days_used": 23,
@@ -2409,37 +2409,17 @@
           "desk_name": "DESKTOP-T4EAUS3",
           "local_ip": "192.168.1.41",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-08 13:56:57",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-08 13:57:39",
+          "last_action": "Canlı MF Sorgulama (28 Ürün)",
           "today_date": "2026-12-08",
-          "today_searches": 9,
+          "today_searches": 10,
           "today_cart_adds": 7,
-          "today_smart_orders": 5,
+          "today_smart_orders": 8,
           "total_searches": 203,
           "total_cart_adds": 684,
           "total_smart_orders": 612,
           "total_days_used": 23,
           "recent_actions": [
-            {
-              "t": "2026-12-08 11:35:10",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-08 13:14:38",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-08 13:14:41",
-              "type": "search",
-              "detail": "Depo Sorgu: HAMETAN %25 30 GR POM."
-            },
-            {
-              "t": "2026-12-08 13:14:50",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-08 13:36:40",
               "type": "search",
@@ -2494,6 +2474,26 @@
               "t": "2026-12-08 13:56:57",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-08 13:57:00",
+              "type": "search",
+              "detail": "Depo Sorgu: BETANORM 80 MG 100 TB."
+            },
+            {
+              "t": "2026-12-08 13:57:09",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (30 Ürün)"
+            },
+            {
+              "t": "2026-12-08 13:57:10",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-08 13:57:39",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (28 Ürün)"
             }
           ],
           "health": {}
