@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 12:15:49",
+  "updated_at": "2026-12-08 12:16:17",
   "count": 7,
   "items": [
     {
@@ -1092,14 +1092,14 @@
       "hwid": "D719-CEB2-1542",
       "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-08 12:15:45",
-      "last_action": "[DESKTOP-M530BBB] Depo Fiyat Sorgulama",
+      "last_seen_at": "2026-12-08 12:16:17",
+      "last_action": "[DESKTOP-M530BBB] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-08",
-      "today_searches": 3,
-      "today_cart_adds": 6,
+      "today_searches": 4,
+      "today_cart_adds": 7,
       "today_smart_orders": 20,
-      "total_searches": 1489,
-      "total_cart_adds": 2368,
+      "total_searches": 1490,
+      "total_cart_adds": 2369,
       "total_smart_orders": 34959,
       "total_days_used": 30,
       "pc_count": 10,
@@ -1677,27 +1677,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-08 12:15:45",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-08 12:16:17",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-08",
-          "today_searches": 3,
-          "today_cart_adds": 4,
+          "today_searches": 4,
+          "today_cart_adds": 5,
           "today_smart_orders": 5,
-          "total_searches": 259,
-          "total_cart_adds": 239,
+          "total_searches": 260,
+          "total_cart_adds": 240,
           "total_smart_orders": 282,
           "total_days_used": 30,
           "recent_actions": [
-            {
-              "t": "2026-12-07 09:46:07",
-              "type": "cart",
-              "detail": "Eczatrend Katılım: GRIPORT COLD 650/4/30 MG 20 FT x5"
-            },
-            {
-              "t": "2026-12-07 09:46:45",
-              "type": "cart",
-              "detail": "Eczatrend Katılım: AUGMENTIN ES 600 MG 100 ML SUS x10"
-            },
             {
               "t": "2026-12-07 11:39:01",
               "type": "search",
@@ -1762,6 +1752,16 @@
               "t": "2026-12-08 12:15:45",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-08 12:15:52",
+              "type": "search",
+              "detail": "Depo Sorgu: OMESEK 20 MG 28 CAP."
+            },
+            {
+              "t": "2026-12-08 12:16:17",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
