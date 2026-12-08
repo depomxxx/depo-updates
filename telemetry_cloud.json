@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 16:48:34",
+  "updated_at": "2026-12-08 16:51:05",
   "count": 7,
   "items": [
     {
@@ -2317,10 +2317,10 @@
       "hwid": "4F8E-903D-4844",
       "last_pc_name": "DESKTOP-T4EAUS3",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-08 16:50:40",
-      "last_action": "[DESKTOP-T4EAUS3] Depo Fiyat Sorgulama",
+      "last_seen_at": "2026-12-08 16:51:05",
+      "last_action": "[DESKTOP-T4EAUS3] Depo Sorgu: SARGI BEZİ PAK 10CM 50 METRE",
       "today_date": "2026-12-08",
-      "today_searches": 19,
+      "today_searches": 21,
       "today_cart_adds": 9,
       "today_smart_orders": 8,
       "total_searches": 307,
@@ -2409,10 +2409,10 @@
           "desk_name": "DESKTOP-T4EAUS3",
           "local_ip": "192.168.1.41",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-08 16:50:40",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-08 16:51:05",
+          "last_action": "Depo Sorgu: SARGI BEZİ PAK 10CM 50 METRE",
           "today_date": "2026-12-08",
-          "today_searches": 19,
+          "today_searches": 21,
           "today_cart_adds": 9,
           "today_smart_orders": 8,
           "total_searches": 203,
@@ -2420,11 +2420,6 @@
           "total_smart_orders": 612,
           "total_days_used": 23,
           "recent_actions": [
-            {
-              "t": "2026-12-08 13:56:46",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-12-08 13:56:46",
               "type": "critical_stock",
@@ -2494,6 +2489,11 @@
               "t": "2026-12-08 16:50:21",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-08 16:51:05",
+              "type": "search",
+              "detail": "Depo Sorgu: SARGI BEZİ PAK 10CM 50 METRE"
             }
           ],
           "health": {}
