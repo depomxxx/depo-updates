@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 16:55:06",
+  "updated_at": "2026-12-08 16:55:07",
   "count": 7,
   "items": [
     {
@@ -1089,17 +1089,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-08 16:55:06",
-      "last_action": "[DESKTOP-5PFFU5S] Canlı MF Sorgulama (29 Ürün)",
+      "last_seen_at": "2026-12-08 16:55:07",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-08",
-      "today_searches": 55,
-      "today_cart_adds": 35,
+      "today_searches": 58,
+      "today_cart_adds": 36,
       "today_smart_orders": 66,
-      "total_searches": 1543,
-      "total_cart_adds": 2397,
+      "total_searches": 1546,
+      "total_cart_adds": 2398,
       "total_smart_orders": 35005,
       "total_days_used": 30,
       "pc_count": 10,
@@ -1204,37 +1204,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-08 16:54:43",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-08 16:55:07",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-08",
-          "today_searches": 41,
-          "today_cart_adds": 21,
+          "today_searches": 44,
+          "today_cart_adds": 22,
           "today_smart_orders": 52,
-          "total_searches": 798,
-          "total_cart_adds": 1157,
+          "total_searches": 801,
+          "total_cart_adds": 1158,
           "total_smart_orders": 1425,
           "total_days_used": 29,
           "recent_actions": [
-            {
-              "t": "2026-12-08 15:23:12",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-08 15:23:12",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 30 Kalem)"
-            },
-            {
-              "t": "2026-12-08 15:32:35",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-08 15:32:36",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 30 Kalem)"
-            },
             {
               "t": "2026-12-08 15:32:48",
               "type": "cart",
@@ -1289,6 +1269,26 @@
               "t": "2026-12-08 16:54:43",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-08 16:54:48",
+              "type": "search",
+              "detail": "Depo Sorgu: TTO THERMAL YÜZ TEMİZLEME KÖPÜĞÜ 200ML"
+            },
+            {
+              "t": "2026-12-08 16:54:53",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-08 16:54:55",
+              "type": "search",
+              "detail": "Depo Sorgu: ETOLAX 500 MG/8 MG 14 FTB"
+            },
+            {
+              "t": "2026-12-08 16:55:07",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
