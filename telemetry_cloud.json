@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 14:44:18",
+  "updated_at": "2026-12-08 14:44:57",
   "count": 7,
   "items": [
     {
@@ -1092,15 +1092,15 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-08 14:43:55",
-      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
+      "last_seen_at": "2026-12-08 14:44:57",
+      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-08",
-      "today_searches": 27,
+      "today_searches": 28,
       "today_cart_adds": 21,
-      "today_smart_orders": 35,
-      "total_searches": 1513,
+      "today_smart_orders": 36,
+      "total_searches": 1514,
       "total_cart_adds": 2383,
-      "total_smart_orders": 34974,
+      "total_smart_orders": 34975,
       "total_days_used": 30,
       "pc_count": 10,
       "devices": {
@@ -1204,27 +1204,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-08 14:43:55",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-08 14:44:57",
+          "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-08",
-          "today_searches": 19,
+          "today_searches": 20,
           "today_cart_adds": 11,
-          "today_smart_orders": 30,
-          "total_searches": 776,
+          "today_smart_orders": 31,
+          "total_searches": 777,
           "total_cart_adds": 1147,
-          "total_smart_orders": 1403,
+          "total_smart_orders": 1404,
           "total_days_used": 29,
           "recent_actions": [
-            {
-              "t": "2026-12-08 14:37:46",
-              "type": "search",
-              "detail": "Depo Sorgu: MERESA 50 MG 30 CAP."
-            },
-            {
-              "t": "2026-12-08 14:38:48",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-08 14:39:01",
               "type": "search",
@@ -1289,6 +1279,16 @@
               "t": "2026-12-08 14:43:55",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-08 14:44:05",
+              "type": "search",
+              "detail": "Depo Sorgu: CITOL 20 MG 28 FTB."
+            },
+            {
+              "t": "2026-12-08 14:44:57",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ],
           "health": {}
