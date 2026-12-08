@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 12:49:47",
+  "updated_at": "2026-12-08 12:49:53",
   "count": 7,
   "items": [
     {
@@ -1089,17 +1089,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-08 12:49:47",
-      "last_action": "[DESKTOP-M530BBB] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-08 12:49:53",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-08",
       "today_searches": 14,
-      "today_cart_adds": 13,
+      "today_cart_adds": 15,
       "today_smart_orders": 22,
       "total_searches": 1500,
-      "total_cart_adds": 2375,
+      "total_cart_adds": 2377,
       "total_smart_orders": 34961,
       "total_days_used": 30,
       "pc_count": 10,
@@ -1204,27 +1204,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-08 12:49:35",
+          "last_seen_at": "2026-12-08 12:49:53",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-08",
           "today_searches": 6,
-          "today_cart_adds": 3,
+          "today_cart_adds": 5,
           "today_smart_orders": 17,
           "total_searches": 763,
-          "total_cart_adds": 1139,
+          "total_cart_adds": 1141,
           "total_smart_orders": 1390,
           "total_days_used": 29,
           "recent_actions": [
-            {
-              "t": "2026-12-08 10:19:36",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): VERRUTOL DERİ ÇÖZELTİSİ 15G  x2"
-            },
-            {
-              "t": "2026-12-08 10:19:38",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş (TRIA • 565 Kalem)"
-            },
             {
               "t": "2026-12-08 10:19:38",
               "type": "mf_resolve",
@@ -1287,6 +1277,16 @@
             },
             {
               "t": "2026-12-08 12:49:35",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-08 12:49:51",
+              "type": "cart",
+              "detail": "Toplu Sepet (ALLIANCE): 8 Kalem"
+            },
+            {
+              "t": "2026-12-08 12:49:53",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
