@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 14:47:26",
+  "updated_at": "2026-12-08 14:47:54",
   "count": 7,
   "items": [
     {
@@ -1092,13 +1092,13 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-08 14:47:26",
+      "last_seen_at": "2026-12-08 14:47:54",
       "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-08",
-      "today_searches": 35,
+      "today_searches": 37,
       "today_cart_adds": 21,
       "today_smart_orders": 39,
-      "total_searches": 1521,
+      "total_searches": 1523,
       "total_cart_adds": 2383,
       "total_smart_orders": 34978,
       "total_days_used": 30,
@@ -1204,27 +1204,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-08 14:47:26",
+          "last_seen_at": "2026-12-08 14:47:54",
           "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-08",
-          "today_searches": 27,
+          "today_searches": 29,
           "today_cart_adds": 11,
           "today_smart_orders": 34,
-          "total_searches": 784,
+          "total_searches": 786,
           "total_cart_adds": 1147,
           "total_smart_orders": 1407,
           "total_days_used": 29,
           "recent_actions": [
-            {
-              "t": "2026-12-08 14:43:03",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-08 14:43:12",
-              "type": "search",
-              "detail": "Depo Sorgu: TRAVAZOL %1+0.1 15 GR KR."
-            },
             {
               "t": "2026-12-08 14:43:55",
               "type": "search",
@@ -1287,6 +1277,16 @@
             },
             {
               "t": "2026-12-08 14:47:26",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-08 14:47:39",
+              "type": "search",
+              "detail": "Depo Sorgu: XARELTO 20 MG 28 FTB."
+            },
+            {
+              "t": "2026-12-08 14:47:54",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
             }
