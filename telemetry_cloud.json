@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 16:53:06",
+  "updated_at": "2026-12-08 16:55:54",
   "count": 7,
   "items": [
     {
@@ -2317,11 +2317,11 @@
       "hwid": "4F8E-903D-4844",
       "last_pc_name": "DESKTOP-T4EAUS3",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-08 16:54:30",
-      "last_action": "[DESKTOP-T4EAUS3] Depo Fiyat Sorgulama",
+      "last_seen_at": "2026-12-08 16:55:54",
+      "last_action": "[DESKTOP-T4EAUS3] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-08",
-      "today_searches": 35,
-      "today_cart_adds": 17,
+      "today_searches": 36,
+      "today_cart_adds": 19,
       "today_smart_orders": 15,
       "total_searches": 307,
       "total_cart_adds": 998,
@@ -2409,27 +2409,17 @@
           "desk_name": "DESKTOP-T4EAUS3",
           "local_ip": "192.168.1.41",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-08 16:54:30",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-08 16:55:54",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-08",
-          "today_searches": 35,
-          "today_cart_adds": 17,
+          "today_searches": 36,
+          "today_cart_adds": 19,
           "today_smart_orders": 15,
           "total_searches": 203,
           "total_cart_adds": 684,
           "total_smart_orders": 612,
           "total_days_used": 23,
           "recent_actions": [
-            {
-              "t": "2026-12-08 16:51:49",
-              "type": "search",
-              "detail": "Depo Sorgu: Easyflow Sargı Bezi 10 cm x 100 mt"
-            },
-            {
-              "t": "2026-12-08 16:52:50",
-              "type": "search",
-              "detail": "Depo Sorgu: EASYFLOW SARGI BEZİ 10CMX5M"
-            },
             {
               "t": "2026-12-08 16:52:54",
               "type": "search",
@@ -2494,6 +2484,16 @@
               "t": "2026-12-08 16:54:30",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-08 16:54:32",
+              "type": "search",
+              "detail": "Depo Sorgu: B-GOOD HİDROFİL SARGI BEZİ 10CMX10M BH"
+            },
+            {
+              "t": "2026-12-08 16:54:41",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
