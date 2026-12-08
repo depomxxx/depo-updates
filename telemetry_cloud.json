@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 11:42:29",
+  "updated_at": "2026-12-08 11:42:45",
   "count": 7,
   "items": [
     {
@@ -1092,14 +1092,14 @@
       "hwid": "D719-CEB2-1542",
       "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-08 11:42:08",
-      "last_action": "[DESKTOP-M530BBB] Depo Sorgu: EXFORGE 5/160 MG 28 FTB.",
+      "last_seen_at": "2026-12-08 11:42:45",
+      "last_action": "[DESKTOP-M530BBB] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-08",
       "today_searches": 2,
-      "today_cart_adds": 2,
+      "today_cart_adds": 3,
       "today_smart_orders": 20,
       "total_searches": 1488,
-      "total_cart_adds": 2364,
+      "total_cart_adds": 2365,
       "total_smart_orders": 34959,
       "total_days_used": 30,
       "pc_count": 10,
@@ -1677,22 +1677,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-08 11:42:08",
-          "last_action": "Depo Sorgu: EXFORGE 5/160 MG 28 FTB.",
+          "last_seen_at": "2026-12-08 11:42:45",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-08",
           "today_searches": 2,
-          "today_cart_adds": 0,
+          "today_cart_adds": 1,
           "today_smart_orders": 5,
           "total_searches": 258,
-          "total_cart_adds": 235,
+          "total_cart_adds": 236,
           "total_smart_orders": 282,
           "total_days_used": 30,
           "recent_actions": [
-            {
-              "t": "2026-12-07 09:41:35",
-              "type": "cart",
-              "detail": "Eczatrend Katılım: TARDEN 20 MG 30 FTB. x4"
-            },
             {
               "t": "2026-12-07 09:45:27",
               "type": "cart",
@@ -1762,6 +1757,11 @@
               "t": "2026-12-08 11:42:08",
               "type": "search",
               "detail": "Depo Sorgu: EXFORGE 5/160 MG 28 FTB."
+            },
+            {
+              "t": "2026-12-08 11:42:45",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
