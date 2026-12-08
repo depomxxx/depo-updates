@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 15:34:19",
+  "updated_at": "2026-12-08 15:34:57",
   "count": 7,
   "items": [
     {
@@ -1092,14 +1092,14 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-08 15:33:35",
-      "last_action": "[DESKTOP-OTHNDUE] Toplu Sepet (ALLIANCE): 1 Kalem",
+      "last_seen_at": "2026-12-08 15:34:57",
+      "last_action": "[DESKTOP-OTHNDUE] Toplu Sepet (SELCUK): 1 Kalem",
       "today_date": "2026-12-08",
       "today_searches": 48,
-      "today_cart_adds": 29,
+      "today_cart_adds": 31,
       "today_smart_orders": 51,
       "total_searches": 1534,
-      "total_cart_adds": 2391,
+      "total_cart_adds": 2393,
       "total_smart_orders": 34990,
       "total_days_used": 30,
       "pc_count": 10,
@@ -1204,27 +1204,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-08 15:33:35",
-          "last_action": "Toplu Sepet (ALLIANCE): 1 Kalem",
+          "last_seen_at": "2026-12-08 15:34:57",
+          "last_action": "Toplu Sepet (SELCUK): 1 Kalem",
           "today_date": "2026-12-08",
           "today_searches": 40,
-          "today_cart_adds": 19,
+          "today_cart_adds": 21,
           "today_smart_orders": 46,
           "total_searches": 797,
-          "total_cart_adds": 1155,
+          "total_cart_adds": 1157,
           "total_smart_orders": 1419,
           "total_days_used": 29,
           "recent_actions": [
-            {
-              "t": "2026-12-08 15:06:12",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-08 15:06:12",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 27 Kalem)"
-            },
             {
               "t": "2026-12-08 15:07:04",
               "type": "cart",
@@ -1289,6 +1279,16 @@
               "t": "2026-12-08 15:33:35",
               "type": "cart",
               "detail": "Toplu Sepet (ALLIANCE): 1 Kalem"
+            },
+            {
+              "t": "2026-12-08 15:33:51",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-08 15:33:51",
+              "type": "cart",
+              "detail": "Toplu Sepet (SELCUK): 1 Kalem"
             }
           ],
           "health": {}
