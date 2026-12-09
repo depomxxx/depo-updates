@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 16:53:50",
+  "updated_at": "2026-12-09 16:53:55",
   "count": 7,
   "items": [
     {
@@ -1104,16 +1104,16 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-09 16:53:46",
-      "last_action": "[DESKTOP-M530BBB] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-09 16:53:55",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Sorgu: COLDAWAY C 200/30/300 MG 30 FT",
       "today_date": "2026-12-09",
-      "today_searches": 77,
+      "today_searches": 78,
       "today_cart_adds": 69,
       "today_smart_orders": 126,
-      "total_searches": 1625,
+      "total_searches": 1626,
       "total_cart_adds": 2470,
       "total_smart_orders": 35155,
       "total_days_used": 31,
@@ -1219,22 +1219,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-09 16:51:56",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-09 16:53:55",
+          "last_action": "Depo Sorgu: COLDAWAY C 200/30/300 MG 30 FT",
           "today_date": "2026-12-09",
-          "today_searches": 63,
+          "today_searches": 64,
           "today_cart_adds": 55,
           "today_smart_orders": 108,
-          "total_searches": 864,
+          "total_searches": 865,
           "total_cart_adds": 1216,
           "total_smart_orders": 1539,
           "total_days_used": 30,
           "recent_actions": [
-            {
-              "t": "2026-12-09 16:48:13",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-12-09 16:48:13",
               "type": "critical_stock",
@@ -1304,6 +1299,11 @@
               "t": "2026-12-09 16:51:56",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-09 16:52:00",
+              "type": "search",
+              "detail": "Depo Sorgu: COLDAWAY C 200/30/300 MG 30 FT"
             }
           ],
           "health": {}
