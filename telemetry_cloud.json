@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 13:49:27",
+  "updated_at": "2026-12-09 13:49:49",
   "count": 7,
   "items": [
     {
@@ -1092,14 +1092,14 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-09 13:49:19",
-      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
+      "last_seen_at": "2026-12-09 13:49:49",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-09",
-      "today_searches": 39,
-      "today_cart_adds": 22,
+      "today_searches": 42,
+      "today_cart_adds": 23,
       "today_smart_orders": 69,
-      "total_searches": 1587,
-      "total_cart_adds": 2423,
+      "total_searches": 1590,
+      "total_cart_adds": 2424,
       "total_smart_orders": 35098,
       "total_days_used": 31,
       "pc_count": 10,
@@ -1204,37 +1204,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-09 13:49:19",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-09 13:49:49",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-09",
-          "today_searches": 29,
-          "today_cart_adds": 12,
+          "today_searches": 32,
+          "today_cart_adds": 13,
           "today_smart_orders": 62,
-          "total_searches": 830,
-          "total_cart_adds": 1173,
+          "total_searches": 833,
+          "total_cart_adds": 1174,
           "total_smart_orders": 1493,
           "total_days_used": 30,
           "recent_actions": [
-            {
-              "t": "2026-12-09 12:55:12",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 31 Kalem)"
-            },
-            {
-              "t": "2026-12-09 12:58:05",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-09 12:58:07",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 31 Kalem)"
-            },
-            {
-              "t": "2026-12-09 12:58:07",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-12-09 13:01:09",
               "type": "critical_stock",
@@ -1289,6 +1269,26 @@
               "t": "2026-12-09 13:49:19",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-09 13:49:21",
+              "type": "search",
+              "detail": "Depo Sorgu: TOUJEO 300 IU 1.5 ML 5 PEN."
+            },
+            {
+              "t": "2026-12-09 13:49:35",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-09 13:49:36",
+              "type": "search",
+              "detail": "Depo Sorgu: JARDIANCE 10 MG 30 FTB."
+            },
+            {
+              "t": "2026-12-09 13:49:49",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
