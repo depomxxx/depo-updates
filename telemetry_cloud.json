@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 15:33:36",
+  "updated_at": "2026-12-09 15:33:54",
   "count": 7,
   "items": [
     {
@@ -1092,14 +1092,14 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-09 15:33:36",
-      "last_action": "[DESKTOP-OTHNDUE] Depo Sorgu: ESMAX 15 MG 28 FTB.",
+      "last_seen_at": "2026-12-09 15:33:54",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-09",
-      "today_searches": 54,
-      "today_cart_adds": 36,
+      "today_searches": 56,
+      "today_cart_adds": 42,
       "today_smart_orders": 107,
-      "total_searches": 1602,
-      "total_cart_adds": 2437,
+      "total_searches": 1604,
+      "total_cart_adds": 2443,
       "total_smart_orders": 35136,
       "total_days_used": 31,
       "pc_count": 10,
@@ -1204,52 +1204,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-09 15:33:36",
-          "last_action": "Depo Sorgu: ESMAX 15 MG 28 FTB.",
+          "last_seen_at": "2026-12-09 15:33:54",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-09",
-          "today_searches": 40,
-          "today_cart_adds": 22,
+          "today_searches": 42,
+          "today_cart_adds": 28,
           "today_smart_orders": 100,
-          "total_searches": 841,
-          "total_cart_adds": 1183,
+          "total_searches": 843,
+          "total_cart_adds": 1189,
           "total_smart_orders": 1531,
           "total_days_used": 30,
           "recent_actions": [
-            {
-              "t": "2026-12-09 14:14:00",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-09 14:14:00",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 44 Kalem)"
-            },
-            {
-              "t": "2026-12-09 14:15:41",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-09 14:15:44",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): NAZALNEM BURUN SPREYİ 20ML Ş x1"
-            },
-            {
-              "t": "2026-12-09 14:15:53",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-09 14:16:02",
-              "type": "cart",
-              "detail": "Toplu Sepet (ALLIANCE): 3 Kalem"
-            },
-            {
-              "t": "2026-12-09 14:22:04",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-09 14:32:36",
               "type": "critical_stock",
@@ -1289,6 +1254,41 @@
               "t": "2026-12-09 15:33:36",
               "type": "search",
               "detail": "Depo Sorgu: ESMAX 15 MG 28 FTB."
+            },
+            {
+              "t": "2026-12-09 15:33:42",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-09 15:33:44",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-09 15:33:44",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): ESMAX FILM KAPLI TABLET 15 M x1"
+            },
+            {
+              "t": "2026-12-09 15:33:45",
+              "type": "search",
+              "detail": "Depo Sorgu: N-CORT 55 MCG 120 DOZ NAS SPR."
+            },
+            {
+              "t": "2026-12-09 15:33:50",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-09 15:33:51",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): N-CORT %0,055 NAZAL SPREY 12 x1"
+            },
+            {
+              "t": "2026-12-09 15:33:52",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
