@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 10:12:42",
+  "updated_at": "2026-12-09 10:13:05",
   "count": 7,
   "items": [
     {
@@ -1092,15 +1092,15 @@
       "hwid": "B446-9737-94C4",
       "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-09 10:12:41",
-      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları Yenileme (TRIA • 8 Kalem)",
+      "last_seen_at": "2026-12-09 10:13:05",
+      "last_action": "[DESKTOP-5PFFU5S] Depo Sorgu: CIPRALEX 20 MG 28 FTB.",
       "today_date": "2026-12-09",
-      "today_searches": 2,
+      "today_searches": 4,
       "today_cart_adds": 4,
-      "today_smart_orders": 20,
-      "total_searches": 1550,
+      "today_smart_orders": 22,
+      "total_searches": 1552,
       "total_cart_adds": 2405,
-      "total_smart_orders": 35049,
+      "total_smart_orders": 35051,
       "total_days_used": 31,
       "pc_count": 10,
       "devices": {
@@ -1394,37 +1394,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-09 10:12:41",
-          "last_action": "Program Açık (Canlı)",
+          "last_seen_at": "2026-12-09 10:13:05",
+          "last_action": "Depo Sorgu: CIPRALEX 20 MG 28 FTB.",
           "today_date": "2026-12-09",
-          "today_searches": 0,
+          "today_searches": 2,
           "today_cart_adds": 0,
-          "today_smart_orders": 0,
-          "total_searches": 146,
+          "today_smart_orders": 2,
+          "total_searches": 148,
           "total_cart_adds": 602,
-          "total_smart_orders": 291,
+          "total_smart_orders": 293,
           "total_days_used": 19,
           "recent_actions": [
-            {
-              "t": "2026-12-08 16:23:07",
-              "type": "search",
-              "detail": "Depo Sorgu: VISCOTEARS 2 MG 10 GR OFT.JEL"
-            },
-            {
-              "t": "2026-12-08 16:23:08",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-08 16:23:10",
-              "type": "search",
-              "detail": "Depo Sorgu: VISCOTEARS 2 MG 10 GR OFT.JEL"
-            },
-            {
-              "t": "2026-12-08 16:23:29",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-08 16:23:31",
               "type": "search",
@@ -1479,6 +1459,26 @@
               "t": "2026-12-08 16:24:29",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (29 Ürün)"
+            },
+            {
+              "t": "2026-12-09 10:12:45",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-09 10:12:46",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-09 10:12:49",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-09 10:13:05",
+              "type": "search",
+              "detail": "Depo Sorgu: CIPRALEX 20 MG 28 FTB."
             }
           ],
           "health": {}
