@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 15:34:01",
+  "updated_at": "2026-12-09 15:34:20",
   "count": 7,
   "items": [
     {
@@ -1092,14 +1092,14 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-09 15:33:54",
+      "last_seen_at": "2026-12-09 15:34:20",
       "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-09",
       "today_searches": 56,
-      "today_cart_adds": 42,
+      "today_cart_adds": 49,
       "today_smart_orders": 107,
       "total_searches": 1604,
-      "total_cart_adds": 2443,
+      "total_cart_adds": 2450,
       "total_smart_orders": 35136,
       "total_days_used": 31,
       "pc_count": 10,
@@ -1204,52 +1204,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-09 15:33:54",
+          "last_seen_at": "2026-12-09 15:34:20",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-09",
           "today_searches": 42,
-          "today_cart_adds": 28,
+          "today_cart_adds": 35,
           "today_smart_orders": 100,
           "total_searches": 843,
-          "total_cart_adds": 1189,
+          "total_cart_adds": 1196,
           "total_smart_orders": 1531,
           "total_days_used": 30,
           "recent_actions": [
-            {
-              "t": "2026-12-09 14:32:36",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-09 14:32:36",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 52 Kalem)"
-            },
-            {
-              "t": "2026-12-09 15:02:49",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-09 15:02:50",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 59 Kalem)"
-            },
-            {
-              "t": "2026-12-09 15:33:17",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-09 15:33:17",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 69 Kalem)"
-            },
-            {
-              "t": "2026-12-09 15:33:32",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-09 15:33:36",
               "type": "search",
@@ -1287,6 +1252,41 @@
             },
             {
               "t": "2026-12-09 15:33:52",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-09 15:33:55",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): MOMECON %0,1 LOSYON 30 ML x1"
+            },
+            {
+              "t": "2026-12-09 15:33:57",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-09 15:33:58",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): DİAFORMİN FİLM TABLET 1000 M x1"
+            },
+            {
+              "t": "2026-12-09 15:34:01",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): PEDIFEN 100 MG 100 ML SURUP x1"
+            },
+            {
+              "t": "2026-12-09 15:34:05",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-09 15:34:07",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): AZİTRO ORAL SÜSPANSİYON 200  x1"
+            },
+            {
+              "t": "2026-12-09 15:34:20",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
