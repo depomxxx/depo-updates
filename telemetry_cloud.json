@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 17:23:28",
+  "updated_at": "2026-12-09 17:23:33",
   "count": 7,
   "items": [
     {
@@ -1099,23 +1099,23 @@
       "pharmacist_name": "EDA BİLGİN",
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
-      "gln_no": "8680001112258",
+      "gln_no": "8680001000000",
       "otomasyon": "TRIA",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "8FD3-5823-91F4",
-      "last_pc_name": "Eda-Bilgin",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-09 17:23:28",
-      "last_action": "[Eda-Bilgin] Canlı MF Sorgulama (7 Ürün)",
+      "last_seen_at": "2026-12-09 17:23:33",
+      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları Yenileme (TRIA • 82 Kalem)",
       "today_date": "2026-12-09",
       "today_searches": 80,
       "today_cart_adds": 75,
-      "today_smart_orders": 131,
+      "today_smart_orders": 134,
       "total_searches": 1628,
       "total_cart_adds": 2476,
-      "total_smart_orders": 35160,
+      "total_smart_orders": 35163,
       "total_days_used": 31,
       "pc_count": 10,
       "devices": {
@@ -1219,32 +1219,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-09 17:21:49",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-09 17:23:33",
+          "last_action": "Günün Çıkışları Yenileme (TRIA • 82 Kalem)",
           "today_date": "2026-12-09",
           "today_searches": 66,
           "today_cart_adds": 61,
-          "today_smart_orders": 113,
+          "today_smart_orders": 116,
           "total_searches": 867,
           "total_cart_adds": 1222,
-          "total_smart_orders": 1544,
+          "total_smart_orders": 1547,
           "total_days_used": 30,
           "recent_actions": [
-            {
-              "t": "2026-12-09 16:51:01",
-              "type": "search",
-              "detail": "Depo Sorgu: COLDAWAY C 200/30/300 MG 30 FT"
-            },
-            {
-              "t": "2026-12-09 16:51:56",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-09 16:52:00",
-              "type": "search",
-              "detail": "Depo Sorgu: COLDAWAY C 200/30/300 MG 30 FT"
-            },
             {
               "t": "2026-12-09 17:06:03",
               "type": "critical_stock",
@@ -1304,6 +1289,21 @@
               "t": "2026-12-09 17:21:49",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-09 17:21:49",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 82 Kalem)"
+            },
+            {
+              "t": "2026-12-09 17:21:58",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-09 17:21:58",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 82 Kalem)"
             }
           ],
           "health": {}
