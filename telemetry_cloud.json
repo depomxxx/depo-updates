@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 11:17:41",
+  "updated_at": "2026-12-09 11:15:26",
   "count": 7,
   "items": [
     {
@@ -1089,17 +1089,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "5834-FAC9-B71F",
-      "last_pc_name": "DESKTOP-OTHNDUE",
+      "hwid": "B446-9737-94C4",
+      "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-09 11:14:41",
-      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları Yenileme (TRIA • 13 Kalem)",
+      "last_seen_at": "2026-12-09 11:15:26",
+      "last_action": "[DESKTOP-5PFFU5S] Sepete Ekle (NEVZAT): CIPRALEX 20 MG 28 TB. x6",
       "today_date": "2026-12-09",
-      "today_searches": 13,
-      "today_cart_adds": 14,
+      "today_searches": 14,
+      "today_cart_adds": 16,
       "today_smart_orders": 42,
-      "total_searches": 1561,
-      "total_cart_adds": 2415,
+      "total_searches": 1562,
+      "total_cart_adds": 2417,
       "total_smart_orders": 35071,
       "total_days_used": 31,
       "pc_count": 10,
@@ -1394,7 +1394,7 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-09 11:14:11",
+          "last_seen_at": "2026-12-09 11:15:26",
           "last_action": "Sepete Ekle (NEVZAT): CIPRALEX 20 MG 28 TB. x6",
           "today_date": "2026-12-09",
           "today_searches": 2,
@@ -1677,27 +1677,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-09 11:14:24",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-09 11:15:14",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-09",
-          "today_searches": 3,
-          "today_cart_adds": 4,
+          "today_searches": 4,
+          "today_cart_adds": 6,
           "today_smart_orders": 4,
-          "total_searches": 269,
-          "total_cart_adds": 249,
+          "total_searches": 270,
+          "total_cart_adds": 251,
           "total_smart_orders": 304,
           "total_days_used": 31,
           "recent_actions": [
-            {
-              "t": "2026-12-08 17:44:58",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-08 17:45:06",
-              "type": "search",
-              "detail": "Depo Sorgu: OZURDEX 0.7 MG INTR. IMPLANT."
-            },
             {
               "t": "2026-12-08 18:01:44",
               "type": "smart_order",
@@ -1762,6 +1752,16 @@
               "t": "2026-12-09 11:14:24",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-09 11:14:31",
+              "type": "search",
+              "detail": "Depo Sorgu: MUKOTIK 250 MG 100 ML SRP."
+            },
+            {
+              "t": "2026-12-09 11:14:38",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
