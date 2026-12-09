@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 11:58:48",
+  "updated_at": "2026-12-09 12:01:27",
   "count": 7,
   "items": [
     {
@@ -2317,12 +2317,12 @@
       "hwid": "4F8E-903D-4844",
       "last_pc_name": "DESKTOP-T4EAUS3",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-09 12:01:06",
-      "last_action": "[DESKTOP-T4EAUS3] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-09 12:01:27",
+      "last_action": "[DESKTOP-T4EAUS3] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-09",
       "today_searches": 6,
-      "today_cart_adds": 15,
-      "today_smart_orders": 4,
+      "today_cart_adds": 18,
+      "today_smart_orders": 6,
       "total_searches": 307,
       "total_cart_adds": 998,
       "total_days_used": 23,
@@ -2409,42 +2409,17 @@
           "desk_name": "DESKTOP-T4EAUS3",
           "local_ip": "192.168.1.41",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-09 12:01:06",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-09 12:01:27",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-09",
           "today_searches": 6,
-          "today_cart_adds": 15,
-          "today_smart_orders": 4,
+          "today_cart_adds": 18,
+          "today_smart_orders": 6,
           "total_searches": 203,
           "total_cart_adds": 684,
           "total_smart_orders": 612,
           "total_days_used": 23,
           "recent_actions": [
-            {
-              "t": "2026-12-09 10:17:31",
-              "type": "cart",
-              "detail": "Toplu Sepet (ALLIANCE): 2 Kalem"
-            },
-            {
-              "t": "2026-12-09 10:17:39",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-09 10:17:46",
-              "type": "cart",
-              "detail": "Toplu Sepet (ISKOOP): 1 Kalem"
-            },
-            {
-              "t": "2026-12-09 10:17:52",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-09 10:18:03",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-09 10:18:59",
               "type": "search",
@@ -2494,6 +2469,31 @@
               "t": "2026-12-09 12:01:06",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-09 12:01:06",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (BOTANIK • 41 Kalem)"
+            },
+            {
+              "t": "2026-12-09 12:01:07",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-09 12:01:10",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-09 12:01:23",
+              "type": "cart",
+              "detail": "Toplu Sepet (ISKOOP): 1 Kalem"
+            },
+            {
+              "t": "2026-12-09 12:01:27",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
