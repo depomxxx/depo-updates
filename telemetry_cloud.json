@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 14:18:17",
+  "updated_at": "2026-12-09 14:16:02",
   "count": 7,
   "items": [
     {
@@ -1092,14 +1092,14 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-09 14:15:37",
-      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları Yenileme (TRIA • 44 Kalem)",
+      "last_seen_at": "2026-12-09 14:16:02",
+      "last_action": "[DESKTOP-OTHNDUE] Toplu Sepet (ALLIANCE): 3 Kalem",
       "today_date": "2026-12-09",
       "today_searches": 48,
-      "today_cart_adds": 26,
+      "today_cart_adds": 30,
       "today_smart_orders": 101,
       "total_searches": 1596,
-      "total_cart_adds": 2427,
+      "total_cart_adds": 2431,
       "total_smart_orders": 35130,
       "total_days_used": 31,
       "pc_count": 10,
@@ -1204,37 +1204,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-09 14:15:37",
-          "last_action": "Günün Çıkışları Yenileme (TRIA • 44 Kalem)",
+          "last_seen_at": "2026-12-09 14:16:02",
+          "last_action": "Toplu Sepet (ALLIANCE): 3 Kalem",
           "today_date": "2026-12-09",
           "today_searches": 38,
-          "today_cart_adds": 16,
+          "today_cart_adds": 20,
           "today_smart_orders": 94,
           "total_searches": 839,
-          "total_cart_adds": 1177,
+          "total_cart_adds": 1181,
           "total_smart_orders": 1525,
           "total_days_used": 30,
           "recent_actions": [
-            {
-              "t": "2026-12-09 14:07:14",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 46 Kalem)"
-            },
-            {
-              "t": "2026-12-09 14:07:22",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-09 14:07:22",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 44 Kalem)"
-            },
-            {
-              "t": "2026-12-09 14:11:31",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-12-09 14:11:32",
               "type": "critical_stock",
@@ -1289,6 +1269,26 @@
               "t": "2026-12-09 14:14:00",
               "type": "critical_stock",
               "detail": "Günün Çıkışları Yenileme (TRIA • 44 Kalem)"
+            },
+            {
+              "t": "2026-12-09 14:15:41",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-09 14:15:44",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): NAZALNEM BURUN SPREYİ 20ML Ş x1"
+            },
+            {
+              "t": "2026-12-09 14:15:53",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-09 14:16:02",
+              "type": "cart",
+              "detail": "Toplu Sepet (ALLIANCE): 3 Kalem"
             }
           ],
           "health": {}
