@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 15:45:37",
+  "updated_at": "2026-12-09 15:45:34",
   "count": 7,
   "items": [
     {
@@ -577,16 +577,16 @@
       "hwid": "4F8E-903D-4844",
       "last_pc_name": "DESKTOP-L6GG7P6",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-09 15:45:03",
-      "last_action": "[elçin] Depo Sorgu: EXELON 3 MG 28 CAP.",
+      "last_seen_at": "2026-12-09 15:45:34",
+      "last_action": "[DESKTOP-L6GG7P6] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-09",
       "today_searches": 8,
-      "today_cart_adds": 0,
-      "today_smart_orders": 13,
+      "today_cart_adds": 1,
+      "today_smart_orders": 15,
       "total_searches": 421,
-      "total_cart_adds": 833,
+      "total_cart_adds": 834,
       "total_days_used": 17,
-      "total_smart_orders": 4179,
+      "total_smart_orders": 4181,
       "pc_count": 6,
       "devices": {
         "2781-74E7-11C9": {
@@ -977,15 +977,15 @@
           "desk_name": "DESKTOP-L6GG7P6",
           "local_ip": "192.168.1.40",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-09 15:45:03",
-          "last_action": "Program Açık (Canlı)",
+          "last_seen_at": "2026-12-09 15:45:34",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-09",
           "today_searches": 0,
-          "today_cart_adds": 0,
-          "today_smart_orders": 0,
+          "today_cart_adds": 1,
+          "today_smart_orders": 2,
           "total_searches": 2,
-          "total_cart_adds": 4,
-          "total_smart_orders": 7,
+          "total_cart_adds": 5,
+          "total_smart_orders": 9,
           "total_days_used": 2,
           "recent_actions": [
             {
@@ -1047,6 +1047,21 @@
               "t": "2026-12-04 13:47:29",
               "type": "search",
               "detail": "Depo Sorgu: HIPP 3 ORGANİK COMBIOTIC DEVAM SÜTÜ 80"
+            },
+            {
+              "t": "2026-12-09 15:45:09",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-09 15:45:11",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-09 15:45:34",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {
