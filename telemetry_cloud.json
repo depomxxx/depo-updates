@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 12:54:17",
+  "updated_at": "2026-12-09 12:54:42",
   "count": 7,
   "items": [
     {
@@ -1089,17 +1089,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-09 12:54:17",
-      "last_action": "[DESKTOP-M530BBB] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-09 12:54:42",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-09",
       "today_searches": 36,
-      "today_cart_adds": 19,
+      "today_cart_adds": 21,
       "today_smart_orders": 54,
       "total_searches": 1584,
-      "total_cart_adds": 2420,
+      "total_cart_adds": 2422,
       "total_smart_orders": 35083,
       "total_days_used": 31,
       "pc_count": 10,
@@ -1204,27 +1204,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-09 12:54:03",
+          "last_seen_at": "2026-12-09 12:54:42",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-09",
           "today_searches": 26,
-          "today_cart_adds": 9,
+          "today_cart_adds": 11,
           "today_smart_orders": 47,
           "total_searches": 827,
-          "total_cart_adds": 1170,
+          "total_cart_adds": 1172,
           "total_smart_orders": 1478,
           "total_days_used": 30,
           "recent_actions": [
-            {
-              "t": "2026-12-09 12:52:39",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-09 12:52:41",
-              "type": "search",
-              "detail": "Depo Sorgu: ERDOSTIN 300 MG 20 CAP."
-            },
             {
               "t": "2026-12-09 12:52:41",
               "type": "search",
@@ -1287,6 +1277,16 @@
             },
             {
               "t": "2026-12-09 12:54:03",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-09 12:54:16",
+              "type": "cart",
+              "detail": "Toplu Sepet (ALLIANCE): 6 Kalem"
+            },
+            {
+              "t": "2026-12-09 12:54:42",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
