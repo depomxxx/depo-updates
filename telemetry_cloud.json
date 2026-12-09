@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 15:46:17",
+  "updated_at": "2026-12-09 15:46:28",
   "count": 7,
   "items": [
     {
@@ -577,13 +577,13 @@
       "hwid": "F602-A07E-E462",
       "last_pc_name": "elçin",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-09 15:46:02",
-      "last_action": "[elçin] Depo Sorgu: EXELON 3 MG 28 CAP.",
+      "last_seen_at": "2026-12-09 15:46:28",
+      "last_action": "[elçin] Depo Sorgu: LA ROCHE POSAY ANTHELIOS SPF50+ INVISI",
       "today_date": "2026-12-09",
-      "today_searches": 8,
+      "today_searches": 10,
       "today_cart_adds": 4,
       "today_smart_orders": 15,
-      "total_searches": 421,
+      "total_searches": 423,
       "total_cart_adds": 837,
       "total_days_used": 17,
       "total_smart_orders": 4181,
@@ -613,27 +613,17 @@
           "desk_name": "elçin",
           "local_ip": "192.168.1.50",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-09 15:46:02",
-          "last_action": "Depo Sorgu: EXELON 3 MG 28 CAP.",
+          "last_seen_at": "2026-12-09 15:46:28",
+          "last_action": "Depo Sorgu: LA ROCHE POSAY ANTHELIOS SPF50+ INVISI",
           "today_date": "2026-12-09",
-          "today_searches": 8,
+          "today_searches": 10,
           "today_cart_adds": 0,
           "today_smart_orders": 13,
-          "total_searches": 67,
+          "total_searches": 69,
           "total_cart_adds": 38,
           "total_smart_orders": 1958,
           "total_days_used": 8,
           "recent_actions": [
-            {
-              "t": "2026-12-09 11:01:40",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (15 Ürün)"
-            },
-            {
-              "t": "2026-12-09 11:01:47",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-12-09 11:01:48",
               "type": "critical_stock",
@@ -698,6 +688,16 @@
               "t": "2026-12-09 14:06:18",
               "type": "search",
               "detail": "Depo Sorgu: EXELON 3 MG 28 CAP."
+            },
+            {
+              "t": "2026-12-09 15:46:15",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-09 15:46:28",
+              "type": "search",
+              "detail": "Depo Sorgu: LA ROCHE POSAY ANTHELIOS SPF50+ INVISI"
             }
           ],
           "health": {}
