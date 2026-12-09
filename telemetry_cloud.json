@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 16:49:51",
+  "updated_at": "2026-12-09 16:49:59",
   "count": 7,
   "items": [
     {
@@ -1107,15 +1107,15 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-09 16:49:23",
-      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları Yenileme (TRIA • 77 Kalem)",
+      "last_seen_at": "2026-12-09 16:49:59",
+      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-09",
       "today_searches": 70,
       "today_cart_adds": 63,
-      "today_smart_orders": 124,
+      "today_smart_orders": 125,
       "total_searches": 1618,
       "total_cart_adds": 2464,
-      "total_smart_orders": 35153,
+      "total_smart_orders": 35154,
       "total_days_used": 31,
       "pc_count": 10,
       "devices": {
@@ -1219,22 +1219,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-09 16:49:23",
-          "last_action": "Günün Çıkışları Yenileme (TRIA • 77 Kalem)",
+          "last_seen_at": "2026-12-09 16:49:59",
+          "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-09",
           "today_searches": 56,
           "today_cart_adds": 49,
-          "today_smart_orders": 106,
+          "today_smart_orders": 107,
           "total_searches": 857,
           "total_cart_adds": 1210,
-          "total_smart_orders": 1537,
+          "total_smart_orders": 1538,
           "total_days_used": 30,
           "recent_actions": [
-            {
-              "t": "2026-12-09 15:35:34",
-              "type": "search",
-              "detail": "Depo Sorgu: COLDAWAY C 200/30/300 MG 30 FT"
-            },
             {
               "t": "2026-12-09 15:35:41",
               "type": "search",
@@ -1304,6 +1299,11 @@
               "t": "2026-12-09 16:48:13",
               "type": "critical_stock",
               "detail": "Günün Çıkışları Yenileme (TRIA • 77 Kalem)"
+            },
+            {
+              "t": "2026-12-09 16:49:59",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ],
           "health": {}
