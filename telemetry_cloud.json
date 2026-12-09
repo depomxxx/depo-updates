@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 11:14:42",
+  "updated_at": "2026-12-09 11:12:24",
   "count": 7,
   "items": [
     {
@@ -1089,18 +1089,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "B446-9737-94C4",
+      "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-09 11:12:13",
-      "last_action": "[DESKTOP-M530BBB] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-09 11:12:24",
+      "last_action": "[DESKTOP-5PFFU5S] Sepete Ekle (NEVZAT): CIPRALEX 20 MG 28 TB. x6",
       "today_date": "2026-12-09",
       "today_searches": 10,
       "today_cart_adds": 10,
-      "today_smart_orders": 39,
+      "today_smart_orders": 41,
       "total_searches": 1558,
       "total_cart_adds": 2411,
-      "total_smart_orders": 35068,
+      "total_smart_orders": 35070,
       "total_days_used": 31,
       "pc_count": 10,
       "devices": {
@@ -1394,7 +1394,7 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-09 11:12:10",
+          "last_seen_at": "2026-12-09 11:12:24",
           "last_action": "Sepete Ekle (NEVZAT): CIPRALEX 20 MG 28 TB. x6",
           "today_date": "2026-12-09",
           "today_searches": 2,
@@ -1677,27 +1677,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-09 11:12:13",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-09 11:12:19",
+          "last_action": "Canlı MF Taraması",
           "today_date": "2026-12-09",
           "today_searches": 0,
           "today_cart_adds": 0,
-          "today_smart_orders": 1,
+          "today_smart_orders": 3,
           "total_searches": 266,
           "total_cart_adds": 245,
-          "total_smart_orders": 301,
+          "total_smart_orders": 303,
           "total_days_used": 31,
           "recent_actions": [
-            {
-              "t": "2026-12-08 17:42:53",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-08 17:43:10",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (30 Ürün)"
-            },
             {
               "t": "2026-12-08 17:43:11",
               "type": "mf_resolve",
@@ -1762,6 +1752,16 @@
               "t": "2026-12-09 08:47:09",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-09 11:12:19",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-09 11:12:19",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
             }
           ],
           "health": {}
