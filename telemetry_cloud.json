@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 11:46:41",
+  "updated_at": "2026-12-09 11:46:54",
   "count": 7,
   "items": [
     {
@@ -1092,15 +1092,15 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-09 11:46:31",
-      "last_action": "[DESKTOP-OTHNDUE] Depo Sorgu: TRUVENT 200/245 MG 30 FTB.",
+      "last_seen_at": "2026-12-09 11:46:54",
+      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-09",
       "today_searches": 18,
       "today_cart_adds": 16,
-      "today_smart_orders": 44,
+      "today_smart_orders": 45,
       "total_searches": 1566,
       "total_cart_adds": 2417,
-      "total_smart_orders": 35073,
+      "total_smart_orders": 35074,
       "total_days_used": 31,
       "pc_count": 10,
       "devices": {
@@ -1204,22 +1204,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-09 11:46:31",
-          "last_action": "Depo Sorgu: TRUVENT 200/245 MG 30 FTB.",
+          "last_seen_at": "2026-12-09 11:46:54",
+          "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-09",
           "today_searches": 10,
           "today_cart_adds": 8,
-          "today_smart_orders": 37,
+          "today_smart_orders": 38,
           "total_searches": 811,
           "total_cart_adds": 1169,
-          "total_smart_orders": 1468,
+          "total_smart_orders": 1469,
           "total_days_used": 30,
           "recent_actions": [
-            {
-              "t": "2026-12-09 10:29:58",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): TRIUMEQ 50/600/300MG.30TB. x3"
-            },
             {
               "t": "2026-12-09 10:31:11",
               "type": "search",
@@ -1289,6 +1284,11 @@
               "t": "2026-12-09 11:20:01",
               "type": "search",
               "detail": "Depo Sorgu: TRUVENT 200/245 MG 30 FTB."
+            },
+            {
+              "t": "2026-12-09 11:46:54",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ],
           "health": {}
