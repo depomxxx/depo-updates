@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 17:38:00",
+  "updated_at": "2026-12-09 17:38:20",
   "count": 7,
   "items": [
     {
@@ -1107,14 +1107,14 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-09 17:38:00",
-      "last_action": "[DESKTOP-OTHNDUE] Depo Sorgu: KLORHEX PLUS %0.25+0.12 200 ML",
+      "last_seen_at": "2026-12-09 17:38:20",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-09",
-      "today_searches": 84,
-      "today_cart_adds": 75,
+      "today_searches": 85,
+      "today_cart_adds": 77,
       "today_smart_orders": 136,
-      "total_searches": 1632,
-      "total_cart_adds": 2476,
+      "total_searches": 1633,
+      "total_cart_adds": 2478,
       "total_smart_orders": 35165,
       "total_days_used": 31,
       "pc_count": 10,
@@ -1219,32 +1219,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-09 17:38:00",
-          "last_action": "Depo Sorgu: KLORHEX PLUS %0.25+0.12 200 ML",
+          "last_seen_at": "2026-12-09 17:38:20",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-09",
-          "today_searches": 70,
-          "today_cart_adds": 61,
+          "today_searches": 71,
+          "today_cart_adds": 63,
           "today_smart_orders": 118,
-          "total_searches": 871,
-          "total_cart_adds": 1222,
+          "total_searches": 872,
+          "total_cart_adds": 1224,
           "total_smart_orders": 1549,
           "total_days_used": 30,
           "recent_actions": [
-            {
-              "t": "2026-12-09 17:21:20",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-09 17:21:24",
-              "type": "search",
-              "detail": "Depo Sorgu: FURACIN %0.2 56GR POMAD"
-            },
-            {
-              "t": "2026-12-09 17:21:29",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-09 17:21:34",
               "type": "cart",
@@ -1304,6 +1289,21 @@
               "t": "2026-12-09 17:38:00",
               "type": "search",
               "detail": "Depo Sorgu: KLORHEX PLUS %0.25+0.12 200 ML"
+            },
+            {
+              "t": "2026-12-09 17:38:09",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-09 17:38:10",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): KLORHEX PLUS GARGARA 2.5 MG/ x3"
+            },
+            {
+              "t": "2026-12-09 17:38:20",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
