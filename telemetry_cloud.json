@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 10:17:07",
+  "updated_at": "2026-12-09 10:19:31",
   "count": 7,
   "items": [
     {
@@ -2317,11 +2317,11 @@
       "hwid": "4F8E-903D-4844",
       "last_pc_name": "DESKTOP-T4EAUS3",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-09 10:18:59",
+      "last_seen_at": "2026-12-09 10:19:31",
       "last_action": "[DESKTOP-T4EAUS3] Depo Fiyat Sorgulama",
       "today_date": "2026-12-09",
-      "today_searches": 1,
-      "today_cart_adds": 9,
+      "today_searches": 3,
+      "today_cart_adds": 11,
       "today_smart_orders": 3,
       "total_searches": 307,
       "total_cart_adds": 998,
@@ -2409,32 +2409,17 @@
           "desk_name": "DESKTOP-T4EAUS3",
           "local_ip": "192.168.1.41",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-09 10:18:59",
+          "last_seen_at": "2026-12-09 10:19:31",
           "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-09",
-          "today_searches": 1,
-          "today_cart_adds": 9,
+          "today_searches": 3,
+          "today_cart_adds": 11,
           "today_smart_orders": 3,
           "total_searches": 203,
           "total_cart_adds": 684,
           "total_smart_orders": 612,
           "total_days_used": 23,
           "recent_actions": [
-            {
-              "t": "2026-12-08 17:12:16",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-08 17:12:23",
-              "type": "cart",
-              "detail": "Toplu Sepet (ISKOOP): 3 Kalem"
-            },
-            {
-              "t": "2026-12-08 17:12:23",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-08 17:12:33",
               "type": "cart",
@@ -2492,6 +2477,21 @@
             },
             {
               "t": "2026-12-09 10:18:59",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-09 10:19:03",
+              "type": "search",
+              "detail": "Depo Sorgu: ONZYD 8 MG 10 TB."
+            },
+            {
+              "t": "2026-12-09 10:19:15",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-09 10:19:31",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
             }
