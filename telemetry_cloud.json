@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 12:56:25",
+  "updated_at": "2026-12-09 12:56:55",
   "count": 7,
   "items": [
     {
@@ -1089,18 +1089,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-09 12:55:48",
-      "last_action": "[DESKTOP-M530BBB] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-09 12:56:55",
+      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları Yenileme (TRIA • 31 Kalem)",
       "today_date": "2026-12-09",
       "today_searches": 36,
       "today_cart_adds": 22,
-      "today_smart_orders": 55,
+      "today_smart_orders": 56,
       "total_searches": 1584,
       "total_cart_adds": 2423,
-      "total_smart_orders": 35084,
+      "total_smart_orders": 35085,
       "total_days_used": 31,
       "pc_count": 10,
       "devices": {
@@ -1204,22 +1204,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-09 12:55:12",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-09 12:56:55",
+          "last_action": "Günün Çıkışları Yenileme (TRIA • 31 Kalem)",
           "today_date": "2026-12-09",
           "today_searches": 26,
           "today_cart_adds": 12,
-          "today_smart_orders": 48,
+          "today_smart_orders": 49,
           "total_searches": 827,
           "total_cart_adds": 1173,
-          "total_smart_orders": 1479,
+          "total_smart_orders": 1480,
           "total_days_used": 30,
           "recent_actions": [
-            {
-              "t": "2026-12-09 12:52:42",
-              "type": "search",
-              "detail": "Depo Sorgu: ERDOSTIN 300 MG 20 CAP."
-            },
             {
               "t": "2026-12-09 12:52:44",
               "type": "search",
@@ -1289,6 +1284,11 @@
               "t": "2026-12-09 12:55:12",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-09 12:55:12",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 31 Kalem)"
             }
           ],
           "health": {}
