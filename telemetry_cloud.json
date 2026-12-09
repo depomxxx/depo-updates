@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 14:13:43",
+  "updated_at": "2026-12-09 14:14:00",
   "count": 7,
   "items": [
     {
@@ -1092,15 +1092,15 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-09 14:13:41",
-      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
+      "last_seen_at": "2026-12-09 14:14:00",
+      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-09",
-      "today_searches": 47,
+      "today_searches": 48,
       "today_cart_adds": 26,
-      "today_smart_orders": 99,
-      "total_searches": 1595,
+      "today_smart_orders": 100,
+      "total_searches": 1596,
       "total_cart_adds": 2427,
-      "total_smart_orders": 35128,
+      "total_smart_orders": 35129,
       "total_days_used": 31,
       "pc_count": 10,
       "devices": {
@@ -1204,27 +1204,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-09 14:13:41",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-09 14:14:00",
+          "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-09",
-          "today_searches": 37,
+          "today_searches": 38,
           "today_cart_adds": 16,
-          "today_smart_orders": 92,
-          "total_searches": 838,
+          "today_smart_orders": 93,
+          "total_searches": 839,
           "total_cart_adds": 1177,
-          "total_smart_orders": 1523,
+          "total_smart_orders": 1524,
           "total_days_used": 30,
           "recent_actions": [
-            {
-              "t": "2026-12-09 14:07:08",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-09 14:07:08",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 46 Kalem)"
-            },
             {
               "t": "2026-12-09 14:07:14",
               "type": "critical_stock",
@@ -1289,6 +1279,16 @@
               "t": "2026-12-09 14:13:41",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-09 14:13:43",
+              "type": "search",
+              "detail": "Depo Sorgu: BLISTEX LIP INFUSIONS HYDRATION DUDAK "
+            },
+            {
+              "t": "2026-12-09 14:14:00",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ],
           "health": {}
