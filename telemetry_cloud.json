@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 15:48:39",
+  "updated_at": "2026-12-09 15:48:55",
   "count": 7,
   "items": [
     {
@@ -1104,17 +1104,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-09 15:48:39",
-      "last_action": "[DESKTOP-5PFFU5S] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-09 15:48:55",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-09",
       "today_searches": 70,
-      "today_cart_adds": 62,
+      "today_cart_adds": 63,
       "today_smart_orders": 109,
       "total_searches": 1618,
-      "total_cart_adds": 2463,
+      "total_cart_adds": 2464,
       "total_smart_orders": 35138,
       "total_days_used": 31,
       "pc_count": 10,
@@ -1219,22 +1219,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-09 15:46:58",
+          "last_seen_at": "2026-12-09 15:48:55",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-09",
           "today_searches": 56,
-          "today_cart_adds": 48,
+          "today_cart_adds": 49,
           "today_smart_orders": 102,
           "total_searches": 857,
-          "total_cart_adds": 1209,
+          "total_cart_adds": 1210,
           "total_smart_orders": 1533,
           "total_days_used": 30,
           "recent_actions": [
-            {
-              "t": "2026-12-09 15:35:07",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-09 15:35:09",
               "type": "search",
@@ -1302,6 +1297,11 @@
             },
             {
               "t": "2026-12-09 15:46:30",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-09 15:47:00",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
