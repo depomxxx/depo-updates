@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 15:50:30",
+  "updated_at": "2026-12-09 15:50:39",
   "count": 7,
   "items": [
     {
@@ -574,19 +574,19 @@
       "plan": "PRO_YILLIK",
       "expires_at": "2027-11-11",
       "status": "AKTIF",
-      "hwid": "4F8E-903D-4844",
-      "last_pc_name": "DESKTOP-L6GG7P6",
+      "hwid": "F602-A07E-E462",
+      "last_pc_name": "elçin",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-09 15:50:10",
-      "last_action": "[DESKTOP-L6GG7P6] Canlı MF Sorgulama (30 Ürün)",
+      "last_seen_at": "2026-12-09 15:50:39",
+      "last_action": "[elçin] Canlı MF Sorgulama (7 Ürün)",
       "today_date": "2026-12-09",
       "today_searches": 10,
       "today_cart_adds": 4,
-      "today_smart_orders": 21,
+      "today_smart_orders": 24,
       "total_searches": 423,
       "total_cart_adds": 837,
       "total_days_used": 17,
-      "total_smart_orders": 4187,
+      "total_smart_orders": 4190,
       "pc_count": 6,
       "devices": {
         "2781-74E7-11C9": {
@@ -613,32 +613,17 @@
           "desk_name": "elçin",
           "local_ip": "192.168.1.50",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-09 15:50:02",
-          "last_action": "Canlı MF Taraması",
+          "last_seen_at": "2026-12-09 15:50:39",
+          "last_action": "Canlı MF Sorgulama (7 Ürün)",
           "today_date": "2026-12-09",
           "today_searches": 10,
           "today_cart_adds": 0,
-          "today_smart_orders": 18,
+          "today_smart_orders": 21,
           "total_searches": 69,
           "total_cart_adds": 38,
-          "total_smart_orders": 1963,
+          "total_smart_orders": 1966,
           "total_days_used": 8,
           "recent_actions": [
-            {
-              "t": "2026-12-09 11:38:26",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-09 11:38:26",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (BOTANIK • 33 Kalem)"
-            },
-            {
-              "t": "2026-12-09 11:38:26",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-09 11:38:32",
               "type": "search",
@@ -698,6 +683,21 @@
               "t": "2026-12-09 15:48:32",
               "type": "mf_resolve",
               "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-09 15:50:12",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (30 Ürün)"
+            },
+            {
+              "t": "2026-12-09 15:50:12",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-09 15:50:39",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (7 Ürün)"
             }
           ],
           "health": {}
