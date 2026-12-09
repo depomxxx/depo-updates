@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 12:54:53",
+  "updated_at": "2026-12-09 12:55:12",
   "count": 7,
   "items": [
     {
@@ -1092,15 +1092,15 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-09 12:54:42",
-      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-09 12:55:12",
+      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-09",
       "today_searches": 36,
-      "today_cart_adds": 21,
-      "today_smart_orders": 54,
+      "today_cart_adds": 22,
+      "today_smart_orders": 55,
       "total_searches": 1584,
-      "total_cart_adds": 2422,
-      "total_smart_orders": 35083,
+      "total_cart_adds": 2423,
+      "total_smart_orders": 35084,
       "total_days_used": 31,
       "pc_count": 10,
       "devices": {
@@ -1204,22 +1204,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-09 12:54:42",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-09 12:55:12",
+          "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-09",
           "today_searches": 26,
-          "today_cart_adds": 11,
-          "today_smart_orders": 47,
+          "today_cart_adds": 12,
+          "today_smart_orders": 48,
           "total_searches": 827,
-          "total_cart_adds": 1172,
-          "total_smart_orders": 1478,
+          "total_cart_adds": 1173,
+          "total_smart_orders": 1479,
           "total_days_used": 30,
           "recent_actions": [
-            {
-              "t": "2026-12-09 12:52:41",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-09 12:52:42",
               "type": "search",
@@ -1289,6 +1284,11 @@
               "t": "2026-12-09 12:54:42",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-09 12:55:12",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ],
           "health": {}
