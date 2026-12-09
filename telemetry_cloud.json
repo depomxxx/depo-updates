@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 10:32:57",
+  "updated_at": "2026-12-09 10:33:04",
   "count": 7,
   "items": [
     {
@@ -1089,17 +1089,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-09 10:32:57",
-      "last_action": "[DESKTOP-5PFFU5S] Sepete Ekle (NEVZAT): CIPRALEX 20 MG 28 TB. x6",
+      "last_seen_at": "2026-12-09 10:33:04",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-09",
-      "today_searches": 6,
-      "today_cart_adds": 8,
+      "today_searches": 8,
+      "today_cart_adds": 9,
       "today_smart_orders": 37,
-      "total_searches": 1554,
-      "total_cart_adds": 2409,
+      "total_searches": 1556,
+      "total_cart_adds": 2410,
       "total_smart_orders": 35066,
       "total_days_used": 31,
       "pc_count": 10,
@@ -1204,32 +1204,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-09 10:32:40",
-          "last_action": "Depo Sorgu: DYNABAC 250 MG 10 TB",
+          "last_seen_at": "2026-12-09 10:33:04",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-09",
-          "today_searches": 4,
-          "today_cart_adds": 6,
+          "today_searches": 6,
+          "today_cart_adds": 7,
           "today_smart_orders": 33,
-          "total_searches": 805,
-          "total_cart_adds": 1167,
+          "total_searches": 807,
+          "total_cart_adds": 1168,
           "total_smart_orders": 1464,
           "total_days_used": 30,
           "recent_actions": [
-            {
-              "t": "2026-12-09 10:27:43",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-09 10:27:43",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 13 Kalem)"
-            },
-            {
-              "t": "2026-12-09 10:27:45",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş Planlama"
-            },
             {
               "t": "2026-12-09 10:27:45",
               "type": "smart_order",
@@ -1289,6 +1274,21 @@
               "t": "2026-12-09 10:31:15",
               "type": "search",
               "detail": "Depo Sorgu: DYNABAC 250 MG 10 TB"
+            },
+            {
+              "t": "2026-12-09 10:32:47",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-09 10:32:48",
+              "type": "search",
+              "detail": "Depo Sorgu: BIKTARVY 50/200/25 MG 30 FTB."
+            },
+            {
+              "t": "2026-12-09 10:33:04",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
