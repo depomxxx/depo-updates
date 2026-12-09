@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 12:52:46",
+  "updated_at": "2026-12-09 12:53:05",
   "count": 7,
   "items": [
     {
@@ -1089,16 +1089,16 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-09 12:52:46",
-      "last_action": "[DESKTOP-M530BBB] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-09 12:53:05",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-09",
-      "today_searches": 24,
+      "today_searches": 31,
       "today_cart_adds": 18,
       "today_smart_orders": 54,
-      "total_searches": 1572,
+      "total_searches": 1579,
       "total_cart_adds": 2419,
       "total_smart_orders": 35083,
       "total_days_used": 31,
@@ -1204,52 +1204,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-09 12:52:41",
-          "last_action": "Depo Sorgu: ERDOSTIN 300 MG 20 CAP.",
+          "last_seen_at": "2026-12-09 12:53:05",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-09",
-          "today_searches": 14,
+          "today_searches": 21,
           "today_cart_adds": 8,
           "today_smart_orders": 47,
-          "total_searches": 815,
+          "total_searches": 822,
           "total_cart_adds": 1169,
           "total_smart_orders": 1478,
           "total_days_used": 30,
           "recent_actions": [
-            {
-              "t": "2026-12-09 11:20:01",
-              "type": "search",
-              "detail": "Depo Sorgu: TRUVENT 200/245 MG 30 FTB."
-            },
-            {
-              "t": "2026-12-09 11:46:54",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-09 11:46:54",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 20 Kalem)"
-            },
-            {
-              "t": "2026-12-09 11:46:58",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-09 11:46:58",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 20 Kalem)"
-            },
-            {
-              "t": "2026-12-09 11:47:02",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-09 11:47:02",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 20 Kalem)"
-            },
             {
               "t": "2026-12-09 11:47:03",
               "type": "critical_stock",
@@ -1289,6 +1254,41 @@
               "t": "2026-12-09 12:52:41",
               "type": "search",
               "detail": "Depo Sorgu: ERDOSTIN 300 MG 20 CAP."
+            },
+            {
+              "t": "2026-12-09 12:52:41",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-09 12:52:42",
+              "type": "search",
+              "detail": "Depo Sorgu: ERDOSTIN 300 MG 20 CAP."
+            },
+            {
+              "t": "2026-12-09 12:52:44",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-09 12:52:46",
+              "type": "search",
+              "detail": "Depo Sorgu: ABILIFY 15 MG 28 TB."
+            },
+            {
+              "t": "2026-12-09 12:52:56",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-09 12:52:58",
+              "type": "search",
+              "detail": "Depo Sorgu: EXCIPIAL LIPO %4 200 ML LOS."
+            },
+            {
+              "t": "2026-12-09 12:53:05",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
