@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 15:49:14",
+  "updated_at": "2026-12-09 15:46:58",
   "count": 7,
   "items": [
     {
@@ -1107,14 +1107,14 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-09 15:46:17",
+      "last_seen_at": "2026-12-09 15:46:58",
       "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-09",
       "today_searches": 70,
-      "today_cart_adds": 58,
+      "today_cart_adds": 62,
       "today_smart_orders": 109,
       "total_searches": 1618,
-      "total_cart_adds": 2459,
+      "total_cart_adds": 2463,
       "total_smart_orders": 35138,
       "total_days_used": 31,
       "pc_count": 10,
@@ -1219,27 +1219,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-09 15:46:17",
+          "last_seen_at": "2026-12-09 15:46:58",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-09",
           "today_searches": 56,
-          "today_cart_adds": 44,
+          "today_cart_adds": 48,
           "today_smart_orders": 102,
           "total_searches": 857,
-          "total_cart_adds": 1205,
+          "total_cart_adds": 1209,
           "total_smart_orders": 1533,
           "total_days_used": 30,
           "recent_actions": [
-            {
-              "t": "2026-12-09 15:34:59",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-09 15:35:02",
-              "type": "search",
-              "detail": "Depo Sorgu: INFEX 200 MG 20 FTB."
-            },
             {
               "t": "2026-12-09 15:35:07",
               "type": "search",
@@ -1302,6 +1292,16 @@
             },
             {
               "t": "2026-12-09 15:46:12",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-09 15:46:17",
+              "type": "cart",
+              "detail": "Toplu Sepet (SELCUK): 1 Kalem"
+            },
+            {
+              "t": "2026-12-09 15:46:30",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
