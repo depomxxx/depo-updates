@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 11:12:38",
+  "updated_at": "2026-12-09 11:15:16",
   "count": 7,
   "items": [
     {
@@ -2317,10 +2317,10 @@
       "hwid": "4F8E-903D-4844",
       "last_pc_name": "DESKTOP-T4EAUS3",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-09 11:14:42",
-      "last_action": "[DESKTOP-T4EAUS3] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-09 11:15:16",
+      "last_action": "[DESKTOP-T4EAUS3] Depo Fiyat Sorgulama",
       "today_date": "2026-12-09",
-      "today_searches": 4,
+      "today_searches": 5,
       "today_cart_adds": 13,
       "today_smart_orders": 3,
       "total_searches": 307,
@@ -2409,10 +2409,10 @@
           "desk_name": "DESKTOP-T4EAUS3",
           "local_ip": "192.168.1.41",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-09 11:14:42",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-09 11:15:16",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-09",
-          "today_searches": 4,
+          "today_searches": 5,
           "today_cart_adds": 13,
           "today_smart_orders": 3,
           "total_searches": 203,
@@ -2420,11 +2420,6 @@
           "total_smart_orders": 612,
           "total_days_used": 23,
           "recent_actions": [
-            {
-              "t": "2026-12-09 10:16:50",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-12-09 10:16:50",
               "type": "mf_resolve",
@@ -2494,6 +2489,11 @@
               "t": "2026-12-09 10:19:37",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-09 11:15:16",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
