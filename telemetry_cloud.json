@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 10:38:28",
+  "updated_at": "2026-12-09 10:38:59",
   "count": 7,
   "items": [
     {
@@ -1092,15 +1092,15 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-09 10:37:31",
-      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-09 10:38:59",
+      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları Yenileme (TRIA • 13 Kalem)",
       "today_date": "2026-12-09",
       "today_searches": 10,
       "today_cart_adds": 10,
-      "today_smart_orders": 38,
+      "today_smart_orders": 39,
       "total_searches": 1558,
       "total_cart_adds": 2411,
-      "total_smart_orders": 35067,
+      "total_smart_orders": 35068,
       "total_days_used": 31,
       "pc_count": 10,
       "devices": {
@@ -1204,22 +1204,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-09 10:37:31",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-09 10:38:59",
+          "last_action": "Günün Çıkışları Yenileme (TRIA • 13 Kalem)",
           "today_date": "2026-12-09",
           "today_searches": 8,
           "today_cart_adds": 8,
-          "today_smart_orders": 34,
+          "today_smart_orders": 35,
           "total_searches": 809,
           "total_cart_adds": 1169,
-          "total_smart_orders": 1465,
+          "total_smart_orders": 1466,
           "total_days_used": 30,
           "recent_actions": [
-            {
-              "t": "2026-12-09 10:27:49",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş Planlama"
-            },
             {
               "t": "2026-12-09 10:27:54",
               "type": "mf_resolve",
@@ -1289,6 +1284,11 @@
               "t": "2026-12-09 10:37:31",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-09 10:37:31",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 13 Kalem)"
             }
           ],
           "health": {}
