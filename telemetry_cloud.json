@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 12:50:21",
+  "updated_at": "2026-12-09 12:50:42",
   "count": 7,
   "items": [
     {
@@ -1092,15 +1092,15 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-09 12:50:10",
-      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları Yenileme (TRIA • 20 Kalem)",
+      "last_seen_at": "2026-12-09 12:50:42",
+      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-09",
       "today_searches": 20,
       "today_cart_adds": 18,
-      "today_smart_orders": 52,
+      "today_smart_orders": 53,
       "total_searches": 1568,
       "total_cart_adds": 2419,
-      "total_smart_orders": 35081,
+      "total_smart_orders": 35082,
       "total_days_used": 31,
       "pc_count": 10,
       "devices": {
@@ -1204,22 +1204,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-09 12:50:10",
-          "last_action": "Günün Çıkışları Yenileme (TRIA • 20 Kalem)",
+          "last_seen_at": "2026-12-09 12:50:42",
+          "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-09",
           "today_searches": 10,
           "today_cart_adds": 8,
-          "today_smart_orders": 45,
+          "today_smart_orders": 46,
           "total_searches": 811,
           "total_cart_adds": 1169,
-          "total_smart_orders": 1476,
+          "total_smart_orders": 1477,
           "total_days_used": 30,
           "recent_actions": [
-            {
-              "t": "2026-12-09 10:33:15",
-              "type": "search",
-              "detail": "Depo Sorgu: REXULTI 1 MG 28 FTB"
-            },
             {
               "t": "2026-12-09 10:37:31",
               "type": "critical_stock",
@@ -1289,6 +1284,11 @@
               "t": "2026-12-09 11:47:03",
               "type": "critical_stock",
               "detail": "Günün Çıkışları Yenileme (TRIA • 20 Kalem)"
+            },
+            {
+              "t": "2026-12-09 12:50:42",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ],
           "health": {}
