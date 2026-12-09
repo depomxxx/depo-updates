@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 11:52:42",
+  "updated_at": "2026-12-09 11:50:21",
   "count": 7,
   "items": [
     {
@@ -1089,17 +1089,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "B446-9737-94C4",
+      "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-09 11:49:07",
-      "last_action": "[DESKTOP-M530BBB] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-09 11:50:21",
+      "last_action": "[DESKTOP-5PFFU5S] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-09",
-      "today_searches": 19,
-      "today_cart_adds": 17,
+      "today_searches": 20,
+      "today_cart_adds": 18,
       "today_smart_orders": 52,
-      "total_searches": 1567,
-      "total_cart_adds": 2418,
+      "total_searches": 1568,
+      "total_cart_adds": 2419,
       "total_smart_orders": 35081,
       "total_days_used": 31,
       "pc_count": 10,
@@ -1394,27 +1394,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-09 11:49:06",
+          "last_seen_at": "2026-12-09 11:50:21",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-09",
-          "today_searches": 5,
-          "today_cart_adds": 3,
+          "today_searches": 6,
+          "today_cart_adds": 4,
           "today_smart_orders": 3,
-          "total_searches": 151,
-          "total_cart_adds": 605,
+          "total_searches": 152,
+          "total_cart_adds": 606,
           "total_smart_orders": 294,
           "total_days_used": 19,
           "recent_actions": [
-            {
-              "t": "2026-12-08 16:23:55",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-08 16:24:11",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (30 Ürün)"
-            },
             {
               "t": "2026-12-08 16:24:11",
               "type": "mf_resolve",
@@ -1477,6 +1467,16 @@
             },
             {
               "t": "2026-12-09 11:49:06",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-09 11:49:09",
+              "type": "search",
+              "detail": "Depo Sorgu: ALAÇATI KOZALAK ŞURUBU 250ML"
+            },
+            {
+              "t": "2026-12-09 11:49:13",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
@@ -1677,7 +1677,7 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-09 11:49:07",
+          "last_seen_at": "2026-12-09 11:50:19",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-09",
           "today_searches": 4,
