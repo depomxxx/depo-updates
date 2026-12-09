@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 16:25:37",
+  "updated_at": "2026-12-09 16:23:19",
   "count": 7,
   "items": [
     {
@@ -1104,18 +1104,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "5834-FAC9-B71F",
-      "last_pc_name": "DESKTOP-OTHNDUE",
+      "hwid": "D719-CEB2-1542",
+      "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-09 16:22:20",
-      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-09 16:23:19",
+      "last_action": "[DESKTOP-M530BBB] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-09",
       "today_searches": 70,
       "today_cart_adds": 63,
-      "today_smart_orders": 118,
+      "today_smart_orders": 120,
       "total_searches": 1618,
       "total_cart_adds": 2464,
-      "total_smart_orders": 35147,
+      "total_smart_orders": 35149,
       "total_days_used": 31,
       "pc_count": 10,
       "devices": {
@@ -1314,27 +1314,17 @@
           "desk_name": "Eda-Bilgin",
           "local_ip": "192.168.1.124",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-09 16:22:08",
-          "last_action": "Canlı MF Sorgulama (30 Ürün)",
+          "last_seen_at": "2026-12-09 16:23:18",
+          "last_action": "Canlı MF Sorgulama (7 Ürün)",
           "today_date": "2026-12-09",
           "today_searches": 0,
           "today_cart_adds": 0,
-          "today_smart_orders": 9,
+          "today_smart_orders": 11,
           "total_searches": 90,
           "total_cart_adds": 64,
-          "total_smart_orders": 133,
+          "total_smart_orders": 135,
           "total_days_used": 19,
           "recent_actions": [
-            {
-              "t": "2026-12-02 18:15:01",
-              "type": "cart",
-              "detail": "Eczatrend Katılım: PANTO ENTERİK KAPLI TABLET 40  x60"
-            },
-            {
-              "t": "2026-12-02 18:15:35",
-              "type": "cart",
-              "detail": "Eczatrend Katılım: DESIFEROL 2000 IU/60 FTB. x6"
-            },
             {
               "t": "2026-12-02 18:16:24",
               "type": "cart",
@@ -1399,6 +1389,16 @@
               "t": "2026-12-09 16:22:08",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (30 Ürün)"
+            },
+            {
+              "t": "2026-12-09 16:22:08",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-09 16:22:13",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (7 Ürün)"
             }
           ],
           "health": {}
@@ -1409,7 +1409,7 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-09 16:22:03",
+          "last_seen_at": "2026-12-09 16:23:10",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-09",
           "today_searches": 6,
@@ -1692,7 +1692,7 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-09 16:21:55",
+          "last_seen_at": "2026-12-09 16:23:19",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-09",
           "today_searches": 8,
