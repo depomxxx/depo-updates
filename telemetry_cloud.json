@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 16:51:34",
+  "updated_at": "2026-12-09 16:51:56",
   "count": 7,
   "items": [
     {
@@ -1099,22 +1099,22 @@
       "pharmacist_name": "EDA BİLGİN",
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
-      "gln_no": "8680001112258",
+      "gln_no": "8680001000000",
       "otomasyon": "TRIA",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "8FD3-5823-91F4",
-      "last_pc_name": "Eda-Bilgin",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-09 16:51:34",
-      "last_action": "[Eda-Bilgin] Canlı MF Sorgulama (7 Ürün)",
+      "last_seen_at": "2026-12-09 16:51:56",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-09",
-      "today_searches": 72,
-      "today_cart_adds": 68,
+      "today_searches": 77,
+      "today_cart_adds": 69,
       "today_smart_orders": 126,
-      "total_searches": 1620,
-      "total_cart_adds": 2469,
+      "total_searches": 1625,
+      "total_cart_adds": 2470,
       "total_smart_orders": 35155,
       "total_days_used": 31,
       "pc_count": 10,
@@ -1219,47 +1219,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-09 16:50:44",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-09 16:51:56",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-09",
-          "today_searches": 58,
-          "today_cart_adds": 54,
+          "today_searches": 63,
+          "today_cart_adds": 55,
           "today_smart_orders": 108,
-          "total_searches": 859,
-          "total_cart_adds": 1215,
+          "total_searches": 864,
+          "total_cart_adds": 1216,
           "total_smart_orders": 1539,
           "total_days_used": 30,
           "recent_actions": [
-            {
-              "t": "2026-12-09 15:46:12",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-09 15:46:17",
-              "type": "cart",
-              "detail": "Toplu Sepet (SELCUK): 1 Kalem"
-            },
-            {
-              "t": "2026-12-09 15:46:30",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-09 15:47:00",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-09 16:27:30",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-09 16:27:30",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 76 Kalem)"
-            },
             {
               "t": "2026-12-09 16:48:13",
               "type": "critical_stock",
@@ -1304,6 +1274,36 @@
               "t": "2026-12-09 16:50:22",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-09 16:50:44",
+              "type": "cart",
+              "detail": "Sepete Ekle (SELCUK): ANDOREX %0.15+0.12 200 ML GA x5"
+            },
+            {
+              "t": "2026-12-09 16:50:50",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-09 16:50:52",
+              "type": "search",
+              "detail": "Depo Sorgu: KLORHEX PLUS %0.25+0.12 200 ML"
+            },
+            {
+              "t": "2026-12-09 16:51:00",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-09 16:51:01",
+              "type": "search",
+              "detail": "Depo Sorgu: COLDAWAY C 200/30/300 MG 30 FT"
+            },
+            {
+              "t": "2026-12-09 16:51:56",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
