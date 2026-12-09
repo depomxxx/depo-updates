@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 13:48:51",
+  "updated_at": "2026-12-09 13:49:19",
   "count": 7,
   "items": [
     {
@@ -1089,16 +1089,16 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-09 13:48:51",
-      "last_action": "[DESKTOP-M530BBB] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-09 13:49:19",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-09",
-      "today_searches": 37,
+      "today_searches": 39,
       "today_cart_adds": 22,
       "today_smart_orders": 69,
-      "total_searches": 1585,
+      "total_searches": 1587,
       "total_cart_adds": 2423,
       "total_smart_orders": 35098,
       "total_days_used": 31,
@@ -1204,27 +1204,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-09 13:48:34",
+          "last_seen_at": "2026-12-09 13:49:19",
           "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-09",
-          "today_searches": 27,
+          "today_searches": 29,
           "today_cart_adds": 12,
           "today_smart_orders": 62,
-          "total_searches": 828,
+          "total_searches": 830,
           "total_cart_adds": 1173,
           "total_smart_orders": 1493,
           "total_days_used": 30,
           "recent_actions": [
-            {
-              "t": "2026-12-09 12:54:42",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-09 12:55:12",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-12-09 12:55:12",
               "type": "critical_stock",
@@ -1287,6 +1277,16 @@
             },
             {
               "t": "2026-12-09 13:48:34",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-09 13:48:38",
+              "type": "search",
+              "detail": "Depo Sorgu: PALIGIS 6 MG 28 TB."
+            },
+            {
+              "t": "2026-12-09 13:49:19",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
             }
