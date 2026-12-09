@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 17:04:33",
+  "updated_at": "2026-12-09 17:04:36",
   "count": 7,
   "items": [
     {
@@ -574,16 +574,16 @@
       "plan": "PRO_YILLIK",
       "expires_at": "2027-11-11",
       "status": "AKTIF",
-      "hwid": "4F8E-903D-4844",
-      "last_pc_name": "DESKTOP-L6GG7P6",
+      "hwid": "F602-A07E-E462",
+      "last_pc_name": "elçin",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-09 17:04:27",
-      "last_action": "[DESKTOP-L6GG7P6] Canlı MF Sorgulama (30 Ürün)",
+      "last_seen_at": "2026-12-09 17:04:36",
+      "last_action": "[elçin] Depo Fiyat Sorgulama",
       "today_date": "2026-12-09",
-      "today_searches": 18,
+      "today_searches": 19,
       "today_cart_adds": 13,
       "today_smart_orders": 34,
-      "total_searches": 431,
+      "total_searches": 432,
       "total_cart_adds": 846,
       "total_days_used": 17,
       "total_smart_orders": 4200,
@@ -613,22 +613,17 @@
           "desk_name": "elçin",
           "local_ip": "192.168.1.50",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-09 17:04:25",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-09 17:04:36",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-09",
-          "today_searches": 18,
+          "today_searches": 19,
           "today_cart_adds": 9,
           "today_smart_orders": 31,
-          "total_searches": 77,
+          "total_searches": 78,
           "total_cart_adds": 47,
           "total_smart_orders": 1976,
           "total_days_used": 8,
           "recent_actions": [
-            {
-              "t": "2026-12-09 16:27:45",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (BOTANIK • 78 Kalem)"
-            },
             {
               "t": "2026-12-09 16:27:45",
               "type": "mf_resolve",
@@ -698,6 +693,11 @@
               "t": "2026-12-09 16:29:23",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-09 17:04:36",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
