@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 16:25:23",
+  "updated_at": "2026-12-09 16:25:36",
   "count": 7,
   "items": [
     {
@@ -574,17 +574,17 @@
       "plan": "PRO_YILLIK",
       "expires_at": "2027-11-11",
       "status": "AKTIF",
-      "hwid": "4F8E-903D-4844",
-      "last_pc_name": "DESKTOP-L6GG7P6",
+      "hwid": "F602-A07E-E462",
+      "last_pc_name": "elçin",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-09 16:25:02",
-      "last_action": "[DESKTOP-L6GG7P6] Canlı MF Sorgulama (30 Ürün)",
+      "last_seen_at": "2026-12-09 16:25:36",
+      "last_action": "[elçin] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-09",
       "today_searches": 14,
-      "today_cart_adds": 8,
+      "today_cart_adds": 9,
       "today_smart_orders": 24,
       "total_searches": 427,
-      "total_cart_adds": 841,
+      "total_cart_adds": 842,
       "total_days_used": 17,
       "total_smart_orders": 4190,
       "pc_count": 6,
@@ -613,22 +613,17 @@
           "desk_name": "elçin",
           "local_ip": "192.168.1.50",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-09 16:25:01",
-          "last_action": "Depo Sorgu: CONCERTA 18 MG 30 TB. ***",
+          "last_seen_at": "2026-12-09 16:25:36",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-09",
           "today_searches": 14,
-          "today_cart_adds": 4,
+          "today_cart_adds": 5,
           "today_smart_orders": 21,
           "total_searches": 73,
-          "total_cart_adds": 42,
+          "total_cart_adds": 43,
           "total_smart_orders": 1966,
           "total_days_used": 8,
           "recent_actions": [
-            {
-              "t": "2026-12-09 15:46:15",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-09 15:46:28",
               "type": "search",
@@ -698,6 +693,11 @@
               "t": "2026-12-09 16:23:03",
               "type": "search",
               "detail": "Depo Sorgu: CONCERTA 18 MG 30 TB. ***"
+            },
+            {
+              "t": "2026-12-09 16:25:36",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
