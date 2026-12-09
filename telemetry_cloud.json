@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 15:34:20",
+  "updated_at": "2026-12-09 15:34:41",
   "count": 7,
   "items": [
     {
@@ -1092,14 +1092,14 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-09 15:34:20",
+      "last_seen_at": "2026-12-09 15:34:41",
       "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-09",
-      "today_searches": 56,
-      "today_cart_adds": 49,
+      "today_searches": 58,
+      "today_cart_adds": 51,
       "today_smart_orders": 107,
-      "total_searches": 1604,
-      "total_cart_adds": 2450,
+      "total_searches": 1606,
+      "total_cart_adds": 2452,
       "total_smart_orders": 35136,
       "total_days_used": 31,
       "pc_count": 10,
@@ -1204,37 +1204,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-09 15:34:20",
+          "last_seen_at": "2026-12-09 15:34:41",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-09",
-          "today_searches": 42,
-          "today_cart_adds": 35,
+          "today_searches": 44,
+          "today_cart_adds": 37,
           "today_smart_orders": 100,
-          "total_searches": 843,
-          "total_cart_adds": 1196,
+          "total_searches": 845,
+          "total_cart_adds": 1198,
           "total_smart_orders": 1531,
           "total_days_used": 30,
           "recent_actions": [
-            {
-              "t": "2026-12-09 15:33:36",
-              "type": "search",
-              "detail": "Depo Sorgu: ESMAX 15 MG 28 FTB."
-            },
-            {
-              "t": "2026-12-09 15:33:42",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-09 15:33:44",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-09 15:33:44",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): ESMAX FILM KAPLI TABLET 15 M x1"
-            },
             {
               "t": "2026-12-09 15:33:45",
               "type": "search",
@@ -1287,6 +1267,26 @@
             },
             {
               "t": "2026-12-09 15:34:20",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-09 15:34:22",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): KENACORT-A ORABASE % 0,1 5 G x2"
+            },
+            {
+              "t": "2026-12-09 15:34:34",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-09 15:34:36",
+              "type": "search",
+              "detail": "Depo Sorgu: PAXIL 20 MG 28 TB"
+            },
+            {
+              "t": "2026-12-09 15:34:41",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
