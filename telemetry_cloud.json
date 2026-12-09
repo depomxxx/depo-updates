@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 10:32:24",
+  "updated_at": "2026-12-09 10:32:40",
   "count": 7,
   "items": [
     {
@@ -1089,16 +1089,16 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-09 10:31:26",
-      "last_action": "[DESKTOP-5PFFU5S] Sepete Ekle (NEVZAT): CIPRALEX 20 MG 28 TB. x6",
+      "last_seen_at": "2026-12-09 10:32:40",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Sorgu: DYNABAC 250 MG 10 TB",
       "today_date": "2026-12-09",
-      "today_searches": 5,
+      "today_searches": 6,
       "today_cart_adds": 8,
       "today_smart_orders": 37,
-      "total_searches": 1553,
+      "total_searches": 1554,
       "total_cart_adds": 2409,
       "total_smart_orders": 35066,
       "total_days_used": 31,
@@ -1204,22 +1204,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-09 10:31:11",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-09 10:32:40",
+          "last_action": "Depo Sorgu: DYNABAC 250 MG 10 TB",
           "today_date": "2026-12-09",
-          "today_searches": 3,
+          "today_searches": 4,
           "today_cart_adds": 6,
           "today_smart_orders": 33,
-          "total_searches": 804,
+          "total_searches": 805,
           "total_cart_adds": 1167,
           "total_smart_orders": 1464,
           "total_days_used": 30,
           "recent_actions": [
-            {
-              "t": "2026-12-09 10:20:34",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 12 Kalem)"
-            },
             {
               "t": "2026-12-09 10:27:43",
               "type": "critical_stock",
@@ -1289,6 +1284,11 @@
               "t": "2026-12-09 10:31:11",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-09 10:31:15",
+              "type": "search",
+              "detail": "Depo Sorgu: DYNABAC 250 MG 10 TB"
             }
           ],
           "health": {}
