@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 17:21:42",
+  "updated_at": "2026-12-09 17:21:49",
   "count": 7,
   "items": [
     {
@@ -1107,15 +1107,15 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-09 17:21:29",
-      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-09 17:21:49",
+      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-09",
       "today_searches": 80,
-      "today_cart_adds": 72,
-      "today_smart_orders": 130,
+      "today_cart_adds": 75,
+      "today_smart_orders": 131,
       "total_searches": 1628,
-      "total_cart_adds": 2473,
-      "total_smart_orders": 35159,
+      "total_cart_adds": 2476,
+      "total_smart_orders": 35160,
       "total_days_used": 31,
       "pc_count": 10,
       "devices": {
@@ -1219,32 +1219,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-09 17:21:29",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-09 17:21:49",
+          "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-09",
           "today_searches": 66,
-          "today_cart_adds": 58,
-          "today_smart_orders": 112,
+          "today_cart_adds": 61,
+          "today_smart_orders": 113,
           "total_searches": 867,
-          "total_cart_adds": 1219,
-          "total_smart_orders": 1543,
+          "total_cart_adds": 1222,
+          "total_smart_orders": 1544,
           "total_days_used": 30,
           "recent_actions": [
-            {
-              "t": "2026-12-09 16:50:50",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-09 16:50:52",
-              "type": "search",
-              "detail": "Depo Sorgu: KLORHEX PLUS %0.25+0.12 200 ML"
-            },
-            {
-              "t": "2026-12-09 16:51:00",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-09 16:51:01",
               "type": "search",
@@ -1304,6 +1289,21 @@
               "t": "2026-12-09 17:21:29",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-09 17:21:34",
+              "type": "cart",
+              "detail": "Toplu Sepet (ALLIANCE): 2 Kalem"
+            },
+            {
+              "t": "2026-12-09 17:21:36",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-09 17:21:49",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ],
           "health": {}
