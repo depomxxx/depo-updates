@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 12:53:23",
+  "updated_at": "2026-12-09 12:53:40",
   "count": 7,
   "items": [
     {
@@ -1092,13 +1092,13 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-09 12:53:05",
+      "last_seen_at": "2026-12-09 12:53:40",
       "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-09",
-      "today_searches": 31,
+      "today_searches": 35,
       "today_cart_adds": 18,
       "today_smart_orders": 54,
-      "total_searches": 1579,
+      "total_searches": 1583,
       "total_cart_adds": 2419,
       "total_smart_orders": 35083,
       "total_days_used": 31,
@@ -1204,37 +1204,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-09 12:53:05",
+          "last_seen_at": "2026-12-09 12:53:40",
           "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-09",
-          "today_searches": 21,
+          "today_searches": 25,
           "today_cart_adds": 8,
           "today_smart_orders": 47,
-          "total_searches": 822,
+          "total_searches": 826,
           "total_cart_adds": 1169,
           "total_smart_orders": 1478,
           "total_days_used": 30,
           "recent_actions": [
-            {
-              "t": "2026-12-09 11:47:03",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-09 11:47:03",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 20 Kalem)"
-            },
-            {
-              "t": "2026-12-09 12:50:42",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-09 12:50:42",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 31 Kalem)"
-            },
             {
               "t": "2026-12-09 12:52:35",
               "type": "search",
@@ -1287,6 +1267,26 @@
             },
             {
               "t": "2026-12-09 12:53:05",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-09 12:53:07",
+              "type": "search",
+              "detail": "Depo Sorgu: DAPGEON 10 MG 28 FTB."
+            },
+            {
+              "t": "2026-12-09 12:53:13",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-09 12:53:14",
+              "type": "search",
+              "detail": "Depo Sorgu: TRUVENT 200/245 MG 30 FTB."
+            },
+            {
+              "t": "2026-12-09 12:53:40",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
             }
