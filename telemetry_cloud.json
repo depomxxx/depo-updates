@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 15:35:41",
+  "updated_at": "2026-12-09 15:36:10",
   "count": 7,
   "items": [
     {
@@ -1092,13 +1092,13 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-09 15:35:41",
+      "last_seen_at": "2026-12-09 15:36:10",
       "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-09",
-      "today_searches": 67,
+      "today_searches": 69,
       "today_cart_adds": 56,
       "today_smart_orders": 107,
-      "total_searches": 1615,
+      "total_searches": 1617,
       "total_cart_adds": 2457,
       "total_smart_orders": 35136,
       "total_days_used": 31,
@@ -1204,27 +1204,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-09 15:35:41",
+          "last_seen_at": "2026-12-09 15:36:10",
           "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-09",
-          "today_searches": 53,
+          "today_searches": 55,
           "today_cart_adds": 42,
           "today_smart_orders": 100,
-          "total_searches": 854,
+          "total_searches": 856,
           "total_cart_adds": 1203,
           "total_smart_orders": 1531,
           "total_days_used": 30,
           "recent_actions": [
-            {
-              "t": "2026-12-09 15:34:41",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-09 15:34:43",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): PAXIL 20 MG 28 TABLET x1"
-            },
             {
               "t": "2026-12-09 15:34:45",
               "type": "cart",
@@ -1287,6 +1277,16 @@
             },
             {
               "t": "2026-12-09 15:35:41",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-09 15:35:43",
+              "type": "search",
+              "detail": "Depo Sorgu: COLDAWAY C 200/30/300 MG 30 FT"
+            },
+            {
+              "t": "2026-12-09 15:36:10",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
             }
