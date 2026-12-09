@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 16:20:27",
+  "updated_at": "2026-12-09 16:20:44",
   "count": 7,
   "items": [
     {
@@ -1104,18 +1104,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "8FD3-5823-91F4",
+      "last_pc_name": "Eda-Bilgin",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-09 16:20:32",
-      "last_action": "[DESKTOP-5PFFU5S] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-09 16:20:44",
+      "last_action": "[Eda-Bilgin] Canlı MF Taraması",
       "today_date": "2026-12-09",
       "today_searches": 70,
       "today_cart_adds": 63,
-      "today_smart_orders": 109,
+      "today_smart_orders": 111,
       "total_searches": 1618,
       "total_cart_adds": 2464,
-      "total_smart_orders": 35138,
+      "total_smart_orders": 35140,
       "total_days_used": 31,
       "pc_count": 10,
       "devices": {
@@ -1313,28 +1313,18 @@
           "pc_name": "Eda-Bilgin",
           "desk_name": "Eda-Bilgin",
           "local_ip": "192.168.1.124",
-          "app_version": "1.9.26",
-          "last_seen_at": "2026-12-09 16:20:27",
-          "last_action": "Program Açık (Canlı)",
+          "app_version": "1.9.27",
+          "last_seen_at": "2026-12-09 16:20:44",
+          "last_action": "Canlı MF Taraması",
           "today_date": "2026-12-09",
           "today_searches": 0,
           "today_cart_adds": 0,
-          "today_smart_orders": 0,
+          "today_smart_orders": 2,
           "total_searches": 90,
           "total_cart_adds": 64,
-          "total_smart_orders": 124,
+          "total_smart_orders": 126,
           "total_days_used": 19,
           "recent_actions": [
-            {
-              "t": "2026-12-02 10:10:37",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-02 10:10:38",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-02 10:10:55",
               "type": "mf_resolve",
@@ -1399,6 +1389,16 @@
               "t": "2026-12-02 18:17:45",
               "type": "cart",
               "detail": "Eczatrend Katılım: VENTOLIN NEB. 2.5 MG 2.5 ML 20 x30"
+            },
+            {
+              "t": "2026-12-09 16:20:32",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-09 16:20:37",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
             }
           ],
           "health": {}
@@ -1692,7 +1692,7 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-09 16:20:24",
+          "last_seen_at": "2026-12-09 16:20:39",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-09",
           "today_searches": 8,
