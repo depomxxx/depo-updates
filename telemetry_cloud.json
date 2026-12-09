@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 11:51:16",
+  "updated_at": "2026-12-09 11:48:55",
   "count": 7,
   "items": [
     {
@@ -1089,18 +1089,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-09 11:48:40",
-      "last_action": "[DESKTOP-5PFFU5S] Depo Sorgu: KOZALAK ŞURUBU",
+      "last_seen_at": "2026-12-09 11:48:55",
+      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları Yenileme (TRIA • 20 Kalem)",
       "today_date": "2026-12-09",
       "today_searches": 18,
       "today_cart_adds": 16,
-      "today_smart_orders": 45,
+      "today_smart_orders": 52,
       "total_searches": 1566,
       "total_cart_adds": 2417,
-      "total_smart_orders": 35074,
+      "total_smart_orders": 35081,
       "total_days_used": 31,
       "pc_count": 10,
       "devices": {
@@ -1204,52 +1204,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-09 11:46:54",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-09 11:48:55",
+          "last_action": "Günün Çıkışları Yenileme (TRIA • 20 Kalem)",
           "today_date": "2026-12-09",
           "today_searches": 10,
           "today_cart_adds": 8,
-          "today_smart_orders": 38,
+          "today_smart_orders": 45,
           "total_searches": 811,
           "total_cart_adds": 1169,
-          "total_smart_orders": 1469,
+          "total_smart_orders": 1476,
           "total_days_used": 30,
           "recent_actions": [
-            {
-              "t": "2026-12-09 10:31:11",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-09 10:31:15",
-              "type": "search",
-              "detail": "Depo Sorgu: DYNABAC 250 MG 10 TB"
-            },
-            {
-              "t": "2026-12-09 10:32:47",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-09 10:32:48",
-              "type": "search",
-              "detail": "Depo Sorgu: BIKTARVY 50/200/25 MG 30 FTB."
-            },
-            {
-              "t": "2026-12-09 10:33:04",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-09 10:33:06",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): BIKTARVY FİLM KAPLI TABLET 5 x1"
-            },
-            {
-              "t": "2026-12-09 10:33:14",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-09 10:33:15",
               "type": "search",
@@ -1289,6 +1254,41 @@
               "t": "2026-12-09 11:46:54",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-09 11:46:54",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 20 Kalem)"
+            },
+            {
+              "t": "2026-12-09 11:46:58",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-09 11:46:58",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 20 Kalem)"
+            },
+            {
+              "t": "2026-12-09 11:47:02",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-09 11:47:02",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 20 Kalem)"
+            },
+            {
+              "t": "2026-12-09 11:47:03",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-09 11:47:03",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 20 Kalem)"
             }
           ],
           "health": {}
