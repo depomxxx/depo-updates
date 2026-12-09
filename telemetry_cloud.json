@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 14:07:02",
+  "updated_at": "2026-12-09 14:07:14",
   "count": 7,
   "items": [
     {
@@ -1089,18 +1089,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-09 14:07:02",
-      "last_action": "[DESKTOP-M530BBB] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-09 14:07:14",
+      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-09",
-      "today_searches": 42,
+      "today_searches": 44,
       "today_cart_adds": 26,
-      "today_smart_orders": 74,
-      "total_searches": 1590,
+      "today_smart_orders": 90,
+      "total_searches": 1592,
       "total_cart_adds": 2427,
-      "total_smart_orders": 35103,
+      "total_smart_orders": 35119,
       "total_days_used": 31,
       "pc_count": 10,
       "devices": {
@@ -1204,62 +1204,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-09 14:06:51",
+          "last_seen_at": "2026-12-09 14:07:14",
           "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-09",
-          "today_searches": 32,
+          "today_searches": 34,
           "today_cart_adds": 16,
-          "today_smart_orders": 67,
-          "total_searches": 833,
+          "today_smart_orders": 83,
+          "total_searches": 835,
           "total_cart_adds": 1177,
-          "total_smart_orders": 1498,
+          "total_smart_orders": 1514,
           "total_days_used": 30,
           "recent_actions": [
-            {
-              "t": "2026-12-09 13:48:12",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 38 Kalem)"
-            },
-            {
-              "t": "2026-12-09 13:48:34",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-09 13:48:38",
-              "type": "search",
-              "detail": "Depo Sorgu: PALIGIS 6 MG 28 TB."
-            },
-            {
-              "t": "2026-12-09 13:49:19",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-09 13:49:21",
-              "type": "search",
-              "detail": "Depo Sorgu: TOUJEO 300 IU 1.5 ML 5 PEN."
-            },
-            {
-              "t": "2026-12-09 13:49:35",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-09 13:49:36",
-              "type": "search",
-              "detail": "Depo Sorgu: JARDIANCE 10 MG 30 FTB."
-            },
-            {
-              "t": "2026-12-09 13:49:49",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-09 13:49:57",
-              "type": "cart",
-              "detail": "Toplu Sepet (ALLIANCE): 4 Kalem"
-            },
             {
               "t": "2026-12-09 13:50:13",
               "type": "cart",
@@ -1287,6 +1242,51 @@
             },
             {
               "t": "2026-12-09 14:06:51",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-09 14:06:58",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 46 Kalem)"
+            },
+            {
+              "t": "2026-12-09 14:07:00",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-09 14:07:00",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 46 Kalem)"
+            },
+            {
+              "t": "2026-12-09 14:07:00",
+              "type": "search",
+              "detail": "Depo Sorgu: BLISTEX LIP INFUSIONS HYDRATION DUDAK "
+            },
+            {
+              "t": "2026-12-09 14:07:04",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-09 14:07:04",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 46 Kalem)"
+            },
+            {
+              "t": "2026-12-09 14:07:08",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-09 14:07:08",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 46 Kalem)"
+            },
+            {
+              "t": "2026-12-09 14:07:14",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
             }
