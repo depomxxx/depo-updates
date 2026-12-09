@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 11:42:10",
+  "updated_at": "2026-12-09 11:39:48",
   "count": 7,
   "items": [
     {
@@ -577,16 +577,16 @@
       "hwid": "F602-A07E-E462",
       "last_pc_name": "elçin",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-09 11:38:26",
-      "last_action": "[elçin] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-09 11:39:48",
+      "last_action": "[elçin] Depo Sorgu: REUMIL 20 MG 30 FTB",
       "today_date": "2026-12-09",
-      "today_searches": 4,
+      "today_searches": 6,
       "today_cart_adds": 0,
-      "today_smart_orders": 10,
-      "total_searches": 417,
+      "today_smart_orders": 12,
+      "total_searches": 419,
       "total_cart_adds": 833,
       "total_days_used": 17,
-      "total_smart_orders": 4176,
+      "total_smart_orders": 4178,
       "pc_count": 6,
       "devices": {
         "2781-74E7-11C9": {
@@ -613,37 +613,17 @@
           "desk_name": "elçin",
           "local_ip": "192.168.1.50",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-09 11:38:26",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-09 11:39:48",
+          "last_action": "Depo Sorgu: REUMIL 20 MG 30 FTB",
           "today_date": "2026-12-09",
-          "today_searches": 4,
+          "today_searches": 6,
           "today_cart_adds": 0,
-          "today_smart_orders": 10,
-          "total_searches": 63,
+          "today_smart_orders": 12,
+          "total_searches": 65,
           "total_cart_adds": 38,
-          "total_smart_orders": 1955,
+          "total_smart_orders": 1957,
           "total_days_used": 8,
           "recent_actions": [
-            {
-              "t": "2026-12-08 14:38:07",
-              "type": "search",
-              "detail": "Depo Sorgu: MOMECON %0.1 30 GR KR."
-            },
-            {
-              "t": "2026-12-09 08:39:51",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-09 11:01:18",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-09 11:01:19",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (BOTANIK • 15 Kalem)"
-            },
             {
               "t": "2026-12-09 11:01:19",
               "type": "mf_resolve",
@@ -698,6 +678,26 @@
               "t": "2026-12-09 11:38:26",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-09 11:38:26",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (BOTANIK • 33 Kalem)"
+            },
+            {
+              "t": "2026-12-09 11:38:26",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-09 11:38:32",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-09 11:38:43",
+              "type": "search",
+              "detail": "Depo Sorgu: REUMIL 20 MG 30 FTB"
             }
           ],
           "health": {}
