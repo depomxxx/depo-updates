@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 10:16:44",
+  "updated_at": "2026-12-09 10:14:27",
   "count": 7,
   "items": [
     {
@@ -1089,18 +1089,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "5834-FAC9-B71F",
-      "last_pc_name": "DESKTOP-OTHNDUE",
+      "hwid": "B446-9737-94C4",
+      "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-09 10:13:55",
-      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları Yenileme (TRIA • 8 Kalem)",
+      "last_seen_at": "2026-12-09 10:14:27",
+      "last_action": "[DESKTOP-5PFFU5S] Sepete Ekle (NEVZAT): CIPRALEX 20 MG 28 TB. x6",
       "today_date": "2026-12-09",
       "today_searches": 4,
-      "today_cart_adds": 4,
-      "today_smart_orders": 22,
+      "today_cart_adds": 6,
+      "today_smart_orders": 23,
       "total_searches": 1552,
-      "total_cart_adds": 2405,
-      "total_smart_orders": 35051,
+      "total_cart_adds": 2407,
+      "total_smart_orders": 35052,
       "total_days_used": 31,
       "pc_count": 10,
       "devices": {
@@ -1394,32 +1394,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-09 10:13:05",
-          "last_action": "Depo Sorgu: CIPRALEX 20 MG 28 FTB.",
+          "last_seen_at": "2026-12-09 10:14:27",
+          "last_action": "Sepete Ekle (NEVZAT): CIPRALEX 20 MG 28 TB. x6",
           "today_date": "2026-12-09",
           "today_searches": 2,
-          "today_cart_adds": 0,
-          "today_smart_orders": 2,
+          "today_cart_adds": 2,
+          "today_smart_orders": 3,
           "total_searches": 148,
-          "total_cart_adds": 602,
-          "total_smart_orders": 293,
+          "total_cart_adds": 604,
+          "total_smart_orders": 294,
           "total_days_used": 19,
           "recent_actions": [
-            {
-              "t": "2026-12-08 16:23:31",
-              "type": "search",
-              "detail": "Depo Sorgu: EYENAT %0.15 10 ML GOZ GTT."
-            },
-            {
-              "t": "2026-12-08 16:23:36",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (30 Ürün)"
-            },
-            {
-              "t": "2026-12-08 16:23:36",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-08 16:23:40",
               "type": "cart",
@@ -1479,6 +1464,21 @@
               "t": "2026-12-09 10:13:05",
               "type": "search",
               "detail": "Depo Sorgu: CIPRALEX 20 MG 28 FTB."
+            },
+            {
+              "t": "2026-12-09 10:13:14",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-09 10:13:15",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (9 Ürün)"
+            },
+            {
+              "t": "2026-12-09 10:13:16",
+              "type": "cart",
+              "detail": "Sepete Ekle (NEVZAT): CIPRALEX 20 MG 28 TB. x6"
             }
           ],
           "health": {}
