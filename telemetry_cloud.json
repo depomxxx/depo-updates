@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 17:38:37",
+  "updated_at": "2026-12-09 17:38:45",
   "count": 7,
   "items": [
     {
@@ -1099,21 +1099,21 @@
       "pharmacist_name": "EDA BİLGİN",
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
-      "gln_no": "8680001112258",
+      "gln_no": "8680001000000",
       "otomasyon": "TRIA",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-09 17:38:37",
-      "last_action": "[DESKTOP-5PFFU5S] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-09 17:38:45",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-09",
-      "today_searches": 85,
+      "today_searches": 89,
       "today_cart_adds": 77,
       "today_smart_orders": 136,
-      "total_searches": 1633,
+      "total_searches": 1637,
       "total_cart_adds": 2478,
       "total_smart_orders": 35165,
       "total_days_used": 31,
@@ -1219,37 +1219,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-09 17:38:20",
+          "last_seen_at": "2026-12-09 17:38:45",
           "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-09",
-          "today_searches": 71,
+          "today_searches": 75,
           "today_cart_adds": 63,
           "today_smart_orders": 118,
-          "total_searches": 872,
+          "total_searches": 876,
           "total_cart_adds": 1224,
           "total_smart_orders": 1549,
           "total_days_used": 30,
           "recent_actions": [
-            {
-              "t": "2026-12-09 17:21:34",
-              "type": "cart",
-              "detail": "Toplu Sepet (ALLIANCE): 2 Kalem"
-            },
-            {
-              "t": "2026-12-09 17:21:36",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-09 17:21:49",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-09 17:21:49",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 82 Kalem)"
-            },
             {
               "t": "2026-12-09 17:21:58",
               "type": "critical_stock",
@@ -1302,6 +1282,26 @@
             },
             {
               "t": "2026-12-09 17:38:20",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-09 17:38:23",
+              "type": "search",
+              "detail": "Depo Sorgu: FURACIN %0.2 56GR POMAD"
+            },
+            {
+              "t": "2026-12-09 17:38:33",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-09 17:38:35",
+              "type": "search",
+              "detail": "Depo Sorgu: HAMAZINC 30 GR KR."
+            },
+            {
+              "t": "2026-12-09 17:38:45",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
             }
