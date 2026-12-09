@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 16:22:34",
+  "updated_at": "2026-12-09 16:22:59",
   "count": 7,
   "items": [
     {
@@ -577,13 +577,13 @@
       "hwid": "F602-A07E-E462",
       "last_pc_name": "elçin",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-09 16:22:34",
-      "last_action": "[elçin] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-09 16:22:59",
+      "last_action": "[elçin] Depo Fiyat Sorgulama",
       "today_date": "2026-12-09",
-      "today_searches": 12,
+      "today_searches": 13,
       "today_cart_adds": 8,
       "today_smart_orders": 24,
-      "total_searches": 425,
+      "total_searches": 426,
       "total_cart_adds": 841,
       "total_days_used": 17,
       "total_smart_orders": 4190,
@@ -613,22 +613,17 @@
           "desk_name": "elçin",
           "local_ip": "192.168.1.50",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-09 16:22:34",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-09 16:22:59",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-09",
-          "today_searches": 12,
+          "today_searches": 13,
           "today_cart_adds": 4,
           "today_smart_orders": 21,
-          "total_searches": 71,
+          "total_searches": 72,
           "total_cart_adds": 42,
           "total_smart_orders": 1966,
           "total_days_used": 8,
           "recent_actions": [
-            {
-              "t": "2026-12-09 14:06:13",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-09 14:06:18",
               "type": "search",
@@ -698,6 +693,11 @@
               "t": "2026-12-09 15:52:01",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-09 16:22:59",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
