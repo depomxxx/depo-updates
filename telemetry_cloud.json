@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 09:12:01",
+  "updated_at": "2026-12-09 09:13:13",
   "count": 7,
   "items": [
     {
@@ -1092,15 +1092,15 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-09 09:11:52",
-      "last_action": "[DESKTOP-OTHNDUE] Depo Sorgu: ZESTAT 15 MG 30 TB",
+      "last_seen_at": "2026-12-09 09:13:13",
+      "last_action": "[DESKTOP-OTHNDUE] Toplu Sepet (ALLIANCE): 1 Kalem",
       "today_date": "2026-12-09",
       "today_searches": 2,
-      "today_cart_adds": 0,
-      "today_smart_orders": 2,
+      "today_cart_adds": 2,
+      "today_smart_orders": 4,
       "total_searches": 1550,
-      "total_cart_adds": 2401,
-      "total_smart_orders": 35031,
+      "total_cart_adds": 2403,
+      "total_smart_orders": 35033,
       "total_days_used": 31,
       "pc_count": 10,
       "devices": {
@@ -1204,37 +1204,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-09 09:11:52",
-          "last_action": "Depo Sorgu: ZESTAT 15 MG 30 TB",
+          "last_seen_at": "2026-12-09 09:13:13",
+          "last_action": "Toplu Sepet (ALLIANCE): 1 Kalem",
           "today_date": "2026-12-09",
           "today_searches": 2,
-          "today_cart_adds": 0,
-          "today_smart_orders": 1,
+          "today_cart_adds": 2,
+          "today_smart_orders": 3,
           "total_searches": 803,
-          "total_cart_adds": 1161,
-          "total_smart_orders": 1432,
+          "total_cart_adds": 1163,
+          "total_smart_orders": 1434,
           "total_days_used": 30,
           "recent_actions": [
-            {
-              "t": "2026-12-08 16:54:53",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-08 16:54:55",
-              "type": "search",
-              "detail": "Depo Sorgu: ETOLAX 500 MG/8 MG 14 FTB"
-            },
-            {
-              "t": "2026-12-08 16:55:07",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-08 16:55:12",
-              "type": "cart",
-              "detail": "Toplu Sepet (ALLIANCE): 2 Kalem"
-            },
             {
               "t": "2026-12-08 16:55:32",
               "type": "critical_stock",
@@ -1289,6 +1269,26 @@
               "t": "2026-12-09 09:11:52",
               "type": "search",
               "detail": "Depo Sorgu: ZESTAT 15 MG 30 TB"
+            },
+            {
+              "t": "2026-12-09 09:12:04",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-09 09:12:04",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 4 Kalem)"
+            },
+            {
+              "t": "2026-12-09 09:12:05",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-09 09:12:07",
+              "type": "cart",
+              "detail": "Toplu Sepet (ALLIANCE): 1 Kalem"
             }
           ],
           "health": {}
