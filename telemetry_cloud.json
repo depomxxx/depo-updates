@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 14:13:06",
+  "updated_at": "2026-12-09 14:13:10",
   "count": 7,
   "items": [
     {
@@ -1089,18 +1089,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-09 14:13:06",
-      "last_action": "[DESKTOP-M530BBB] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-09 14:13:10",
+      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-09",
       "today_searches": 44,
       "today_cart_adds": 26,
-      "today_smart_orders": 94,
+      "today_smart_orders": 98,
       "total_searches": 1592,
       "total_cart_adds": 2427,
-      "total_smart_orders": 35123,
+      "total_smart_orders": 35127,
       "total_days_used": 31,
       "pc_count": 10,
       "devices": {
@@ -1204,37 +1204,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-09 14:11:31",
+          "last_seen_at": "2026-12-09 14:13:10",
           "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-09",
           "today_searches": 34,
           "today_cart_adds": 16,
-          "today_smart_orders": 87,
+          "today_smart_orders": 91,
           "total_searches": 835,
           "total_cart_adds": 1177,
-          "total_smart_orders": 1518,
+          "total_smart_orders": 1522,
           "total_days_used": 30,
           "recent_actions": [
-            {
-              "t": "2026-12-09 13:51:39",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 38 Kalem)"
-            },
-            {
-              "t": "2026-12-09 14:06:51",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-09 14:06:58",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 46 Kalem)"
-            },
-            {
-              "t": "2026-12-09 14:07:00",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-12-09 14:07:00",
               "type": "critical_stock",
@@ -1287,6 +1267,26 @@
             },
             {
               "t": "2026-12-09 14:11:31",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-09 14:11:32",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 44 Kalem)"
+            },
+            {
+              "t": "2026-12-09 14:11:43",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-09 14:11:43",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 44 Kalem)"
+            },
+            {
+              "t": "2026-12-09 14:13:10",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
             }
