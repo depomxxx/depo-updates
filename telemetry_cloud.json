@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 15:47:03",
+  "updated_at": "2026-12-09 15:47:07",
   "count": 7,
   "items": [
     {
@@ -574,19 +574,19 @@
       "plan": "PRO_YILLIK",
       "expires_at": "2027-11-11",
       "status": "AKTIF",
-      "hwid": "F602-A07E-E462",
-      "last_pc_name": "elçin",
+      "hwid": "4F8E-903D-4844",
+      "last_pc_name": "DESKTOP-L6GG7P6",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-09 15:46:48",
-      "last_action": "[elçin] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-09 15:47:07",
+      "last_action": "[DESKTOP-L6GG7P6] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-09",
       "today_searches": 10,
       "today_cart_adds": 4,
-      "today_smart_orders": 16,
+      "today_smart_orders": 18,
       "total_searches": 423,
       "total_cart_adds": 837,
       "total_days_used": 17,
-      "total_smart_orders": 4182,
+      "total_smart_orders": 4184,
       "pc_count": 6,
       "devices": {
         "2781-74E7-11C9": {
@@ -613,27 +613,17 @@
           "desk_name": "elçin",
           "local_ip": "192.168.1.50",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-09 15:46:48",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-09 15:46:53",
+          "last_action": "Canlı MF Taraması",
           "today_date": "2026-12-09",
           "today_searches": 10,
           "today_cart_adds": 0,
-          "today_smart_orders": 14,
+          "today_smart_orders": 16,
           "total_searches": 69,
           "total_cart_adds": 38,
-          "total_smart_orders": 1959,
+          "total_smart_orders": 1961,
           "total_days_used": 8,
           "recent_actions": [
-            {
-              "t": "2026-12-09 11:01:48",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-09 11:01:51",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (3 Ürün)"
-            },
             {
               "t": "2026-12-09 11:01:57",
               "type": "search",
@@ -698,6 +688,16 @@
               "t": "2026-12-09 15:46:48",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-09 15:46:48",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (BOTANIK • 67 Kalem)"
+            },
+            {
+              "t": "2026-12-09 15:46:48",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
             }
           ],
           "health": {}
@@ -977,7 +977,7 @@
           "desk_name": "DESKTOP-L6GG7P6",
           "local_ip": "192.168.1.40",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-09 15:46:00",
+          "last_seen_at": "2026-12-09 15:47:07",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-09",
           "today_searches": 0,
