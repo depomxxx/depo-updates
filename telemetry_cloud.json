@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 08:47:58",
+  "updated_at": "2026-12-09 08:48:23",
   "count": 7,
   "items": [
     {
@@ -1092,15 +1092,15 @@
       "hwid": "D719-CEB2-1542",
       "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-09 08:47:01",
-      "last_action": "Program Açık (Canlı)",
+      "last_seen_at": "2026-12-09 08:48:23",
+      "last_action": "[DESKTOP-M530BBB] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-09",
       "today_searches": 0,
       "today_cart_adds": 0,
-      "today_smart_orders": 0,
+      "today_smart_orders": 1,
       "total_searches": 1548,
       "total_cart_adds": 2401,
-      "total_smart_orders": 35029,
+      "total_smart_orders": 35030,
       "total_days_used": 31,
       "pc_count": 10,
       "devices": {
@@ -1677,22 +1677,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-09 08:47:01",
-          "last_action": "Program Açık (Canlı)",
+          "last_seen_at": "2026-12-09 08:48:23",
+          "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-09",
           "today_searches": 0,
           "today_cart_adds": 0,
-          "today_smart_orders": 0,
+          "today_smart_orders": 1,
           "total_searches": 266,
           "total_cart_adds": 245,
-          "total_smart_orders": 300,
+          "total_smart_orders": 301,
           "total_days_used": 31,
           "recent_actions": [
-            {
-              "t": "2026-12-08 17:42:53",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (30 Ürün)"
-            },
             {
               "t": "2026-12-08 17:42:53",
               "type": "mf_resolve",
@@ -1762,6 +1757,11 @@
               "t": "2026-12-08 18:01:55",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (23 Ürün)"
+            },
+            {
+              "t": "2026-12-09 08:47:09",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ],
           "health": {}
