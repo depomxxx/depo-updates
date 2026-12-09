@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 11:13:55",
+  "updated_at": "2026-12-09 11:14:24",
   "count": 7,
   "items": [
     {
@@ -1089,16 +1089,16 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "D719-CEB2-1542",
+      "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-09 11:13:55",
-      "last_action": "[DESKTOP-5PFFU5S] Sepete Ekle (NEVZAT): CIPRALEX 20 MG 28 TB. x6",
+      "last_seen_at": "2026-12-09 11:14:24",
+      "last_action": "[DESKTOP-M530BBB] Depo Fiyat Sorgulama",
       "today_date": "2026-12-09",
-      "today_searches": 12,
+      "today_searches": 13,
       "today_cart_adds": 14,
       "today_smart_orders": 42,
-      "total_searches": 1560,
+      "total_searches": 1561,
       "total_cart_adds": 2415,
       "total_smart_orders": 35071,
       "total_days_used": 31,
@@ -1394,7 +1394,7 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-09 11:13:55",
+          "last_seen_at": "2026-12-09 11:14:11",
           "last_action": "Sepete Ekle (NEVZAT): CIPRALEX 20 MG 28 TB. x6",
           "today_date": "2026-12-09",
           "today_searches": 2,
@@ -1677,22 +1677,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-09 11:13:34",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-09 11:14:24",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-09",
-          "today_searches": 2,
+          "today_searches": 3,
           "today_cart_adds": 4,
           "today_smart_orders": 4,
-          "total_searches": 268,
+          "total_searches": 269,
           "total_cart_adds": 249,
           "total_smart_orders": 304,
           "total_days_used": 31,
           "recent_actions": [
-            {
-              "t": "2026-12-08 17:44:00",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (24 Ürün)"
-            },
             {
               "t": "2026-12-08 17:44:58",
               "type": "search",
@@ -1762,6 +1757,11 @@
               "t": "2026-12-09 11:13:13",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-09 11:14:24",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
