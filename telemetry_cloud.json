@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 15:33:29",
+  "updated_at": "2026-12-09 15:33:36",
   "count": 7,
   "items": [
     {
@@ -1089,18 +1089,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-09 15:33:29",
-      "last_action": "[DESKTOP-5PFFU5S] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-09 15:33:36",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Sorgu: ESMAX 15 MG 28 FTB.",
       "today_date": "2026-12-09",
-      "today_searches": 52,
+      "today_searches": 54,
       "today_cart_adds": 36,
-      "today_smart_orders": 106,
-      "total_searches": 1600,
+      "today_smart_orders": 107,
+      "total_searches": 1602,
       "total_cart_adds": 2437,
-      "total_smart_orders": 35135,
+      "total_smart_orders": 35136,
       "total_days_used": 31,
       "pc_count": 10,
       "devices": {
@@ -1204,32 +1204,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-09 15:33:17",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-09 15:33:36",
+          "last_action": "Depo Sorgu: ESMAX 15 MG 28 FTB.",
           "today_date": "2026-12-09",
-          "today_searches": 38,
+          "today_searches": 40,
           "today_cart_adds": 22,
-          "today_smart_orders": 99,
-          "total_searches": 839,
+          "today_smart_orders": 100,
+          "total_searches": 841,
           "total_cart_adds": 1183,
-          "total_smart_orders": 1530,
+          "total_smart_orders": 1531,
           "total_days_used": 30,
           "recent_actions": [
-            {
-              "t": "2026-12-09 14:13:18",
-              "type": "search",
-              "detail": "Depo Sorgu: BLISTEX LIP INFUSIONS HYDRATION DUDAK "
-            },
-            {
-              "t": "2026-12-09 14:13:41",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-09 14:13:43",
-              "type": "search",
-              "detail": "Depo Sorgu: BLISTEX LIP INFUSIONS HYDRATION DUDAK "
-            },
             {
               "t": "2026-12-09 14:14:00",
               "type": "critical_stock",
@@ -1289,6 +1274,21 @@
               "t": "2026-12-09 15:33:17",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-09 15:33:17",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 69 Kalem)"
+            },
+            {
+              "t": "2026-12-09 15:33:32",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-09 15:33:36",
+              "type": "search",
+              "detail": "Depo Sorgu: ESMAX 15 MG 28 FTB."
             }
           ],
           "health": {}
