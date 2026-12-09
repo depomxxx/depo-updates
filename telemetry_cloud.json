@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 11:19:52",
+  "updated_at": "2026-12-09 11:19:57",
   "count": 7,
   "items": [
     {
@@ -1089,18 +1089,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-09 11:19:52",
-      "last_action": "[DESKTOP-5PFFU5S] Sepete Ekle (NEVZAT): CIPRALEX 20 MG 28 TB. x6",
+      "last_seen_at": "2026-12-09 11:19:57",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-09",
-      "today_searches": 14,
+      "today_searches": 15,
       "today_cart_adds": 16,
-      "today_smart_orders": 42,
-      "total_searches": 1562,
+      "today_smart_orders": 44,
+      "total_searches": 1563,
       "total_cart_adds": 2417,
-      "total_smart_orders": 35071,
+      "total_smart_orders": 35073,
       "total_days_used": 31,
       "pc_count": 10,
       "devices": {
@@ -1204,32 +1204,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-09 11:19:14",
-          "last_action": "Günün Çıkışları Yenileme (TRIA • 13 Kalem)",
+          "last_seen_at": "2026-12-09 11:19:57",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-09",
-          "today_searches": 8,
+          "today_searches": 9,
           "today_cart_adds": 8,
-          "today_smart_orders": 35,
-          "total_searches": 809,
+          "today_smart_orders": 37,
+          "total_searches": 810,
           "total_cart_adds": 1169,
-          "total_smart_orders": 1466,
+          "total_smart_orders": 1468,
           "total_days_used": 30,
           "recent_actions": [
-            {
-              "t": "2026-12-09 10:27:54",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (12 Ürün)"
-            },
-            {
-              "t": "2026-12-09 10:27:54",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-09 10:28:19",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (35 Ürün)"
-            },
             {
               "t": "2026-12-09 10:29:56",
               "type": "cart",
@@ -1289,6 +1274,21 @@
               "t": "2026-12-09 10:37:31",
               "type": "critical_stock",
               "detail": "Günün Çıkışları Yenileme (TRIA • 13 Kalem)"
+            },
+            {
+              "t": "2026-12-09 11:19:32",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-09 11:19:32",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 18 Kalem)"
+            },
+            {
+              "t": "2026-12-09 11:19:57",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
