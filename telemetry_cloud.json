@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 15:20:25",
+  "updated_at": "2026-12-09 15:20:59",
   "count": 7,
   "items": [
     {
@@ -1089,17 +1089,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "5834-FAC9-B71F",
-      "last_pc_name": "DESKTOP-OTHNDUE",
+      "hwid": "D719-CEB2-1542",
+      "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-09 15:19:55",
-      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları Yenileme (TRIA • 59 Kalem)",
+      "last_seen_at": "2026-12-09 15:20:59",
+      "last_action": "[DESKTOP-M530BBB] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-09",
       "today_searches": 52,
-      "today_cart_adds": 34,
+      "today_cart_adds": 35,
       "today_smart_orders": 105,
       "total_searches": 1600,
-      "total_cart_adds": 2435,
+      "total_cart_adds": 2436,
       "total_smart_orders": 35134,
       "total_days_used": 31,
       "pc_count": 10,
@@ -1394,7 +1394,7 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-09 15:19:49",
+          "last_seen_at": "2026-12-09 15:20:10",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-09",
           "today_searches": 6,
@@ -1677,22 +1677,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-09 15:19:48",
-          "last_action": "Depo Sorgu: BENITIDE 4 MG 30 FTB.",
+          "last_seen_at": "2026-12-09 15:20:59",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-09",
           "today_searches": 8,
-          "today_cart_adds": 8,
+          "today_cart_adds": 9,
           "today_smart_orders": 4,
           "total_searches": 274,
-          "total_cart_adds": 253,
+          "total_cart_adds": 254,
           "total_smart_orders": 304,
           "total_days_used": 31,
           "recent_actions": [
-            {
-              "t": "2026-12-09 11:12:19",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-12-09 11:12:19",
               "type": "mf_resolve",
@@ -1762,6 +1757,11 @@
               "t": "2026-12-09 15:15:09",
               "type": "search",
               "detail": "Depo Sorgu: BENITIDE 4 MG 30 FTB."
+            },
+            {
+              "t": "2026-12-09 15:20:59",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
