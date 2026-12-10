@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 14:20:38",
+  "updated_at": "2026-12-10 14:20:54",
   "count": 7,
   "items": [
     {
@@ -1104,18 +1104,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-10 14:20:38",
-      "last_action": "[DESKTOP-5PFFU5S] Toplu Sipariş Planlama",
+      "last_seen_at": "2026-12-10 14:20:54",
+      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-10",
       "today_searches": 50,
       "today_cart_adds": 125,
-      "today_smart_orders": 44,
+      "today_smart_orders": 45,
       "total_searches": 1688,
       "total_cart_adds": 2605,
-      "total_smart_orders": 35209,
+      "total_smart_orders": 35210,
       "total_days_used": 32,
       "pc_count": 10,
       "devices": {
@@ -1219,22 +1219,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-10 14:20:02",
-          "last_action": "Günün Çıkışları Yenileme (TRIA • 34 Kalem)",
+          "last_seen_at": "2026-12-10 14:20:54",
+          "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-10",
           "today_searches": 34,
           "today_cart_adds": 51,
-          "today_smart_orders": 17,
+          "today_smart_orders": 18,
           "total_searches": 911,
           "total_cart_adds": 1275,
-          "total_smart_orders": 1566,
+          "total_smart_orders": 1567,
           "total_days_used": 31,
           "recent_actions": [
-            {
-              "t": "2026-12-10 12:37:55",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): ERDOSTİN SÜSPANSİYON İÇİN KU x1"
-            },
             {
               "t": "2026-12-10 13:03:51",
               "type": "critical_stock",
@@ -1304,6 +1299,11 @@
               "t": "2026-12-10 13:04:44",
               "type": "critical_stock",
               "detail": "Günün Çıkışları Yenileme (TRIA • 34 Kalem)"
+            },
+            {
+              "t": "2026-12-10 14:20:54",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ],
           "health": {}
