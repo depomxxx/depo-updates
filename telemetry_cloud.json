@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 15:40:20",
+  "updated_at": "2026-12-10 15:40:21",
   "count": 7,
   "items": [
     {
@@ -1104,18 +1104,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "5834-FAC9-B71F",
-      "last_pc_name": "DESKTOP-OTHNDUE",
+      "hwid": "B446-9737-94C4",
+      "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-10 15:40:20",
-      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-10 15:40:21",
+      "last_action": "[DESKTOP-5PFFU5S] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-10",
       "today_searches": 64,
-      "today_cart_adds": 195,
-      "today_smart_orders": 105,
+      "today_cart_adds": 196,
+      "today_smart_orders": 107,
       "total_searches": 1702,
-      "total_cart_adds": 2675,
-      "total_smart_orders": 35270,
+      "total_cart_adds": 2676,
+      "total_smart_orders": 35272,
       "total_days_used": 32,
       "pc_count": 10,
       "devices": {
@@ -1409,32 +1409,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-10 15:40:02",
-          "last_action": "Toplu Sipariş Planlama",
+          "last_seen_at": "2026-12-10 15:40:21",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-10",
           "today_searches": 18,
-          "today_cart_adds": 124,
-          "today_smart_orders": 75,
+          "today_cart_adds": 125,
+          "today_smart_orders": 77,
           "total_searches": 170,
-          "total_cart_adds": 730,
-          "total_smart_orders": 369,
+          "total_cart_adds": 731,
+          "total_smart_orders": 371,
           "total_days_used": 20,
           "recent_actions": [
-            {
-              "t": "2026-12-10 15:13:03",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş Planlama"
-            },
-            {
-              "t": "2026-12-10 15:13:05",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş (TRIA • 1000 Kalem)"
-            },
-            {
-              "t": "2026-12-10 15:13:06",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-10 15:13:27",
               "type": "mf_resolve",
@@ -1494,6 +1479,21 @@
               "t": "2026-12-10 15:40:02",
               "type": "smart_order",
               "detail": "Toplu Sipariş Planlama"
+            },
+            {
+              "t": "2026-12-10 15:40:09",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş (TRIA • 1000 Kalem)"
+            },
+            {
+              "t": "2026-12-10 15:40:10",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-10 15:40:21",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
