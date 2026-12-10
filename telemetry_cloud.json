@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 10:40:20",
+  "updated_at": "2026-12-10 10:40:28",
   "count": 7,
   "items": [
     {
@@ -1104,17 +1104,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "5834-FAC9-B71F",
-      "last_pc_name": "DESKTOP-OTHNDUE",
+      "hwid": "B446-9737-94C4",
+      "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-10 10:40:20",
-      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları Yenileme (TRIA • 4 Kalem)",
+      "last_seen_at": "2026-12-10 10:40:28",
+      "last_action": "[DESKTOP-5PFFU5S] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-10",
       "today_searches": 8,
-      "today_cart_adds": 13,
+      "today_cart_adds": 16,
       "today_smart_orders": 21,
       "total_searches": 1646,
-      "total_cart_adds": 2493,
+      "total_cart_adds": 2496,
       "total_smart_orders": 35186,
       "total_days_used": 32,
       "pc_count": 10,
@@ -1409,27 +1409,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-10 10:40:09",
+          "last_seen_at": "2026-12-10 10:40:28",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-10",
           "today_searches": 6,
-          "today_cart_adds": 9,
+          "today_cart_adds": 12,
           "today_smart_orders": 13,
           "total_searches": 158,
-          "total_cart_adds": 615,
+          "total_cart_adds": 618,
           "total_smart_orders": 307,
           "total_days_used": 20,
           "recent_actions": [
-            {
-              "t": "2026-12-10 09:28:53",
-              "type": "search",
-              "detail": "Depo Sorgu: CANOLEN %1 20 GR KR."
-            },
-            {
-              "t": "2026-12-10 09:39:42",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-10 09:40:54",
               "type": "cart",
@@ -1492,6 +1482,16 @@
             },
             {
               "t": "2026-12-10 10:40:09",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-10 10:40:13",
+              "type": "cart",
+              "detail": "Sepete Ekle (SELCUK): HYONAT %0.15 TEK DOZLUK GOZ  x20"
+            },
+            {
+              "t": "2026-12-10 10:40:28",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
