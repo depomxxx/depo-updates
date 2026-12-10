@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 15:53:56",
+  "updated_at": "2026-12-10 15:54:20",
   "count": 7,
   "items": [
     {
@@ -1104,17 +1104,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "5834-FAC9-B71F",
-      "last_pc_name": "DESKTOP-OTHNDUE",
+      "hwid": "B446-9737-94C4",
+      "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-10 15:53:51",
-      "last_action": "[DESKTOP-OTHNDUE] Depo Sorgu: DAROB 80 MG 50 TB.",
+      "last_seen_at": "2026-12-10 15:54:20",
+      "last_action": "[DESKTOP-5PFFU5S] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-10",
-      "today_searches": 71,
-      "today_cart_adds": 215,
+      "today_searches": 72,
+      "today_cart_adds": 218,
       "today_smart_orders": 116,
-      "total_searches": 1709,
-      "total_cart_adds": 2695,
+      "total_searches": 1710,
+      "total_cart_adds": 2698,
       "total_smart_orders": 35281,
       "total_days_used": 32,
       "pc_count": 10,
@@ -1409,37 +1409,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-10 15:53:45",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-10 15:54:20",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-10",
-          "today_searches": 19,
-          "today_cart_adds": 140,
+          "today_searches": 20,
+          "today_cart_adds": 143,
           "today_smart_orders": 80,
-          "total_searches": 171,
-          "total_cart_adds": 746,
+          "total_searches": 172,
+          "total_cart_adds": 749,
           "total_smart_orders": 374,
           "total_days_used": 20,
           "recent_actions": [
-            {
-              "t": "2026-12-10 15:40:37",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): ATACAND 8 MG 28 TABLET x4"
-            },
-            {
-              "t": "2026-12-10 15:40:45",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-10 15:40:47",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): REDOX-C 500 MG/5 ML  5 ML 5  x3"
-            },
-            {
-              "t": "2026-12-10 15:40:51",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (35 Ürün)"
-            },
             {
               "t": "2026-12-10 15:40:56",
               "type": "cart",
@@ -1494,6 +1474,26 @@
               "t": "2026-12-10 15:53:45",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-10 15:53:52",
+              "type": "search",
+              "detail": "Depo Sorgu: NETIZON 5 MG+15 MG 5 ML GOZ GT"
+            },
+            {
+              "t": "2026-12-10 15:53:58",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-10 15:54:01",
+              "type": "cart",
+              "detail": "Sepete Ekle (NEVZAT): NETIZON 5MG 5ML GOZ DAMLASI x2"
+            },
+            {
+              "t": "2026-12-10 15:54:20",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
