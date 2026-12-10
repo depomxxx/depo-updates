@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 17:33:57",
+  "updated_at": "2026-12-10 17:34:23",
   "count": 7,
   "items": [
     {
@@ -1107,15 +1107,15 @@
       "hwid": "B446-9737-94C4",
       "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-10 17:33:57",
-      "last_action": "[DESKTOP-5PFFU5S] Toplu Sipariş Planlama",
+      "last_seen_at": "2026-12-10 17:34:23",
+      "last_action": "[DESKTOP-5PFFU5S] Canlı MF Sorgulama (35 Ürün)",
       "today_date": "2026-12-10",
       "today_searches": 72,
       "today_cart_adds": 238,
-      "today_smart_orders": 127,
+      "today_smart_orders": 130,
       "total_searches": 1710,
       "total_cart_adds": 2718,
-      "total_smart_orders": 35292,
+      "total_smart_orders": 35295,
       "total_days_used": 32,
       "pc_count": 10,
       "devices": {
@@ -1409,32 +1409,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-10 17:33:57",
-          "last_action": "Toplu Sipariş Planlama",
+          "last_seen_at": "2026-12-10 17:34:23",
+          "last_action": "Canlı MF Sorgulama (35 Ürün)",
           "today_date": "2026-12-10",
           "today_searches": 20,
           "today_cart_adds": 159,
-          "today_smart_orders": 87,
+          "today_smart_orders": 90,
           "total_searches": 172,
           "total_cart_adds": 765,
-          "total_smart_orders": 381,
+          "total_smart_orders": 384,
           "total_days_used": 20,
           "recent_actions": [
-            {
-              "t": "2026-12-10 16:17:49",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-10 16:18:39",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş Planlama"
-            },
-            {
-              "t": "2026-12-10 16:18:41",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş (TRIA • 1000 Kalem)"
-            },
             {
               "t": "2026-12-10 16:18:42",
               "type": "mf_resolve",
@@ -1494,6 +1479,21 @@
               "t": "2026-12-10 17:33:57",
               "type": "smart_order",
               "detail": "Toplu Sipariş Planlama"
+            },
+            {
+              "t": "2026-12-10 17:34:01",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş (TRIA • 1000 Kalem)"
+            },
+            {
+              "t": "2026-12-10 17:34:02",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-10 17:34:23",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (35 Ürün)"
             }
           ],
           "health": {}
