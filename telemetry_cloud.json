@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 10:37:19",
+  "updated_at": "2026-12-10 10:37:24",
   "count": 7,
   "items": [
     {
@@ -1104,18 +1104,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "5834-FAC9-B71F",
-      "last_pc_name": "DESKTOP-OTHNDUE",
+      "hwid": "B446-9737-94C4",
+      "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-10 10:37:19",
-      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları Yenileme (TRIA • 4 Kalem)",
+      "last_seen_at": "2026-12-10 10:37:24",
+      "last_action": "[DESKTOP-5PFFU5S] Canlı MF Sorgulama (35 Ürün)",
       "today_date": "2026-12-10",
       "today_searches": 8,
       "today_cart_adds": 12,
-      "today_smart_orders": 19,
+      "today_smart_orders": 21,
       "total_searches": 1646,
       "total_cart_adds": 2492,
-      "total_smart_orders": 35184,
+      "total_smart_orders": 35186,
       "total_days_used": 32,
       "pc_count": 10,
       "devices": {
@@ -1409,27 +1409,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-10 10:37:01",
+          "last_seen_at": "2026-12-10 10:37:24",
           "last_action": "Canlı MF Sorgulama (35 Ürün)",
           "today_date": "2026-12-10",
           "today_searches": 6,
           "today_cart_adds": 8,
-          "today_smart_orders": 11,
+          "today_smart_orders": 13,
           "total_searches": 158,
           "total_cart_adds": 614,
-          "total_smart_orders": 305,
+          "total_smart_orders": 307,
           "total_days_used": 20,
           "recent_actions": [
-            {
-              "t": "2026-12-10 09:27:31",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-10 09:27:32",
-              "type": "cart",
-              "detail": "Sepete Ekle (NEVZAT): VOLTAREN SR 75 MG 10 TB. x10"
-            },
             {
               "t": "2026-12-10 09:28:46",
               "type": "search",
@@ -1492,6 +1482,16 @@
             },
             {
               "t": "2026-12-10 10:37:01",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (35 Ürün)"
+            },
+            {
+              "t": "2026-12-10 10:37:01",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-10 10:37:24",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (35 Ürün)"
             }
