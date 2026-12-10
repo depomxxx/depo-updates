@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 10:52:28",
+  "updated_at": "2026-12-10 10:52:30",
   "count": 7,
   "items": [
     {
@@ -1104,17 +1104,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "5834-FAC9-B71F",
-      "last_pc_name": "DESKTOP-OTHNDUE",
+      "hwid": "B446-9737-94C4",
+      "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-10 10:52:28",
-      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları Yenileme (TRIA • 4 Kalem)",
+      "last_seen_at": "2026-12-10 10:52:30",
+      "last_action": "[DESKTOP-5PFFU5S] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-10",
       "today_searches": 10,
-      "today_cart_adds": 65,
+      "today_cart_adds": 67,
       "today_smart_orders": 27,
       "total_searches": 1648,
-      "total_cart_adds": 2545,
+      "total_cart_adds": 2547,
       "total_smart_orders": 35192,
       "total_days_used": 32,
       "pc_count": 10,
@@ -1409,22 +1409,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-10 10:51:46",
+          "last_seen_at": "2026-12-10 10:52:30",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-10",
           "today_searches": 8,
-          "today_cart_adds": 61,
+          "today_cart_adds": 63,
           "today_smart_orders": 19,
           "total_searches": 160,
-          "total_cart_adds": 667,
+          "total_cart_adds": 669,
           "total_smart_orders": 313,
           "total_days_used": 20,
           "recent_actions": [
-            {
-              "t": "2026-12-10 10:44:47",
-              "type": "cart",
-              "detail": "Sepete Ekle (SELCUK): LEODEX PLUS 25 MG/8 MG 14 FI x2"
-            },
             {
               "t": "2026-12-10 10:45:04",
               "type": "cart",
@@ -1492,6 +1487,11 @@
             },
             {
               "t": "2026-12-10 10:51:07",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-10 10:52:30",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
