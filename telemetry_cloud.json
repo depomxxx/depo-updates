@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 15:34:40",
+  "updated_at": "2026-12-10 15:34:46",
   "count": 7,
   "items": [
     {
@@ -1104,17 +1104,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-10 15:34:40",
-      "last_action": "[DESKTOP-5PFFU5S] Sepete Ekle (ALLIANCE): DOENZA COMBI 5 MG 20 MG 28 T x1",
+      "last_seen_at": "2026-12-10 15:34:46",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-10",
       "today_searches": 64,
-      "today_cart_adds": 185,
+      "today_cart_adds": 190,
       "today_smart_orders": 104,
       "total_searches": 1702,
-      "total_cart_adds": 2665,
+      "total_cart_adds": 2670,
       "total_smart_orders": 35269,
       "total_days_used": 32,
       "pc_count": 10,
@@ -1219,32 +1219,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-10 15:34:25",
-          "last_action": "Toplu Sepet (ALLIANCE): 4 Kalem",
+          "last_seen_at": "2026-12-10 15:34:46",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-10",
           "today_searches": 46,
-          "today_cart_adds": 65,
+          "today_cart_adds": 70,
           "today_smart_orders": 29,
           "total_searches": 923,
-          "total_cart_adds": 1289,
+          "total_cart_adds": 1294,
           "total_smart_orders": 1578,
           "total_days_used": 31,
           "recent_actions": [
-            {
-              "t": "2026-12-10 14:50:29",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 41 Kalem)"
-            },
-            {
-              "t": "2026-12-10 14:50:33",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-10 14:50:36",
-              "type": "search",
-              "detail": "Depo Sorgu: CITOLES 15 MG 28 TB."
-            },
             {
               "t": "2026-12-10 14:50:40",
               "type": "cart",
@@ -1304,6 +1289,21 @@
               "t": "2026-12-10 15:34:25",
               "type": "cart",
               "detail": "Toplu Sepet (ALLIANCE): 4 Kalem"
+            },
+            {
+              "t": "2026-12-10 15:34:27",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-10 15:34:28",
+              "type": "cart",
+              "detail": "Toplu Sepet (SELCUK): 1 Kalem"
+            },
+            {
+              "t": "2026-12-10 15:34:29",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
