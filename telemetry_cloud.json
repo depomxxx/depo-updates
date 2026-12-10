@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 14:41:20",
+  "updated_at": "2026-12-10 14:41:38",
   "count": 7,
   "items": [
     {
@@ -1107,15 +1107,15 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-10 14:41:15",
-      "last_action": "[DESKTOP-OTHNDUE] Toplu Sepet (ALLIANCE): 2 Kalem",
+      "last_seen_at": "2026-12-10 14:41:38",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-10",
-      "today_searches": 50,
+      "today_searches": 55,
       "today_cart_adds": 155,
-      "today_smart_orders": 60,
-      "total_searches": 1688,
+      "today_smart_orders": 62,
+      "total_searches": 1693,
       "total_cart_adds": 2635,
-      "total_smart_orders": 35225,
+      "total_smart_orders": 35227,
       "total_days_used": 32,
       "pc_count": 10,
       "devices": {
@@ -1219,52 +1219,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-10 14:41:15",
-          "last_action": "Toplu Sepet (ALLIANCE): 2 Kalem",
+          "last_seen_at": "2026-12-10 14:41:38",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-10",
-          "today_searches": 34,
+          "today_searches": 39,
           "today_cart_adds": 57,
-          "today_smart_orders": 19,
-          "total_searches": 911,
+          "today_smart_orders": 21,
+          "total_searches": 916,
           "total_cart_adds": 1281,
-          "total_smart_orders": 1568,
+          "total_smart_orders": 1570,
           "total_days_used": 31,
           "recent_actions": [
-            {
-              "t": "2026-12-10 13:04:16",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-10 13:04:20",
-              "type": "cart",
-              "detail": "Toplu Sepet (ALLIANCE): 1 Kalem"
-            },
-            {
-              "t": "2026-12-10 13:04:21",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-10 13:04:22",
-              "type": "search",
-              "detail": "Depo Sorgu: DİŞ TEMİZLEME TOZU"
-            },
-            {
-              "t": "2026-12-10 13:04:23",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-10 13:04:44",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-10 13:04:44",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 34 Kalem)"
-            },
             {
               "t": "2026-12-10 14:20:54",
               "type": "critical_stock",
@@ -1304,6 +1269,41 @@
               "t": "2026-12-10 14:21:41",
               "type": "cart",
               "detail": "Toplu Sepet (ALLIANCE): 2 Kalem"
+            },
+            {
+              "t": "2026-12-10 14:41:15",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-10 14:41:15",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 40 Kalem)"
+            },
+            {
+              "t": "2026-12-10 14:41:19",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-10 14:41:22",
+              "type": "search",
+              "detail": "Depo Sorgu: ERDOBIL 175 MG/5 SUSP 100 ML."
+            },
+            {
+              "t": "2026-12-10 14:41:31",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-10 14:41:32",
+              "type": "search",
+              "detail": "Depo Sorgu: ERITRETIN %4+0.025 30 GR JEL"
+            },
+            {
+              "t": "2026-12-10 14:41:38",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
