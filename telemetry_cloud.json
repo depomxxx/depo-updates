@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 09:45:42",
+  "updated_at": "2026-12-10 09:46:05",
   "count": 7,
   "items": [
     {
@@ -1107,14 +1107,14 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-10 09:45:42",
-      "last_action": "[DESKTOP-OTHNDUE] Depo Sorgu: FORADIL COM FIX 320/9 MCG 60 I",
+      "last_seen_at": "2026-12-10 09:46:05",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-10",
       "today_searches": 8,
-      "today_cart_adds": 8,
+      "today_cart_adds": 11,
       "today_smart_orders": 7,
       "total_searches": 1646,
-      "total_cart_adds": 2488,
+      "total_cart_adds": 2491,
       "total_smart_orders": 35172,
       "total_days_used": 32,
       "pc_count": 10,
@@ -1219,32 +1219,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-10 09:45:42",
-          "last_action": "Depo Sorgu: FORADIL COM FIX 320/9 MCG 60 I",
+          "last_seen_at": "2026-12-10 09:46:05",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-10",
           "today_searches": 2,
-          "today_cart_adds": 0,
+          "today_cart_adds": 3,
           "today_smart_orders": 3,
           "total_searches": 879,
-          "total_cart_adds": 1224,
+          "total_cart_adds": 1227,
           "total_smart_orders": 1552,
           "total_days_used": 31,
           "recent_actions": [
-            {
-              "t": "2026-12-09 17:37:49",
-              "type": "search",
-              "detail": "Depo Sorgu: DENCOL JEL SPREY %8.71 20G TÜP/KUTU"
-            },
-            {
-              "t": "2026-12-09 17:37:58",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-09 17:38:00",
-              "type": "search",
-              "detail": "Depo Sorgu: KLORHEX PLUS %0.25+0.12 200 ML"
-            },
             {
               "t": "2026-12-09 17:38:09",
               "type": "cart",
@@ -1304,6 +1289,21 @@
               "t": "2026-12-10 09:45:42",
               "type": "search",
               "detail": "Depo Sorgu: FORADIL COM FIX 320/9 MCG 60 I"
+            },
+            {
+              "t": "2026-12-10 09:45:53",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-10 09:46:00",
+              "type": "cart",
+              "detail": "Toplu Sepet (ALLIANCE): 3 Kalem"
+            },
+            {
+              "t": "2026-12-10 09:46:05",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
