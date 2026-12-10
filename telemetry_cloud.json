@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 09:25:59",
+  "updated_at": "2026-12-10 09:26:17",
   "count": 7,
   "items": [
     {
@@ -1099,21 +1099,21 @@
       "pharmacist_name": "EDA BİLGİN",
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
-      "gln_no": "8680001000000",
+      "gln_no": "8680001112258",
       "otomasyon": "TRIA",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "8FD3-5823-91F4",
+      "last_pc_name": "Eda-Bilgin",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-10 09:25:59",
-      "last_action": "[DESKTOP-5PFFU5S] Sepete Ekle (NEVZAT): ZESPIRA 5 MG 28 CIG. TB. x3",
+      "last_seen_at": "2026-12-10 09:26:17",
+      "last_action": "[DESKTOP-5PFFU5S] Depo Fiyat Sorgulama",
       "today_date": "2026-12-10",
-      "today_searches": 2,
+      "today_searches": 3,
       "today_cart_adds": 2,
       "today_smart_orders": 4,
-      "total_searches": 1640,
+      "total_searches": 1641,
       "total_cart_adds": 2482,
       "total_smart_orders": 35169,
       "total_days_used": 32,
@@ -1314,7 +1314,7 @@
           "desk_name": "Eda-Bilgin",
           "local_ip": "192.168.1.124",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-10 09:25:17",
+          "last_seen_at": "2026-12-10 09:26:17",
           "last_action": "Program Açık (Canlı)",
           "today_date": "2026-12-10",
           "today_searches": 0,
@@ -1409,22 +1409,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-10 09:25:59",
-          "last_action": "Sepete Ekle (NEVZAT): ZESPIRA 5 MG 28 CIG. TB. x3",
+          "last_seen_at": "2026-12-10 09:26:11",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-10",
-          "today_searches": 2,
+          "today_searches": 3,
           "today_cart_adds": 2,
           "today_smart_orders": 3,
-          "total_searches": 154,
+          "total_searches": 155,
           "total_cart_adds": 608,
           "total_smart_orders": 297,
           "total_days_used": 20,
           "recent_actions": [
-            {
-              "t": "2026-12-09 10:13:15",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (9 Ürün)"
-            },
             {
               "t": "2026-12-09 10:13:16",
               "type": "cart",
@@ -1494,6 +1489,11 @@
               "t": "2026-12-10 09:18:49",
               "type": "cart",
               "detail": "Sepete Ekle (NEVZAT): ZESPIRA 5 MG 28 CIG. TB. x3"
+            },
+            {
+              "t": "2026-12-10 09:26:11",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
