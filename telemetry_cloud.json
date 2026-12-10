@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 10:42:58",
+  "updated_at": "2026-12-10 10:43:19",
   "count": 7,
   "items": [
     {
@@ -1107,15 +1107,15 @@
       "hwid": "B446-9737-94C4",
       "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-10 10:42:58",
-      "last_action": "[DESKTOP-5PFFU5S] Canlı MF Sorgulama (35 Ürün)",
+      "last_seen_at": "2026-12-10 10:43:19",
+      "last_action": "[DESKTOP-5PFFU5S] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-10",
       "today_searches": 10,
-      "today_cart_adds": 33,
-      "today_smart_orders": 25,
+      "today_cart_adds": 37,
+      "today_smart_orders": 26,
       "total_searches": 1648,
-      "total_cart_adds": 2513,
-      "total_smart_orders": 35190,
+      "total_cart_adds": 2517,
+      "total_smart_orders": 35191,
       "total_days_used": 32,
       "pc_count": 10,
       "devices": {
@@ -1409,37 +1409,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-10 10:42:58",
-          "last_action": "Canlı MF Sorgulama (35 Ürün)",
+          "last_seen_at": "2026-12-10 10:43:19",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-10",
           "today_searches": 8,
-          "today_cart_adds": 29,
-          "today_smart_orders": 17,
+          "today_cart_adds": 33,
+          "today_smart_orders": 18,
           "total_searches": 160,
-          "total_cart_adds": 635,
-          "total_smart_orders": 311,
+          "total_cart_adds": 639,
+          "total_smart_orders": 312,
           "total_days_used": 20,
           "recent_actions": [
-            {
-              "t": "2026-12-10 10:41:01",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-10 10:41:13",
-              "type": "cart",
-              "detail": "Sepete Ekle (NEVZAT): EXFORGE 5 MG/160MG 28 FILM K x15"
-            },
-            {
-              "t": "2026-12-10 10:41:27",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-10 10:41:30",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): LYRICA 225 MG 56 KAPSUL x3"
-            },
             {
               "t": "2026-12-10 10:41:43",
               "type": "cart",
@@ -1494,6 +1474,26 @@
               "t": "2026-12-10 10:42:58",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (35 Ürün)"
+            },
+            {
+              "t": "2026-12-10 10:42:59",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-10 10:43:07",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-10 10:43:11",
+              "type": "cart",
+              "detail": "Sepete Ekle (SELCUK): CADUET 5 MG/10 MG 30 FILM KA x6"
+            },
+            {
+              "t": "2026-12-10 10:43:19",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
