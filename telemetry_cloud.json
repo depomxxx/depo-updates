@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 14:20:54",
+  "updated_at": "2026-12-10 14:21:01",
   "count": 7,
   "items": [
     {
@@ -1104,18 +1104,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "5834-FAC9-B71F",
-      "last_pc_name": "DESKTOP-OTHNDUE",
+      "hwid": "B446-9737-94C4",
+      "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-10 14:20:54",
-      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-10 14:21:01",
+      "last_action": "[DESKTOP-5PFFU5S] Toplu Sipariş Planlama",
       "today_date": "2026-12-10",
       "today_searches": 50,
       "today_cart_adds": 125,
-      "today_smart_orders": 45,
+      "today_smart_orders": 53,
       "total_searches": 1688,
       "total_cart_adds": 2605,
-      "total_smart_orders": 35210,
+      "total_smart_orders": 35218,
       "total_days_used": 32,
       "pc_count": 10,
       "devices": {
@@ -1409,57 +1409,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-10 14:20:38",
+          "last_seen_at": "2026-12-10 14:21:01",
           "last_action": "Toplu Sipariş Planlama",
           "today_date": "2026-12-10",
           "today_searches": 16,
           "today_cart_adds": 74,
-          "today_smart_orders": 26,
+          "today_smart_orders": 34,
           "total_searches": 168,
           "total_cart_adds": 680,
-          "total_smart_orders": 320,
+          "total_smart_orders": 328,
           "total_days_used": 20,
           "recent_actions": [
-            {
-              "t": "2026-12-10 12:31:54",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-10 14:17:45",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-10 14:17:52",
-              "type": "search",
-              "detail": "Depo Sorgu: BEMIKS 30 FTB."
-            },
-            {
-              "t": "2026-12-10 14:19:06",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-10 14:19:09",
-              "type": "cart",
-              "detail": "Sepete Ekle (NEVZAT): BEMIKS 30 FILM TB. x3"
-            },
-            {
-              "t": "2026-12-10 14:19:27",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-10 14:19:33",
-              "type": "search",
-              "detail": "Depo Sorgu: BEMIKS COMP 5 AMP."
-            },
-            {
-              "t": "2026-12-10 14:19:51",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-10 14:20:17",
               "type": "smart_order",
@@ -1492,6 +1452,46 @@
             },
             {
               "t": "2026-12-10 14:20:38",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş Planlama"
+            },
+            {
+              "t": "2026-12-10 14:20:38",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş (TRIA • 113 Kalem)"
+            },
+            {
+              "t": "2026-12-10 14:20:40",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş Planlama"
+            },
+            {
+              "t": "2026-12-10 14:20:40",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş (TRIA • 113 Kalem)"
+            },
+            {
+              "t": "2026-12-10 14:20:42",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş Planlama"
+            },
+            {
+              "t": "2026-12-10 14:20:42",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş (TRIA • 113 Kalem)"
+            },
+            {
+              "t": "2026-12-10 14:20:52",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-10 14:20:53",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-10 14:21:01",
               "type": "smart_order",
               "detail": "Toplu Sipariş Planlama"
             }
