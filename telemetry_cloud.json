@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 15:38:49",
+  "updated_at": "2026-12-10 15:38:48",
   "count": 7,
   "items": [
     {
@@ -1111,10 +1111,10 @@
       "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-10",
       "today_searches": 64,
-      "today_cart_adds": 191,
+      "today_cart_adds": 192,
       "today_smart_orders": 104,
       "total_searches": 1702,
-      "total_cart_adds": 2671,
+      "total_cart_adds": 2672,
       "total_smart_orders": 35269,
       "total_days_used": 32,
       "pc_count": 10,
@@ -1409,22 +1409,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-10 15:37:35",
-          "last_action": "Sepete Ekle (ALLIANCE): DOENZA COMBI 5 MG 20 MG 28 T x1",
+          "last_seen_at": "2026-12-10 15:38:48",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-10",
           "today_searches": 18,
-          "today_cart_adds": 120,
+          "today_cart_adds": 121,
           "today_smart_orders": 74,
           "total_searches": 170,
-          "total_cart_adds": 726,
+          "total_cart_adds": 727,
           "total_smart_orders": 368,
           "total_days_used": 20,
           "recent_actions": [
-            {
-              "t": "2026-12-10 15:10:05",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-10 15:10:06",
               "type": "mf_resolve",
@@ -1494,6 +1489,11 @@
               "t": "2026-12-10 15:27:00",
               "type": "cart",
               "detail": "Sepete Ekle (ALLIANCE): DOENZA COMBI 5 MG 20 MG 28 T x1"
+            },
+            {
+              "t": "2026-12-10 15:38:48",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
