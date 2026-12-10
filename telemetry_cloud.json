@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 12:30:52",
+  "updated_at": "2026-12-10 12:28:36",
   "count": 7,
   "items": [
     {
@@ -1107,13 +1107,13 @@
       "hwid": "B446-9737-94C4",
       "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-10 12:28:07",
-      "last_action": "[DESKTOP-5PFFU5S] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-10 12:28:36",
+      "last_action": "[DESKTOP-5PFFU5S] Depo Fiyat Sorgulama",
       "today_date": "2026-12-10",
-      "today_searches": 10,
+      "today_searches": 11,
       "today_cart_adds": 72,
       "today_smart_orders": 29,
-      "total_searches": 1648,
+      "total_searches": 1649,
       "total_cart_adds": 2552,
       "total_smart_orders": 35194,
       "total_days_used": 32,
@@ -1409,22 +1409,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-10 12:28:07",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-10 12:28:36",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-10",
-          "today_searches": 8,
+          "today_searches": 9,
           "today_cart_adds": 66,
           "today_smart_orders": 19,
-          "total_searches": 160,
+          "total_searches": 161,
           "total_cart_adds": 672,
           "total_smart_orders": 313,
           "total_days_used": 20,
           "recent_actions": [
-            {
-              "t": "2026-12-10 10:45:05",
-              "type": "cart",
-              "detail": "Sepete Ekle (SELCUK): THERMO FUZO %1 + %0.025 JEL  x4"
-            },
             {
               "t": "2026-12-10 10:45:17",
               "type": "cart",
@@ -1494,6 +1489,11 @@
               "t": "2026-12-10 10:53:20",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-10 12:28:36",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
