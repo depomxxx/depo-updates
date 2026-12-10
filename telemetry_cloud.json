@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 13:04:19",
+  "updated_at": "2026-12-10 13:04:34",
   "count": 7,
   "items": [
     {
@@ -1107,14 +1107,14 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-10 13:04:10",
-      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
+      "last_seen_at": "2026-12-10 13:04:34",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-10",
-      "today_searches": 45,
-      "today_cart_adds": 115,
+      "today_searches": 46,
+      "today_cart_adds": 120,
       "today_smart_orders": 35,
-      "total_searches": 1683,
-      "total_cart_adds": 2595,
+      "total_searches": 1684,
+      "total_cart_adds": 2600,
       "total_smart_orders": 35200,
       "total_days_used": 32,
       "pc_count": 10,
@@ -1219,42 +1219,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-10 13:04:10",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-10 13:04:34",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-10",
-          "today_searches": 33,
-          "today_cart_adds": 45,
+          "today_searches": 34,
+          "today_cart_adds": 50,
           "today_smart_orders": 15,
-          "total_searches": 910,
-          "total_cart_adds": 1269,
+          "total_searches": 911,
+          "total_cart_adds": 1274,
           "total_smart_orders": 1564,
           "total_days_used": 31,
           "recent_actions": [
-            {
-              "t": "2026-12-10 12:36:49",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-10 12:37:18",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-10 12:37:32",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-10 12:37:32",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 31 Kalem)"
-            },
-            {
-              "t": "2026-12-10 12:37:36",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-10 12:37:40",
               "type": "search",
@@ -1304,6 +1279,31 @@
               "t": "2026-12-10 13:04:10",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-10 13:04:16",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-10 13:04:20",
+              "type": "cart",
+              "detail": "Toplu Sepet (ALLIANCE): 1 Kalem"
+            },
+            {
+              "t": "2026-12-10 13:04:21",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-10 13:04:22",
+              "type": "search",
+              "detail": "Depo Sorgu: DİŞ TEMİZLEME TOZU"
+            },
+            {
+              "t": "2026-12-10 13:04:23",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
