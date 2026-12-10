@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 16:43:56",
+  "updated_at": "2026-12-10 16:44:29",
   "count": 7,
   "items": [
     {
@@ -1107,15 +1107,15 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-10 16:43:51",
-      "last_action": "[DESKTOP-OTHNDUE] Depo Sorgu: DAROB 80 MG 50 TB.",
+      "last_seen_at": "2026-12-10 16:44:29",
+      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-10",
       "today_searches": 72,
       "today_cart_adds": 234,
-      "today_smart_orders": 122,
+      "today_smart_orders": 123,
       "total_searches": 1710,
       "total_cart_adds": 2714,
-      "total_smart_orders": 35287,
+      "total_smart_orders": 35288,
       "total_days_used": 32,
       "pc_count": 10,
       "devices": {
@@ -1219,22 +1219,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-10 16:43:51",
-          "last_action": "Depo Sorgu: DAROB 80 MG 50 TB.",
+          "last_seen_at": "2026-12-10 16:44:29",
+          "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-10",
           "today_searches": 52,
           "today_cart_adds": 75,
-          "today_smart_orders": 35,
+          "today_smart_orders": 36,
           "total_searches": 929,
           "total_cart_adds": 1299,
-          "total_smart_orders": 1584,
+          "total_smart_orders": 1585,
           "total_days_used": 31,
           "recent_actions": [
-            {
-              "t": "2026-12-10 15:48:27",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-12-10 15:48:28",
               "type": "critical_stock",
@@ -1304,6 +1299,11 @@
               "t": "2026-12-10 15:51:05",
               "type": "search",
               "detail": "Depo Sorgu: DAROB 80 MG 50 TB."
+            },
+            {
+              "t": "2026-12-10 16:44:29",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ],
           "health": {}
