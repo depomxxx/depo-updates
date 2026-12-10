@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 14:19:27",
+  "updated_at": "2026-12-10 14:19:51",
   "count": 7,
   "items": [
     {
@@ -1107,14 +1107,14 @@
       "hwid": "B446-9737-94C4",
       "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-10 14:19:27",
-      "last_action": "[DESKTOP-5PFFU5S] Depo Fiyat Sorgulama",
+      "last_seen_at": "2026-12-10 14:19:51",
+      "last_action": "[DESKTOP-5PFFU5S] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-10",
-      "today_searches": 49,
-      "today_cart_adds": 123,
+      "today_searches": 50,
+      "today_cart_adds": 124,
       "today_smart_orders": 37,
-      "total_searches": 1687,
-      "total_cart_adds": 2603,
+      "total_searches": 1688,
+      "total_cart_adds": 2604,
       "total_smart_orders": 35202,
       "total_days_used": 32,
       "pc_count": 10,
@@ -1409,27 +1409,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-10 14:19:27",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-10 14:19:51",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-10",
-          "today_searches": 15,
-          "today_cart_adds": 72,
+          "today_searches": 16,
+          "today_cart_adds": 73,
           "today_smart_orders": 19,
-          "total_searches": 167,
-          "total_cart_adds": 678,
+          "total_searches": 168,
+          "total_cart_adds": 679,
           "total_smart_orders": 313,
           "total_days_used": 20,
           "recent_actions": [
-            {
-              "t": "2026-12-10 10:51:07",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-10 10:52:30",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-10 10:53:20",
               "type": "cart",
@@ -1494,6 +1484,16 @@
               "t": "2026-12-10 14:19:27",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-10 14:19:33",
+              "type": "search",
+              "detail": "Depo Sorgu: BEMIKS COMP 5 AMP."
+            },
+            {
+              "t": "2026-12-10 14:19:51",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
