@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 12:39:58",
+  "updated_at": "2026-12-10 12:37:36",
   "count": 7,
   "items": [
     {
@@ -1107,15 +1107,15 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-10 12:37:18",
-      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-10 12:37:36",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-10",
-      "today_searches": 40,
-      "today_cart_adds": 110,
-      "today_smart_orders": 31,
-      "total_searches": 1678,
-      "total_cart_adds": 2590,
-      "total_smart_orders": 35196,
+      "today_searches": 41,
+      "today_cart_adds": 111,
+      "today_smart_orders": 33,
+      "total_searches": 1679,
+      "total_cart_adds": 2591,
+      "total_smart_orders": 35198,
       "total_days_used": 32,
       "pc_count": 10,
       "devices": {
@@ -1219,32 +1219,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-10 12:37:18",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-10 12:37:36",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-10",
-          "today_searches": 28,
-          "today_cart_adds": 40,
-          "today_smart_orders": 11,
-          "total_searches": 905,
-          "total_cart_adds": 1264,
-          "total_smart_orders": 1560,
+          "today_searches": 29,
+          "today_cart_adds": 41,
+          "today_smart_orders": 13,
+          "total_searches": 906,
+          "total_cart_adds": 1265,
+          "total_smart_orders": 1562,
           "total_days_used": 31,
           "recent_actions": [
-            {
-              "t": "2026-12-10 12:35:46",
-              "type": "search",
-              "detail": "Depo Sorgu: ACNEMIX %5+3 46.6 GR JEL"
-            },
-            {
-              "t": "2026-12-10 12:35:50",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-10 12:35:51",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): ACNEMİX JEL 40G JEL+1.6G FLA x1"
-            },
             {
               "t": "2026-12-10 12:35:52",
               "type": "search",
@@ -1304,6 +1289,21 @@
               "t": "2026-12-10 12:37:18",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-10 12:37:32",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-10 12:37:32",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 31 Kalem)"
+            },
+            {
+              "t": "2026-12-10 12:37:36",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
