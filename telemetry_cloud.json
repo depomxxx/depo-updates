@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 12:58:15",
+  "updated_at": "2026-12-10 13:00:46",
   "count": 7,
   "items": [
     {
@@ -2332,11 +2332,11 @@
       "hwid": "4F8E-903D-4844",
       "last_pc_name": "DESKTOP-T4EAUS3",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-10 13:00:12",
+      "last_seen_at": "2026-12-10 13:00:46",
       "last_action": "[DESKTOP-T4EAUS3] Depo Fiyat Sorgulama",
       "today_date": "2026-12-10",
-      "today_searches": 1,
-      "today_cart_adds": 8,
+      "today_searches": 3,
+      "today_cart_adds": 10,
       "today_smart_orders": 5,
       "total_searches": 307,
       "total_cart_adds": 998,
@@ -2424,32 +2424,17 @@
           "desk_name": "DESKTOP-T4EAUS3",
           "local_ip": "192.168.1.41",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-10 13:00:12",
+          "last_seen_at": "2026-12-10 13:00:46",
           "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-10",
-          "today_searches": 1,
-          "today_cart_adds": 8,
+          "today_searches": 3,
+          "today_cart_adds": 10,
           "today_smart_orders": 5,
           "total_searches": 203,
           "total_cart_adds": 684,
           "total_smart_orders": 612,
           "total_days_used": 23,
           "recent_actions": [
-            {
-              "t": "2026-12-09 17:27:18",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-09 17:27:48",
-              "type": "cart",
-              "detail": "Toplu Sepet (ISKOOP): 8 Kalem"
-            },
-            {
-              "t": "2026-12-09 17:27:55",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-09 17:28:03",
               "type": "cart",
@@ -2507,6 +2492,21 @@
             },
             {
               "t": "2026-12-10 13:00:12",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-10 13:00:15",
+              "type": "search",
+              "detail": "Depo Sorgu: BEBE TIME ERKEN  GEBELIK TESTİ"
+            },
+            {
+              "t": "2026-12-10 13:00:26",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-10 13:00:46",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
             }
