@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 15:52:27",
+  "updated_at": "2026-12-10 15:50:08",
   "count": 7,
   "items": [
     {
@@ -1104,18 +1104,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-10 15:49:40",
-      "last_action": "[DESKTOP-5PFFU5S] Sepete Ekle (SELCUK): OKSAMEN-L 20 MG 1 FLAKON x30",
+      "last_seen_at": "2026-12-10 15:50:08",
+      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-10",
       "today_searches": 68,
-      "today_cart_adds": 212,
-      "today_smart_orders": 112,
+      "today_cart_adds": 215,
+      "today_smart_orders": 113,
       "total_searches": 1706,
-      "total_cart_adds": 2692,
-      "total_smart_orders": 35277,
+      "total_cart_adds": 2695,
+      "total_smart_orders": 35278,
       "total_days_used": 32,
       "pc_count": 10,
       "devices": {
@@ -1219,32 +1219,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-10 15:49:40",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-10 15:50:08",
+          "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-10",
           "today_searches": 50,
-          "today_cart_adds": 72,
-          "today_smart_orders": 31,
+          "today_cart_adds": 75,
+          "today_smart_orders": 32,
           "total_searches": 927,
-          "total_cart_adds": 1296,
-          "total_smart_orders": 1580,
+          "total_cart_adds": 1299,
+          "total_smart_orders": 1581,
           "total_days_used": 31,
           "recent_actions": [
-            {
-              "t": "2026-12-10 15:34:04",
-              "type": "search",
-              "detail": "Depo Sorgu: BEN-GAY %10+%15 50 GR POM."
-            },
-            {
-              "t": "2026-12-10 15:34:10",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-10 15:34:11",
-              "type": "search",
-              "detail": "Depo Sorgu: MADOPAR 125/25 MG 30 TB."
-            },
             {
               "t": "2026-12-10 15:34:15",
               "type": "cart",
@@ -1304,6 +1289,21 @@
               "t": "2026-12-10 15:49:40",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-10 15:49:47",
+              "type": "cart",
+              "detail": "Toplu Sepet (ALLIANCE): 3 Kalem"
+            },
+            {
+              "t": "2026-12-10 15:49:48",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-10 15:50:08",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ],
           "health": {}
