@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 09:45:16",
+  "updated_at": "2026-12-10 09:45:42",
   "count": 7,
   "items": [
     {
@@ -1107,15 +1107,15 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-10 09:45:15",
-      "last_action": "[DESKTOP-5PFFU5S] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-10 09:45:42",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Sorgu: FORADIL COM FIX 320/9 MCG 60 I",
       "today_date": "2026-12-10",
-      "today_searches": 6,
+      "today_searches": 8,
       "today_cart_adds": 8,
-      "today_smart_orders": 4,
-      "total_searches": 1644,
+      "today_smart_orders": 7,
+      "total_searches": 1646,
       "total_cart_adds": 2488,
-      "total_smart_orders": 35169,
+      "total_smart_orders": 35172,
       "total_days_used": 32,
       "pc_count": 10,
       "devices": {
@@ -1219,37 +1219,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-10 09:45:15",
-          "last_action": "Program Açık (Canlı)",
+          "last_seen_at": "2026-12-10 09:45:42",
+          "last_action": "Depo Sorgu: FORADIL COM FIX 320/9 MCG 60 I",
           "today_date": "2026-12-10",
-          "today_searches": 0,
+          "today_searches": 2,
           "today_cart_adds": 0,
-          "today_smart_orders": 0,
-          "total_searches": 877,
+          "today_smart_orders": 3,
+          "total_searches": 879,
           "total_cart_adds": 1224,
-          "total_smart_orders": 1549,
+          "total_smart_orders": 1552,
           "total_days_used": 31,
           "recent_actions": [
-            {
-              "t": "2026-12-09 17:21:58",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 82 Kalem)"
-            },
-            {
-              "t": "2026-12-09 17:37:41",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-09 17:37:41",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 84 Kalem)"
-            },
-            {
-              "t": "2026-12-09 17:37:45",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-09 17:37:49",
               "type": "search",
@@ -1304,6 +1284,26 @@
               "t": "2026-12-09 17:38:46",
               "type": "search",
               "detail": "Depo Sorgu: MUCOVIT-C 600/200 MG 30 EFF TB"
+            },
+            {
+              "t": "2026-12-10 09:45:22",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-10 09:45:25",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 4 Kalem)"
+            },
+            {
+              "t": "2026-12-10 09:45:32",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-10 09:45:42",
+              "type": "search",
+              "detail": "Depo Sorgu: FORADIL COM FIX 320/9 MCG 60 I"
             }
           ],
           "health": {}
