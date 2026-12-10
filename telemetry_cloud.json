@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 16:25:48",
+  "updated_at": "2026-12-10 16:23:31",
   "count": 7,
   "items": [
     {
@@ -1107,14 +1107,14 @@
       "hwid": "B446-9737-94C4",
       "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-10 16:22:55",
+      "last_seen_at": "2026-12-10 16:23:31",
       "last_action": "[DESKTOP-5PFFU5S] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-10",
       "today_searches": 72,
-      "today_cart_adds": 225,
+      "today_cart_adds": 227,
       "today_smart_orders": 122,
       "total_searches": 1710,
-      "total_cart_adds": 2705,
+      "total_cart_adds": 2707,
       "total_smart_orders": 35287,
       "total_days_used": 32,
       "pc_count": 10,
@@ -1409,22 +1409,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-10 16:22:55",
+          "last_seen_at": "2026-12-10 16:23:31",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-10",
           "today_searches": 20,
-          "today_cart_adds": 150,
+          "today_cart_adds": 152,
           "today_smart_orders": 86,
           "total_searches": 172,
-          "total_cart_adds": 756,
+          "total_cart_adds": 758,
           "total_smart_orders": 380,
           "total_days_used": 20,
           "recent_actions": [
-            {
-              "t": "2026-12-10 15:53:45",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-10 15:53:52",
               "type": "search",
@@ -1492,6 +1487,11 @@
             },
             {
               "t": "2026-12-10 16:22:55",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-10 16:23:31",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
