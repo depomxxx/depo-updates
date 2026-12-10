@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 15:46:30",
+  "updated_at": "2026-12-10 15:46:45",
   "count": 7,
   "items": [
     {
@@ -1104,17 +1104,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "5834-FAC9-B71F",
-      "last_pc_name": "DESKTOP-OTHNDUE",
+      "hwid": "B446-9737-94C4",
+      "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-10 15:46:24",
-      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-10 15:46:45",
+      "last_action": "[DESKTOP-5PFFU5S] Sepete Ekle (SELCUK): OKSAMEN-L 20 MG 1 FLAKON x30",
       "today_date": "2026-12-10",
       "today_searches": 64,
-      "today_cart_adds": 210,
+      "today_cart_adds": 211,
       "today_smart_orders": 110,
       "total_searches": 1702,
-      "total_cart_adds": 2690,
+      "total_cart_adds": 2691,
       "total_smart_orders": 35275,
       "total_days_used": 32,
       "pc_count": 10,
@@ -1409,22 +1409,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-10 15:45:10",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-10 15:46:45",
+          "last_action": "Sepete Ekle (SELCUK): OKSAMEN-L 20 MG 1 FLAKON x30",
           "today_date": "2026-12-10",
           "today_searches": 18,
-          "today_cart_adds": 139,
+          "today_cart_adds": 140,
           "today_smart_orders": 80,
           "total_searches": 170,
-          "total_cart_adds": 745,
+          "total_cart_adds": 746,
           "total_smart_orders": 374,
           "total_days_used": 20,
           "recent_actions": [
-            {
-              "t": "2026-12-10 15:40:32",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-10 15:40:35",
               "type": "cart",
@@ -1494,6 +1489,11 @@
               "t": "2026-12-10 15:45:10",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-10 15:45:10",
+              "type": "cart",
+              "detail": "Sepete Ekle (SELCUK): OKSAMEN-L 20 MG 1 FLAKON x30"
             }
           ],
           "health": {}
