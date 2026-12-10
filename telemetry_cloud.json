@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 16:11:11",
+  "updated_at": "2026-12-10 16:11:17",
   "count": 7,
   "items": [
     {
@@ -577,13 +577,13 @@
       "hwid": "F602-A07E-E462",
       "last_pc_name": "elçin",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-10 16:10:45",
-      "last_action": "[elçin] Depo Sorgu: ULTROX 20 MG 28 FTB.",
+      "last_seen_at": "2026-12-10 16:11:17",
+      "last_action": "[elçin] Depo Fiyat Sorgulama",
       "today_date": "2026-12-10",
-      "today_searches": 4,
+      "today_searches": 5,
       "today_cart_adds": 2,
       "today_smart_orders": 5,
-      "total_searches": 437,
+      "total_searches": 438,
       "total_cart_adds": 848,
       "total_days_used": 17,
       "total_smart_orders": 4205,
@@ -613,22 +613,17 @@
           "desk_name": "elçin",
           "local_ip": "192.168.1.50",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-10 16:10:45",
-          "last_action": "Depo Sorgu: ULTROX 20 MG 28 FTB.",
+          "last_seen_at": "2026-12-10 16:11:17",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-10",
-          "today_searches": 4,
+          "today_searches": 5,
           "today_cart_adds": 2,
           "today_smart_orders": 5,
-          "total_searches": 83,
+          "total_searches": 84,
           "total_cart_adds": 49,
           "total_smart_orders": 1981,
           "total_days_used": 9,
           "recent_actions": [
-            {
-              "t": "2026-12-09 16:29:18",
-              "type": "search",
-              "detail": "Depo Sorgu: CONCERTA 27 MG 30 TB .***"
-            },
             {
               "t": "2026-12-09 16:29:18",
               "type": "search",
@@ -698,6 +693,11 @@
               "t": "2026-12-10 15:15:37",
               "type": "search",
               "detail": "Depo Sorgu: ULTROX 20 MG 28 FTB."
+            },
+            {
+              "t": "2026-12-10 16:11:17",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
