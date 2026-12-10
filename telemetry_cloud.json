@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 15:46:24",
+  "updated_at": "2026-12-10 15:44:09",
   "count": 7,
   "items": [
     {
@@ -1104,17 +1104,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "5834-FAC9-B71F",
-      "last_pc_name": "DESKTOP-OTHNDUE",
+      "hwid": "B446-9737-94C4",
+      "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-10 15:43:22",
-      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-10 15:44:09",
+      "last_action": "[DESKTOP-5PFFU5S] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-10",
       "today_searches": 64,
-      "today_cart_adds": 204,
+      "today_cart_adds": 208,
       "today_smart_orders": 110,
       "total_searches": 1702,
-      "total_cart_adds": 2684,
+      "total_cart_adds": 2688,
       "total_smart_orders": 35275,
       "total_days_used": 32,
       "pc_count": 10,
@@ -1409,37 +1409,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-10 15:43:06",
+          "last_seen_at": "2026-12-10 15:44:09",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-10",
           "today_searches": 18,
-          "today_cart_adds": 133,
+          "today_cart_adds": 137,
           "today_smart_orders": 80,
           "total_searches": 170,
-          "total_cart_adds": 739,
+          "total_cart_adds": 743,
           "total_smart_orders": 374,
           "total_days_used": 20,
           "recent_actions": [
-            {
-              "t": "2026-12-10 15:40:02",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş Planlama"
-            },
-            {
-              "t": "2026-12-10 15:40:09",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş (TRIA • 1000 Kalem)"
-            },
-            {
-              "t": "2026-12-10 15:40:10",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-10 15:40:21",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-10 15:40:23",
               "type": "cart",
@@ -1492,6 +1472,26 @@
             },
             {
               "t": "2026-12-10 15:43:06",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-10 15:43:06",
+              "type": "cart",
+              "detail": "Sepete Ekle (SELCUK): BILAXTEN 20 MG 20 TABLET x25"
+            },
+            {
+              "t": "2026-12-10 15:43:17",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-10 15:43:20",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): REXULTI 0.5 MG 28 F.TB x1"
+            },
+            {
+              "t": "2026-12-10 15:44:09",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
