@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 15:50:56",
+  "updated_at": "2026-12-10 15:49:06",
   "count": 7,
   "items": [
     {
@@ -1107,15 +1107,15 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-10 15:48:27",
-      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-10 15:49:06",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-10",
-      "today_searches": 64,
+      "today_searches": 65,
       "today_cart_adds": 211,
-      "today_smart_orders": 111,
-      "total_searches": 1702,
+      "today_smart_orders": 112,
+      "total_searches": 1703,
       "total_cart_adds": 2691,
-      "total_smart_orders": 35276,
+      "total_smart_orders": 35277,
       "total_days_used": 32,
       "pc_count": 10,
       "devices": {
@@ -1219,27 +1219,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-10 15:48:27",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-10 15:49:06",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-10",
-          "today_searches": 46,
+          "today_searches": 47,
           "today_cart_adds": 71,
-          "today_smart_orders": 30,
-          "total_searches": 923,
+          "today_smart_orders": 31,
+          "total_searches": 924,
           "total_cart_adds": 1295,
-          "total_smart_orders": 1579,
+          "total_smart_orders": 1580,
           "total_days_used": 31,
           "recent_actions": [
-            {
-              "t": "2026-12-10 14:50:42",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): CİTOLES FILM KAPLI TABLET 15 x1"
-            },
-            {
-              "t": "2026-12-10 15:32:47",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-12-10 15:32:47",
               "type": "critical_stock",
@@ -1304,6 +1294,16 @@
               "t": "2026-12-10 15:48:27",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-10 15:48:28",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 58 Kalem)"
+            },
+            {
+              "t": "2026-12-10 15:49:06",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
