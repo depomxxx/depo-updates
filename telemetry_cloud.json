@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 14:50:25",
+  "updated_at": "2026-12-10 14:50:40",
   "count": 7,
   "items": [
     {
@@ -1107,15 +1107,15 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-10 14:50:20",
-      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları Yenileme (TRIA • 40 Kalem)",
+      "last_seen_at": "2026-12-10 14:50:40",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-10",
-      "today_searches": 56,
-      "today_cart_adds": 159,
-      "today_smart_orders": 64,
-      "total_searches": 1694,
-      "total_cart_adds": 2639,
-      "total_smart_orders": 35229,
+      "today_searches": 58,
+      "today_cart_adds": 160,
+      "today_smart_orders": 66,
+      "total_searches": 1696,
+      "total_cart_adds": 2640,
+      "total_smart_orders": 35231,
       "total_days_used": 32,
       "pc_count": 10,
       "devices": {
@@ -1219,42 +1219,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-10 14:50:20",
-          "last_action": "Günün Çıkışları Yenileme (TRIA • 40 Kalem)",
+          "last_seen_at": "2026-12-10 14:50:40",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-10",
-          "today_searches": 40,
-          "today_cart_adds": 61,
-          "today_smart_orders": 23,
-          "total_searches": 917,
-          "total_cart_adds": 1285,
-          "total_smart_orders": 1572,
+          "today_searches": 42,
+          "today_cart_adds": 62,
+          "today_smart_orders": 25,
+          "total_searches": 919,
+          "total_cart_adds": 1286,
+          "total_smart_orders": 1574,
           "total_days_used": 31,
           "recent_actions": [
-            {
-              "t": "2026-12-10 14:21:41",
-              "type": "cart",
-              "detail": "Toplu Sepet (ALLIANCE): 2 Kalem"
-            },
-            {
-              "t": "2026-12-10 14:41:15",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-10 14:41:15",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 40 Kalem)"
-            },
-            {
-              "t": "2026-12-10 14:41:19",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-10 14:41:22",
-              "type": "search",
-              "detail": "Depo Sorgu: ERDOBIL 175 MG/5 SUSP 100 ML."
-            },
             {
               "t": "2026-12-10 14:41:31",
               "type": "search",
@@ -1304,6 +1279,31 @@
               "t": "2026-12-10 14:42:32",
               "type": "critical_stock",
               "detail": "Günün Çıkışları Yenileme (TRIA • 40 Kalem)"
+            },
+            {
+              "t": "2026-12-10 14:50:29",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-10 14:50:29",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 41 Kalem)"
+            },
+            {
+              "t": "2026-12-10 14:50:33",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-10 14:50:36",
+              "type": "search",
+              "detail": "Depo Sorgu: CITOLES 15 MG 28 TB."
+            },
+            {
+              "t": "2026-12-10 14:50:40",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
