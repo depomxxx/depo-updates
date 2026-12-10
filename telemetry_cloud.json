@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 09:18:47",
+  "updated_at": "2026-12-10 09:19:34",
   "count": 7,
   "items": [
     {
@@ -1104,17 +1104,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "D719-CEB2-1542",
+      "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-10 09:18:47",
-      "last_action": "[DESKTOP-5PFFU5S] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-10 09:19:34",
+      "last_action": "[DESKTOP-M530BBB] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-10",
       "today_searches": 2,
-      "today_cart_adds": 1,
+      "today_cart_adds": 2,
       "today_smart_orders": 4,
       "total_searches": 1640,
-      "total_cart_adds": 2481,
+      "total_cart_adds": 2482,
       "total_smart_orders": 35169,
       "total_days_used": 32,
       "pc_count": 10,
@@ -1314,7 +1314,7 @@
           "desk_name": "Eda-Bilgin",
           "local_ip": "192.168.1.124",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-10 09:18:45",
+          "last_seen_at": "2026-12-10 09:19:17",
           "last_action": "Program Açık (Canlı)",
           "today_date": "2026-12-10",
           "today_searches": 0,
@@ -1409,22 +1409,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-10 09:18:47",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-10 09:19:20",
+          "last_action": "Sepete Ekle (NEVZAT): ZESPIRA 5 MG 28 CIG. TB. x3",
           "today_date": "2026-12-10",
           "today_searches": 2,
-          "today_cart_adds": 1,
+          "today_cart_adds": 2,
           "today_smart_orders": 3,
           "total_searches": 154,
-          "total_cart_adds": 607,
+          "total_cart_adds": 608,
           "total_smart_orders": 297,
           "total_days_used": 20,
           "recent_actions": [
-            {
-              "t": "2026-12-09 10:13:14",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-09 10:13:15",
               "type": "mf_resolve",
@@ -1494,6 +1489,11 @@
               "t": "2026-12-10 09:18:47",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-10 09:18:49",
+              "type": "cart",
+              "detail": "Sepete Ekle (NEVZAT): ZESPIRA 5 MG 28 CIG. TB. x3"
             }
           ],
           "health": {}
@@ -1692,7 +1692,7 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-10 09:18:21",
+          "last_seen_at": "2026-12-10 09:19:34",
           "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-10",
           "today_searches": 0,
