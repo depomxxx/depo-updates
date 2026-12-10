@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 14:54:51",
+  "updated_at": "2026-12-10 14:52:48",
   "count": 7,
   "items": [
     {
@@ -1104,17 +1104,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-10 14:52:11",
-      "last_action": "[DESKTOP-5PFFU5S] Sepete Ekle (ALLIANCE): DEKORT I.M./ I.V. 8 MG/2 ML  x10",
+      "last_seen_at": "2026-12-10 14:52:48",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ekle (ALLIANCE): CİTOLES FILM KAPLI TABLET 15 x1",
       "today_date": "2026-12-10",
       "today_searches": 58,
-      "today_cart_adds": 160,
+      "today_cart_adds": 161,
       "today_smart_orders": 66,
       "total_searches": 1696,
-      "total_cart_adds": 2640,
+      "total_cart_adds": 2641,
       "total_smart_orders": 35231,
       "total_days_used": 32,
       "pc_count": 10,
@@ -1219,22 +1219,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-10 14:50:40",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-10 14:52:48",
+          "last_action": "Sepete Ekle (ALLIANCE): CİTOLES FILM KAPLI TABLET 15 x1",
           "today_date": "2026-12-10",
           "today_searches": 42,
-          "today_cart_adds": 62,
+          "today_cart_adds": 63,
           "today_smart_orders": 25,
           "total_searches": 919,
-          "total_cart_adds": 1286,
+          "total_cart_adds": 1287,
           "total_smart_orders": 1574,
           "total_days_used": 31,
           "recent_actions": [
-            {
-              "t": "2026-12-10 14:41:31",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-10 14:41:32",
               "type": "search",
@@ -1304,6 +1299,11 @@
               "t": "2026-12-10 14:50:40",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-10 14:50:42",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): CİTOLES FILM KAPLI TABLET 15 x1"
             }
           ],
           "health": {}
