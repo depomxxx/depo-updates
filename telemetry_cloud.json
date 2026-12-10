@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 15:34:23",
+  "updated_at": "2026-12-10 15:34:25",
   "count": 7,
   "items": [
     {
@@ -1107,14 +1107,14 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-10 15:34:00",
-      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
+      "last_seen_at": "2026-12-10 15:34:25",
+      "last_action": "[DESKTOP-OTHNDUE] Toplu Sepet (ALLIANCE): 4 Kalem",
       "today_date": "2026-12-10",
-      "today_searches": 61,
-      "today_cart_adds": 183,
+      "today_searches": 64,
+      "today_cart_adds": 185,
       "today_smart_orders": 104,
-      "total_searches": 1699,
-      "total_cart_adds": 2663,
+      "total_searches": 1702,
+      "total_cart_adds": 2665,
       "total_smart_orders": 35269,
       "total_days_used": 32,
       "pc_count": 10,
@@ -1219,42 +1219,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-10 15:34:00",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-10 15:34:25",
+          "last_action": "Toplu Sepet (ALLIANCE): 4 Kalem",
           "today_date": "2026-12-10",
-          "today_searches": 43,
-          "today_cart_adds": 63,
+          "today_searches": 46,
+          "today_cart_adds": 65,
           "today_smart_orders": 29,
-          "total_searches": 920,
-          "total_cart_adds": 1287,
+          "total_searches": 923,
+          "total_cart_adds": 1289,
           "total_smart_orders": 1578,
           "total_days_used": 31,
           "recent_actions": [
-            {
-              "t": "2026-12-10 14:41:55",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-10 14:42:09",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-10 14:42:32",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-10 14:42:32",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 40 Kalem)"
-            },
-            {
-              "t": "2026-12-10 14:50:29",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-12-10 14:50:29",
               "type": "critical_stock",
@@ -1304,6 +1279,31 @@
               "t": "2026-12-10 15:34:00",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-10 15:34:04",
+              "type": "search",
+              "detail": "Depo Sorgu: BEN-GAY %10+%15 50 GR POM."
+            },
+            {
+              "t": "2026-12-10 15:34:10",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-10 15:34:11",
+              "type": "search",
+              "detail": "Depo Sorgu: MADOPAR 125/25 MG 30 TB."
+            },
+            {
+              "t": "2026-12-10 15:34:15",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-10 15:34:25",
+              "type": "cart",
+              "detail": "Toplu Sepet (ALLIANCE): 4 Kalem"
             }
           ],
           "health": {}
