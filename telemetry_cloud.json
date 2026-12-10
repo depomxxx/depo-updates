@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 10:43:22",
+  "updated_at": "2026-12-10 10:43:38",
   "count": 7,
   "items": [
     {
@@ -1104,18 +1104,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "5834-FAC9-B71F",
-      "last_pc_name": "DESKTOP-OTHNDUE",
+      "hwid": "B446-9737-94C4",
+      "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-10 10:43:22",
-      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları Yenileme (TRIA • 4 Kalem)",
+      "last_seen_at": "2026-12-10 10:43:38",
+      "last_action": "[DESKTOP-5PFFU5S] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-10",
       "today_searches": 10,
-      "today_cart_adds": 37,
-      "today_smart_orders": 26,
+      "today_cart_adds": 39,
+      "today_smart_orders": 27,
       "total_searches": 1648,
-      "total_cart_adds": 2517,
-      "total_smart_orders": 35191,
+      "total_cart_adds": 2519,
+      "total_smart_orders": 35192,
       "total_days_used": 32,
       "pc_count": 10,
       "devices": {
@@ -1409,32 +1409,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-10 10:43:19",
+          "last_seen_at": "2026-12-10 10:43:38",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-10",
           "today_searches": 8,
-          "today_cart_adds": 33,
-          "today_smart_orders": 18,
+          "today_cart_adds": 35,
+          "today_smart_orders": 19,
           "total_searches": 160,
-          "total_cart_adds": 639,
-          "total_smart_orders": 312,
+          "total_cart_adds": 641,
+          "total_smart_orders": 313,
           "total_days_used": 20,
           "recent_actions": [
-            {
-              "t": "2026-12-10 10:41:43",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-10 10:41:44",
-              "type": "cart",
-              "detail": "Sepete Ekle (SELCUK): DESYREL 50 MG 30 TABLET x10"
-            },
-            {
-              "t": "2026-12-10 10:41:52",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-10 10:42:05",
               "type": "cart",
@@ -1492,6 +1477,21 @@
             },
             {
               "t": "2026-12-10 10:43:19",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-10 10:43:19",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (35 Ürün)"
+            },
+            {
+              "t": "2026-12-10 10:43:22",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): LYRICA 300 MG 56 KAPSUL x4"
+            },
+            {
+              "t": "2026-12-10 10:43:38",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
