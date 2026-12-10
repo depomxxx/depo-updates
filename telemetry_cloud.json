@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 12:23:18",
+  "updated_at": "2026-12-10 12:21:51",
   "count": 7,
   "items": [
     {
@@ -1104,18 +1104,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-10 12:20:32",
-      "last_action": "[DESKTOP-5PFFU5S] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-10 12:21:51",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ekle (ALLIANCE): DUXET GASTRO-REZİSTAN SERT K x4",
       "today_date": "2026-12-10",
       "today_searches": 10,
-      "today_cart_adds": 70,
-      "today_smart_orders": 28,
+      "today_cart_adds": 72,
+      "today_smart_orders": 29,
       "total_searches": 1648,
-      "total_cart_adds": 2550,
-      "total_smart_orders": 35193,
+      "total_cart_adds": 2552,
+      "total_smart_orders": 35194,
       "total_days_used": 32,
       "pc_count": 10,
       "devices": {
@@ -1219,32 +1219,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-10 12:19:46",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-10 12:21:51",
+          "last_action": "Sepete Ekle (ALLIANCE): DUXET GASTRO-REZİSTAN SERT K x4",
           "today_date": "2026-12-10",
           "today_searches": 2,
-          "today_cart_adds": 4,
-          "today_smart_orders": 8,
+          "today_cart_adds": 6,
+          "today_smart_orders": 9,
           "total_searches": 879,
-          "total_cart_adds": 1228,
-          "total_smart_orders": 1557,
+          "total_cart_adds": 1230,
+          "total_smart_orders": 1558,
           "total_days_used": 31,
           "recent_actions": [
-            {
-              "t": "2026-12-09 17:38:23",
-              "type": "search",
-              "detail": "Depo Sorgu: FURACIN %0.2 56GR POMAD"
-            },
-            {
-              "t": "2026-12-09 17:38:33",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-09 17:38:35",
-              "type": "search",
-              "detail": "Depo Sorgu: HAMAZINC 30 GR KR."
-            },
             {
               "t": "2026-12-09 17:38:45",
               "type": "search",
@@ -1304,6 +1289,21 @@
               "t": "2026-12-10 12:19:46",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-10 12:19:46",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 27 Kalem)"
+            },
+            {
+              "t": "2026-12-10 12:19:54",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-10 12:19:57",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): DUXET GASTRO-REZİSTAN SERT K x4"
             }
           ],
           "health": {}
