@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 16:23:31",
+  "updated_at": "2026-12-10 16:23:50",
   "count": 7,
   "items": [
     {
@@ -1107,14 +1107,14 @@
       "hwid": "B446-9737-94C4",
       "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-10 16:23:31",
+      "last_seen_at": "2026-12-10 16:23:50",
       "last_action": "[DESKTOP-5PFFU5S] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-10",
       "today_searches": 72,
-      "today_cart_adds": 227,
+      "today_cart_adds": 230,
       "today_smart_orders": 122,
       "total_searches": 1710,
-      "total_cart_adds": 2707,
+      "total_cart_adds": 2710,
       "total_smart_orders": 35287,
       "total_days_used": 32,
       "pc_count": 10,
@@ -1409,27 +1409,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-10 16:23:31",
+          "last_seen_at": "2026-12-10 16:23:50",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-10",
           "today_searches": 20,
-          "today_cart_adds": 152,
+          "today_cart_adds": 155,
           "today_smart_orders": 86,
           "total_searches": 172,
-          "total_cart_adds": 758,
+          "total_cart_adds": 761,
           "total_smart_orders": 380,
           "total_days_used": 20,
           "recent_actions": [
-            {
-              "t": "2026-12-10 15:53:52",
-              "type": "search",
-              "detail": "Depo Sorgu: NETIZON 5 MG+15 MG 5 ML GOZ GT"
-            },
-            {
-              "t": "2026-12-10 15:53:58",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-10 15:54:01",
               "type": "cart",
@@ -1492,6 +1482,16 @@
             },
             {
               "t": "2026-12-10 16:23:31",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-10 16:23:34",
+              "type": "cart",
+              "detail": "Sepete Ekle (NEVZAT): EXCIPIAL HYDRO 200 ML EMULSI x5"
+            },
+            {
+              "t": "2026-12-10 16:23:44",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
