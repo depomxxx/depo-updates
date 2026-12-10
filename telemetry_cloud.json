@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 15:26:48",
+  "updated_at": "2026-12-10 15:26:58",
   "count": 7,
   "items": [
     {
@@ -1104,17 +1104,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "5834-FAC9-B71F",
-      "last_pc_name": "DESKTOP-OTHNDUE",
+      "hwid": "B446-9737-94C4",
+      "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-10 15:26:42",
-      "last_action": "[DESKTOP-OTHNDUE] Sepete Ekle (ALLIANCE): CİTOLES FILM KAPLI TABLET 15 x1",
+      "last_seen_at": "2026-12-10 15:26:58",
+      "last_action": "[DESKTOP-5PFFU5S] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-10",
-      "today_searches": 59,
-      "today_cart_adds": 181,
+      "today_searches": 60,
+      "today_cart_adds": 182,
       "today_smart_orders": 100,
-      "total_searches": 1697,
-      "total_cart_adds": 2661,
+      "total_searches": 1698,
+      "total_cart_adds": 2662,
       "total_smart_orders": 35265,
       "total_days_used": 32,
       "pc_count": 10,
@@ -1409,27 +1409,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-10 15:26:16",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-10 15:26:58",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-10",
-          "today_searches": 17,
-          "today_cart_adds": 118,
+          "today_searches": 18,
+          "today_cart_adds": 119,
           "today_smart_orders": 74,
-          "total_searches": 169,
-          "total_cart_adds": 724,
+          "total_searches": 170,
+          "total_cart_adds": 725,
           "total_smart_orders": 368,
           "total_days_used": 20,
           "recent_actions": [
-            {
-              "t": "2026-12-10 15:10:04",
-              "type": "cart",
-              "detail": "Toplu Sepet (NEVZAT): 1 Kalem"
-            },
-            {
-              "t": "2026-12-10 15:10:05",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş Planlama"
-            },
             {
               "t": "2026-12-10 15:10:05",
               "type": "smart_order",
@@ -1494,6 +1484,16 @@
               "t": "2026-12-10 15:26:16",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-10 15:26:22",
+              "type": "search",
+              "detail": "Depo Sorgu: DOENZA COMBI 5/20 MG 28 TB."
+            },
+            {
+              "t": "2026-12-10 15:26:58",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
