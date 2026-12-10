@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 14:26:04",
+  "updated_at": "2026-12-10 14:24:01",
   "count": 7,
   "items": [
     {
@@ -1107,14 +1107,14 @@
       "hwid": "B446-9737-94C4",
       "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-10 14:23:32",
+      "last_seen_at": "2026-12-10 14:24:01",
       "last_action": "[DESKTOP-5PFFU5S] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-10",
       "today_searches": 50,
-      "today_cart_adds": 140,
+      "today_cart_adds": 144,
       "today_smart_orders": 60,
       "total_searches": 1688,
-      "total_cart_adds": 2620,
+      "total_cart_adds": 2624,
       "total_smart_orders": 35225,
       "total_days_used": 32,
       "pc_count": 10,
@@ -1409,37 +1409,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-10 14:23:32",
+          "last_seen_at": "2026-12-10 14:24:01",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-10",
           "today_searches": 16,
-          "today_cart_adds": 83,
+          "today_cart_adds": 87,
           "today_smart_orders": 40,
           "total_searches": 168,
-          "total_cart_adds": 689,
+          "total_cart_adds": 693,
           "total_smart_orders": 334,
           "total_days_used": 20,
           "recent_actions": [
-            {
-              "t": "2026-12-10 14:20:42",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş Planlama"
-            },
-            {
-              "t": "2026-12-10 14:20:42",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş (TRIA • 113 Kalem)"
-            },
-            {
-              "t": "2026-12-10 14:20:52",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-10 14:20:53",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-10 14:21:01",
               "type": "smart_order",
@@ -1492,6 +1472,26 @@
             },
             {
               "t": "2026-12-10 14:23:28",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-10 14:23:35",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): NETIRA GOZ DAMLASI 5 ML x3"
+            },
+            {
+              "t": "2026-12-10 14:23:40",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-10 14:23:42",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): DEXFULL SR 75 MG 20 FILM TAB x5"
+            },
+            {
+              "t": "2026-12-10 14:24:01",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
