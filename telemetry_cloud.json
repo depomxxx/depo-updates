@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 12:33:05",
+  "updated_at": "2026-12-10 12:33:14",
   "count": 7,
   "items": [
     {
@@ -1104,17 +1104,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-10 12:33:05",
-      "last_action": "[DESKTOP-5PFFU5S] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-10 12:33:14",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-10",
-      "today_searches": 18,
-      "today_cart_adds": 77,
+      "today_searches": 22,
+      "today_cart_adds": 81,
       "today_smart_orders": 31,
-      "total_searches": 1656,
-      "total_cart_adds": 2557,
+      "total_searches": 1660,
+      "total_cart_adds": 2561,
       "total_smart_orders": 35196,
       "total_days_used": 32,
       "pc_count": 10,
@@ -1219,57 +1219,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-10 12:32:44",
+          "last_seen_at": "2026-12-10 12:33:14",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-10",
-          "today_searches": 6,
-          "today_cart_adds": 7,
+          "today_searches": 10,
+          "today_cart_adds": 11,
           "today_smart_orders": 11,
-          "total_searches": 883,
-          "total_cart_adds": 1231,
+          "total_searches": 887,
+          "total_cart_adds": 1235,
           "total_smart_orders": 1560,
           "total_days_used": 31,
           "recent_actions": [
-            {
-              "t": "2026-12-10 09:46:00",
-              "type": "cart",
-              "detail": "Toplu Sepet (ALLIANCE): 3 Kalem"
-            },
-            {
-              "t": "2026-12-10 09:46:05",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-10 09:46:37",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-10 09:46:37",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 4 Kalem)"
-            },
-            {
-              "t": "2026-12-10 12:19:46",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-10 12:19:46",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 27 Kalem)"
-            },
-            {
-              "t": "2026-12-10 12:19:54",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-10 12:19:57",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): DUXET GASTRO-REZİSTAN SERT K x4"
-            },
             {
               "t": "2026-12-10 12:31:47",
               "type": "critical_stock",
@@ -1302,6 +1262,46 @@
             },
             {
               "t": "2026-12-10 12:32:44",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-10 12:32:46",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): SELECTRA 50 MG  FILM KAPLI T x4"
+            },
+            {
+              "t": "2026-12-10 12:32:47",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-10 12:32:48",
+              "type": "search",
+              "detail": "Depo Sorgu: FERAMAT 100 MG 30 CAP."
+            },
+            {
+              "t": "2026-12-10 12:32:56",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-10 12:32:57",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): FERAMAT KAPSÜL 100 MG 30 KAP x4"
+            },
+            {
+              "t": "2026-12-10 12:33:00",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-10 12:33:02",
+              "type": "search",
+              "detail": "Depo Sorgu: REDEPRA 15 MG 28 FTB"
+            },
+            {
+              "t": "2026-12-10 12:33:14",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
