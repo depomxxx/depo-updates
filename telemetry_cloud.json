@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 09:48:08",
+  "updated_at": "2026-12-10 09:48:17",
   "count": 7,
   "items": [
     {
@@ -1104,18 +1104,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-10 09:48:08",
-      "last_action": "[DESKTOP-5PFFU5S] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-10 09:48:17",
+      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları Yenileme (TRIA • 4 Kalem)",
       "today_date": "2026-12-10",
       "today_searches": 8,
       "today_cart_adds": 12,
-      "today_smart_orders": 8,
+      "today_smart_orders": 11,
       "total_searches": 1646,
       "total_cart_adds": 2492,
-      "total_smart_orders": 35173,
+      "total_smart_orders": 35176,
       "total_days_used": 32,
       "pc_count": 10,
       "devices": {
@@ -1219,22 +1219,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-10 09:46:37",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-10 09:48:17",
+          "last_action": "Günün Çıkışları Yenileme (TRIA • 4 Kalem)",
           "today_date": "2026-12-10",
           "today_searches": 2,
           "today_cart_adds": 4,
-          "today_smart_orders": 4,
+          "today_smart_orders": 7,
           "total_searches": 879,
           "total_cart_adds": 1228,
-          "total_smart_orders": 1553,
+          "total_smart_orders": 1556,
           "total_days_used": 31,
           "recent_actions": [
-            {
-              "t": "2026-12-09 17:38:10",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): KLORHEX PLUS GARGARA 2.5 MG/ x3"
-            },
             {
               "t": "2026-12-09 17:38:20",
               "type": "search",
@@ -1304,6 +1299,11 @@
               "t": "2026-12-10 09:46:37",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-10 09:46:37",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 4 Kalem)"
             }
           ],
           "health": {}
