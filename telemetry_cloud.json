@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 16:21:15",
+  "updated_at": "2026-12-10 16:19:04",
   "count": 7,
   "items": [
     {
@@ -1107,15 +1107,15 @@
       "hwid": "B446-9737-94C4",
       "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-10 16:18:39",
-      "last_action": "[DESKTOP-5PFFU5S] Toplu Sipariş Planlama",
+      "last_seen_at": "2026-12-10 16:19:04",
+      "last_action": "[DESKTOP-5PFFU5S] Canlı MF Sorgulama (35 Ürün)",
       "today_date": "2026-12-10",
       "today_searches": 72,
       "today_cart_adds": 224,
-      "today_smart_orders": 117,
+      "today_smart_orders": 120,
       "total_searches": 1710,
       "total_cart_adds": 2704,
-      "total_smart_orders": 35282,
+      "total_smart_orders": 35285,
       "total_days_used": 32,
       "pc_count": 10,
       "devices": {
@@ -1409,32 +1409,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-10 16:18:39",
-          "last_action": "Toplu Sipariş Planlama",
+          "last_seen_at": "2026-12-10 16:19:04",
+          "last_action": "Canlı MF Sorgulama (35 Ürün)",
           "today_date": "2026-12-10",
           "today_searches": 20,
           "today_cart_adds": 149,
-          "today_smart_orders": 81,
+          "today_smart_orders": 84,
           "total_searches": 172,
           "total_cart_adds": 755,
-          "total_smart_orders": 375,
+          "total_smart_orders": 378,
           "total_days_used": 20,
           "recent_actions": [
-            {
-              "t": "2026-12-10 15:43:17",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-10 15:43:20",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): REXULTI 0.5 MG 28 F.TB x1"
-            },
-            {
-              "t": "2026-12-10 15:44:09",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-10 15:44:10",
               "type": "cart",
@@ -1494,6 +1479,21 @@
               "t": "2026-12-10 16:18:39",
               "type": "smart_order",
               "detail": "Toplu Sipariş Planlama"
+            },
+            {
+              "t": "2026-12-10 16:18:41",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş (TRIA • 1000 Kalem)"
+            },
+            {
+              "t": "2026-12-10 16:18:42",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-10 16:19:04",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (35 Ürün)"
             }
           ],
           "health": {}
