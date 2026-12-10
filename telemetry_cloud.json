@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 14:21:19",
+  "updated_at": "2026-12-10 14:21:36",
   "count": 7,
   "items": [
     {
@@ -1104,17 +1104,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-10 14:21:19",
-      "last_action": "[DESKTOP-5PFFU5S] Canlı MF Sorgulama (29 Ürün)",
+      "last_seen_at": "2026-12-10 14:21:36",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-10",
       "today_searches": 50,
-      "today_cart_adds": 126,
+      "today_cart_adds": 130,
       "today_smart_orders": 59,
       "total_searches": 1688,
-      "total_cart_adds": 2606,
+      "total_cart_adds": 2610,
       "total_smart_orders": 35224,
       "total_days_used": 32,
       "pc_count": 10,
@@ -1219,37 +1219,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-10 14:21:16",
+          "last_seen_at": "2026-12-10 14:21:36",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-10",
           "today_searches": 34,
-          "today_cart_adds": 52,
+          "today_cart_adds": 56,
           "today_smart_orders": 19,
           "total_searches": 911,
-          "total_cart_adds": 1276,
+          "total_cart_adds": 1280,
           "total_smart_orders": 1568,
           "total_days_used": 31,
           "recent_actions": [
-            {
-              "t": "2026-12-10 13:03:59",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-10 13:04:03",
-              "type": "search",
-              "detail": "Depo Sorgu: OMESEK 20 MG 28 CAP."
-            },
-            {
-              "t": "2026-12-10 13:04:07",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-10 13:04:08",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): OMESEK 20 MG 28 MIKROPELLET  x2"
-            },
             {
               "t": "2026-12-10 13:04:10",
               "type": "search",
@@ -1302,6 +1282,26 @@
             },
             {
               "t": "2026-12-10 14:21:16",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-10 14:21:19",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): CAMPRAL ENTERİK TABLET 333 M x1"
+            },
+            {
+              "t": "2026-12-10 14:21:21",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-10 14:21:23",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): NOKREV FİLM KAPLI TABLET 50  x1"
+            },
+            {
+              "t": "2026-12-10 14:21:36",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
