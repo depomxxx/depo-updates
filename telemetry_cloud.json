@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 12:33:14",
+  "updated_at": "2026-12-10 12:33:51",
   "count": 7,
   "items": [
     {
@@ -1107,14 +1107,14 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-10 12:33:14",
-      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-10 12:33:51",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-10",
-      "today_searches": 22,
-      "today_cart_adds": 81,
+      "today_searches": 25,
+      "today_cart_adds": 82,
       "today_smart_orders": 31,
-      "total_searches": 1660,
-      "total_cart_adds": 2561,
+      "total_searches": 1663,
+      "total_cart_adds": 2562,
       "total_smart_orders": 35196,
       "total_days_used": 32,
       "pc_count": 10,
@@ -1219,37 +1219,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-10 12:33:14",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-10 12:33:51",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-10",
-          "today_searches": 10,
-          "today_cart_adds": 11,
+          "today_searches": 13,
+          "today_cart_adds": 12,
           "today_smart_orders": 11,
-          "total_searches": 887,
-          "total_cart_adds": 1235,
+          "total_searches": 890,
+          "total_cart_adds": 1236,
           "total_smart_orders": 1560,
           "total_days_used": 31,
           "recent_actions": [
-            {
-              "t": "2026-12-10 12:31:47",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-10 12:31:47",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 30 Kalem)"
-            },
-            {
-              "t": "2026-12-10 12:31:52",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-10 12:31:56",
-              "type": "search",
-              "detail": "Depo Sorgu: RILEPTID 1 MG 30 FTB."
-            },
             {
               "t": "2026-12-10 12:32:07",
               "type": "search",
@@ -1304,6 +1284,26 @@
               "t": "2026-12-10 12:33:14",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-10 12:33:15",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): REDEPRA 15 MG 28 FILM TABLET x3"
+            },
+            {
+              "t": "2026-12-10 12:33:16",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-10 12:33:21",
+              "type": "search",
+              "detail": "Depo Sorgu: ENFLUVIR 75 MG 10 CAP."
+            },
+            {
+              "t": "2026-12-10 12:33:51",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
