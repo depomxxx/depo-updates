@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 12:35:25",
+  "updated_at": "2026-12-10 12:33:05",
   "count": 7,
   "items": [
     {
@@ -1104,17 +1104,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "5834-FAC9-B71F",
-      "last_pc_name": "DESKTOP-OTHNDUE",
+      "hwid": "B446-9737-94C4",
+      "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-10 12:32:44",
-      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-10 12:33:05",
+      "last_action": "[DESKTOP-5PFFU5S] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-10",
       "today_searches": 18,
-      "today_cart_adds": 74,
+      "today_cart_adds": 77,
       "today_smart_orders": 31,
       "total_searches": 1656,
-      "total_cart_adds": 2554,
+      "total_cart_adds": 2557,
       "total_smart_orders": 35196,
       "total_days_used": 32,
       "pc_count": 10,
@@ -1409,27 +1409,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-10 12:31:42",
+          "last_seen_at": "2026-12-10 12:33:05",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-10",
           "today_searches": 12,
-          "today_cart_adds": 67,
+          "today_cart_adds": 70,
           "today_smart_orders": 19,
           "total_searches": 164,
-          "total_cart_adds": 673,
+          "total_cart_adds": 676,
           "total_smart_orders": 313,
           "total_days_used": 20,
           "recent_actions": [
-            {
-              "t": "2026-12-10 10:45:49",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-10 10:45:49",
-              "type": "cart",
-              "detail": "Sepete Ekle (SELCUK): KAPRIL 25 MG 48 TABLET x2"
-            },
             {
               "t": "2026-12-10 10:50:12",
               "type": "cart",
@@ -1492,6 +1482,16 @@
             },
             {
               "t": "2026-12-10 12:31:42",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-10 12:31:44",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): GALVUS MET 50/1000 MG 60 TB x10"
+            },
+            {
+              "t": "2026-12-10 12:31:54",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
