@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 15:49:32",
+  "updated_at": "2026-12-10 15:49:40",
   "count": 7,
   "items": [
     {
@@ -1107,14 +1107,14 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-10 15:49:06",
-      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
+      "last_seen_at": "2026-12-10 15:49:40",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-10",
-      "today_searches": 65,
-      "today_cart_adds": 211,
+      "today_searches": 68,
+      "today_cart_adds": 212,
       "today_smart_orders": 112,
-      "total_searches": 1703,
-      "total_cart_adds": 2691,
+      "total_searches": 1706,
+      "total_cart_adds": 2692,
       "total_smart_orders": 35277,
       "total_days_used": 32,
       "pc_count": 10,
@@ -1219,37 +1219,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-10 15:49:06",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-10 15:49:40",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-10",
-          "today_searches": 47,
-          "today_cart_adds": 71,
+          "today_searches": 50,
+          "today_cart_adds": 72,
           "today_smart_orders": 31,
-          "total_searches": 924,
-          "total_cart_adds": 1295,
+          "total_searches": 927,
+          "total_cart_adds": 1296,
           "total_smart_orders": 1580,
           "total_days_used": 31,
           "recent_actions": [
-            {
-              "t": "2026-12-10 15:32:47",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 54 Kalem)"
-            },
-            {
-              "t": "2026-12-10 15:33:33",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-10 15:33:33",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 54 Kalem)"
-            },
-            {
-              "t": "2026-12-10 15:34:00",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-10 15:34:04",
               "type": "search",
@@ -1304,6 +1284,26 @@
               "t": "2026-12-10 15:49:06",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-10 15:49:08",
+              "type": "search",
+              "detail": "Depo Sorgu: MUNDERM %2+0.05 30 GR JEL"
+            },
+            {
+              "t": "2026-12-10 15:49:13",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-10 15:49:14",
+              "type": "search",
+              "detail": "Depo Sorgu: IGNIS 1 MG 150 ML ORAL SOL."
+            },
+            {
+              "t": "2026-12-10 15:49:40",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
