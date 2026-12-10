@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 10:36:28",
+  "updated_at": "2026-12-10 10:37:01",
   "count": 7,
   "items": [
     {
@@ -1107,15 +1107,15 @@
       "hwid": "B446-9737-94C4",
       "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-10 10:36:28",
-      "last_action": "[DESKTOP-5PFFU5S] Toplu Sipariş Planlama",
+      "last_seen_at": "2026-12-10 10:37:01",
+      "last_action": "[DESKTOP-5PFFU5S] Canlı MF Sorgulama (35 Ürün)",
       "today_date": "2026-12-10",
       "today_searches": 8,
       "today_cart_adds": 12,
-      "today_smart_orders": 12,
+      "today_smart_orders": 19,
       "total_searches": 1646,
       "total_cart_adds": 2492,
-      "total_smart_orders": 35177,
+      "total_smart_orders": 35184,
       "total_days_used": 32,
       "pc_count": 10,
       "devices": {
@@ -1409,52 +1409,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-10 10:36:28",
-          "last_action": "Toplu Sipariş Planlama",
+          "last_seen_at": "2026-12-10 10:37:01",
+          "last_action": "Canlı MF Sorgulama (35 Ürün)",
           "today_date": "2026-12-10",
           "today_searches": 6,
           "today_cart_adds": 8,
-          "today_smart_orders": 4,
+          "today_smart_orders": 11,
           "total_searches": 158,
           "total_cart_adds": 614,
-          "total_smart_orders": 298,
+          "total_smart_orders": 305,
           "total_days_used": 20,
           "recent_actions": [
-            {
-              "t": "2026-12-10 09:04:28",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (1 Ürün)"
-            },
-            {
-              "t": "2026-12-10 09:18:28",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-10 09:18:39",
-              "type": "search",
-              "detail": "Depo Sorgu: ZESPIRA 5 MG 28 TB."
-            },
-            {
-              "t": "2026-12-10 09:18:47",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-10 09:18:49",
-              "type": "cart",
-              "detail": "Sepete Ekle (NEVZAT): ZESPIRA 5 MG 28 CIG. TB. x3"
-            },
-            {
-              "t": "2026-12-10 09:26:11",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-10 09:26:18",
-              "type": "search",
-              "detail": "Depo Sorgu: VOLTAREN SR 75 MG 10 TB."
-            },
             {
               "t": "2026-12-10 09:27:31",
               "type": "cart",
@@ -1494,6 +1459,41 @@
               "t": "2026-12-10 10:36:28",
               "type": "smart_order",
               "detail": "Toplu Sipariş Planlama"
+            },
+            {
+              "t": "2026-12-10 10:36:28",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş (TRIA • 25 Kalem)"
+            },
+            {
+              "t": "2026-12-10 10:36:29",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-10 10:36:31",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş Planlama"
+            },
+            {
+              "t": "2026-12-10 10:36:32",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (5 Ürün)"
+            },
+            {
+              "t": "2026-12-10 10:36:41",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş (TRIA • 984 Kalem)"
+            },
+            {
+              "t": "2026-12-10 10:36:42",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-10 10:37:01",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (35 Ürün)"
             }
           ],
           "health": {}
