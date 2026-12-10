@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 12:30:57",
+  "updated_at": "2026-12-10 12:30:59",
   "count": 7,
   "items": [
     {
@@ -1104,16 +1104,16 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "5834-FAC9-B71F",
-      "last_pc_name": "DESKTOP-OTHNDUE",
+      "hwid": "B446-9737-94C4",
+      "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-10 12:30:47",
-      "last_action": "[DESKTOP-OTHNDUE] Sepete Ekle (ALLIANCE): DUXET GASTRO-REZİSTAN SERT K x4",
+      "last_seen_at": "2026-12-10 12:30:59",
+      "last_action": "[DESKTOP-5PFFU5S] Depo Sorgu: CO-DIOVAN 80/12.5 MG 28 FTB.",
       "today_date": "2026-12-10",
-      "today_searches": 11,
+      "today_searches": 12,
       "today_cart_adds": 72,
       "today_smart_orders": 29,
-      "total_searches": 1649,
+      "total_searches": 1650,
       "total_cart_adds": 2552,
       "total_smart_orders": 35194,
       "total_days_used": 32,
@@ -1409,22 +1409,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-10 12:28:36",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-10 12:30:59",
+          "last_action": "Depo Sorgu: CO-DIOVAN 80/12.5 MG 28 FTB.",
           "today_date": "2026-12-10",
-          "today_searches": 9,
+          "today_searches": 10,
           "today_cart_adds": 66,
           "today_smart_orders": 19,
-          "total_searches": 161,
+          "total_searches": 162,
           "total_cart_adds": 672,
           "total_smart_orders": 313,
           "total_days_used": 20,
           "recent_actions": [
-            {
-              "t": "2026-12-10 10:45:17",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-10 10:45:18",
               "type": "cart",
@@ -1494,6 +1489,11 @@
               "t": "2026-12-10 12:28:36",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-10 12:28:43",
+              "type": "search",
+              "detail": "Depo Sorgu: CO-DIOVAN 80/12.5 MG 28 FTB."
             }
           ],
           "health": {}
