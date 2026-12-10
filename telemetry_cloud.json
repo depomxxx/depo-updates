@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 15:40:26",
+  "updated_at": "2026-12-10 15:40:45",
   "count": 7,
   "items": [
     {
@@ -1107,15 +1107,15 @@
       "hwid": "B446-9737-94C4",
       "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-10 15:40:21",
+      "last_seen_at": "2026-12-10 15:40:45",
       "last_action": "[DESKTOP-5PFFU5S] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-10",
       "today_searches": 64,
-      "today_cart_adds": 196,
-      "today_smart_orders": 107,
+      "today_cart_adds": 200,
+      "today_smart_orders": 109,
       "total_searches": 1702,
-      "total_cart_adds": 2676,
-      "total_smart_orders": 35272,
+      "total_cart_adds": 2680,
+      "total_smart_orders": 35274,
       "total_days_used": 32,
       "pc_count": 10,
       "devices": {
@@ -1409,47 +1409,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-10 15:40:21",
+          "last_seen_at": "2026-12-10 15:40:45",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-10",
           "today_searches": 18,
-          "today_cart_adds": 125,
-          "today_smart_orders": 77,
+          "today_cart_adds": 129,
+          "today_smart_orders": 79,
           "total_searches": 170,
-          "total_cart_adds": 731,
-          "total_smart_orders": 371,
+          "total_cart_adds": 735,
+          "total_smart_orders": 373,
           "total_days_used": 20,
           "recent_actions": [
-            {
-              "t": "2026-12-10 15:13:27",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (35 Ürün)"
-            },
-            {
-              "t": "2026-12-10 15:13:28",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-10 15:13:32",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-10 15:13:36",
-              "type": "cart",
-              "detail": "Sepete Ekle (NEVZAT): ARVELES 25 MG 20 FILM TABLET x50"
-            },
-            {
-              "t": "2026-12-10 15:13:49",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (35 Ürün)"
-            },
-            {
-              "t": "2026-12-10 15:26:16",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-10 15:26:22",
               "type": "search",
@@ -1492,6 +1462,36 @@
             },
             {
               "t": "2026-12-10 15:40:21",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-10 15:40:23",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): KLAMOKS ES 600/42.9 MG ORAL  x5"
+            },
+            {
+              "t": "2026-12-10 15:40:31",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (35 Ürün)"
+            },
+            {
+              "t": "2026-12-10 15:40:32",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-10 15:40:35",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-10 15:40:37",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): ATACAND 8 MG 28 TABLET x4"
+            },
+            {
+              "t": "2026-12-10 15:40:45",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
