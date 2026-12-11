@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 11:44:11",
+  "updated_at": "2026-12-11 11:41:52",
   "count": 7,
   "items": [
     {
@@ -1104,10 +1104,10 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
-      "app_version": "1.9.27",
-      "last_seen_at": "2026-12-11 11:40:55",
+      "hwid": "D2E4-AA57-C021",
+      "last_pc_name": "DESKTOP-1N3LQF0",
+      "app_version": "1.9.24",
+      "last_seen_at": "2026-12-11 11:41:52",
       "last_action": "[DESKTOP-M530BBB] Eczatrend Katılım: AUGMENTIN ES 600 MG 100 ML SUS x10",
       "today_date": "2026-12-11",
       "today_searches": 0,
@@ -1115,7 +1115,7 @@
       "today_smart_orders": 3,
       "total_searches": 1710,
       "total_cart_adds": 2720,
-      "total_smart_orders": 35301,
+      "total_smart_orders": 35306,
       "total_days_used": 33,
       "pc_count": 10,
       "devices": {
@@ -1692,7 +1692,7 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-11 11:40:55",
+          "last_seen_at": "2026-12-11 11:41:04",
           "last_action": "Eczatrend Katılım: AUGMENTIN ES 600 MG 100 ML SUS x10",
           "today_date": "2026-12-11",
           "today_searches": 0,
@@ -1787,42 +1787,17 @@
           "desk_name": "DESKTOP-1N3LQF0",
           "local_ip": "192.168.1.123",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-12-01 18:29:31",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
-          "today_date": "2026-12-01",
-          "today_searches": 4,
-          "today_cart_adds": 4,
-          "today_smart_orders": 7,
+          "last_seen_at": "2026-12-11 11:41:52",
+          "last_action": "Program Açık (Canlı)",
+          "today_date": "2026-12-11",
+          "today_searches": 0,
+          "today_cart_adds": 0,
+          "today_smart_orders": 0,
           "total_searches": 98,
           "total_cart_adds": 134,
-          "total_smart_orders": 190,
-          "total_days_used": 16,
+          "total_smart_orders": 195,
+          "total_days_used": 18,
           "recent_actions": [
-            {
-              "t": "2026-11-30 11:16:46",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 20 Kalem)"
-            },
-            {
-              "t": "2026-11-30 11:16:46",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (1 Ürün)"
-            },
-            {
-              "t": "2026-12-01 16:03:15",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-01 16:03:15",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-01 16:03:18",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-01 16:03:36",
               "type": "search",
@@ -1872,6 +1847,31 @@
               "t": "2026-12-01 16:05:23",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-07 12:35:43",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-07 12:35:44",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-07 12:35:53",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (30 Ürün)"
+            },
+            {
+              "t": "2026-12-07 12:35:53",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-07 12:35:57",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (9 Ürün)"
             }
           ],
           "health": {}
