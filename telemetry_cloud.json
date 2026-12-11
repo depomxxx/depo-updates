@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 12:44:04",
+  "updated_at": "2026-12-11 12:44:24",
   "count": 7,
   "items": [
     {
@@ -1107,14 +1107,14 @@
       "hwid": "D719-CEB2-1542",
       "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-11 12:44:04",
-      "last_action": "[DESKTOP-M530BBB] Depo Fiyat Sorgulama",
+      "last_seen_at": "2026-12-11 12:44:24",
+      "last_action": "[DESKTOP-M530BBB] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-11",
-      "today_searches": 21,
-      "today_cart_adds": 28,
+      "today_searches": 22,
+      "today_cart_adds": 29,
       "today_smart_orders": 13,
-      "total_searches": 1731,
-      "total_cart_adds": 2746,
+      "total_searches": 1732,
+      "total_cart_adds": 2747,
       "total_smart_orders": 35317,
       "total_days_used": 33,
       "pc_count": 10,
@@ -1692,27 +1692,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-11 12:44:04",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-11 12:44:24",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-11",
-          "today_searches": 5,
-          "today_cart_adds": 6,
+          "today_searches": 6,
+          "today_cart_adds": 7,
           "today_smart_orders": 3,
-          "total_searches": 279,
-          "total_cart_adds": 263,
+          "total_searches": 280,
+          "total_cart_adds": 264,
           "total_smart_orders": 308,
           "total_days_used": 33,
           "recent_actions": [
-            {
-              "t": "2026-12-09 17:38:51",
-              "type": "cart",
-              "detail": "Eczatrend Katılım: ILIADIN %0.025 10 ML PED. SPR. x10"
-            },
-            {
-              "t": "2026-12-09 17:39:20",
-              "type": "cart",
-              "detail": "Eczatrend Katılım: B.T ENEMA 210 ML x5"
-            },
             {
               "t": "2026-12-10 08:39:46",
               "type": "critical_stock",
@@ -1777,6 +1767,16 @@
               "t": "2026-12-11 12:44:04",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-11 12:44:10",
+              "type": "search",
+              "detail": "Depo Sorgu: NIDICARD 10 MG 30 CAP."
+            },
+            {
+              "t": "2026-12-11 12:44:24",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
