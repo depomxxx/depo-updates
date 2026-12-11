@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 11:42:26",
+  "updated_at": "2026-12-11 11:42:43",
   "count": 7,
   "items": [
     {
@@ -1107,14 +1107,14 @@
       "hwid": "D2E4-AA57-C021",
       "last_pc_name": "DESKTOP-1N3LQF0",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-11 11:42:28",
-      "last_action": "[DESKTOP-1N3LQF0] Depo Fiyat Sorgulama",
+      "last_seen_at": "2026-12-11 11:42:43",
+      "last_action": "[DESKTOP-1N3LQF0] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-11",
-      "today_searches": 1,
-      "today_cart_adds": 2,
+      "today_searches": 2,
+      "today_cart_adds": 3,
       "today_smart_orders": 7,
-      "total_searches": 1711,
-      "total_cart_adds": 2720,
+      "total_searches": 1712,
+      "total_cart_adds": 2721,
       "total_smart_orders": 35310,
       "total_days_used": 33,
       "pc_count": 10,
@@ -1787,27 +1787,17 @@
           "desk_name": "DESKTOP-1N3LQF0",
           "local_ip": "192.168.1.123",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-11 11:42:28",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-11 11:42:43",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-11",
-          "today_searches": 1,
-          "today_cart_adds": 0,
+          "today_searches": 2,
+          "today_cart_adds": 1,
           "today_smart_orders": 4,
-          "total_searches": 99,
-          "total_cart_adds": 134,
+          "total_searches": 100,
+          "total_cart_adds": 135,
           "total_smart_orders": 199,
           "total_days_used": 18,
           "recent_actions": [
-            {
-              "t": "2026-12-01 16:04:25",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-01 16:04:37",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (19 Ürün)"
-            },
             {
               "t": "2026-12-01 16:05:16",
               "type": "cart",
@@ -1872,6 +1862,16 @@
               "t": "2026-12-11 11:42:28",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-11 11:42:37",
+              "type": "search",
+              "detail": "Depo Sorgu: FOSAMAX 70 MG 4 TB"
+            },
+            {
+              "t": "2026-12-11 11:42:43",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
