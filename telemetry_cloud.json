@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 11:48:44",
+  "updated_at": "2026-12-11 11:46:21",
   "count": 7,
   "items": [
     {
@@ -1104,17 +1104,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D2E4-AA57-C021",
-      "last_pc_name": "DESKTOP-1N3LQF0",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-11 11:45:52",
-      "last_action": "[DESKTOP-1N3LQF0] Canlı MF Sorgulama (19 Ürün)",
+      "last_seen_at": "2026-12-11 11:46:21",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-11",
       "today_searches": 16,
-      "today_cart_adds": 21,
+      "today_cart_adds": 24,
       "today_smart_orders": 11,
       "total_searches": 1726,
-      "total_cart_adds": 2739,
+      "total_cart_adds": 2742,
       "total_smart_orders": 35315,
       "total_days_used": 33,
       "pc_count": 10,
@@ -1219,27 +1219,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-11 11:44:56",
+          "last_seen_at": "2026-12-11 11:46:21",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-11",
           "today_searches": 14,
-          "today_cart_adds": 17,
+          "today_cart_adds": 20,
           "today_smart_orders": 3,
           "total_searches": 943,
-          "total_cart_adds": 1320,
+          "total_cart_adds": 1323,
           "total_smart_orders": 1593,
           "total_days_used": 32,
           "recent_actions": [
-            {
-              "t": "2026-12-11 11:44:16",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-11 11:44:19",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): ERDOSTİN SÜSPANSİYON İÇİN KU x1"
-            },
             {
               "t": "2026-12-11 11:44:20",
               "type": "search",
@@ -1302,6 +1292,16 @@
             },
             {
               "t": "2026-12-11 11:44:56",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-11 11:44:58",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): RHINFANT %0.01 BURUN SPREYI x10"
+            },
+            {
+              "t": "2026-12-11 11:45:09",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
