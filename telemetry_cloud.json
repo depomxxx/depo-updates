@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 11:44:06",
+  "updated_at": "2026-12-11 11:44:12",
   "count": 7,
   "items": [
     {
@@ -1104,17 +1104,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D2E4-AA57-C021",
-      "last_pc_name": "DESKTOP-1N3LQF0",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-11 11:44:06",
-      "last_action": "[DESKTOP-1N3LQF0] Canlı MF Sorgulama (19 Ürün)",
+      "last_seen_at": "2026-12-11 11:44:12",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ekle (ALLIANCE): MEDIKINET RETARD 10 MG 30 KA x1",
       "today_date": "2026-12-11",
-      "today_searches": 9,
-      "today_cart_adds": 6,
+      "today_searches": 10,
+      "today_cart_adds": 12,
       "today_smart_orders": 11,
-      "total_searches": 1719,
-      "total_cart_adds": 2724,
+      "total_searches": 1720,
+      "total_cart_adds": 2730,
       "total_smart_orders": 35315,
       "total_days_used": 33,
       "pc_count": 10,
@@ -1219,52 +1219,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-11 11:43:53",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-11 11:44:12",
+          "last_action": "Sepete Ekle (ALLIANCE): MEDIKINET RETARD 10 MG 30 KA x1",
           "today_date": "2026-12-11",
-          "today_searches": 7,
-          "today_cart_adds": 2,
+          "today_searches": 8,
+          "today_cart_adds": 8,
           "today_smart_orders": 3,
-          "total_searches": 936,
-          "total_cart_adds": 1305,
+          "total_searches": 937,
+          "total_cart_adds": 1311,
           "total_smart_orders": 1593,
           "total_days_used": 32,
           "recent_actions": [
-            {
-              "t": "2026-12-10 16:45:51",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-10 16:45:51",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 65 Kalem)"
-            },
-            {
-              "t": "2026-12-10 18:20:47",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-10 18:20:47",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 73 Kalem)"
-            },
-            {
-              "t": "2026-12-11 11:42:55",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-11 11:42:55",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 20 Kalem)"
-            },
-            {
-              "t": "2026-12-11 11:43:04",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-11 11:43:09",
               "type": "search",
@@ -1304,6 +1269,41 @@
               "t": "2026-12-11 11:43:53",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-11 11:43:54",
+              "type": "search",
+              "detail": "Depo Sorgu: COLDAWAY C 200/30/300 MG 30 FT"
+            },
+            {
+              "t": "2026-12-11 11:44:05",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-11 11:44:06",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): COLDAWAY-C FİLM TABLET 30 TA x5"
+            },
+            {
+              "t": "2026-12-11 11:44:08",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-11 11:44:09",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): IBUCOLD C 200 MG/30 MG/300 M x5"
+            },
+            {
+              "t": "2026-12-11 11:44:10",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-11 11:44:12",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): MEDIKINET RETARD 10 MG 30 KA x1"
             }
           ],
           "health": {}
