@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 20:08:28",
+  "updated_at": "2026-12-11 20:08:59",
   "count": 7,
   "items": [
     {
@@ -1107,15 +1107,15 @@
       "hwid": "B446-9737-94C4",
       "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-11 20:08:28",
+      "last_seen_at": "2026-12-11 20:08:59",
       "last_action": "[DESKTOP-5PFFU5S] Canlı MF Sorgulama (30 Ürün)",
       "today_date": "2026-12-11",
       "today_searches": 30,
       "today_cart_adds": 34,
-      "today_smart_orders": 26,
+      "today_smart_orders": 30,
       "total_searches": 1740,
       "total_cart_adds": 2752,
-      "total_smart_orders": 35330,
+      "total_smart_orders": 35334,
       "total_days_used": 33,
       "pc_count": 10,
       "devices": {
@@ -1409,37 +1409,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-11 20:08:28",
+          "last_seen_at": "2026-12-11 20:08:59",
           "last_action": "Canlı MF Sorgulama (30 Ürün)",
           "today_date": "2026-12-11",
           "today_searches": 2,
           "today_cart_adds": 0,
-          "today_smart_orders": 3,
+          "today_smart_orders": 7,
           "total_searches": 174,
           "total_cart_adds": 765,
-          "total_smart_orders": 389,
+          "total_smart_orders": 393,
           "total_days_used": 21,
           "recent_actions": [
-            {
-              "t": "2026-12-10 16:23:44",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-10 16:23:54",
-              "type": "cart",
-              "detail": "Sepete Ekle (ISKOOP): BUDENOSIN DISCAIR 400 MCG IN x1"
-            },
-            {
-              "t": "2026-12-10 16:24:02",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-10 16:24:08",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): FIRIGUS KARAMURVER (SAMBUCUS x1"
-            },
             {
               "t": "2026-12-10 17:33:57",
               "type": "smart_order",
@@ -1492,6 +1472,26 @@
             },
             {
               "t": "2026-12-11 20:08:28",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (30 Ürün)"
+            },
+            {
+              "t": "2026-12-11 20:08:28",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-11 20:08:41",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (30 Ürün)"
+            },
+            {
+              "t": "2026-12-11 20:08:42",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-11 20:08:59",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (30 Ürün)"
             }
@@ -1692,7 +1692,7 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-11 20:08:22",
+          "last_seen_at": "2026-12-11 20:08:47",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-11",
           "today_searches": 8,
