@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 11:45:42",
+  "updated_at": "2026-12-11 11:43:32",
   "count": 7,
   "items": [
     {
@@ -1107,13 +1107,13 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-11 11:43:09",
-      "last_action": "[DESKTOP-OTHNDUE] Depo Sorgu: SETINOX 25 MG 28 CAP.",
+      "last_seen_at": "2026-12-11 11:43:32",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-11",
-      "today_searches": 4,
+      "today_searches": 7,
       "today_cart_adds": 3,
       "today_smart_orders": 10,
-      "total_searches": 1714,
+      "total_searches": 1717,
       "total_cart_adds": 2721,
       "total_smart_orders": 35314,
       "total_days_used": 33,
@@ -1219,32 +1219,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-11 11:43:09",
-          "last_action": "Depo Sorgu: SETINOX 25 MG 28 CAP.",
+          "last_seen_at": "2026-12-11 11:43:32",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-11",
-          "today_searches": 2,
+          "today_searches": 5,
           "today_cart_adds": 0,
           "today_smart_orders": 3,
-          "total_searches": 931,
+          "total_searches": 934,
           "total_cart_adds": 1303,
           "total_smart_orders": 1593,
           "total_days_used": 32,
           "recent_actions": [
-            {
-              "t": "2026-12-10 15:51:01",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-10 15:51:05",
-              "type": "search",
-              "detail": "Depo Sorgu: DAROB 80 MG 50 TB."
-            },
-            {
-              "t": "2026-12-10 16:44:29",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-12-10 16:44:29",
               "type": "critical_stock",
@@ -1304,6 +1289,21 @@
               "t": "2026-12-11 11:43:09",
               "type": "search",
               "detail": "Depo Sorgu: SETINOX 25 MG 28 CAP."
+            },
+            {
+              "t": "2026-12-11 11:43:17",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-11 11:43:18",
+              "type": "search",
+              "detail": "Depo Sorgu: ELFENOR %5 50 GR JEL"
+            },
+            {
+              "t": "2026-12-11 11:43:32",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
