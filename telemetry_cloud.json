@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 21:23:23",
+  "updated_at": "2026-12-11 21:23:25",
   "count": 7,
   "items": [
     {
@@ -1107,15 +1107,15 @@
       "hwid": "B446-9737-94C4",
       "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-11 21:23:05",
-      "last_action": "[DESKTOP-5PFFU5S] Toplu Sipariş Planlama",
+      "last_seen_at": "2026-12-11 21:23:25",
+      "last_action": "[DESKTOP-5PFFU5S] Canlı MF Sorgulama (35 Ürün)",
       "today_date": "2026-12-11",
       "today_searches": 30,
       "today_cart_adds": 34,
-      "today_smart_orders": 39,
+      "today_smart_orders": 42,
       "total_searches": 1740,
       "total_cart_adds": 2752,
-      "total_smart_orders": 35343,
+      "total_smart_orders": 35346,
       "total_days_used": 33,
       "pc_count": 10,
       "devices": {
@@ -1409,32 +1409,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-11 21:23:05",
-          "last_action": "Toplu Sipariş Planlama",
+          "last_seen_at": "2026-12-11 21:23:25",
+          "last_action": "Canlı MF Sorgulama (35 Ürün)",
           "today_date": "2026-12-11",
           "today_searches": 2,
           "today_cart_adds": 0,
-          "today_smart_orders": 16,
+          "today_smart_orders": 19,
           "total_searches": 174,
           "total_cart_adds": 765,
-          "total_smart_orders": 402,
+          "total_smart_orders": 405,
           "total_days_used": 21,
           "recent_actions": [
-            {
-              "t": "2026-12-11 20:08:16",
-              "type": "search",
-              "detail": "Depo Sorgu: TETAGİL GRANÜL SAŞE 36 POŞET/KUTU"
-            },
-            {
-              "t": "2026-12-11 20:08:28",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (30 Ürün)"
-            },
-            {
-              "t": "2026-12-11 20:08:28",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-11 20:08:41",
               "type": "mf_resolve",
@@ -1494,6 +1479,21 @@
               "t": "2026-12-11 21:23:05",
               "type": "smart_order",
               "detail": "Toplu Sipariş Planlama"
+            },
+            {
+              "t": "2026-12-11 21:23:05",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş (TRIA • 364 Kalem)"
+            },
+            {
+              "t": "2026-12-11 21:23:06",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-11 21:23:25",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (35 Ürün)"
             }
           ],
           "health": {}
@@ -1692,7 +1692,7 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-11 21:23:01",
+          "last_seen_at": "2026-12-11 21:23:06",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-11",
           "today_searches": 8,
