@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 11:43:32",
+  "updated_at": "2026-12-11 11:43:53",
   "count": 7,
   "items": [
     {
@@ -1107,14 +1107,14 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-11 11:43:32",
+      "last_seen_at": "2026-12-11 11:43:53",
       "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-11",
-      "today_searches": 7,
-      "today_cart_adds": 3,
+      "today_searches": 9,
+      "today_cart_adds": 5,
       "today_smart_orders": 10,
-      "total_searches": 1717,
-      "total_cart_adds": 2721,
+      "total_searches": 1719,
+      "total_cart_adds": 2723,
       "total_smart_orders": 35314,
       "total_days_used": 33,
       "pc_count": 10,
@@ -1219,37 +1219,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-11 11:43:32",
+          "last_seen_at": "2026-12-11 11:43:53",
           "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-11",
-          "today_searches": 5,
-          "today_cart_adds": 0,
+          "today_searches": 7,
+          "today_cart_adds": 2,
           "today_smart_orders": 3,
-          "total_searches": 934,
-          "total_cart_adds": 1303,
+          "total_searches": 936,
+          "total_cart_adds": 1305,
           "total_smart_orders": 1593,
           "total_days_used": 32,
           "recent_actions": [
-            {
-              "t": "2026-12-10 16:44:29",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 64 Kalem)"
-            },
-            {
-              "t": "2026-12-10 16:44:47",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-10 16:44:59",
-              "type": "cart",
-              "detail": "Toplu Sepet (ALLIANCE): 4 Kalem"
-            },
-            {
-              "t": "2026-12-10 16:45:00",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-10 16:45:51",
               "type": "critical_stock",
@@ -1302,6 +1282,26 @@
             },
             {
               "t": "2026-12-11 11:43:32",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-11 11:43:34",
+              "type": "search",
+              "detail": "Depo Sorgu: LAROXYL 10 MG 30 FTB."
+            },
+            {
+              "t": "2026-12-11 11:43:42",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-11 11:43:43",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): LAROXYL 10 MG 30 DRAJE x3"
+            },
+            {
+              "t": "2026-12-11 11:43:53",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
             }
