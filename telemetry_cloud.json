@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 11:42:19",
+  "updated_at": "2026-12-11 11:42:26",
   "count": 7,
   "items": [
     {
@@ -1107,15 +1107,15 @@
       "hwid": "D2E4-AA57-C021",
       "last_pc_name": "DESKTOP-1N3LQF0",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-11 11:42:19",
-      "last_action": "[DESKTOP-1N3LQF0] Canlı MF Taraması",
+      "last_seen_at": "2026-12-11 11:42:28",
+      "last_action": "[DESKTOP-1N3LQF0] Depo Fiyat Sorgulama",
       "today_date": "2026-12-11",
-      "today_searches": 0,
+      "today_searches": 1,
       "today_cart_adds": 2,
-      "today_smart_orders": 5,
-      "total_searches": 1710,
+      "today_smart_orders": 7,
+      "total_searches": 1711,
       "total_cart_adds": 2720,
-      "total_smart_orders": 35308,
+      "total_smart_orders": 35310,
       "total_days_used": 33,
       "pc_count": 10,
       "devices": {
@@ -1692,7 +1692,7 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-11 11:42:04",
+          "last_seen_at": "2026-12-11 11:42:26",
           "last_action": "Eczatrend Katılım: AUGMENTIN ES 600 MG 100 ML SUS x10",
           "today_date": "2026-12-11",
           "today_searches": 0,
@@ -1787,32 +1787,17 @@
           "desk_name": "DESKTOP-1N3LQF0",
           "local_ip": "192.168.1.123",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-11 11:42:19",
-          "last_action": "Canlı MF Taraması",
+          "last_seen_at": "2026-12-11 11:42:28",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-11",
-          "today_searches": 0,
+          "today_searches": 1,
           "today_cart_adds": 0,
-          "today_smart_orders": 2,
-          "total_searches": 98,
+          "today_smart_orders": 4,
+          "total_searches": 99,
           "total_cart_adds": 134,
-          "total_smart_orders": 197,
+          "total_smart_orders": 199,
           "total_days_used": 18,
           "recent_actions": [
-            {
-              "t": "2026-12-01 16:04:06",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (30 Ürün)"
-            },
-            {
-              "t": "2026-12-01 16:04:06",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-01 16:04:25",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (30 Ürün)"
-            },
             {
               "t": "2026-12-01 16:04:25",
               "type": "mf_resolve",
@@ -1872,6 +1857,21 @@
               "t": "2026-12-11 11:42:03",
               "type": "mf_resolve",
               "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-11 11:42:24",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-11 11:42:24",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-11 11:42:28",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
