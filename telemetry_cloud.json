@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 17:38:36",
+  "updated_at": "2026-12-11 17:38:41",
   "count": 7,
   "items": [
     {
@@ -16,14 +16,14 @@
       "hwid": "E4F7-229A-BABD",
       "last_pc_name": "ChagriBeg",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-11 17:37:59",
-      "last_action": "[ChagriBeg] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-11 17:38:41",
+      "last_action": "[ChagriBeg] Depo Fiyat Sorgulama",
       "today_date": "2026-12-11",
-      "today_searches": 0,
-      "today_cart_adds": 12,
+      "today_searches": 1,
+      "today_cart_adds": 13,
       "today_smart_orders": 5,
-      "total_searches": 620,
-      "total_cart_adds": 1152,
+      "total_searches": 621,
+      "total_cart_adds": 1153,
       "total_smart_orders": 1847,
       "total_days_used": 26,
       "pc_count": 3,
@@ -223,27 +223,17 @@
           "desk_name": "ChagriBeg",
           "local_ip": "192.168.1.11",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-11 17:37:59",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-11 17:38:41",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-11",
-          "today_searches": 0,
-          "today_cart_adds": 12,
+          "today_searches": 1,
+          "today_cart_adds": 13,
           "today_smart_orders": 5,
-          "total_searches": 115,
-          "total_cart_adds": 176,
+          "total_searches": 116,
+          "total_cart_adds": 177,
           "total_smart_orders": 524,
           "total_days_used": 26,
           "recent_actions": [
-            {
-              "t": "2026-12-10 17:14:40",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-10 17:14:42",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-10 17:15:03",
               "type": "mf_resolve",
@@ -308,6 +298,16 @@
               "t": "2026-12-11 17:37:39",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-11 17:38:00",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-11 17:38:41",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
