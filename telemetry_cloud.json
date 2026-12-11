@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 12:01:02",
+  "updated_at": "2026-12-11 12:01:07",
   "count": 7,
   "items": [
     {
@@ -1104,16 +1104,16 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D2E4-AA57-C021",
-      "last_pc_name": "DESKTOP-1N3LQF0",
+      "hwid": "D719-CEB2-1542",
+      "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-11 12:01:02",
-      "last_action": "[DESKTOP-1N3LQF0] Canlı MF Sorgulama (19 Ürün)",
+      "last_seen_at": "2026-12-11 12:01:07",
+      "last_action": "[DESKTOP-M530BBB] Depo Fiyat Sorgulama",
       "today_date": "2026-12-11",
-      "today_searches": 16,
+      "today_searches": 17,
       "today_cart_adds": 24,
       "today_smart_orders": 13,
-      "total_searches": 1726,
+      "total_searches": 1727,
       "total_cart_adds": 2742,
       "total_smart_orders": 35317,
       "total_days_used": 33,
@@ -1692,22 +1692,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-11 12:00:37",
-          "last_action": "Eczatrend Katılım: AUGMENTIN ES 600 MG 100 ML SUS x10",
+          "last_seen_at": "2026-12-11 12:01:07",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-11",
-          "today_searches": 0,
+          "today_searches": 1,
           "today_cart_adds": 2,
           "today_smart_orders": 3,
-          "total_searches": 274,
+          "total_searches": 275,
           "total_cart_adds": 259,
           "total_smart_orders": 308,
           "total_days_used": 33,
           "recent_actions": [
-            {
-              "t": "2026-12-09 15:03:04",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-09 15:03:11",
               "type": "search",
@@ -1777,6 +1772,11 @@
               "t": "2026-12-11 11:23:46",
               "type": "cart",
               "detail": "Eczatrend Katılım: AUGMENTIN ES 600 MG 100 ML SUS x10"
+            },
+            {
+              "t": "2026-12-11 12:01:07",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
@@ -1787,7 +1787,7 @@
           "desk_name": "DESKTOP-1N3LQF0",
           "local_ip": "192.168.1.123",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-11 12:01:02",
+          "last_seen_at": "2026-12-11 12:01:03",
           "last_action": "Canlı MF Sorgulama (19 Ürün)",
           "today_date": "2026-12-11",
           "today_searches": 2,
