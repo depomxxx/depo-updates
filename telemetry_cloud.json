@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 20:07:36",
+  "updated_at": "2026-12-11 20:07:37",
   "count": 7,
   "items": [
     {
@@ -1107,14 +1107,14 @@
       "hwid": "D719-CEB2-1542",
       "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-11 20:07:27",
-      "last_action": "[DESKTOP-M530BBB] Depo Sorgu: TETAGİL GRANÜL SAŞE 36 POŞET/KUTU",
+      "last_seen_at": "2026-12-11 20:07:37",
+      "last_action": "[DESKTOP-M530BBB] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-11",
       "today_searches": 28,
-      "today_cart_adds": 32,
+      "today_cart_adds": 33,
       "today_smart_orders": 23,
       "total_searches": 1738,
-      "total_cart_adds": 2750,
+      "total_cart_adds": 2751,
       "total_smart_orders": 35327,
       "total_days_used": 33,
       "pc_count": 10,
@@ -1409,16 +1409,16 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-10 18:39:59",
-          "last_action": "Canlı MF Sorgulama (35 Ürün)",
-          "today_date": "2026-12-10",
-          "today_searches": 20,
-          "today_cart_adds": 159,
-          "today_smart_orders": 92,
+          "last_seen_at": "2026-12-11 20:07:37",
+          "last_action": "Program Açık (Canlı)",
+          "today_date": "2026-12-11",
+          "today_searches": 0,
+          "today_cart_adds": 0,
+          "today_smart_orders": 0,
           "total_searches": 172,
           "total_cart_adds": 765,
           "total_smart_orders": 386,
-          "total_days_used": 20,
+          "total_days_used": 21,
           "recent_actions": [
             {
               "t": "2026-12-10 16:19:05",
@@ -1692,22 +1692,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-11 20:07:27",
-          "last_action": "Depo Sorgu: TETAGİL GRANÜL SAŞE 36 POŞET/KUTU",
+          "last_seen_at": "2026-12-11 20:07:37",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-11",
           "today_searches": 8,
-          "today_cart_adds": 8,
+          "today_cart_adds": 9,
           "today_smart_orders": 3,
           "total_searches": 282,
-          "total_cart_adds": 265,
+          "total_cart_adds": 266,
           "total_smart_orders": 308,
           "total_days_used": 33,
           "recent_actions": [
-            {
-              "t": "2026-12-11 11:16:15",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-11 11:16:41",
               "type": "mf_resolve",
@@ -1777,6 +1772,11 @@
               "t": "2026-12-11 20:07:27",
               "type": "search",
               "detail": "Depo Sorgu: TETAGİL GRANÜL SAŞE 36 POŞET/KUTU"
+            },
+            {
+              "t": "2026-12-11 20:07:37",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
