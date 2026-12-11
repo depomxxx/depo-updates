@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 20:07:06",
+  "updated_at": "2026-12-11 20:07:27",
   "count": 7,
   "items": [
     {
@@ -1107,13 +1107,13 @@
       "hwid": "D719-CEB2-1542",
       "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-11 20:07:06",
-      "last_action": "[DESKTOP-M530BBB] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-11 20:07:27",
+      "last_action": "[DESKTOP-M530BBB] Depo Sorgu: TETAGİL GRANÜL SAŞE 36 POŞET/KUTU",
       "today_date": "2026-12-11",
-      "today_searches": 26,
+      "today_searches": 28,
       "today_cart_adds": 32,
       "today_smart_orders": 23,
-      "total_searches": 1736,
+      "total_searches": 1738,
       "total_cart_adds": 2750,
       "total_smart_orders": 35327,
       "total_days_used": 33,
@@ -1692,27 +1692,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-11 20:07:06",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-11 20:07:27",
+          "last_action": "Depo Sorgu: TETAGİL GRANÜL SAŞE 36 POŞET/KUTU",
           "today_date": "2026-12-11",
-          "today_searches": 6,
+          "today_searches": 8,
           "today_cart_adds": 8,
           "today_smart_orders": 3,
-          "total_searches": 280,
+          "total_searches": 282,
           "total_cart_adds": 265,
           "total_smart_orders": 308,
           "total_days_used": 33,
           "recent_actions": [
-            {
-              "t": "2026-12-10 08:39:46",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-11 11:16:15",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-12-11 11:16:15",
               "type": "mf_resolve",
@@ -1777,6 +1767,16 @@
               "t": "2026-12-11 12:44:24",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-11 20:07:21",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-11 20:07:27",
+              "type": "search",
+              "detail": "Depo Sorgu: TETAGİL GRANÜL SAŞE 36 POŞET/KUTU"
             }
           ],
           "health": {}
