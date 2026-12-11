@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 00:20:05",
+  "updated_at": "2026-12-12 00:22:29",
   "count": 7,
   "items": [
     {
@@ -577,16 +577,16 @@
       "hwid": "9165-06D5-DD9D",
       "last_pc_name": "DESKTOP-4OF47NP",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-12 00:22:11",
-      "last_action": "[DESKTOP-4OF47NP] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-12 00:22:29",
+      "last_action": "[DESKTOP-4OF47NP] Depo Sorgu: DETRUSITOL SR 4 MG 28 CAP.",
       "today_date": "2026-12-12",
-      "today_searches": 0,
+      "today_searches": 2,
       "today_cart_adds": 0,
-      "today_smart_orders": 1,
-      "total_searches": 449,
+      "today_smart_orders": 2,
+      "total_searches": 451,
       "total_cart_adds": 850,
       "total_days_used": 17,
-      "total_smart_orders": 4213,
+      "total_smart_orders": 4214,
       "pc_count": 6,
       "devices": {
         "2781-74E7-11C9": {
@@ -897,15 +897,15 @@
           "desk_name": "DESKTOP-4OF47NP",
           "local_ip": "192.168.1.25",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-12 00:22:11",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-12 00:22:29",
+          "last_action": "Depo Sorgu: DETRUSITOL SR 4 MG 28 CAP.",
           "today_date": "2026-12-12",
-          "today_searches": 0,
+          "today_searches": 2,
           "today_cart_adds": 0,
-          "today_smart_orders": 1,
-          "total_searches": 0,
+          "today_smart_orders": 2,
+          "total_searches": 2,
           "total_cart_adds": 0,
-          "total_smart_orders": 105,
+          "total_smart_orders": 106,
           "total_days_used": 3,
           "recent_actions": [
             {
@@ -972,6 +972,16 @@
               "t": "2026-12-12 00:22:04",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-12 00:22:17",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-12 00:22:29",
+              "type": "search",
+              "detail": "Depo Sorgu: DETRUSITOL SR 4 MG 28 CAP."
             }
           ],
           "health": {}
