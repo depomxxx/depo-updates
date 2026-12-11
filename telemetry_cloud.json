@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 11:25:59",
+  "updated_at": "2026-12-11 11:23:46",
   "count": 7,
   "items": [
     {
@@ -1107,14 +1107,14 @@
       "hwid": "D719-CEB2-1542",
       "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-11 11:22:44",
-      "last_action": "[DESKTOP-M530BBB] Eczatrend Katılım: PEREBRON ŞURUP 50 mg/5ml 120ml x5",
+      "last_seen_at": "2026-12-11 11:23:46",
+      "last_action": "[DESKTOP-M530BBB] Eczatrend Katılım: AUGMENTIN ES 600 MG 100 ML SUS x10",
       "today_date": "2026-12-11",
       "today_searches": 0,
-      "today_cart_adds": 1,
+      "today_cart_adds": 2,
       "today_smart_orders": 3,
       "total_searches": 1710,
-      "total_cart_adds": 2719,
+      "total_cart_adds": 2720,
       "total_smart_orders": 35301,
       "total_days_used": 33,
       "pc_count": 10,
@@ -1692,22 +1692,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-11 11:22:44",
-          "last_action": "Eczatrend Katılım: PEREBRON ŞURUP 50 mg/5ml 120ml x5",
+          "last_seen_at": "2026-12-11 11:23:46",
+          "last_action": "Eczatrend Katılım: AUGMENTIN ES 600 MG 100 ML SUS x10",
           "today_date": "2026-12-11",
           "today_searches": 0,
-          "today_cart_adds": 1,
+          "today_cart_adds": 2,
           "today_smart_orders": 3,
           "total_searches": 274,
-          "total_cart_adds": 258,
+          "total_cart_adds": 259,
           "total_smart_orders": 308,
           "total_days_used": 33,
           "recent_actions": [
-            {
-              "t": "2026-12-09 11:14:38",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-09 15:03:04",
               "type": "search",
@@ -1777,6 +1772,11 @@
               "t": "2026-12-11 11:18:19",
               "type": "cart",
               "detail": "Eczatrend Katılım: PEREBRON ŞURUP 50 mg/5ml 120ml x5"
+            },
+            {
+              "t": "2026-12-11 11:23:46",
+              "type": "cart",
+              "detail": "Eczatrend Katılım: AUGMENTIN ES 600 MG 100 ML SUS x10"
             }
           ],
           "health": {}
