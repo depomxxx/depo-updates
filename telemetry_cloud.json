@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 20:07:37",
+  "updated_at": "2026-12-11 20:08:07",
   "count": 7,
   "items": [
     {
@@ -1104,18 +1104,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "B446-9737-94C4",
+      "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-11 20:07:37",
-      "last_action": "[DESKTOP-M530BBB] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-11 20:08:07",
+      "last_action": "[DESKTOP-5PFFU5S] Depo Fiyat Sorgulama",
       "today_date": "2026-12-11",
-      "today_searches": 28,
-      "today_cart_adds": 33,
-      "today_smart_orders": 23,
-      "total_searches": 1738,
-      "total_cart_adds": 2751,
-      "total_smart_orders": 35327,
+      "today_searches": 29,
+      "today_cart_adds": 34,
+      "today_smart_orders": 25,
+      "total_searches": 1739,
+      "total_cart_adds": 2752,
+      "total_smart_orders": 35329,
       "total_days_used": 33,
       "pc_count": 10,
       "devices": {
@@ -1409,32 +1409,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-11 20:07:37",
-          "last_action": "Program Açık (Canlı)",
+          "last_seen_at": "2026-12-11 20:08:07",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-11",
-          "today_searches": 0,
+          "today_searches": 1,
           "today_cart_adds": 0,
-          "today_smart_orders": 0,
-          "total_searches": 172,
+          "today_smart_orders": 2,
+          "total_searches": 173,
           "total_cart_adds": 765,
-          "total_smart_orders": 386,
+          "total_smart_orders": 388,
           "total_days_used": 21,
           "recent_actions": [
-            {
-              "t": "2026-12-10 16:19:05",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-10 16:19:29",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (35 Ürün)"
-            },
-            {
-              "t": "2026-12-10 16:22:55",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-10 16:23:31",
               "type": "cart",
@@ -1494,6 +1479,21 @@
               "t": "2026-12-10 17:34:48",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (35 Ürün)"
+            },
+            {
+              "t": "2026-12-11 20:07:44",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-11 20:07:45",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-11 20:08:07",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
@@ -1692,14 +1692,14 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-11 20:07:37",
+          "last_seen_at": "2026-12-11 20:07:57",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-11",
           "today_searches": 8,
-          "today_cart_adds": 9,
+          "today_cart_adds": 10,
           "today_smart_orders": 3,
           "total_searches": 282,
-          "total_cart_adds": 266,
+          "total_cart_adds": 267,
           "total_smart_orders": 308,
           "total_days_used": 33,
           "recent_actions": [
