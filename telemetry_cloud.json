@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 12:01:30",
+  "updated_at": "2026-12-11 12:02:02",
   "count": 7,
   "items": [
     {
@@ -1104,17 +1104,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "5834-FAC9-B71F",
-      "last_pc_name": "DESKTOP-OTHNDUE",
+      "hwid": "D2E4-AA57-C021",
+      "last_pc_name": "DESKTOP-1N3LQF0",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-11 12:01:30",
-      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları Yenileme (TRIA • 20 Kalem)",
+      "last_seen_at": "2026-12-11 12:02:02",
+      "last_action": "[DESKTOP-1N3LQF0] Canlı MF Sorgulama (19 Ürün)",
       "today_date": "2026-12-11",
-      "today_searches": 17,
-      "today_cart_adds": 24,
+      "today_searches": 19,
+      "today_cart_adds": 26,
       "today_smart_orders": 13,
-      "total_searches": 1727,
-      "total_cart_adds": 2742,
+      "total_searches": 1729,
+      "total_cart_adds": 2744,
       "total_smart_orders": 35317,
       "total_days_used": 33,
       "pc_count": 10,
@@ -1692,32 +1692,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-11 12:01:07",
+          "last_seen_at": "2026-12-11 12:02:02",
           "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-11",
-          "today_searches": 1,
-          "today_cart_adds": 2,
+          "today_searches": 3,
+          "today_cart_adds": 4,
           "today_smart_orders": 3,
-          "total_searches": 275,
-          "total_cart_adds": 259,
+          "total_searches": 277,
+          "total_cart_adds": 261,
           "total_smart_orders": 308,
           "total_days_used": 33,
           "recent_actions": [
-            {
-              "t": "2026-12-09 15:03:11",
-              "type": "search",
-              "detail": "Depo Sorgu: KETYA XR 50 MG 30 TB."
-            },
-            {
-              "t": "2026-12-09 15:03:20",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-09 15:15:03",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-09 15:15:09",
               "type": "search",
@@ -1777,6 +1762,21 @@
               "t": "2026-12-11 12:01:07",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-11 12:01:14",
+              "type": "search",
+              "detail": "Depo Sorgu: X-M DIET 250 ML"
+            },
+            {
+              "t": "2026-12-11 12:01:23",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-11 12:02:02",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
@@ -1787,7 +1787,7 @@
           "desk_name": "DESKTOP-1N3LQF0",
           "local_ip": "192.168.1.123",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-11 12:01:03",
+          "last_seen_at": "2026-12-11 12:02:02",
           "last_action": "Canlı MF Sorgulama (19 Ürün)",
           "today_date": "2026-12-11",
           "today_searches": 2,
