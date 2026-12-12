@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 11:43:38",
+  "updated_at": "2026-12-12 11:43:58",
   "count": 7,
   "items": [
     {
@@ -1130,15 +1130,15 @@
       "hwid": "D2E4-AA57-C021",
       "last_pc_name": "DESKTOP-1N3LQF0",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-12 11:43:38",
+      "last_seen_at": "2026-12-12 11:43:58",
       "last_action": "[DESKTOP-1N3LQF0] Canlı MF Sorgulama (30 Ürün)",
       "today_date": "2026-12-12",
       "today_searches": 2,
       "today_cart_adds": 0,
-      "today_smart_orders": 3,
+      "today_smart_orders": 5,
       "total_searches": 1742,
       "total_cart_adds": 2753,
-      "total_smart_orders": 35357,
+      "total_smart_orders": 35359,
       "total_days_used": 34,
       "pc_count": 10,
       "devices": {
@@ -1810,27 +1810,17 @@
           "desk_name": "DESKTOP-1N3LQF0",
           "local_ip": "192.168.1.123",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-12 11:43:38",
+          "last_seen_at": "2026-12-12 11:43:58",
           "last_action": "Canlı MF Sorgulama (30 Ürün)",
           "today_date": "2026-12-12",
           "today_searches": 0,
           "today_cart_adds": 0,
-          "today_smart_orders": 3,
+          "today_smart_orders": 5,
           "total_searches": 100,
           "total_cart_adds": 136,
-          "total_smart_orders": 203,
+          "total_smart_orders": 205,
           "total_days_used": 19,
           "recent_actions": [
-            {
-              "t": "2026-12-07 12:35:44",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-07 12:35:53",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (30 Ürün)"
-            },
             {
               "t": "2026-12-07 12:35:53",
               "type": "mf_resolve",
@@ -1893,6 +1883,16 @@
             },
             {
               "t": "2026-12-12 11:43:38",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (30 Ürün)"
+            },
+            {
+              "t": "2026-12-12 11:43:38",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-12 11:43:58",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (30 Ürün)"
             }
