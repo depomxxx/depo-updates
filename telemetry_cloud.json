@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 17:55:44",
+  "updated_at": "2026-12-12 17:56:09",
   "count": 7,
   "items": [
     {
@@ -1127,17 +1127,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "D719-CEB2-1542",
+      "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-12 17:55:44",
-      "last_action": "[DESKTOP-M530BBB] Canlı MF Sorgulama (28 Ürün)",
+      "last_seen_at": "2026-12-12 17:56:09",
+      "last_action": "[DESKTOP-M530BBB] Eczatrend Katılım: IBURAMIN COLD 100/15/1 MG 100  x10",
       "today_date": "2026-12-12",
       "today_searches": 10,
-      "today_cart_adds": 2,
+      "today_cart_adds": 3,
       "today_smart_orders": 16,
       "total_searches": 1750,
-      "total_cart_adds": 2755,
+      "total_cart_adds": 2756,
       "total_smart_orders": 35370,
       "total_days_used": 34,
       "pc_count": 10,
@@ -1715,22 +1715,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-12 17:55:28",
-          "last_action": "Canlı MF Sorgulama (28 Ürün)",
+          "last_seen_at": "2026-12-12 17:56:09",
+          "last_action": "Eczatrend Katılım: IBURAMIN COLD 100/15/1 MG 100  x10",
           "today_date": "2026-12-12",
           "today_searches": 2,
-          "today_cart_adds": 0,
+          "today_cart_adds": 1,
           "today_smart_orders": 9,
           "total_searches": 284,
-          "total_cart_adds": 267,
+          "total_cart_adds": 268,
           "total_smart_orders": 317,
           "total_days_used": 34,
           "recent_actions": [
-            {
-              "t": "2026-12-11 12:44:24",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-11 20:07:21",
               "type": "search",
@@ -1800,6 +1795,11 @@
               "t": "2026-12-12 17:54:22",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (28 Ürün)"
+            },
+            {
+              "t": "2026-12-12 17:56:09",
+              "type": "cart",
+              "detail": "Eczatrend Katılım: IBURAMIN COLD 100/15/1 MG 100  x10"
             }
           ],
           "health": {}
@@ -1810,7 +1810,7 @@
           "desk_name": "DESKTOP-1N3LQF0",
           "local_ip": "192.168.1.123",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-12 17:55:07",
+          "last_seen_at": "2026-12-12 17:56:01",
           "last_action": "Depo Sorgu: DYMISTA 137+50 MCG 23 GR NAS S",
           "today_date": "2026-12-12",
           "today_searches": 8,
