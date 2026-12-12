@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 12:15:15",
+  "updated_at": "2026-12-12 12:15:44",
   "count": 7,
   "items": [
     {
@@ -1130,14 +1130,14 @@
       "hwid": "D2E4-AA57-C021",
       "last_pc_name": "DESKTOP-1N3LQF0",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-12 12:15:15",
-      "last_action": "[DESKTOP-1N3LQF0] Depo Sorgu: YASMIN 3/0.03 MG 63 FTB.",
+      "last_seen_at": "2026-12-12 12:15:44",
+      "last_action": "[DESKTOP-1N3LQF0] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-12",
-      "today_searches": 4,
-      "today_cart_adds": 0,
+      "today_searches": 8,
+      "today_cart_adds": 1,
       "today_smart_orders": 7,
-      "total_searches": 1744,
-      "total_cart_adds": 2753,
+      "total_searches": 1748,
+      "total_cart_adds": 2754,
       "total_smart_orders": 35361,
       "total_days_used": 34,
       "pc_count": 10,
@@ -1810,42 +1810,17 @@
           "desk_name": "DESKTOP-1N3LQF0",
           "local_ip": "192.168.1.123",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-12 12:15:15",
-          "last_action": "Depo Sorgu: YASMIN 3/0.03 MG 63 FTB.",
+          "last_seen_at": "2026-12-12 12:15:44",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-12",
-          "today_searches": 2,
-          "today_cart_adds": 0,
+          "today_searches": 6,
+          "today_cart_adds": 1,
           "today_smart_orders": 7,
-          "total_searches": 102,
-          "total_cart_adds": 136,
+          "total_searches": 106,
+          "total_cart_adds": 137,
           "total_smart_orders": 207,
           "total_days_used": 19,
           "recent_actions": [
-            {
-              "t": "2026-12-11 11:42:24",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-11 11:42:24",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-11 11:42:28",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-11 11:42:37",
-              "type": "search",
-              "detail": "Depo Sorgu: FOSAMAX 70 MG 4 TB"
-            },
-            {
-              "t": "2026-12-11 11:42:43",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-11 11:42:50",
               "type": "mf_resolve",
@@ -1895,6 +1870,31 @@
               "t": "2026-12-12 11:44:21",
               "type": "search",
               "detail": "Depo Sorgu: YASMIN 3/0.03 MG 63 FTB."
+            },
+            {
+              "t": "2026-12-12 12:15:25",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-12 12:15:32",
+              "type": "search",
+              "detail": "Depo Sorgu: MONOKET 20 MG 20 TB."
+            },
+            {
+              "t": "2026-12-12 12:15:32",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-12 12:15:33",
+              "type": "search",
+              "detail": "Depo Sorgu: MONOKET 20 MG 20 TB."
+            },
+            {
+              "t": "2026-12-12 12:15:44",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
