@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 11:44:01",
+  "updated_at": "2026-12-12 11:44:21",
   "count": 7,
   "items": [
     {
@@ -1127,18 +1127,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "D2E4-AA57-C021",
+      "last_pc_name": "DESKTOP-1N3LQF0",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-12 11:44:01",
-      "last_action": "[DESKTOP-1N3LQF0] Canlı MF Taraması",
+      "last_seen_at": "2026-12-12 11:44:21",
+      "last_action": "[DESKTOP-1N3LQF0] Depo Sorgu: YASMIN 3/0.03 MG 63 FTB.",
       "today_date": "2026-12-12",
-      "today_searches": 2,
+      "today_searches": 4,
       "today_cart_adds": 0,
-      "today_smart_orders": 6,
-      "total_searches": 1742,
+      "today_smart_orders": 7,
+      "total_searches": 1744,
       "total_cart_adds": 2753,
-      "total_smart_orders": 35360,
+      "total_smart_orders": 35361,
       "total_days_used": 34,
       "pc_count": 10,
       "devices": {
@@ -1432,7 +1432,7 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-12 11:44:01",
+          "last_seen_at": "2026-12-12 11:44:08",
           "last_action": "Program Açık (Canlı)",
           "today_date": "2026-12-12",
           "today_searches": 0,
@@ -1810,32 +1810,17 @@
           "desk_name": "DESKTOP-1N3LQF0",
           "local_ip": "192.168.1.123",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-12 11:43:59",
-          "last_action": "Canlı MF Taraması",
+          "last_seen_at": "2026-12-12 11:44:21",
+          "last_action": "Depo Sorgu: YASMIN 3/0.03 MG 63 FTB.",
           "today_date": "2026-12-12",
-          "today_searches": 0,
+          "today_searches": 2,
           "today_cart_adds": 0,
-          "today_smart_orders": 6,
-          "total_searches": 100,
+          "today_smart_orders": 7,
+          "total_searches": 102,
           "total_cart_adds": 136,
-          "total_smart_orders": 206,
+          "total_smart_orders": 207,
           "total_days_used": 19,
           "recent_actions": [
-            {
-              "t": "2026-12-07 12:35:57",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (9 Ürün)"
-            },
-            {
-              "t": "2026-12-11 11:42:03",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-11 11:42:03",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-11 11:42:24",
               "type": "critical_stock",
@@ -1895,6 +1880,21 @@
               "t": "2026-12-12 11:43:59",
               "type": "mf_resolve",
               "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-12 11:44:10",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (16 Ürün)"
+            },
+            {
+              "t": "2026-12-12 11:44:13",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-12 11:44:21",
+              "type": "search",
+              "detail": "Depo Sorgu: YASMIN 3/0.03 MG 63 FTB."
             }
           ],
           "health": {}
