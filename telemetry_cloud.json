@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 17:54:10",
+  "updated_at": "2026-12-12 17:55:01",
   "count": 7,
   "items": [
     {
@@ -1127,18 +1127,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "D2E4-AA57-C021",
+      "last_pc_name": "DESKTOP-1N3LQF0",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-12 17:54:10",
-      "last_action": "[DESKTOP-M530BBB] Canlı MF Taraması",
+      "last_seen_at": "2026-12-12 17:55:01",
+      "last_action": "[DESKTOP-1N3LQF0] Depo Sorgu: DYMISTA 137+50 MCG 23 GR NAS S",
       "today_date": "2026-12-12",
       "today_searches": 10,
       "today_cart_adds": 2,
-      "today_smart_orders": 15,
+      "today_smart_orders": 16,
       "total_searches": 1750,
       "total_cart_adds": 2755,
-      "total_smart_orders": 35369,
+      "total_smart_orders": 35370,
       "total_days_used": 34,
       "pc_count": 10,
       "devices": {
@@ -1432,7 +1432,7 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-12 17:54:10",
+          "last_seen_at": "2026-12-12 17:54:13",
           "last_action": "Program Açık (Canlı)",
           "today_date": "2026-12-12",
           "today_searches": 0,
@@ -1715,22 +1715,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-12 17:54:06",
-          "last_action": "Canlı MF Taraması",
+          "last_seen_at": "2026-12-12 17:54:55",
+          "last_action": "Canlı MF Sorgulama (28 Ürün)",
           "today_date": "2026-12-12",
           "today_searches": 2,
           "today_cart_adds": 0,
-          "today_smart_orders": 8,
+          "today_smart_orders": 9,
           "total_searches": 284,
           "total_cart_adds": 267,
-          "total_smart_orders": 316,
+          "total_smart_orders": 317,
           "total_days_used": 34,
           "recent_actions": [
-            {
-              "t": "2026-12-11 12:44:10",
-              "type": "search",
-              "detail": "Depo Sorgu: NIDICARD 10 MG 30 CAP."
-            },
             {
               "t": "2026-12-11 12:44:24",
               "type": "cart",
@@ -1800,6 +1795,11 @@
               "t": "2026-12-12 17:54:06",
               "type": "mf_resolve",
               "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-12 17:54:22",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (28 Ürün)"
             }
           ],
           "health": {}
@@ -1810,7 +1810,7 @@
           "desk_name": "DESKTOP-1N3LQF0",
           "local_ip": "192.168.1.123",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-12 17:54:01",
+          "last_seen_at": "2026-12-12 17:55:01",
           "last_action": "Depo Sorgu: DYMISTA 137+50 MCG 23 GR NAS S",
           "today_date": "2026-12-12",
           "today_searches": 8,
