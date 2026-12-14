@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 11:27:40",
+  "updated_at": "2026-12-14 11:27:48",
   "count": 7,
   "items": [
     {
@@ -1127,18 +1127,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-14 11:27:40",
-      "last_action": "[DESKTOP-5PFFU5S] Canlı MF Sorgulama (17 Ürün)",
+      "last_seen_at": "2026-12-14 11:27:48",
+      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-14",
       "today_searches": 2,
       "today_cart_adds": 24,
-      "today_smart_orders": 26,
+      "today_smart_orders": 27,
       "total_searches": 1752,
       "total_cart_adds": 2784,
-      "total_smart_orders": 35396,
+      "total_smart_orders": 35397,
       "total_days_used": 35,
       "pc_count": 10,
       "devices": {
@@ -1241,23 +1241,18 @@
           "pc_name": "DESKTOP-OTHNDUE",
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
-          "app_version": "1.9.27",
-          "last_seen_at": "2026-12-14 11:27:31",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "app_version": "1.9.28",
+          "last_seen_at": "2026-12-14 11:27:48",
+          "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-14",
           "today_searches": 0,
           "today_cart_adds": 20,
-          "today_smart_orders": 17,
+          "today_smart_orders": 18,
           "total_searches": 947,
           "total_cart_adds": 1345,
-          "total_smart_orders": 1622,
+          "total_smart_orders": 1623,
           "total_days_used": 33,
           "recent_actions": [
-            {
-              "t": "2026-12-14 09:54:31",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): GRİNTUSS PEDİATRİK ÖKSÜRÜK Ş x1"
-            },
             {
               "t": "2026-12-14 09:54:35",
               "type": "cart",
@@ -1327,6 +1322,11 @@
               "t": "2026-12-14 10:30:55",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-14 11:27:43",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ],
           "health": {}
