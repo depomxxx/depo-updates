@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 17:28:55",
+  "updated_at": "2026-12-14 17:29:15",
   "count": 7,
   "items": [
     {
@@ -1130,15 +1130,15 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-14 17:28:55",
-      "last_action": "[DESKTOP-OTHNDUE] Depo Sorgu: UROREC 8 MG 30 CAP.",
+      "last_seen_at": "2026-12-14 17:29:15",
+      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-14",
       "today_searches": 100,
       "today_cart_adds": 76,
-      "today_smart_orders": 66,
+      "today_smart_orders": 67,
       "total_searches": 1850,
       "total_cart_adds": 2836,
-      "total_smart_orders": 35436,
+      "total_smart_orders": 35437,
       "total_days_used": 35,
       "pc_count": 10,
       "devices": {
@@ -1242,22 +1242,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-14 17:28:55",
-          "last_action": "Depo Sorgu: UROREC 8 MG 30 CAP.",
+          "last_seen_at": "2026-12-14 17:29:15",
+          "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-14",
           "today_searches": 94,
           "today_cart_adds": 63,
-          "today_smart_orders": 47,
+          "today_smart_orders": 48,
           "total_searches": 1041,
           "total_cart_adds": 1388,
-          "total_smart_orders": 1652,
+          "total_smart_orders": 1653,
           "total_days_used": 33,
           "recent_actions": [
-            {
-              "t": "2026-12-14 16:49:01",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-14 16:49:18",
               "type": "critical_stock",
@@ -1327,6 +1322,11 @@
               "t": "2026-12-14 17:14:02",
               "type": "search",
               "detail": "Depo Sorgu: UROREC 8 MG 30 CAP."
+            },
+            {
+              "t": "2026-12-14 17:29:15",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ],
           "health": {}
