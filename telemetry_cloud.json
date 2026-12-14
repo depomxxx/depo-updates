@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 08:53:19",
+  "updated_at": "2026-12-14 08:53:51",
   "count": 7,
   "items": [
     {
@@ -1130,15 +1130,15 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-14 08:53:19",
-      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-14 08:53:51",
+      "last_action": "[DESKTOP-OTHNDUE] Canlı MF Sorgulama (35 Ürün)",
       "today_date": "2026-12-14",
       "today_searches": 0,
       "today_cart_adds": 0,
-      "today_smart_orders": 3,
+      "today_smart_orders": 10,
       "total_searches": 1750,
       "total_cart_adds": 2760,
-      "total_smart_orders": 35373,
+      "total_smart_orders": 35380,
       "total_days_used": 35,
       "pc_count": 10,
       "devices": {
@@ -1242,52 +1242,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-14 08:53:19",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-14 08:53:51",
+          "last_action": "Canlı MF Sorgulama (35 Ürün)",
           "today_date": "2026-12-14",
           "today_searches": 0,
           "today_cart_adds": 0,
-          "today_smart_orders": 2,
+          "today_smart_orders": 9,
           "total_searches": 947,
           "total_cart_adds": 1325,
-          "total_smart_orders": 1607,
+          "total_smart_orders": 1614,
           "total_days_used": 33,
           "recent_actions": [
-            {
-              "t": "2026-12-11 12:48:47",
-              "type": "search",
-              "detail": "Depo Sorgu: ELOCON %0.1 30 GR POM."
-            },
-            {
-              "t": "2026-12-11 12:48:56",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-11 12:48:59",
-              "type": "search",
-              "detail": "Depo Sorgu: ENFLUVIR 75 MG 10 CAP."
-            },
-            {
-              "t": "2026-12-11 13:35:05",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-11 13:35:05",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 22 Kalem)"
-            },
-            {
-              "t": "2026-12-11 13:35:09",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-11 13:35:12",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): DELODAY PLUS EFERVESAN TABLE x1"
-            },
             {
               "t": "2026-12-11 13:51:17",
               "type": "critical_stock",
@@ -1327,6 +1292,41 @@
               "t": "2026-12-14 08:53:19",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-14 08:53:19",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 1 Kalem)"
+            },
+            {
+              "t": "2026-12-14 08:53:22",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş Planlama"
+            },
+            {
+              "t": "2026-12-14 08:53:22",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş (TRIA • 5 Kalem)"
+            },
+            {
+              "t": "2026-12-14 08:53:25",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş Planlama"
+            },
+            {
+              "t": "2026-12-14 08:53:28",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş (TRIA • 527 Kalem)"
+            },
+            {
+              "t": "2026-12-14 08:53:29",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-14 08:53:51",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (35 Ürün)"
             }
           ],
           "health": {}
