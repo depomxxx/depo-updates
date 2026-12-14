@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 13:27:47",
+  "updated_at": "2026-12-14 13:25:52",
   "count": 7,
   "items": [
     {
@@ -1127,17 +1127,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-14 13:25:02",
-      "last_action": "[DESKTOP-M530BBB] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-14 13:25:52",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-14",
-      "today_searches": 51,
-      "today_cart_adds": 45,
+      "today_searches": 54,
+      "today_cart_adds": 46,
       "today_smart_orders": 46,
-      "total_searches": 1801,
-      "total_cart_adds": 2805,
+      "total_searches": 1804,
+      "total_cart_adds": 2806,
       "total_smart_orders": 35416,
       "total_days_used": 35,
       "pc_count": 10,
@@ -1242,37 +1242,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-14 13:25:02",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-14 13:25:52",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-14",
-          "today_searches": 45,
-          "today_cart_adds": 32,
+          "today_searches": 48,
+          "today_cart_adds": 33,
           "today_smart_orders": 27,
-          "total_searches": 992,
-          "total_cart_adds": 1357,
+          "total_searches": 995,
+          "total_cart_adds": 1358,
           "total_smart_orders": 1632,
           "total_days_used": 33,
           "recent_actions": [
-            {
-              "t": "2026-12-14 12:09:26",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-14 12:10:10",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-14 12:18:57",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-14 12:18:57",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 28 Kalem)"
-            },
             {
               "t": "2026-12-14 12:27:30",
               "type": "critical_stock",
@@ -1327,6 +1307,26 @@
               "t": "2026-12-14 13:25:02",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-14 13:25:04",
+              "type": "search",
+              "detail": "Depo Sorgu: RABBY D 10 MG 28 TB."
+            },
+            {
+              "t": "2026-12-14 13:25:17",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-14 13:25:18",
+              "type": "search",
+              "detail": "Depo Sorgu: VENTOPIUM PLUS 2.5/0.5 MG 2.5"
+            },
+            {
+              "t": "2026-12-14 13:25:52",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
