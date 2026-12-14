@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 13:26:16",
+  "updated_at": "2026-12-14 13:24:18",
   "count": 7,
   "items": [
     {
@@ -1127,18 +1127,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-14 13:23:31",
-      "last_action": "[DESKTOP-M530BBB] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-14 13:24:18",
+      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-14",
       "today_searches": 46,
       "today_cart_adds": 45,
-      "today_smart_orders": 44,
+      "today_smart_orders": 45,
       "total_searches": 1796,
       "total_cart_adds": 2805,
-      "total_smart_orders": 35414,
+      "total_smart_orders": 35415,
       "total_days_used": 35,
       "pc_count": 10,
       "devices": {
@@ -1242,22 +1242,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-14 13:23:30",
-          "last_action": "Depo Sorgu: RABBY D 10 MG 28 TB.",
+          "last_seen_at": "2026-12-14 13:24:18",
+          "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-14",
           "today_searches": 40,
           "today_cart_adds": 32,
-          "today_smart_orders": 25,
+          "today_smart_orders": 26,
           "total_searches": 987,
           "total_cart_adds": 1357,
-          "total_smart_orders": 1630,
+          "total_smart_orders": 1631,
           "total_days_used": 33,
           "recent_actions": [
-            {
-              "t": "2026-12-14 12:08:21",
-              "type": "search",
-              "detail": "Depo Sorgu: DESYREL 50 MG 30 TB."
-            },
             {
               "t": "2026-12-14 12:08:35",
               "type": "cart",
@@ -1327,6 +1322,11 @@
               "t": "2026-12-14 12:27:49",
               "type": "search",
               "detail": "Depo Sorgu: RABBY D 10 MG 28 TB."
+            },
+            {
+              "t": "2026-12-14 13:24:18",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ],
           "health": {}
