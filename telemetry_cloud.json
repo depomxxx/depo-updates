@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 10:45:06",
+  "updated_at": "2026-12-14 10:45:43",
   "count": 7,
   "items": [
     {
@@ -577,16 +577,16 @@
       "hwid": "F602-A07E-E462",
       "last_pc_name": "elçin",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-14 10:44:16",
-      "last_action": "[elçin] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-14 10:45:43",
+      "last_action": "[elçin] Toplu Sipariş (BOTANIK • 70 Kalem)",
       "today_date": "2026-12-14",
       "today_searches": 2,
       "today_cart_adds": 5,
-      "today_smart_orders": 7,
+      "today_smart_orders": 9,
       "total_searches": 453,
       "total_cart_adds": 855,
       "total_days_used": 17,
-      "total_smart_orders": 4221,
+      "total_smart_orders": 4223,
       "pc_count": 6,
       "devices": {
         "2781-74E7-11C9": {
@@ -613,27 +613,17 @@
           "desk_name": "elçin",
           "local_ip": "192.168.1.50",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-14 10:44:16",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-14 10:45:43",
+          "last_action": "Toplu Sipariş (BOTANIK • 70 Kalem)",
           "today_date": "2026-12-14",
           "today_searches": 2,
           "today_cart_adds": 5,
-          "today_smart_orders": 7,
+          "today_smart_orders": 9,
           "total_searches": 97,
           "total_cart_adds": 56,
-          "total_smart_orders": 1995,
+          "total_smart_orders": 1997,
           "total_days_used": 11,
           "recent_actions": [
-            {
-              "t": "2026-12-11 16:03:26",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-11 16:03:29",
-              "type": "search",
-              "detail": "Depo Sorgu: FORADIL COM FIX 320/9 MCG 60 I"
-            },
             {
               "t": "2026-12-14 08:58:49",
               "type": "critical_stock",
@@ -698,6 +688,16 @@
               "t": "2026-12-14 10:44:16",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-14 10:44:18",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş Planlama"
+            },
+            {
+              "t": "2026-12-14 10:44:18",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş (BOTANIK • 70 Kalem)"
             }
           ],
           "health": {}
