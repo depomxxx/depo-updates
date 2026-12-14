@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 12:07:28",
+  "updated_at": "2026-12-14 12:05:07",
   "count": 7,
   "items": [
     {
@@ -1130,13 +1130,13 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-14 12:04:39",
+      "last_seen_at": "2026-12-14 12:05:07",
       "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-14",
-      "today_searches": 17,
+      "today_searches": 19,
       "today_cart_adds": 24,
       "today_smart_orders": 33,
-      "total_searches": 1767,
+      "total_searches": 1769,
       "total_cart_adds": 2784,
       "total_smart_orders": 35403,
       "total_days_used": 35,
@@ -1242,27 +1242,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-14 12:04:39",
+          "last_seen_at": "2026-12-14 12:05:07",
           "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-14",
-          "today_searches": 15,
+          "today_searches": 17,
           "today_cart_adds": 20,
           "today_smart_orders": 21,
-          "total_searches": 962,
+          "total_searches": 964,
           "total_cart_adds": 1345,
           "total_smart_orders": 1626,
           "total_days_used": 33,
           "recent_actions": [
-            {
-              "t": "2026-12-14 12:02:29",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-14 12:02:34",
-              "type": "search",
-              "detail": "Depo Sorgu: NEPITIN 600 MG 50 FTB *"
-            },
             {
               "t": "2026-12-14 12:03:29",
               "type": "search",
@@ -1325,6 +1315,16 @@
             },
             {
               "t": "2026-12-14 12:04:39",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-14 12:04:42",
+              "type": "search",
+              "detail": "Depo Sorgu: FOLBIOL 5 MG 50 TB."
+            },
+            {
+              "t": "2026-12-14 12:05:07",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
             }
