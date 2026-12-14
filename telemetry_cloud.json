@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 08:35:03",
+  "updated_at": "2026-12-14 08:36:02",
   "count": 7,
   "items": [
     {
@@ -1127,18 +1127,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "B446-9737-94C4",
+      "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-14 08:35:03",
-      "last_action": "Program Açık (Canlı)",
+      "last_seen_at": "2026-12-14 08:36:02",
+      "last_action": "[DESKTOP-M530BBB] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-14",
       "today_searches": 0,
       "today_cart_adds": 0,
-      "today_smart_orders": 0,
+      "today_smart_orders": 1,
       "total_searches": 1750,
       "total_cart_adds": 2760,
-      "total_smart_orders": 35370,
+      "total_smart_orders": 35371,
       "total_days_used": 35,
       "pc_count": 10,
       "devices": {
@@ -1432,7 +1432,7 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-14 08:34:31",
+          "last_seen_at": "2026-12-14 08:36:02",
           "last_action": "Program Açık (Canlı)",
           "today_date": "2026-12-14",
           "today_searches": 0,
@@ -1715,22 +1715,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-14 08:35:03",
-          "last_action": "Program Açık (Canlı)",
+          "last_seen_at": "2026-12-14 08:36:00",
+          "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-14",
           "today_searches": 0,
           "today_cart_adds": 0,
-          "today_smart_orders": 0,
+          "today_smart_orders": 1,
           "total_searches": 284,
           "total_cart_adds": 272,
-          "total_smart_orders": 317,
+          "total_smart_orders": 318,
           "total_days_used": 35,
           "recent_actions": [
-            {
-              "t": "2026-12-12 00:25:02",
-              "type": "search",
-              "detail": "Depo Sorgu: AFERIN 300/2/10 MG 30 CAP *"
-            },
             {
               "t": "2026-12-12 17:52:59",
               "type": "critical_stock",
@@ -1800,6 +1795,11 @@
               "t": "2026-12-12 17:58:33",
               "type": "cart",
               "detail": "Eczatrend Katılım: ZINCFORT 25 MG/5 ML 100 ML SRP x4"
+            },
+            {
+              "t": "2026-12-14 08:35:09",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ],
           "health": {}
