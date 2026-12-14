@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 14:13:23",
+  "updated_at": "2026-12-14 14:11:12",
   "count": 7,
   "items": [
     {
@@ -1130,15 +1130,15 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-14 14:10:48",
-      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-14 14:11:12",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-14",
-      "today_searches": 58,
+      "today_searches": 63,
       "today_cart_adds": 59,
-      "today_smart_orders": 51,
-      "total_searches": 1808,
+      "today_smart_orders": 52,
+      "total_searches": 1813,
       "total_cart_adds": 2819,
-      "total_smart_orders": 35421,
+      "total_smart_orders": 35422,
       "total_days_used": 35,
       "pc_count": 10,
       "devices": {
@@ -1242,47 +1242,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-14 14:10:48",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-14 14:11:12",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-14",
-          "today_searches": 52,
+          "today_searches": 57,
           "today_cart_adds": 46,
-          "today_smart_orders": 32,
-          "total_searches": 999,
+          "today_smart_orders": 33,
+          "total_searches": 1004,
           "total_cart_adds": 1371,
-          "total_smart_orders": 1637,
+          "total_smart_orders": 1638,
           "total_days_used": 33,
           "recent_actions": [
-            {
-              "t": "2026-12-14 13:26:17",
-              "type": "cart",
-              "detail": "Toplu Sepet (ALLIANCE): 3 Kalem"
-            },
-            {
-              "t": "2026-12-14 13:26:19",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-14 13:35:07",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-14 13:35:07",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 35 Kalem)"
-            },
-            {
-              "t": "2026-12-14 13:35:12",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-14 13:35:15",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): BAYBAY DAMLA MELİSA EKSTRESİ x1"
-            },
             {
               "t": "2026-12-14 13:35:20",
               "type": "cart",
@@ -1327,6 +1297,36 @@
               "t": "2026-12-14 14:10:48",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-14 14:10:48",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 40 Kalem)"
+            },
+            {
+              "t": "2026-12-14 14:10:50",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-14 14:10:53",
+              "type": "search",
+              "detail": "Depo Sorgu: BELOGENT %0.05+0.1 30 GR KR."
+            },
+            {
+              "t": "2026-12-14 14:11:03",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-14 14:11:04",
+              "type": "search",
+              "detail": "Depo Sorgu: SNOXX-MET 2.5/1000 MG 60 FTB."
+            },
+            {
+              "t": "2026-12-14 14:11:12",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
