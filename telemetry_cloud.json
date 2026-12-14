@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 13:40:13",
+  "updated_at": "2026-12-14 13:40:19",
   "count": 7,
   "items": [
     {
@@ -1127,18 +1127,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-14 13:40:13",
-      "last_action": "[DESKTOP-M530BBB] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-14 13:40:19",
+      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-14",
       "today_searches": 56,
       "today_cart_adds": 55,
-      "today_smart_orders": 48,
+      "today_smart_orders": 49,
       "total_searches": 1806,
       "total_cart_adds": 2815,
-      "total_smart_orders": 35418,
+      "total_smart_orders": 35419,
       "total_days_used": 35,
       "pc_count": 10,
       "devices": {
@@ -1242,22 +1242,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-14 13:39:43",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-14 13:40:19",
+          "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-14",
           "today_searches": 50,
           "today_cart_adds": 42,
-          "today_smart_orders": 29,
+          "today_smart_orders": 30,
           "total_searches": 997,
           "total_cart_adds": 1367,
-          "total_smart_orders": 1634,
+          "total_smart_orders": 1635,
           "total_days_used": 33,
           "recent_actions": [
-            {
-              "t": "2026-12-14 13:25:04",
-              "type": "search",
-              "detail": "Depo Sorgu: RABBY D 10 MG 28 TB."
-            },
             {
               "t": "2026-12-14 13:25:17",
               "type": "search",
@@ -1327,6 +1322,11 @@
               "t": "2026-12-14 13:35:20",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-14 13:40:19",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ],
           "health": {}
