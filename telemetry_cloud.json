@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 12:09:06",
+  "updated_at": "2026-12-14 12:09:26",
   "count": 7,
   "items": [
     {
@@ -1127,17 +1127,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-14 12:09:06",
-      "last_action": "[DESKTOP-M530BBB] Eczatrend Katılım: LIPITOR 20 MG 30 FTB. x5",
+      "last_seen_at": "2026-12-14 12:09:26",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-14",
       "today_searches": 40,
-      "today_cart_adds": 29,
+      "today_cart_adds": 34,
       "today_smart_orders": 40,
       "total_searches": 1790,
-      "total_cart_adds": 2789,
+      "total_cart_adds": 2794,
       "total_smart_orders": 35410,
       "total_days_used": 35,
       "pc_count": 10,
@@ -1242,42 +1242,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-14 12:08:56",
-          "last_action": "Toplu Sepet (ALLIANCE): 9 Kalem",
+          "last_seen_at": "2026-12-14 12:09:26",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-14",
           "today_searches": 38,
-          "today_cart_adds": 22,
+          "today_cart_adds": 27,
           "today_smart_orders": 21,
           "total_searches": 985,
-          "total_cart_adds": 1347,
+          "total_cart_adds": 1352,
           "total_smart_orders": 1626,
           "total_days_used": 33,
           "recent_actions": [
-            {
-              "t": "2026-12-14 12:06:09",
-              "type": "search",
-              "detail": "Depo Sorgu: VENEGIS XR 150 MG 28 CAP."
-            },
-            {
-              "t": "2026-12-14 12:06:23",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-14 12:06:25",
-              "type": "search",
-              "detail": "Depo Sorgu: BILAXTEN 20 MG 20 TB."
-            },
-            {
-              "t": "2026-12-14 12:06:32",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-14 12:06:34",
-              "type": "search",
-              "detail": "Depo Sorgu: BELOC ZOK 50 MG 20 FTB."
-            },
             {
               "t": "2026-12-14 12:07:27",
               "type": "search",
@@ -1327,6 +1302,31 @@
               "t": "2026-12-14 12:08:56",
               "type": "cart",
               "detail": "Toplu Sepet (ALLIANCE): 9 Kalem"
+            },
+            {
+              "t": "2026-12-14 12:08:57",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-14 12:08:59",
+              "type": "cart",
+              "detail": "Toplu Sepet (SELCUK): 1 Kalem"
+            },
+            {
+              "t": "2026-12-14 12:09:01",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-14 12:09:05",
+              "type": "cart",
+              "detail": "Toplu Sepet (ISKOOP): 2 Kalem"
+            },
+            {
+              "t": "2026-12-14 12:09:26",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
