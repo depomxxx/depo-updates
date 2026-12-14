@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 10:08:44",
+  "updated_at": "2026-12-14 10:10:06",
   "count": 7,
   "items": [
     {
@@ -577,13 +577,13 @@
       "hwid": "F602-A07E-E462",
       "last_pc_name": "elçin",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-14 10:08:37",
-      "last_action": "[elçin] Depo Fiyat Sorgulama",
+      "last_seen_at": "2026-12-14 10:10:06",
+      "last_action": "[elçin] Depo Sorgu: MATOFIN XR 500 MG 100 TB.",
       "today_date": "2026-12-14",
-      "today_searches": 1,
+      "today_searches": 2,
       "today_cart_adds": 0,
       "today_smart_orders": 3,
-      "total_searches": 452,
+      "total_searches": 453,
       "total_cart_adds": 850,
       "total_days_used": 17,
       "total_smart_orders": 4217,
@@ -613,22 +613,17 @@
           "desk_name": "elçin",
           "local_ip": "192.168.1.50",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-14 10:08:37",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-14 10:10:06",
+          "last_action": "Depo Sorgu: MATOFIN XR 500 MG 100 TB.",
           "today_date": "2026-12-14",
-          "today_searches": 1,
+          "today_searches": 2,
           "today_cart_adds": 0,
           "today_smart_orders": 3,
-          "total_searches": 96,
+          "total_searches": 97,
           "total_cart_adds": 51,
           "total_smart_orders": 1991,
           "total_days_used": 11,
           "recent_actions": [
-            {
-              "t": "2026-12-11 13:32:50",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-11 13:32:52",
               "type": "search",
@@ -698,6 +693,11 @@
               "t": "2026-12-14 10:08:37",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-14 10:08:40",
+              "type": "search",
+              "detail": "Depo Sorgu: MATOFIN XR 500 MG 100 TB."
             }
           ],
           "health": {}
