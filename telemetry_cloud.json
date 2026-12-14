@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 17:15:43",
+  "updated_at": "2026-12-14 17:18:35",
   "count": 7,
   "items": [
     {
@@ -2355,11 +2355,11 @@
       "hwid": "4F8E-903D-4844",
       "last_pc_name": "DESKTOP-T4EAUS3",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-14 17:18:08",
+      "last_seen_at": "2026-12-14 17:18:35",
       "last_action": "[DESKTOP-T4EAUS3] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-14",
       "today_searches": 8,
-      "today_cart_adds": 25,
+      "today_cart_adds": 26,
       "today_smart_orders": 39,
       "total_searches": 307,
       "total_cart_adds": 998,
@@ -2447,22 +2447,17 @@
           "desk_name": "DESKTOP-T4EAUS3",
           "local_ip": "192.168.1.41",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-14 17:18:08",
+          "last_seen_at": "2026-12-14 17:18:35",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-14",
           "today_searches": 8,
-          "today_cart_adds": 25,
+          "today_cart_adds": 26,
           "today_smart_orders": 39,
           "total_searches": 203,
           "total_cart_adds": 684,
           "total_smart_orders": 612,
           "total_days_used": 23,
           "recent_actions": [
-            {
-              "t": "2026-12-14 16:42:20",
-              "type": "search",
-              "detail": "Depo Sorgu: SERUMEX 10ML KULAK DAMLASI BUŞON YUMUŞ"
-            },
             {
               "t": "2026-12-14 16:42:27",
               "type": "cart",
@@ -2530,6 +2525,11 @@
             },
             {
               "t": "2026-12-14 17:16:32",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-14 17:18:35",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
