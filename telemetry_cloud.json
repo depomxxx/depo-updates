@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 15:55:45",
+  "updated_at": "2026-12-14 15:56:07",
   "count": 7,
   "items": [
     {
@@ -1130,13 +1130,13 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-14 15:55:45",
+      "last_seen_at": "2026-12-14 15:56:07",
       "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-14",
-      "today_searches": 73,
+      "today_searches": 75,
       "today_cart_adds": 63,
       "today_smart_orders": 56,
-      "total_searches": 1823,
+      "total_searches": 1825,
       "total_cart_adds": 2823,
       "total_smart_orders": 35426,
       "total_days_used": 35,
@@ -1242,27 +1242,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-14 15:55:45",
+          "last_seen_at": "2026-12-14 15:56:07",
           "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-14",
-          "today_searches": 67,
+          "today_searches": 69,
           "today_cart_adds": 50,
           "today_smart_orders": 37,
-          "total_searches": 1014,
+          "total_searches": 1016,
           "total_cart_adds": 1375,
           "total_smart_orders": 1642,
           "total_days_used": 33,
           "recent_actions": [
-            {
-              "t": "2026-12-14 14:11:27",
-              "type": "cart",
-              "detail": "Toplu Sepet (ALLIANCE): 3 Kalem"
-            },
-            {
-              "t": "2026-12-14 14:11:30",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-14 15:15:42",
               "type": "critical_stock",
@@ -1325,6 +1315,16 @@
             },
             {
               "t": "2026-12-14 15:55:45",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-14 15:55:48",
+              "type": "search",
+              "detail": "Depo Sorgu: PIYELOSEPTYL 100 MG 30 TB."
+            },
+            {
+              "t": "2026-12-14 15:56:07",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
             }
