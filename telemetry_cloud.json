@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 16:44:59",
+  "updated_at": "2026-12-14 16:46:04",
   "count": 7,
   "items": [
     {
@@ -1130,15 +1130,15 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-14 16:44:59",
-      "last_action": "[DESKTOP-OTHNDUE] Depo Sorgu: COVERSYL 5 MG 30 FTB.",
+      "last_seen_at": "2026-12-14 16:46:04",
+      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-14",
       "today_searches": 84,
       "today_cart_adds": 66,
-      "today_smart_orders": 58,
+      "today_smart_orders": 59,
       "total_searches": 1834,
       "total_cart_adds": 2826,
-      "total_smart_orders": 35428,
+      "total_smart_orders": 35429,
       "total_days_used": 35,
       "pc_count": 10,
       "devices": {
@@ -1242,22 +1242,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-14 16:44:59",
-          "last_action": "Depo Sorgu: COVERSYL 5 MG 30 FTB.",
+          "last_seen_at": "2026-12-14 16:46:04",
+          "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-14",
           "today_searches": 78,
           "today_cart_adds": 53,
-          "today_smart_orders": 39,
+          "today_smart_orders": 40,
           "total_searches": 1025,
           "total_cart_adds": 1378,
-          "total_smart_orders": 1644,
+          "total_smart_orders": 1645,
           "total_days_used": 33,
           "recent_actions": [
-            {
-              "t": "2026-12-14 15:56:07",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-14 15:56:10",
               "type": "search",
@@ -1327,6 +1322,11 @@
               "t": "2026-12-14 16:12:56",
               "type": "search",
               "detail": "Depo Sorgu: COVERSYL 5 MG 30 FTB."
+            },
+            {
+              "t": "2026-12-14 16:46:04",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ],
           "health": {}
