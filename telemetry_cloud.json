@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 14:11:12",
+  "updated_at": "2026-12-14 14:11:30",
   "count": 7,
   "items": [
     {
@@ -1130,14 +1130,14 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-14 14:11:12",
-      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
+      "last_seen_at": "2026-12-14 14:11:30",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-14",
-      "today_searches": 63,
-      "today_cart_adds": 59,
+      "today_searches": 64,
+      "today_cart_adds": 62,
       "today_smart_orders": 52,
-      "total_searches": 1813,
-      "total_cart_adds": 2819,
+      "total_searches": 1814,
+      "total_cart_adds": 2822,
       "total_smart_orders": 35422,
       "total_days_used": 35,
       "pc_count": 10,
@@ -1242,37 +1242,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-14 14:11:12",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-14 14:11:30",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-14",
-          "today_searches": 57,
-          "today_cart_adds": 46,
+          "today_searches": 58,
+          "today_cart_adds": 49,
           "today_smart_orders": 33,
-          "total_searches": 1004,
-          "total_cart_adds": 1371,
+          "total_searches": 1005,
+          "total_cart_adds": 1374,
           "total_smart_orders": 1638,
           "total_days_used": 33,
           "recent_actions": [
-            {
-              "t": "2026-12-14 13:35:20",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-14 13:40:19",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-14 13:40:19",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 37 Kalem)"
-            },
-            {
-              "t": "2026-12-14 13:40:20",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-14 13:40:23",
               "type": "search",
@@ -1327,6 +1307,26 @@
               "t": "2026-12-14 14:11:12",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-14 14:11:13",
+              "type": "search",
+              "detail": "Depo Sorgu: SNOXX-MET 2.5/1000 MG 60 FTB."
+            },
+            {
+              "t": "2026-12-14 14:11:20",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-14 14:11:27",
+              "type": "cart",
+              "detail": "Toplu Sepet (ALLIANCE): 3 Kalem"
+            },
+            {
+              "t": "2026-12-14 14:11:30",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
