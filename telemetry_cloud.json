@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 16:40:52",
+  "updated_at": "2026-12-14 16:43:44",
   "count": 7,
   "items": [
     {
@@ -2355,11 +2355,11 @@
       "hwid": "4F8E-903D-4844",
       "last_pc_name": "DESKTOP-T4EAUS3",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-14 16:42:18",
-      "last_action": "[DESKTOP-T4EAUS3] Depo Fiyat Sorgulama",
+      "last_seen_at": "2026-12-14 16:43:44",
+      "last_action": "[DESKTOP-T4EAUS3] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-14",
-      "today_searches": 7,
-      "today_cart_adds": 11,
+      "today_searches": 8,
+      "today_cart_adds": 15,
       "today_smart_orders": 32,
       "total_searches": 307,
       "total_cart_adds": 998,
@@ -2447,27 +2447,17 @@
           "desk_name": "DESKTOP-T4EAUS3",
           "local_ip": "192.168.1.41",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-14 16:42:18",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-14 16:43:44",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-14",
-          "today_searches": 7,
-          "today_cart_adds": 11,
+          "today_searches": 8,
+          "today_cart_adds": 15,
           "today_smart_orders": 32,
           "total_searches": 203,
           "total_cart_adds": 684,
           "total_smart_orders": 612,
           "total_days_used": 23,
           "recent_actions": [
-            {
-              "t": "2026-12-14 12:10:44",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-14 12:10:47",
-              "type": "search",
-              "detail": "Depo Sorgu: PROGESTAN 200 MG 30 CAP."
-            },
             {
               "t": "2026-12-14 12:10:54",
               "type": "cart",
@@ -2532,6 +2522,16 @@
               "t": "2026-12-14 16:42:18",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-14 16:42:20",
+              "type": "search",
+              "detail": "Depo Sorgu: SERUMEX 10ML KULAK DAMLASI BUŞON YUMUŞ"
+            },
+            {
+              "t": "2026-12-14 16:42:27",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
