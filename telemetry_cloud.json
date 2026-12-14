@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 10:48:08",
+  "updated_at": "2026-12-14 10:48:51",
   "count": 7,
   "items": [
     {
@@ -577,16 +577,16 @@
       "hwid": "F602-A07E-E462",
       "last_pc_name": "elçin",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-14 10:47:48",
-      "last_action": "[elçin] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-14 10:48:51",
+      "last_action": "[elçin] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-14",
       "today_searches": 2,
-      "today_cart_adds": 5,
-      "today_smart_orders": 10,
+      "today_cart_adds": 6,
+      "today_smart_orders": 16,
       "total_searches": 453,
-      "total_cart_adds": 855,
+      "total_cart_adds": 856,
       "total_days_used": 17,
-      "total_smart_orders": 4224,
+      "total_smart_orders": 4230,
       "pc_count": 6,
       "devices": {
         "2781-74E7-11C9": {
@@ -613,52 +613,17 @@
           "desk_name": "elçin",
           "local_ip": "192.168.1.50",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-14 10:47:48",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-14 10:48:51",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-14",
           "today_searches": 2,
-          "today_cart_adds": 5,
-          "today_smart_orders": 10,
+          "today_cart_adds": 6,
+          "today_smart_orders": 16,
           "total_searches": 97,
-          "total_cart_adds": 56,
-          "total_smart_orders": 1998,
+          "total_cart_adds": 57,
+          "total_smart_orders": 2004,
           "total_days_used": 11,
           "recent_actions": [
-            {
-              "t": "2026-12-14 08:58:49",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-14 08:59:14",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (7 Ürün)"
-            },
-            {
-              "t": "2026-12-14 10:08:37",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-14 10:08:40",
-              "type": "search",
-              "detail": "Depo Sorgu: MATOFIN XR 500 MG 100 TB."
-            },
-            {
-              "t": "2026-12-14 10:42:44",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-14 10:42:47",
-              "type": "cart",
-              "detail": "Toplu Sepet (ALLIANCE): 1 Kalem"
-            },
-            {
-              "t": "2026-12-14 10:42:47",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş Planlama"
-            },
             {
               "t": "2026-12-14 10:42:48",
               "type": "smart_order",
@@ -698,6 +663,41 @@
               "t": "2026-12-14 10:47:48",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-14 10:47:48",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-14 10:47:52",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (3 Ürün)"
+            },
+            {
+              "t": "2026-12-14 10:47:56",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-14 10:47:56",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (BOTANIK • 29 Kalem)"
+            },
+            {
+              "t": "2026-12-14 10:47:56",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-14 10:47:59",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (1 Ürün)"
+            },
+            {
+              "t": "2026-12-14 10:48:51",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
