@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 15:56:07",
+  "updated_at": "2026-12-14 15:56:26",
   "count": 7,
   "items": [
     {
@@ -1130,13 +1130,13 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-14 15:56:07",
-      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
+      "last_seen_at": "2026-12-14 15:56:26",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Sorgu: DYNABAC 250 MG 10 TB",
       "today_date": "2026-12-14",
-      "today_searches": 75,
+      "today_searches": 78,
       "today_cart_adds": 63,
       "today_smart_orders": 56,
-      "total_searches": 1825,
+      "total_searches": 1828,
       "total_cart_adds": 2823,
       "total_smart_orders": 35426,
       "total_days_used": 35,
@@ -1242,32 +1242,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-14 15:56:07",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-14 15:56:26",
+          "last_action": "Depo Sorgu: DYNABAC 250 MG 10 TB",
           "today_date": "2026-12-14",
-          "today_searches": 69,
+          "today_searches": 72,
           "today_cart_adds": 50,
           "today_smart_orders": 37,
-          "total_searches": 1016,
+          "total_searches": 1019,
           "total_cart_adds": 1375,
           "total_smart_orders": 1642,
           "total_days_used": 33,
           "recent_actions": [
-            {
-              "t": "2026-12-14 15:15:42",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-14 15:15:42",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 45 Kalem)"
-            },
-            {
-              "t": "2026-12-14 15:53:30",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-12-14 15:53:30",
               "type": "critical_stock",
@@ -1327,6 +1312,21 @@
               "t": "2026-12-14 15:56:07",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-14 15:56:10",
+              "type": "search",
+              "detail": "Depo Sorgu: RICUS 1 MG 20 FTB."
+            },
+            {
+              "t": "2026-12-14 15:56:25",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-14 15:56:26",
+              "type": "search",
+              "detail": "Depo Sorgu: DYNABAC 250 MG 10 TB"
             }
           ],
           "health": {}
