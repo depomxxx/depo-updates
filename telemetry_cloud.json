@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 09:54:10",
+  "updated_at": "2026-12-14 09:54:29",
   "count": 7,
   "items": [
     {
@@ -1130,14 +1130,14 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-14 09:54:10",
+      "last_seen_at": "2026-12-14 09:54:29",
       "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-14",
       "today_searches": 0,
-      "today_cart_adds": 1,
+      "today_cart_adds": 5,
       "today_smart_orders": 12,
       "total_searches": 1750,
-      "total_cart_adds": 2761,
+      "total_cart_adds": 2765,
       "total_smart_orders": 35382,
       "total_days_used": 35,
       "pc_count": 10,
@@ -1242,37 +1242,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-14 09:54:10",
+          "last_seen_at": "2026-12-14 09:54:29",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-14",
           "today_searches": 0,
-          "today_cart_adds": 1,
+          "today_cart_adds": 5,
           "today_smart_orders": 11,
           "total_searches": 947,
-          "total_cart_adds": 1326,
+          "total_cart_adds": 1330,
           "total_smart_orders": 1616,
           "total_days_used": 33,
           "recent_actions": [
-            {
-              "t": "2026-12-11 14:07:39",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 22 Kalem)"
-            },
-            {
-              "t": "2026-12-11 14:12:40",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-11 14:12:40",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 23 Kalem)"
-            },
-            {
-              "t": "2026-12-14 08:52:35",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-12-14 08:53:19",
               "type": "critical_stock",
@@ -1325,6 +1305,26 @@
             },
             {
               "t": "2026-12-14 09:54:10",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-14 09:54:12",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): LULIZOL %1 KREM x1"
+            },
+            {
+              "t": "2026-12-14 09:54:17",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-14 09:54:19",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): ZESTAT AĞIZDA DAĞILAN TABLET x2"
+            },
+            {
+              "t": "2026-12-14 09:54:29",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
