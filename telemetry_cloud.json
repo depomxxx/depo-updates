@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 13:05:03",
+  "updated_at": "2026-12-14 13:02:39",
   "count": 7,
   "items": [
     {
@@ -1130,14 +1130,14 @@
       "hwid": "D719-CEB2-1542",
       "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-14 13:02:17",
+      "last_seen_at": "2026-12-14 13:02:39",
       "last_action": "[DESKTOP-M530BBB] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-14",
-      "today_searches": 44,
-      "today_cart_adds": 43,
+      "today_searches": 46,
+      "today_cart_adds": 44,
       "today_smart_orders": 44,
-      "total_searches": 1794,
-      "total_cart_adds": 2803,
+      "total_searches": 1796,
+      "total_cart_adds": 2804,
       "total_smart_orders": 35414,
       "total_days_used": 35,
       "pc_count": 10,
@@ -1715,32 +1715,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-14 13:02:17",
+          "last_seen_at": "2026-12-14 13:02:39",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-14",
-          "today_searches": 2,
-          "today_cart_adds": 7,
+          "today_searches": 4,
+          "today_cart_adds": 8,
           "today_smart_orders": 8,
-          "total_searches": 286,
-          "total_cart_adds": 279,
+          "total_searches": 288,
+          "total_cart_adds": 280,
           "total_smart_orders": 325,
           "total_days_used": 35,
           "recent_actions": [
-            {
-              "t": "2026-12-14 12:05:28",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-14 12:05:30",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-14 12:05:46",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-12-14 12:05:46",
               "type": "mf_resolve",
@@ -1798,6 +1783,21 @@
             },
             {
               "t": "2026-12-14 12:38:51",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-14 13:02:27",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-14 13:02:34",
+              "type": "search",
+              "detail": "Depo Sorgu: IBURAMIN COLD 100/15/1 MG 100"
+            },
+            {
+              "t": "2026-12-14 13:02:39",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
