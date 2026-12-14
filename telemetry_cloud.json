@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 13:40:31",
+  "updated_at": "2026-12-14 13:40:37",
   "count": 7,
   "items": [
     {
@@ -1130,15 +1130,15 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-14 13:40:19",
-      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-14 13:40:37",
+      "last_action": "[DESKTOP-OTHNDUE] Toplu Sepet (ALLIANCE): 2 Kalem",
       "today_date": "2026-12-14",
-      "today_searches": 56,
-      "today_cart_adds": 55,
-      "today_smart_orders": 49,
-      "total_searches": 1806,
-      "total_cart_adds": 2815,
-      "total_smart_orders": 35419,
+      "today_searches": 58,
+      "today_cart_adds": 57,
+      "today_smart_orders": 50,
+      "total_searches": 1808,
+      "total_cart_adds": 2817,
+      "total_smart_orders": 35420,
       "total_days_used": 35,
       "pc_count": 10,
       "devices": {
@@ -1242,42 +1242,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-14 13:40:19",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-14 13:40:37",
+          "last_action": "Toplu Sepet (ALLIANCE): 2 Kalem",
           "today_date": "2026-12-14",
-          "today_searches": 50,
-          "today_cart_adds": 42,
-          "today_smart_orders": 30,
-          "total_searches": 997,
-          "total_cart_adds": 1367,
-          "total_smart_orders": 1635,
+          "today_searches": 52,
+          "today_cart_adds": 44,
+          "today_smart_orders": 31,
+          "total_searches": 999,
+          "total_cart_adds": 1369,
+          "total_smart_orders": 1636,
           "total_days_used": 33,
           "recent_actions": [
-            {
-              "t": "2026-12-14 13:25:17",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-14 13:25:18",
-              "type": "search",
-              "detail": "Depo Sorgu: VENTOPIUM PLUS 2.5/0.5 MG 2.5"
-            },
-            {
-              "t": "2026-12-14 13:25:52",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-14 13:25:54",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): VENTOPIUM PLUS 05 MG/2.5 20 x10"
-            },
-            {
-              "t": "2026-12-14 13:26:01",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-14 13:26:05",
               "type": "search",
@@ -1327,6 +1302,31 @@
               "t": "2026-12-14 13:40:19",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-14 13:40:19",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 37 Kalem)"
+            },
+            {
+              "t": "2026-12-14 13:40:20",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-14 13:40:23",
+              "type": "search",
+              "detail": "Depo Sorgu: QUANTAVIR 0.5 MG 30 FTB."
+            },
+            {
+              "t": "2026-12-14 13:40:32",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-14 13:40:37",
+              "type": "cart",
+              "detail": "Toplu Sepet (ALLIANCE): 2 Kalem"
             }
           ],
           "health": {}
