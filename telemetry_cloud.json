@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 16:47:24",
+  "updated_at": "2026-12-14 16:47:55",
   "count": 7,
   "items": [
     {
@@ -1130,13 +1130,13 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-14 16:47:24",
-      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları Yenileme (TRIA • 66 Kalem)",
+      "last_seen_at": "2026-12-14 16:47:55",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-14",
-      "today_searches": 84,
+      "today_searches": 87,
       "today_cart_adds": 66,
       "today_smart_orders": 60,
-      "total_searches": 1834,
+      "total_searches": 1837,
       "total_cart_adds": 2826,
       "total_smart_orders": 35430,
       "total_days_used": 35,
@@ -1242,32 +1242,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-14 16:47:24",
-          "last_action": "Günün Çıkışları Yenileme (TRIA • 66 Kalem)",
+          "last_seen_at": "2026-12-14 16:47:55",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-14",
-          "today_searches": 78,
+          "today_searches": 81,
           "today_cart_adds": 53,
           "today_smart_orders": 41,
-          "total_searches": 1025,
+          "total_searches": 1028,
           "total_cart_adds": 1378,
           "total_smart_orders": 1646,
           "total_days_used": 33,
           "recent_actions": [
-            {
-              "t": "2026-12-14 15:56:25",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-14 15:56:26",
-              "type": "search",
-              "detail": "Depo Sorgu: DYNABAC 250 MG 10 TB"
-            },
-            {
-              "t": "2026-12-14 15:56:36",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-14 15:56:38",
               "type": "search",
@@ -1327,6 +1312,21 @@
               "t": "2026-12-14 16:46:04",
               "type": "critical_stock",
               "detail": "Günün Çıkışları Yenileme (TRIA • 66 Kalem)"
+            },
+            {
+              "t": "2026-12-14 16:47:36",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-14 16:47:39",
+              "type": "search",
+              "detail": "Depo Sorgu: MOXIDEXA %0.5+0.1 5 ML GOZ GT"
+            },
+            {
+              "t": "2026-12-14 16:47:55",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
