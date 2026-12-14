@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 12:08:59",
+  "updated_at": "2026-12-14 12:06:32",
   "count": 7,
   "items": [
     {
@@ -1127,16 +1127,16 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-14 12:06:28",
-      "last_action": "[DESKTOP-M530BBB] Eczatrend Katılım: POLİVİT ŞURUP 100ml şişe/kutu x3",
+      "last_seen_at": "2026-12-14 12:06:32",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-14",
-      "today_searches": 27,
+      "today_searches": 31,
       "today_cart_adds": 25,
       "today_smart_orders": 40,
-      "total_searches": 1777,
+      "total_searches": 1781,
       "total_cart_adds": 2785,
       "total_smart_orders": 35410,
       "total_days_used": 35,
@@ -1242,37 +1242,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-14 12:06:08",
+          "last_seen_at": "2026-12-14 12:06:32",
           "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-14",
-          "today_searches": 25,
+          "today_searches": 29,
           "today_cart_adds": 20,
           "today_smart_orders": 21,
-          "total_searches": 972,
+          "total_searches": 976,
           "total_cart_adds": 1345,
           "total_smart_orders": 1626,
           "total_days_used": 33,
           "recent_actions": [
-            {
-              "t": "2026-12-14 12:04:14",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-14 12:04:16",
-              "type": "search",
-              "detail": "Depo Sorgu: NAPROSYN PLUS %10+5 50 GR JEL"
-            },
-            {
-              "t": "2026-12-14 12:04:23",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-14 12:04:25",
-              "type": "search",
-              "detail": "Depo Sorgu: SECITA 10 MG 28 FTB"
-            },
             {
               "t": "2026-12-14 12:04:39",
               "type": "search",
@@ -1325,6 +1305,26 @@
             },
             {
               "t": "2026-12-14 12:06:08",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-14 12:06:09",
+              "type": "search",
+              "detail": "Depo Sorgu: VENEGIS XR 150 MG 28 CAP."
+            },
+            {
+              "t": "2026-12-14 12:06:23",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-14 12:06:25",
+              "type": "search",
+              "detail": "Depo Sorgu: BILAXTEN 20 MG 20 TB."
+            },
+            {
+              "t": "2026-12-14 12:06:32",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
             }
