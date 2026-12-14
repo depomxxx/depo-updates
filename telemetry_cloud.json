@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 10:51:33",
+  "updated_at": "2026-12-14 10:49:15",
   "count": 7,
   "items": [
     {
@@ -577,14 +577,14 @@
       "hwid": "F602-A07E-E462",
       "last_pc_name": "elçin",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-14 10:48:51",
-      "last_action": "[elçin] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-14 10:49:15",
+      "last_action": "[elçin] Toplu Sepet (ISKOOP): 4 Kalem",
       "today_date": "2026-12-14",
       "today_searches": 2,
-      "today_cart_adds": 6,
+      "today_cart_adds": 7,
       "today_smart_orders": 16,
       "total_searches": 453,
-      "total_cart_adds": 856,
+      "total_cart_adds": 857,
       "total_days_used": 17,
       "total_smart_orders": 4230,
       "pc_count": 6,
@@ -613,22 +613,17 @@
           "desk_name": "elçin",
           "local_ip": "192.168.1.50",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-14 10:48:51",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-14 10:49:15",
+          "last_action": "Toplu Sepet (ISKOOP): 4 Kalem",
           "today_date": "2026-12-14",
           "today_searches": 2,
-          "today_cart_adds": 6,
+          "today_cart_adds": 7,
           "today_smart_orders": 16,
           "total_searches": 97,
-          "total_cart_adds": 57,
+          "total_cart_adds": 58,
           "total_smart_orders": 2004,
           "total_days_used": 11,
           "recent_actions": [
-            {
-              "t": "2026-12-14 10:42:48",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş (BOTANIK • 70 Kalem)"
-            },
             {
               "t": "2026-12-14 10:42:48",
               "type": "mf_resolve",
@@ -698,6 +693,11 @@
               "t": "2026-12-14 10:48:51",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-14 10:49:15",
+              "type": "cart",
+              "detail": "Toplu Sepet (ISKOOP): 4 Kalem"
             }
           ],
           "health": {}
