@@ -1,11 +1,11 @@
 {
-  "version": "1.9.27",
+  "version": "1.9.28",
   "app_name": "Farma Radar",
-  "release_date": "2026-12-04 12:24:08",
+  "release_date": "2026-12-14 11:26:15",
   "mandatory": true,
-  "download_url": "https://raw.githubusercontent.com/depomxxx/depo-updates/main/update_v1.9.27.zip?t=1796376249",
+  "download_url": "https://raw.githubusercontent.com/depomxxx/depo-updates/main/update_v1.9.28.zip?t=1797236776",
   "sha256": "",
-  "package_sha256": "0cd68b9f42c39d37e395dd00030ce15aadc56518d81f32bbe66e2986aa75e758",
-  "size_kb": 1025.1,
-  "changelog": "v1.9.27: Toplu Sipariş sıralama seçeneklerine seçilen periyottaki (Bugün / 7 Gün / 30 Gün / 6 Ay / Tükenenler) toplam Satış Tutarına göre sıralama (Satış Fiyatı × Periyot Satış Adedi, örn. 5.000 ₺ × 4 = 20.000 ₺) eklendi; üst araç çubuğuna tek tıkla \"💰 Satış Tutarı ↓/↑\" hızlı sıralama butonu, sıralama menüsüne Yüksek→Düşük / Düşük→Yüksek seçenekleri ve tabloya dönem satış adedi + toplam satış tutarını (₺) gösteren tıklanabilir \"Satış ₺\" sütunu eklendi (Botanik, TRIA & TEBEOS tam uyumlu)."
+  "package_sha256": "fb014fe2178f15b31c57be7f2d603c74c0175547faa6be91673bee2470c2e99a",
+  "size_kb": 1031.8,
+  "changelog": "v1.9.28: Tüm eczane bilgisayarlarında %100 birebir aynı Yok Listesi ve Stoğa Girenler senkronizasyonu! Botanik (EdaYokListesi), TRIA (TBL_EDA_YOK_LISTESI) ve TEBEOS (eda_yok_listesi) için ortak merkezi Yok Listesi tablosu kuruldu; Stoğa Girenler (depoda bulunan ürünler) artık yerel JSON yerine tüm ağ bilgisayarlarında anlık paylaşılır. Deterministik sıralama, Türkçe İ/I uyumlu silme/temizleme (zombi kayıt koruması) ve yok_hash ile 10 saniye içinde otomatik ağ eşitlemesi eklendi."
 }
