@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 12:08:51",
+  "updated_at": "2026-12-14 12:08:56",
   "count": 7,
   "items": [
     {
@@ -1127,17 +1127,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-14 12:08:51",
-      "last_action": "[DESKTOP-5PFFU5S] Canlı MF Sorgulama (1 Ürün)",
+      "last_seen_at": "2026-12-14 12:08:56",
+      "last_action": "[DESKTOP-OTHNDUE] Toplu Sepet (ALLIANCE): 9 Kalem",
       "today_date": "2026-12-14",
-      "today_searches": 39,
-      "today_cart_adds": 27,
+      "today_searches": 40,
+      "today_cart_adds": 29,
       "today_smart_orders": 40,
-      "total_searches": 1789,
-      "total_cart_adds": 2787,
+      "total_searches": 1790,
+      "total_cart_adds": 2789,
       "total_smart_orders": 35410,
       "total_days_used": 35,
       "pc_count": 10,
@@ -1242,32 +1242,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-14 12:08:18",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-14 12:08:56",
+          "last_action": "Toplu Sepet (ALLIANCE): 9 Kalem",
           "today_date": "2026-12-14",
-          "today_searches": 37,
-          "today_cart_adds": 20,
+          "today_searches": 38,
+          "today_cart_adds": 22,
           "today_smart_orders": 21,
-          "total_searches": 984,
-          "total_cart_adds": 1345,
+          "total_searches": 985,
+          "total_cart_adds": 1347,
           "total_smart_orders": 1626,
           "total_days_used": 33,
           "recent_actions": [
-            {
-              "t": "2026-12-14 12:05:37",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-14 12:05:39",
-              "type": "search",
-              "detail": "Depo Sorgu: VENEGIS XR 37.5 MG 28 CAP."
-            },
-            {
-              "t": "2026-12-14 12:06:08",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-14 12:06:09",
               "type": "search",
@@ -1327,6 +1312,21 @@
               "t": "2026-12-14 12:08:18",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-14 12:08:21",
+              "type": "search",
+              "detail": "Depo Sorgu: DESYREL 50 MG 30 TB."
+            },
+            {
+              "t": "2026-12-14 12:08:35",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-14 12:08:56",
+              "type": "cart",
+              "detail": "Toplu Sepet (ALLIANCE): 9 Kalem"
             }
           ],
           "health": {}
