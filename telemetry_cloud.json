@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 17:37:45",
+  "updated_at": "2026-12-14 17:38:01",
   "count": 7,
   "items": [
     {
@@ -1130,15 +1130,15 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-14 17:36:31",
+      "last_seen_at": "2026-12-14 17:38:01",
       "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları Yenileme (TRIA • 68 Kalem)",
       "today_date": "2026-12-14",
       "today_searches": 100,
       "today_cart_adds": 76,
-      "today_smart_orders": 68,
+      "today_smart_orders": 74,
       "total_searches": 1850,
       "total_cart_adds": 2836,
-      "total_smart_orders": 35438,
+      "total_smart_orders": 35444,
       "total_days_used": 35,
       "pc_count": 10,
       "devices": {
@@ -1242,7 +1242,7 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-14 17:36:31",
+          "last_seen_at": "2026-12-14 17:38:01",
           "last_action": "Günün Çıkışları Yenileme (TRIA • 68 Kalem)",
           "today_date": "2026-12-14",
           "today_searches": 94,
@@ -1526,48 +1526,18 @@
           "pc_name": "DESKTOP-6KFO8IF",
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
-          "app_version": "1.9.24",
-          "last_seen_at": "2026-11-30 18:00:40",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
-          "today_date": "2026-11-30",
+          "app_version": "1.9.28",
+          "last_seen_at": "2026-12-14 17:37:45",
+          "last_action": "Canlı MF Taraması",
+          "today_date": "2026-12-14",
           "today_searches": 0,
-          "today_cart_adds": 4,
-          "today_smart_orders": 5,
+          "today_cart_adds": 0,
+          "today_smart_orders": 6,
           "total_searches": 38,
           "total_cart_adds": 101,
-          "total_smart_orders": 191,
-          "total_days_used": 16,
+          "total_smart_orders": 197,
+          "total_days_used": 17,
           "recent_actions": [
-            {
-              "t": "2026-11-24 12:09:36",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-11-24 12:09:53",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (23 Ürün)"
-            },
-            {
-              "t": "2026-11-24 12:10:23",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-11-24 12:10:34",
-              "type": "cart",
-              "detail": "Toplu Sepet (ALLIANCE): 5 Kalem"
-            },
-            {
-              "t": "2026-11-24 12:30:03",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-11-24 12:30:03",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-11-24 12:30:05",
               "type": "mf_resolve",
@@ -1612,6 +1582,36 @@
               "t": "2026-11-30 11:21:08",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-14 17:37:07",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-14 17:37:07",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-14 17:37:17",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-14 17:37:17",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-14 17:37:45",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (30 Ürün)"
+            },
+            {
+              "t": "2026-12-14 17:37:45",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
             }
           ]
         },
