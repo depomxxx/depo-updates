@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 16:16:09",
+  "updated_at": "2026-12-14 16:14:10",
   "count": 7,
   "items": [
     {
@@ -1130,15 +1130,15 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-14 16:12:41",
-      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-14 16:14:10",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Sorgu: COVERSYL 5 MG 30 FTB.",
       "today_date": "2026-12-14",
-      "today_searches": 80,
+      "today_searches": 84,
       "today_cart_adds": 66,
-      "today_smart_orders": 57,
-      "total_searches": 1830,
+      "today_smart_orders": 58,
+      "total_searches": 1834,
       "total_cart_adds": 2826,
-      "total_smart_orders": 35427,
+      "total_smart_orders": 35428,
       "total_days_used": 35,
       "pc_count": 10,
       "devices": {
@@ -1242,42 +1242,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-14 16:12:41",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-14 16:14:10",
+          "last_action": "Depo Sorgu: COVERSYL 5 MG 30 FTB.",
           "today_date": "2026-12-14",
-          "today_searches": 74,
+          "today_searches": 78,
           "today_cart_adds": 53,
-          "today_smart_orders": 38,
-          "total_searches": 1021,
+          "today_smart_orders": 39,
+          "total_searches": 1025,
           "total_cart_adds": 1378,
-          "total_smart_orders": 1643,
+          "total_smart_orders": 1644,
           "total_days_used": 33,
           "recent_actions": [
-            {
-              "t": "2026-12-14 15:54:59",
-              "type": "search",
-              "detail": "Depo Sorgu: KLAMOKS BID 200 MG 100 ML SUSP"
-            },
-            {
-              "t": "2026-12-14 15:55:27",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-14 15:55:30",
-              "type": "search",
-              "detail": "Depo Sorgu: SANELOC 50 MG 30 TB"
-            },
-            {
-              "t": "2026-12-14 15:55:45",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-14 15:55:48",
-              "type": "search",
-              "detail": "Depo Sorgu: PIYELOSEPTYL 100 MG 30 TB."
-            },
             {
               "t": "2026-12-14 15:56:07",
               "type": "search",
@@ -1327,6 +1302,31 @@
               "t": "2026-12-14 16:12:41",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-14 16:12:41",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 59 Kalem)"
+            },
+            {
+              "t": "2026-12-14 16:12:47",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-14 16:12:51",
+              "type": "search",
+              "detail": "Depo Sorgu: TEBOKAN INTENS 120 MG 30 FTB."
+            },
+            {
+              "t": "2026-12-14 16:12:55",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-14 16:12:56",
+              "type": "search",
+              "detail": "Depo Sorgu: COVERSYL 5 MG 30 FTB."
             }
           ],
           "health": {}
