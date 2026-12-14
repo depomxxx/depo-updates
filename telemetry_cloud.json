@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 17:16:32",
+  "updated_at": "2026-12-14 17:15:17",
   "count": 7,
   "items": [
     {
@@ -1130,13 +1130,13 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-14 17:13:46",
-      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
+      "last_seen_at": "2026-12-14 17:15:17",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Sorgu: UROREC 8 MG 30 CAP.",
       "today_date": "2026-12-14",
-      "today_searches": 97,
+      "today_searches": 100,
       "today_cart_adds": 76,
       "today_smart_orders": 66,
-      "total_searches": 1847,
+      "total_searches": 1850,
       "total_cart_adds": 2836,
       "total_smart_orders": 35436,
       "total_days_used": 35,
@@ -1242,32 +1242,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-14 17:13:46",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-14 17:15:17",
+          "last_action": "Depo Sorgu: UROREC 8 MG 30 CAP.",
           "today_date": "2026-12-14",
-          "today_searches": 91,
+          "today_searches": 94,
           "today_cart_adds": 63,
           "today_smart_orders": 47,
-          "total_searches": 1038,
+          "total_searches": 1041,
           "total_cart_adds": 1388,
           "total_smart_orders": 1652,
           "total_days_used": 33,
           "recent_actions": [
-            {
-              "t": "2026-12-14 16:48:54",
-              "type": "cart",
-              "detail": "Toplu Sepet (ALLIANCE): 1 Kalem"
-            },
-            {
-              "t": "2026-12-14 16:48:55",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-14 16:48:58",
-              "type": "cart",
-              "detail": "Toplu Sepet (ISKOOP): 1 Kalem"
-            },
             {
               "t": "2026-12-14 16:49:01",
               "type": "cart",
@@ -1327,6 +1312,21 @@
               "t": "2026-12-14 17:13:46",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-14 17:13:48",
+              "type": "search",
+              "detail": "Depo Sorgu: MAXIMUS 100 MG 15 TB."
+            },
+            {
+              "t": "2026-12-14 17:14:01",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-14 17:14:02",
+              "type": "search",
+              "detail": "Depo Sorgu: UROREC 8 MG 30 CAP."
             }
           ],
           "health": {}
