@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 12:02:47",
+  "updated_at": "2026-12-14 12:05:49",
   "count": 7,
   "items": [
     {
@@ -2355,12 +2355,12 @@
       "hwid": "4F8E-903D-4844",
       "last_pc_name": "DESKTOP-T4EAUS3",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-14 12:04:20",
-      "last_action": "[DESKTOP-T4EAUS3] Günün Çıkışları Yenileme (BOTANIK • 42 Kalem)",
+      "last_seen_at": "2026-12-14 12:05:49",
+      "last_action": "[DESKTOP-T4EAUS3] Canlı MF Sorgulama (27 Ürün)",
       "today_date": "2026-12-14",
       "today_searches": 2,
       "today_cart_adds": 5,
-      "today_smart_orders": 25,
+      "today_smart_orders": 26,
       "total_searches": 307,
       "total_cart_adds": 998,
       "total_days_used": 23,
@@ -2447,22 +2447,17 @@
           "desk_name": "DESKTOP-T4EAUS3",
           "local_ip": "192.168.1.41",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-14 12:04:20",
-          "last_action": "Günün Çıkışları Yenileme (BOTANIK • 42 Kalem)",
+          "last_seen_at": "2026-12-14 12:05:49",
+          "last_action": "Canlı MF Sorgulama (27 Ürün)",
           "today_date": "2026-12-14",
           "today_searches": 2,
           "today_cart_adds": 5,
-          "today_smart_orders": 25,
+          "today_smart_orders": 26,
           "total_searches": 203,
           "total_cart_adds": 684,
           "total_smart_orders": 612,
           "total_days_used": 23,
           "recent_actions": [
-            {
-              "t": "2026-12-14 11:29:32",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-14 11:29:37",
               "type": "mf_resolve",
@@ -2532,6 +2527,11 @@
               "t": "2026-12-14 12:04:20",
               "type": "critical_stock",
               "detail": "Günün Çıkışları Yenileme (BOTANIK • 42 Kalem)"
+            },
+            {
+              "t": "2026-12-14 12:04:35",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (27 Ürün)"
             }
           ],
           "health": {}
