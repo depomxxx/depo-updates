@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 17:36:57",
+  "updated_at": "2026-12-14 17:37:01",
   "count": 7,
   "items": [
     {
@@ -8,24 +8,24 @@
       "pharmacist_name": "GAMZE ASLAN",
       "phone": "05344064108",
       "city": "SAMSUN/ATAKUM",
-      "gln_no": "8680001134861",
+      "gln_no": "8680001000000",
       "otomasyon": "TRIA",
       "plan": "PRO_YILLIK",
       "expires_at": "2027-10-24",
       "status": "AKTIF",
-      "hwid": "E4F7-229A-BABD",
-      "last_pc_name": "ChagriBeg",
-      "app_version": "1.9.27",
-      "last_seen_at": "2026-12-12 04:33:34",
-      "last_action": "Program Açık (Canlı)",
-      "today_date": "2026-12-12",
-      "today_searches": 0,
-      "today_cart_adds": 0,
-      "today_smart_orders": 0,
-      "total_searches": 622,
-      "total_cart_adds": 1157,
-      "total_smart_orders": 1847,
-      "total_days_used": 27,
+      "hwid": "E6B1-5698-273E",
+      "last_pc_name": "DESKTOP-6KFO8IF",
+      "app_version": "1.9.24",
+      "last_seen_at": "2026-12-14 17:37:01",
+      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları Yenileme (TRIA • 68 Kalem)",
+      "today_date": "2026-12-14",
+      "today_searches": 94,
+      "today_cart_adds": 63,
+      "today_smart_orders": 49,
+      "total_searches": 1196,
+      "total_cart_adds": 1670,
+      "total_smart_orders": 2369,
+      "total_days_used": 33,
       "pc_count": 3,
       "devices": {
         "E6B1-5698-273E": {
@@ -34,16 +34,16 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.24",
-          "last_seen_at": "2026-11-30 18:00:40",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
-          "today_date": "2026-11-30",
+          "last_seen_at": "2026-12-14 17:37:01",
+          "last_action": "Program Açık (Canlı)",
+          "today_date": "2026-12-14",
           "today_searches": 0,
-          "today_cart_adds": 4,
-          "today_smart_orders": 5,
+          "today_cart_adds": 0,
+          "today_smart_orders": 0,
           "total_searches": 38,
           "total_cart_adds": 101,
           "total_smart_orders": 191,
-          "total_days_used": 16,
+          "total_days_used": 17,
           "recent_actions": [
             {
               "t": "2026-11-24 12:09:36",
@@ -128,92 +128,92 @@
           "pc_name": "DESKTOP-OTHNDUE",
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
-          "app_version": "1.9.24",
-          "last_seen_at": "2026-11-30 18:00:09",
-          "last_action": "Sepete Ekle (ALLIANCE): ECOPIRIN PROTECT 81 MG 30 TB x5",
-          "today_date": "2026-11-30",
-          "today_searches": 170,
-          "today_cart_adds": 175,
-          "today_smart_orders": 72,
-          "total_searches": 467,
-          "total_cart_adds": 875,
-          "total_smart_orders": 1132,
-          "total_days_used": 22,
+          "app_version": "1.9.28",
+          "last_seen_at": "2026-12-14 17:36:43",
+          "last_action": "Günün Çıkışları Yenileme (TRIA • 68 Kalem)",
+          "today_date": "2026-12-14",
+          "today_searches": 94,
+          "today_cart_adds": 63,
+          "today_smart_orders": 49,
+          "total_searches": 1041,
+          "total_cart_adds": 1388,
+          "total_smart_orders": 1654,
+          "total_days_used": 33,
           "recent_actions": [
             {
-              "t": "2026-11-30 17:10:48",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
+              "t": "2026-12-14 16:49:18",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 67 Kalem)"
             },
             {
-              "t": "2026-11-30 17:10:51",
-              "type": "search",
-              "detail": "Depo Sorgu: SELECTRA 25 MG 28 FTB."
+              "t": "2026-12-14 16:49:29",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             },
             {
-              "t": "2026-11-30 17:10:57",
+              "t": "2026-12-14 16:49:29",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 67 Kalem)"
+            },
+            {
+              "t": "2026-12-14 16:49:36",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             },
             {
-              "t": "2026-11-30 17:11:09",
+              "t": "2026-12-14 16:49:36",
               "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
+              "detail": "Sepete Ekle (SELCUK): AZEKAZ 137 MCG + 50 MCG BURU x1"
             },
             {
-              "t": "2026-11-30 17:11:17",
-              "type": "cart",
-              "detail": "Sepete Ekle (ISKOOP): SELECTRA 25 MG 28 TABLET x4"
+              "t": "2026-12-14 17:13:06",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             },
             {
-              "t": "2026-11-30 17:11:29",
+              "t": "2026-12-14 17:13:06",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 66 Kalem)"
+            },
+            {
+              "t": "2026-12-14 17:13:09",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
             },
             {
-              "t": "2026-11-30 17:11:32",
+              "t": "2026-12-14 17:13:12",
               "type": "search",
-              "detail": "Depo Sorgu: PANTO 40 MG 28 TB."
+              "detail": "Depo Sorgu: UROREC 8 MG 30 CAP."
             },
             {
-              "t": "2026-11-30 17:11:53",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-11-30 17:11:57",
-              "type": "search",
-              "detail": "Depo Sorgu: REXAPIN 2.5 MG 28 TB"
-            },
-            {
-              "t": "2026-11-30 17:12:05",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-11-30 17:12:07",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): REXAPIN 2.5 MG 28 TB x4"
-            },
-            {
-              "t": "2026-11-30 17:12:39",
+              "t": "2026-12-14 17:13:46",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
             },
             {
-              "t": "2026-11-30 17:12:42",
+              "t": "2026-12-14 17:13:48",
               "type": "search",
-              "detail": "Depo Sorgu: ECOPIRIN PRO 81 MG 30 TB."
+              "detail": "Depo Sorgu: MAXIMUS 100 MG 15 TB."
             },
             {
-              "t": "2026-11-30 17:12:58",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
+              "t": "2026-12-14 17:14:01",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             },
             {
-              "t": "2026-11-30 17:13:00",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): ECOPIRIN PROTECT 81 MG 30 TB x5"
+              "t": "2026-12-14 17:14:02",
+              "type": "search",
+              "detail": "Depo Sorgu: UROREC 8 MG 30 CAP."
+            },
+            {
+              "t": "2026-12-14 17:29:15",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-14 17:29:15",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 68 Kalem)"
             }
           ]
         },
