@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 16:49:18",
+  "updated_at": "2026-12-14 16:49:36",
   "count": 7,
   "items": [
     {
@@ -1130,15 +1130,15 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-14 16:49:18",
-      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-14 16:49:36",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ekle (SELCUK): AZEKAZ 137 MCG + 50 MCG BURU x1",
       "today_date": "2026-12-14",
       "today_searches": 94,
-      "today_cart_adds": 74,
-      "today_smart_orders": 61,
+      "today_cart_adds": 76,
+      "today_smart_orders": 64,
       "total_searches": 1844,
-      "total_cart_adds": 2834,
-      "total_smart_orders": 35431,
+      "total_cart_adds": 2836,
+      "total_smart_orders": 35434,
       "total_days_used": 35,
       "pc_count": 10,
       "devices": {
@@ -1242,42 +1242,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-14 16:49:18",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-14 16:49:36",
+          "last_action": "Sepete Ekle (SELCUK): AZEKAZ 137 MCG + 50 MCG BURU x1",
           "today_date": "2026-12-14",
           "today_searches": 88,
-          "today_cart_adds": 61,
-          "today_smart_orders": 42,
+          "today_cart_adds": 63,
+          "today_smart_orders": 45,
           "total_searches": 1035,
-          "total_cart_adds": 1386,
-          "total_smart_orders": 1647,
+          "total_cart_adds": 1388,
+          "total_smart_orders": 1650,
           "total_days_used": 33,
           "recent_actions": [
-            {
-              "t": "2026-12-14 16:47:39",
-              "type": "search",
-              "detail": "Depo Sorgu: MOXIDEXA %0.5+0.1 5 ML GOZ GT"
-            },
-            {
-              "t": "2026-12-14 16:47:55",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-14 16:47:56",
-              "type": "search",
-              "detail": "Depo Sorgu: PARKYN 0.250 MG 100 TB."
-            },
-            {
-              "t": "2026-12-14 16:48:18",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-14 16:48:19",
-              "type": "search",
-              "detail": "Depo Sorgu: AKAVITAL MULTİVİTAMİN 500ML"
-            },
             {
               "t": "2026-12-14 16:48:28",
               "type": "search",
@@ -1327,6 +1302,31 @@
               "t": "2026-12-14 16:49:18",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-14 16:49:18",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 67 Kalem)"
+            },
+            {
+              "t": "2026-12-14 16:49:29",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-14 16:49:29",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 67 Kalem)"
+            },
+            {
+              "t": "2026-12-14 16:49:36",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-14 16:49:36",
+              "type": "cart",
+              "detail": "Sepete Ekle (SELCUK): AZEKAZ 137 MCG + 50 MCG BURU x1"
             }
           ],
           "health": {}
