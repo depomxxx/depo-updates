@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 12:18:39",
+  "updated_at": "2026-12-14 12:18:57",
   "count": 7,
   "items": [
     {
@@ -1127,18 +1127,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-14 12:18:20",
-      "last_action": "[DESKTOP-M530BBB] Eczatrend Katılım: LIPITOR 20 MG 30 FTB. x5",
+      "last_seen_at": "2026-12-14 12:18:57",
+      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-14",
       "today_searches": 40,
       "today_cart_adds": 39,
-      "today_smart_orders": 40,
+      "today_smart_orders": 41,
       "total_searches": 1790,
       "total_cart_adds": 2799,
-      "total_smart_orders": 35410,
+      "total_smart_orders": 35411,
       "total_days_used": 35,
       "pc_count": 10,
       "devices": {
@@ -1242,22 +1242,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-14 12:18:19",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-14 12:18:57",
+          "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-14",
           "today_searches": 38,
           "today_cart_adds": 32,
-          "today_smart_orders": 21,
+          "today_smart_orders": 22,
           "total_searches": 985,
           "total_cart_adds": 1357,
-          "total_smart_orders": 1626,
+          "total_smart_orders": 1627,
           "total_days_used": 33,
           "recent_actions": [
-            {
-              "t": "2026-12-14 12:07:31",
-              "type": "search",
-              "detail": "Depo Sorgu: FOLBIOL 5 MG 50 TB."
-            },
             {
               "t": "2026-12-14 12:07:44",
               "type": "search",
@@ -1327,6 +1322,11 @@
               "t": "2026-12-14 12:10:10",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-14 12:18:57",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ],
           "health": {}
