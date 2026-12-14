@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 13:26:12",
+  "updated_at": "2026-12-14 13:26:17",
   "count": 7,
   "items": [
     {
@@ -1127,17 +1127,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-14 13:26:12",
-      "last_action": "[DESKTOP-5PFFU5S] Canlı MF Sorgulama (1 Ürün)",
+      "last_seen_at": "2026-12-14 13:26:17",
+      "last_action": "[DESKTOP-OTHNDUE] Toplu Sepet (ALLIANCE): 3 Kalem",
       "today_date": "2026-12-14",
-      "today_searches": 54,
-      "today_cart_adds": 46,
+      "today_searches": 56,
+      "today_cart_adds": 49,
       "today_smart_orders": 46,
-      "total_searches": 1804,
-      "total_cart_adds": 2806,
+      "total_searches": 1806,
+      "total_cart_adds": 2809,
       "total_smart_orders": 35416,
       "total_days_used": 35,
       "pc_count": 10,
@@ -1242,42 +1242,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-14 13:25:52",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-14 13:26:17",
+          "last_action": "Toplu Sepet (ALLIANCE): 3 Kalem",
           "today_date": "2026-12-14",
-          "today_searches": 48,
-          "today_cart_adds": 33,
+          "today_searches": 50,
+          "today_cart_adds": 36,
           "today_smart_orders": 27,
-          "total_searches": 995,
-          "total_cart_adds": 1358,
+          "total_searches": 997,
+          "total_cart_adds": 1361,
           "total_smart_orders": 1632,
           "total_days_used": 33,
           "recent_actions": [
-            {
-              "t": "2026-12-14 12:27:30",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-14 12:27:30",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 32 Kalem)"
-            },
-            {
-              "t": "2026-12-14 12:27:36",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-14 12:27:49",
-              "type": "search",
-              "detail": "Depo Sorgu: RABBY D 10 MG 28 TB."
-            },
-            {
-              "t": "2026-12-14 13:24:18",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-12-14 13:24:18",
               "type": "critical_stock",
@@ -1327,6 +1302,31 @@
               "t": "2026-12-14 13:25:52",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-14 13:25:54",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): VENTOPIUM PLUS 05 MG/2.5 20 x10"
+            },
+            {
+              "t": "2026-12-14 13:26:01",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-14 13:26:05",
+              "type": "search",
+              "detail": "Depo Sorgu: BELHALER 50/500 MCG 60 DOZ"
+            },
+            {
+              "t": "2026-12-14 13:26:09",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-14 13:26:17",
+              "type": "cart",
+              "detail": "Toplu Sepet (ALLIANCE): 3 Kalem"
             }
           ],
           "health": {}
