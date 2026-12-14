@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 12:06:09",
+  "updated_at": "2026-12-14 12:06:28",
   "count": 7,
   "items": [
     {
@@ -1130,15 +1130,15 @@
       "hwid": "D719-CEB2-1542",
       "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-14 12:06:09",
-      "last_action": "[DESKTOP-M530BBB] Canlı MF Sorgulama (30 Ürün)",
+      "last_seen_at": "2026-12-14 12:06:28",
+      "last_action": "[DESKTOP-M530BBB] Eczatrend Katılım: POLİVİT ŞURUP 100ml şişe/kutu x3",
       "today_date": "2026-12-14",
       "today_searches": 27,
-      "today_cart_adds": 24,
-      "today_smart_orders": 38,
+      "today_cart_adds": 25,
+      "today_smart_orders": 40,
       "total_searches": 1777,
-      "total_cart_adds": 2784,
-      "total_smart_orders": 35408,
+      "total_cart_adds": 2785,
+      "total_smart_orders": 35410,
       "total_days_used": 35,
       "pc_count": 10,
       "devices": {
@@ -1432,7 +1432,7 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-14 12:05:49",
+          "last_seen_at": "2026-12-14 12:06:10",
           "last_action": "Canlı MF Sorgulama (1 Ürün)",
           "today_date": "2026-12-14",
           "today_searches": 2,
@@ -1715,32 +1715,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-14 12:06:09",
-          "last_action": "Canlı MF Sorgulama (30 Ürün)",
+          "last_seen_at": "2026-12-14 12:06:28",
+          "last_action": "Eczatrend Katılım: POLİVİT ŞURUP 100ml şişe/kutu x3",
           "today_date": "2026-12-14",
           "today_searches": 0,
-          "today_cart_adds": 0,
-          "today_smart_orders": 6,
+          "today_cart_adds": 1,
+          "today_smart_orders": 8,
           "total_searches": 284,
-          "total_cart_adds": 272,
-          "total_smart_orders": 323,
+          "total_cart_adds": 273,
+          "total_smart_orders": 325,
           "total_days_used": 35,
           "recent_actions": [
-            {
-              "t": "2026-12-12 17:53:46",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-12 17:54:05",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (30 Ürün)"
-            },
-            {
-              "t": "2026-12-12 17:54:06",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-12 17:54:22",
               "type": "mf_resolve",
@@ -1800,6 +1785,21 @@
               "t": "2026-12-14 12:06:09",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (30 Ürün)"
+            },
+            {
+              "t": "2026-12-14 12:06:09",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-14 12:06:26",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (23 Ürün)"
+            },
+            {
+              "t": "2026-12-14 12:06:28",
+              "type": "cart",
+              "detail": "Eczatrend Katılım: POLİVİT ŞURUP 100ml şişe/kutu x3"
             }
           ],
           "health": {}
