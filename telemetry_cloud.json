@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 09:54:29",
+  "updated_at": "2026-12-14 09:54:47",
   "count": 7,
   "items": [
     {
@@ -1130,14 +1130,14 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.27",
-      "last_seen_at": "2026-12-14 09:54:29",
+      "last_seen_at": "2026-12-14 09:54:47",
       "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-14",
       "today_searches": 0,
-      "today_cart_adds": 5,
+      "today_cart_adds": 10,
       "today_smart_orders": 12,
       "total_searches": 1750,
-      "total_cart_adds": 2765,
+      "total_cart_adds": 2770,
       "total_smart_orders": 35382,
       "total_days_used": 35,
       "pc_count": 10,
@@ -1242,27 +1242,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.27",
-          "last_seen_at": "2026-12-14 09:54:29",
+          "last_seen_at": "2026-12-14 09:54:47",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-14",
           "today_searches": 0,
-          "today_cart_adds": 5,
+          "today_cart_adds": 10,
           "today_smart_orders": 11,
           "total_searches": 947,
-          "total_cart_adds": 1330,
+          "total_cart_adds": 1335,
           "total_smart_orders": 1616,
           "total_days_used": 33,
           "recent_actions": [
-            {
-              "t": "2026-12-14 08:53:19",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-14 08:53:19",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 1 Kalem)"
-            },
             {
               "t": "2026-12-14 08:53:22",
               "type": "smart_order",
@@ -1325,6 +1315,16 @@
             },
             {
               "t": "2026-12-14 09:54:29",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-14 09:54:31",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): GRİNTUSS PEDİATRİK ÖKSÜRÜK Ş x1"
+            },
+            {
+              "t": "2026-12-14 09:54:35",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
