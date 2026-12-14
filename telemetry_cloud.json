@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 12:02:11",
+  "updated_at": "2026-12-14 12:02:29",
   "count": 7,
   "items": [
     {
@@ -1130,15 +1130,15 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-14 12:02:11",
-      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-14 12:02:29",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-14",
-      "today_searches": 2,
+      "today_searches": 3,
       "today_cart_adds": 24,
-      "today_smart_orders": 32,
-      "total_searches": 1752,
+      "today_smart_orders": 33,
+      "total_searches": 1753,
       "total_cart_adds": 2784,
-      "total_smart_orders": 35402,
+      "total_smart_orders": 35403,
       "total_days_used": 35,
       "pc_count": 10,
       "devices": {
@@ -1242,27 +1242,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-14 12:02:11",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-14 12:02:29",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-14",
-          "today_searches": 0,
+          "today_searches": 1,
           "today_cart_adds": 20,
-          "today_smart_orders": 20,
-          "total_searches": 947,
+          "today_smart_orders": 21,
+          "total_searches": 948,
           "total_cart_adds": 1345,
-          "total_smart_orders": 1625,
+          "total_smart_orders": 1626,
           "total_days_used": 33,
           "recent_actions": [
-            {
-              "t": "2026-12-14 10:12:50",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-14 10:13:11",
-              "type": "cart",
-              "detail": "Toplu Sepet (ALLIANCE): 8 Kalem"
-            },
             {
               "t": "2026-12-14 10:13:12",
               "type": "smart_order",
@@ -1327,6 +1317,16 @@
               "t": "2026-12-14 12:02:11",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-14 12:02:11",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 28 Kalem)"
+            },
+            {
+              "t": "2026-12-14 12:02:29",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
