@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 16:48:58",
+  "updated_at": "2026-12-14 16:49:18",
   "count": 7,
   "items": [
     {
@@ -1130,15 +1130,15 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-14 16:48:58",
-      "last_action": "[DESKTOP-OTHNDUE] Toplu Sepet (ISKOOP): 1 Kalem",
+      "last_seen_at": "2026-12-14 16:49:18",
+      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-14",
       "today_searches": 94,
-      "today_cart_adds": 70,
-      "today_smart_orders": 60,
+      "today_cart_adds": 74,
+      "today_smart_orders": 61,
       "total_searches": 1844,
-      "total_cart_adds": 2830,
-      "total_smart_orders": 35430,
+      "total_cart_adds": 2834,
+      "total_smart_orders": 35431,
       "total_days_used": 35,
       "pc_count": 10,
       "devices": {
@@ -1242,27 +1242,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-14 16:48:58",
-          "last_action": "Toplu Sepet (ISKOOP): 1 Kalem",
+          "last_seen_at": "2026-12-14 16:49:18",
+          "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-14",
           "today_searches": 88,
-          "today_cart_adds": 57,
-          "today_smart_orders": 41,
+          "today_cart_adds": 61,
+          "today_smart_orders": 42,
           "total_searches": 1035,
-          "total_cart_adds": 1382,
-          "total_smart_orders": 1646,
+          "total_cart_adds": 1386,
+          "total_smart_orders": 1647,
           "total_days_used": 33,
           "recent_actions": [
-            {
-              "t": "2026-12-14 16:46:04",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 66 Kalem)"
-            },
-            {
-              "t": "2026-12-14 16:47:36",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-14 16:47:39",
               "type": "search",
@@ -1327,6 +1317,16 @@
               "t": "2026-12-14 16:48:58",
               "type": "cart",
               "detail": "Toplu Sepet (ISKOOP): 1 Kalem"
+            },
+            {
+              "t": "2026-12-14 16:49:01",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-14 16:49:18",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ],
           "health": {}
