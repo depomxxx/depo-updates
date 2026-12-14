@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 12:12:29",
+  "updated_at": "2026-12-14 12:10:10",
   "count": 7,
   "items": [
     {
@@ -1130,14 +1130,14 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-14 12:09:26",
+      "last_seen_at": "2026-12-14 12:10:10",
       "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-14",
       "today_searches": 40,
-      "today_cart_adds": 34,
+      "today_cart_adds": 36,
       "today_smart_orders": 40,
       "total_searches": 1790,
-      "total_cart_adds": 2794,
+      "total_cart_adds": 2796,
       "total_smart_orders": 35410,
       "total_days_used": 35,
       "pc_count": 10,
@@ -1242,22 +1242,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-14 12:09:26",
+          "last_seen_at": "2026-12-14 12:10:10",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-14",
           "today_searches": 38,
-          "today_cart_adds": 27,
+          "today_cart_adds": 29,
           "today_smart_orders": 21,
           "total_searches": 985,
-          "total_cart_adds": 1352,
+          "total_cart_adds": 1354,
           "total_smart_orders": 1626,
           "total_days_used": 33,
           "recent_actions": [
-            {
-              "t": "2026-12-14 12:07:27",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-14 12:07:31",
               "type": "search",
@@ -1325,6 +1320,11 @@
             },
             {
               "t": "2026-12-14 12:09:26",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-14 12:10:10",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
