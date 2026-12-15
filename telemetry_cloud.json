@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 11:17:59",
+  "updated_at": "2026-12-15 11:19:00",
   "count": 7,
   "items": [
     {
@@ -1127,17 +1127,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-15 11:17:59",
-      "last_action": "[DESKTOP-5PFFU5S] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-15 11:19:00",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ekle (ALLIANCE): ATARAX 25 MG.30 FILM TB. x2",
       "today_date": "2026-12-15",
       "today_searches": 10,
-      "today_cart_adds": 24,
+      "today_cart_adds": 29,
       "today_smart_orders": 27,
       "total_searches": 1860,
-      "total_cart_adds": 2862,
+      "total_cart_adds": 2867,
       "total_smart_orders": 35478,
       "total_days_used": 36,
       "pc_count": 10,
@@ -1242,42 +1242,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-15 11:17:17",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-15 11:19:00",
+          "last_action": "Sepete Ekle (ALLIANCE): ATARAX 25 MG.30 FILM TB. x2",
           "today_date": "2026-12-15",
           "today_searches": 4,
-          "today_cart_adds": 15,
+          "today_cart_adds": 20,
           "today_smart_orders": 25,
           "total_searches": 1045,
-          "total_cart_adds": 1403,
+          "total_cart_adds": 1408,
           "total_smart_orders": 1679,
           "total_days_used": 34,
           "recent_actions": [
-            {
-              "t": "2026-12-15 09:34:48",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-15 09:34:53",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-15 09:58:08",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-15 10:04:27",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-15 10:35:53",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-12-15 10:35:53",
               "type": "critical_stock",
@@ -1327,6 +1302,31 @@
               "t": "2026-12-15 11:17:17",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-15 11:17:19",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): KLAMOKS-BID 1000 MG 10 TB x20"
+            },
+            {
+              "t": "2026-12-15 11:17:24",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-15 11:17:27",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): KENACORT-A IM RET. 40 MG 1 A x2"
+            },
+            {
+              "t": "2026-12-15 11:17:28",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-15 11:17:29",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): ATARAX 25 MG.30 FILM TB. x2"
             }
           ],
           "health": {}
