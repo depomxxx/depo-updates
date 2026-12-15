@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 10:24:21",
+  "updated_at": "2026-12-15 10:24:45",
   "count": 7,
   "items": [
     {
@@ -1130,15 +1130,15 @@
       "hwid": "B446-9737-94C4",
       "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-15 10:24:20",
-      "last_action": "[DESKTOP-M530BBB] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-15 10:24:45",
+      "last_action": "[DESKTOP-5PFFU5S] Depo Sorgu: CALCITRON 2 MCG 1 ML 25 AMP.",
       "today_date": "2026-12-15",
-      "today_searches": 2,
+      "today_searches": 4,
       "today_cart_adds": 14,
-      "today_smart_orders": 22,
-      "total_searches": 1852,
+      "today_smart_orders": 23,
+      "total_searches": 1854,
       "total_cart_adds": 2852,
-      "total_smart_orders": 35473,
+      "total_smart_orders": 35474,
       "total_days_used": 36,
       "pc_count": 10,
       "devices": {
@@ -1432,32 +1432,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-15 10:24:20",
-          "last_action": "Program Açık (Canlı)",
+          "last_seen_at": "2026-12-15 10:24:45",
+          "last_action": "Depo Sorgu: CALCITRON 2 MCG 1 ML 25 AMP.",
           "today_date": "2026-12-15",
-          "today_searches": 0,
+          "today_searches": 2,
           "today_cart_adds": 0,
-          "today_smart_orders": 0,
-          "total_searches": 176,
+          "today_smart_orders": 1,
+          "total_searches": 178,
           "total_cart_adds": 770,
-          "total_smart_orders": 424,
+          "total_smart_orders": 425,
           "total_days_used": 25,
           "recent_actions": [
-            {
-              "t": "2026-12-14 11:03:53",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-14 11:03:55",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-14 11:04:03",
-              "type": "search",
-              "detail": "Depo Sorgu: ANSIOX 0.5 MG 30 TB **"
-            },
             {
               "t": "2026-12-14 11:04:08",
               "type": "cart",
@@ -1517,6 +1502,21 @@
               "t": "2026-12-14 11:28:10",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (1 Ürün)"
+            },
+            {
+              "t": "2026-12-15 10:24:24",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-15 10:24:35",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-15 10:24:45",
+              "type": "search",
+              "detail": "Depo Sorgu: CALCITRON 2 MCG 1 ML 25 AMP."
             }
           ],
           "health": {}
@@ -1715,7 +1715,7 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-15 10:24:03",
+          "last_seen_at": "2026-12-15 10:24:28",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-15",
           "today_searches": 2,
