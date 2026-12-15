@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 15:35:23",
+  "updated_at": "2026-12-15 15:35:35",
   "count": 7,
   "items": [
     {
@@ -1127,17 +1127,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-15 15:35:23",
-      "last_action": "[DESKTOP-M530BBB] Canlı MF Sorgulama (9 Ürün)",
+      "last_seen_at": "2026-12-15 15:35:35",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-15",
       "today_searches": 44,
-      "today_cart_adds": 47,
+      "today_cart_adds": 50,
       "today_smart_orders": 76,
       "total_searches": 1894,
-      "total_cart_adds": 2885,
+      "total_cart_adds": 2888,
       "total_smart_orders": 35527,
       "total_days_used": 36,
       "pc_count": 10,
@@ -1242,32 +1242,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-15 15:35:16",
-          "last_action": "Depo Sorgu: BENEDAY 250/250/1/300 MG 50 TB",
+          "last_seen_at": "2026-12-15 15:35:35",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-15",
           "today_searches": 36,
-          "today_cart_adds": 38,
+          "today_cart_adds": 41,
           "today_smart_orders": 71,
           "total_searches": 1077,
-          "total_cart_adds": 1426,
+          "total_cart_adds": 1429,
           "total_smart_orders": 1725,
           "total_days_used": 34,
           "recent_actions": [
-            {
-              "t": "2026-12-15 14:46:34",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 30 Kalem)"
-            },
-            {
-              "t": "2026-12-15 14:46:38",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-15 14:46:49",
-              "type": "search",
-              "detail": "Depo Sorgu: INFLACORT 0.25 MG 2 ML 20 FLK."
-            },
             {
               "t": "2026-12-15 14:48:25",
               "type": "critical_stock",
@@ -1327,6 +1312,21 @@
               "t": "2026-12-15 15:35:16",
               "type": "search",
               "detail": "Depo Sorgu: BENEDAY 250/250/1/300 MG 50 TB"
+            },
+            {
+              "t": "2026-12-15 15:35:31",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-15 15:35:33",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): BENEDAY ENTERİK KAPLI TABLET x1"
+            },
+            {
+              "t": "2026-12-15 15:35:35",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
