@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 11:15:14",
+  "updated_at": "2026-12-15 11:15:38",
   "count": 7,
   "items": [
     {
@@ -1130,15 +1130,15 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-15 11:15:14",
-      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları Yenileme (TRIA • 3 Kalem)",
+      "last_seen_at": "2026-12-15 11:15:38",
+      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-15",
       "today_searches": 6,
       "today_cart_adds": 21,
-      "today_smart_orders": 25,
+      "today_smart_orders": 26,
       "total_searches": 1856,
       "total_cart_adds": 2859,
-      "total_smart_orders": 35476,
+      "total_smart_orders": 35477,
       "total_days_used": 36,
       "pc_count": 10,
       "devices": {
@@ -1242,22 +1242,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-15 11:15:14",
-          "last_action": "Günün Çıkışları Yenileme (TRIA • 3 Kalem)",
+          "last_seen_at": "2026-12-15 11:15:38",
+          "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-15",
           "today_searches": 0,
           "today_cart_adds": 12,
-          "today_smart_orders": 23,
+          "today_smart_orders": 24,
           "total_searches": 1041,
           "total_cart_adds": 1400,
-          "total_smart_orders": 1677,
+          "total_smart_orders": 1678,
           "total_days_used": 34,
           "recent_actions": [
-            {
-              "t": "2026-12-15 09:26:26",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): BACTOBLIS PROBİYOTİK MİKROOR x1"
-            },
             {
               "t": "2026-12-15 09:27:11",
               "type": "cart",
@@ -1327,6 +1322,11 @@
               "t": "2026-12-15 10:35:53",
               "type": "critical_stock",
               "detail": "Günün Çıkışları Yenileme (TRIA • 3 Kalem)"
+            },
+            {
+              "t": "2026-12-15 11:15:38",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ],
           "health": {}
