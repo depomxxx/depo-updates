@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 11:40:44",
+  "updated_at": "2026-12-15 11:40:45",
   "count": 7,
   "items": [
     {
@@ -1127,18 +1127,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-15 11:40:44",
-      "last_action": "[DESKTOP-5PFFU5S] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-15 11:40:45",
+      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-15",
       "today_searches": 12,
       "today_cart_adds": 31,
-      "today_smart_orders": 31,
+      "today_smart_orders": 32,
       "total_searches": 1862,
       "total_cart_adds": 2869,
-      "total_smart_orders": 35482,
+      "total_smart_orders": 35483,
       "total_days_used": 36,
       "pc_count": 10,
       "devices": {
@@ -1242,22 +1242,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-15 11:39:25",
-          "last_action": "Sepete Ekle (ALLIANCE): CLINOMYN 75 ML DIS MAC SIG I x2",
+          "last_seen_at": "2026-12-15 11:40:45",
+          "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-15",
           "today_searches": 6,
           "today_cart_adds": 22,
-          "today_smart_orders": 29,
+          "today_smart_orders": 30,
           "total_searches": 1047,
           "total_cart_adds": 1410,
-          "total_smart_orders": 1683,
+          "total_smart_orders": 1684,
           "total_days_used": 34,
           "recent_actions": [
-            {
-              "t": "2026-12-15 11:16:18",
-              "type": "search",
-              "detail": "Depo Sorgu: KLAMOKS BID 1 GR 10 FTB."
-            },
             {
               "t": "2026-12-15 11:17:17",
               "type": "cart",
@@ -1327,6 +1322,11 @@
               "t": "2026-12-15 11:33:36",
               "type": "cart",
               "detail": "Sepete Ekle (ALLIANCE): CLINOMYN 75 ML DIS MAC SIG I x2"
+            },
+            {
+              "t": "2026-12-15 11:40:45",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ],
           "health": {}
