@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 14:42:30",
+  "updated_at": "2026-12-15 14:42:34",
   "count": 7,
   "items": [
     {
@@ -1127,16 +1127,16 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-15 14:42:30",
-      "last_action": "[DESKTOP-M530BBB] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-15 14:42:34",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-15",
-      "today_searches": 25,
+      "today_searches": 27,
       "today_cart_adds": 37,
       "today_smart_orders": 57,
-      "total_searches": 1875,
+      "total_searches": 1877,
       "total_cart_adds": 2875,
       "total_smart_orders": 35508,
       "total_days_used": 36,
@@ -1242,27 +1242,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-15 14:42:13",
+          "last_seen_at": "2026-12-15 14:42:34",
           "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-15",
-          "today_searches": 19,
+          "today_searches": 21,
           "today_cart_adds": 28,
           "today_smart_orders": 55,
-          "total_searches": 1060,
+          "total_searches": 1062,
           "total_cart_adds": 1416,
           "total_smart_orders": 1709,
           "total_days_used": 34,
           "recent_actions": [
-            {
-              "t": "2026-12-15 14:16:29",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-15 14:16:31",
-              "type": "search",
-              "detail": "Depo Sorgu: INFLACORT 0.25 MG 2 ML 20 FLK."
-            },
             {
               "t": "2026-12-15 14:17:43",
               "type": "critical_stock",
@@ -1325,6 +1315,16 @@
             },
             {
               "t": "2026-12-15 14:42:13",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-15 14:42:16",
+              "type": "search",
+              "detail": "Depo Sorgu: EXCIPIAL LIPO %4 200 ML LOS."
+            },
+            {
+              "t": "2026-12-15 14:42:34",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
             }
