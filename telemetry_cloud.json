@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 11:33:09",
+  "updated_at": "2026-12-15 11:33:34",
   "count": 7,
   "items": [
     {
@@ -1127,18 +1127,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-15 11:33:09",
-      "last_action": "[DESKTOP-5PFFU5S] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-15 11:33:34",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-15",
-      "today_searches": 10,
-      "today_cart_adds": 29,
-      "today_smart_orders": 30,
-      "total_searches": 1860,
-      "total_cart_adds": 2867,
-      "total_smart_orders": 35481,
+      "today_searches": 12,
+      "today_cart_adds": 30,
+      "today_smart_orders": 31,
+      "total_searches": 1862,
+      "total_cart_adds": 2868,
+      "total_smart_orders": 35482,
       "total_days_used": 36,
       "pc_count": 10,
       "devices": {
@@ -1242,37 +1242,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-15 11:33:08",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-15 11:33:34",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-15",
-          "today_searches": 4,
-          "today_cart_adds": 20,
-          "today_smart_orders": 28,
-          "total_searches": 1045,
-          "total_cart_adds": 1408,
-          "total_smart_orders": 1682,
+          "today_searches": 6,
+          "today_cart_adds": 21,
+          "today_smart_orders": 29,
+          "total_searches": 1047,
+          "total_cart_adds": 1409,
+          "total_smart_orders": 1683,
           "total_days_used": 34,
           "recent_actions": [
-            {
-              "t": "2026-12-15 11:15:50",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-15 11:15:52",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-15 11:15:53",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): ACNEMİX JEL 40G JEL+1.6G FLA x2"
-            },
-            {
-              "t": "2026-12-15 11:16:00",
-              "type": "search",
-              "detail": "Depo Sorgu: ATARAX FİLM KAPLI TABLET 25 MG 30 TABL"
-            },
             {
               "t": "2026-12-15 11:16:14",
               "type": "search",
@@ -1327,6 +1307,26 @@
               "t": "2026-12-15 11:33:08",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-15 11:33:08",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 9 Kalem)"
+            },
+            {
+              "t": "2026-12-15 11:33:13",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-15 11:33:16",
+              "type": "search",
+              "detail": "Depo Sorgu: CLİNOMYN SIGARA İÇENLER İÇİN  DİŞ MACU"
+            },
+            {
+              "t": "2026-12-15 11:33:34",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
