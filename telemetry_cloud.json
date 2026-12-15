@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 15:39:17",
+  "updated_at": "2026-12-15 15:39:25",
   "count": 7,
   "items": [
     {
@@ -1127,16 +1127,16 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-15 15:39:00",
-      "last_action": "[DESKTOP-5PFFU5S] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-15 15:39:25",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Sorgu: APFECTO %0.1 5 ML GOZ GTT.",
       "today_date": "2026-12-15",
-      "today_searches": 47,
+      "today_searches": 48,
       "today_cart_adds": 55,
       "today_smart_orders": 76,
-      "total_searches": 1897,
+      "total_searches": 1898,
       "total_cart_adds": 2893,
       "total_smart_orders": 35527,
       "total_days_used": 36,
@@ -1242,22 +1242,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-15 15:38:05",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-15 15:39:25",
+          "last_action": "Depo Sorgu: APFECTO %0.1 5 ML GOZ GTT.",
           "today_date": "2026-12-15",
-          "today_searches": 39,
+          "today_searches": 40,
           "today_cart_adds": 46,
           "today_smart_orders": 71,
-          "total_searches": 1080,
+          "total_searches": 1081,
           "total_cart_adds": 1434,
           "total_smart_orders": 1725,
           "total_days_used": 34,
           "recent_actions": [
-            {
-              "t": "2026-12-15 15:34:43",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-15 15:35:01",
               "type": "cart",
@@ -1327,6 +1322,11 @@
               "t": "2026-12-15 15:38:05",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-15 15:38:07",
+              "type": "search",
+              "detail": "Depo Sorgu: APFECTO %0.1 5 ML GOZ GTT."
             }
           ],
           "health": {}
