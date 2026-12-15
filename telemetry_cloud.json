@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 17:49:31",
+  "updated_at": "2026-12-15 17:49:37",
   "count": 7,
   "items": [
     {
@@ -1127,18 +1127,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "D719-CEB2-1542",
+      "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-15 17:49:31",
-      "last_action": "[DESKTOP-5PFFU5S] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-15 17:49:37",
+      "last_action": "[DESKTOP-M530BBB] Canlı MF Sorgulama (25 Ürün)",
       "today_date": "2026-12-15",
       "today_searches": 54,
       "today_cart_adds": 61,
-      "today_smart_orders": 110,
+      "today_smart_orders": 111,
       "total_searches": 1904,
       "total_cart_adds": 2899,
-      "total_smart_orders": 35561,
+      "total_smart_orders": 35562,
       "total_days_used": 36,
       "pc_count": 10,
       "devices": {
@@ -1715,22 +1715,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-15 17:49:27",
-          "last_action": "Depo Sorgu: PROCTO GLYVENOL %5+2 30 GR KR.",
+          "last_seen_at": "2026-12-15 17:49:37",
+          "last_action": "Canlı MF Sorgulama (25 Ürün)",
           "today_date": "2026-12-15",
           "today_searches": 8,
           "today_cart_adds": 4,
-          "today_smart_orders": 6,
+          "today_smart_orders": 7,
           "total_searches": 296,
           "total_cart_adds": 285,
-          "total_smart_orders": 331,
+          "total_smart_orders": 332,
           "total_days_used": 36,
           "recent_actions": [
-            {
-              "t": "2026-12-15 10:10:53",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-15 10:11:01",
               "type": "search",
@@ -1800,6 +1795,11 @@
               "t": "2026-12-15 17:49:27",
               "type": "search",
               "detail": "Depo Sorgu: PROCTO GLYVENOL %5+2 30 GR KR."
+            },
+            {
+              "t": "2026-12-15 17:49:37",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (25 Ürün)"
             }
           ],
           "health": {}
