@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 09:25:03",
+  "updated_at": "2026-12-15 09:25:24",
   "count": 7,
   "items": [
     {
@@ -1130,15 +1130,15 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-15 09:25:03",
+      "last_seen_at": "2026-12-15 09:25:24",
       "last_action": "[DESKTOP-OTHNDUE] Canlı MF Sorgulama (35 Ürün)",
       "today_date": "2026-12-15",
       "today_searches": 0,
       "today_cart_adds": 0,
-      "today_smart_orders": 14,
+      "today_smart_orders": 16,
       "total_searches": 1850,
       "total_cart_adds": 2838,
-      "total_smart_orders": 35465,
+      "total_smart_orders": 35467,
       "total_days_used": 36,
       "pc_count": 10,
       "devices": {
@@ -1242,27 +1242,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-15 09:25:03",
+          "last_seen_at": "2026-12-15 09:25:24",
           "last_action": "Canlı MF Sorgulama (35 Ürün)",
           "today_date": "2026-12-15",
           "today_searches": 0,
           "today_cart_adds": 0,
-          "today_smart_orders": 13,
+          "today_smart_orders": 15,
           "total_searches": 1041,
           "total_cart_adds": 1388,
-          "total_smart_orders": 1667,
+          "total_smart_orders": 1669,
           "total_days_used": 34,
           "recent_actions": [
-            {
-              "t": "2026-12-14 17:13:48",
-              "type": "search",
-              "detail": "Depo Sorgu: MAXIMUS 100 MG 15 TB."
-            },
-            {
-              "t": "2026-12-14 17:14:01",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-14 17:14:02",
               "type": "search",
@@ -1325,6 +1315,16 @@
             },
             {
               "t": "2026-12-15 09:25:03",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (35 Ürün)"
+            },
+            {
+              "t": "2026-12-15 09:25:04",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-15 09:25:24",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (35 Ürün)"
             }
