@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 13:10:09",
+  "updated_at": "2026-12-15 13:10:12",
   "count": 7,
   "items": [
     {
@@ -1127,18 +1127,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-15 13:10:09",
-      "last_action": "[DESKTOP-5PFFU5S] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-15 13:10:12",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-15",
-      "today_searches": 14,
+      "today_searches": 15,
       "today_cart_adds": 33,
-      "today_smart_orders": 42,
-      "total_searches": 1864,
+      "today_smart_orders": 43,
+      "total_searches": 1865,
       "total_cart_adds": 2871,
-      "total_smart_orders": 35493,
+      "total_smart_orders": 35494,
       "total_days_used": 36,
       "pc_count": 10,
       "devices": {
@@ -1242,27 +1242,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-15 13:09:38",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-15 13:10:12",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-15",
-          "today_searches": 8,
+          "today_searches": 9,
           "today_cart_adds": 24,
-          "today_smart_orders": 40,
-          "total_searches": 1049,
+          "today_smart_orders": 41,
+          "total_searches": 1050,
           "total_cart_adds": 1412,
-          "total_smart_orders": 1694,
+          "total_smart_orders": 1695,
           "total_days_used": 34,
           "recent_actions": [
-            {
-              "t": "2026-12-15 11:33:36",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): CLINOMYN 75 ML DIS MAC SIG I x2"
-            },
-            {
-              "t": "2026-12-15 11:40:45",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-12-15 11:40:45",
               "type": "critical_stock",
@@ -1327,6 +1317,16 @@
               "t": "2026-12-15 13:09:38",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-15 13:09:38",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 17 Kalem)"
+            },
+            {
+              "t": "2026-12-15 13:10:12",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
