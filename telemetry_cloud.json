@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 14:46:14",
+  "updated_at": "2026-12-15 14:43:48",
   "count": 7,
   "items": [
     {
@@ -1130,15 +1130,15 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-15 14:43:23",
-      "last_action": "[DESKTOP-OTHNDUE] Depo Sorgu: RELUZEA 60 KAPS",
+      "last_seen_at": "2026-12-15 14:43:48",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-15",
-      "today_searches": 34,
+      "today_searches": 37,
       "today_cart_adds": 37,
-      "today_smart_orders": 57,
-      "total_searches": 1884,
+      "today_smart_orders": 59,
+      "total_searches": 1887,
       "total_cart_adds": 2875,
-      "total_smart_orders": 35508,
+      "total_smart_orders": 35510,
       "total_days_used": 36,
       "pc_count": 10,
       "devices": {
@@ -1242,42 +1242,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-15 14:43:23",
-          "last_action": "Depo Sorgu: RELUZEA 60 KAPS",
+          "last_seen_at": "2026-12-15 14:43:48",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-15",
-          "today_searches": 28,
+          "today_searches": 31,
           "today_cart_adds": 28,
-          "today_smart_orders": 55,
-          "total_searches": 1069,
+          "today_smart_orders": 57,
+          "total_searches": 1072,
           "total_cart_adds": 1416,
-          "total_smart_orders": 1709,
+          "total_smart_orders": 1711,
           "total_days_used": 34,
           "recent_actions": [
-            {
-              "t": "2026-12-15 14:20:19",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 18 Kalem)"
-            },
-            {
-              "t": "2026-12-15 14:39:46",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-15 14:39:46",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 30 Kalem)"
-            },
-            {
-              "t": "2026-12-15 14:39:53",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-15 14:40:02",
-              "type": "search",
-              "detail": "Depo Sorgu: ONADRON %0.1 G/K 5 ML GTT."
-            },
             {
               "t": "2026-12-15 14:42:13",
               "type": "search",
@@ -1327,6 +1302,31 @@
               "t": "2026-12-15 14:43:23",
               "type": "search",
               "detail": "Depo Sorgu: RELUZEA 60 KAPS"
+            },
+            {
+              "t": "2026-12-15 14:43:24",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-15 14:43:31",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-15 14:43:33",
+              "type": "search",
+              "detail": "Depo Sorgu: EXELON 1.5 MG 28 CAP."
+            },
+            {
+              "t": "2026-12-15 14:43:36",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (22 Ürün)"
+            },
+            {
+              "t": "2026-12-15 14:43:48",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
