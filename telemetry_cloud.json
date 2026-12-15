@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 17:26:45",
+  "updated_at": "2026-12-15 17:26:55",
   "count": 7,
   "items": [
     {
@@ -1127,17 +1127,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-15 17:26:45",
-      "last_action": "[DESKTOP-5PFFU5S] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-15 17:26:55",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ekle (ALLIANCE): GAVISCON DOUBLE ACTION ORAL  x3",
       "today_date": "2026-12-15",
       "today_searches": 50,
-      "today_cart_adds": 60,
+      "today_cart_adds": 61,
       "today_smart_orders": 100,
       "total_searches": 1900,
-      "total_cart_adds": 2898,
+      "total_cart_adds": 2899,
       "total_smart_orders": 35551,
       "total_days_used": 36,
       "pc_count": 10,
@@ -1242,22 +1242,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-15 17:25:19",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-15 17:26:55",
+          "last_action": "Sepete Ekle (ALLIANCE): GAVISCON DOUBLE ACTION ORAL  x3",
           "today_date": "2026-12-15",
           "today_searches": 42,
-          "today_cart_adds": 51,
+          "today_cart_adds": 52,
           "today_smart_orders": 95,
           "total_searches": 1083,
-          "total_cart_adds": 1439,
+          "total_cart_adds": 1440,
           "total_smart_orders": 1749,
           "total_days_used": 34,
           "recent_actions": [
-            {
-              "t": "2026-12-15 16:05:02",
-              "type": "cart",
-              "detail": "Toplu Sepet (ALLIANCE): 4 Kalem"
-            },
             {
               "t": "2026-12-15 16:05:12",
               "type": "cart",
@@ -1327,6 +1322,11 @@
               "t": "2026-12-15 17:25:19",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-15 17:25:23",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): GAVISCON DOUBLE ACTION ORAL  x3"
             }
           ],
           "health": {}
