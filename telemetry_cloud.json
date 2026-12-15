@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 14:44:40",
+  "updated_at": "2026-12-15 14:42:13",
   "count": 7,
   "items": [
     {
@@ -1130,13 +1130,13 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-15 14:41:30",
-      "last_action": "[DESKTOP-OTHNDUE] Depo Sorgu: ONADRON %0.1 G/K 5 ML GTT.",
+      "last_seen_at": "2026-12-15 14:42:13",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-15",
-      "today_searches": 24,
+      "today_searches": 25,
       "today_cart_adds": 37,
       "today_smart_orders": 57,
-      "total_searches": 1874,
+      "total_searches": 1875,
       "total_cart_adds": 2875,
       "total_smart_orders": 35508,
       "total_days_used": 36,
@@ -1242,22 +1242,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-15 14:41:30",
-          "last_action": "Depo Sorgu: ONADRON %0.1 G/K 5 ML GTT.",
+          "last_seen_at": "2026-12-15 14:42:13",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-15",
-          "today_searches": 18,
+          "today_searches": 19,
           "today_cart_adds": 28,
           "today_smart_orders": 55,
-          "total_searches": 1059,
+          "total_searches": 1060,
           "total_cart_adds": 1416,
           "total_smart_orders": 1709,
           "total_days_used": 34,
           "recent_actions": [
-            {
-              "t": "2026-12-15 14:16:24",
-              "type": "search",
-              "detail": "Depo Sorgu: EXELON 1.5 MG 28 CAP."
-            },
             {
               "t": "2026-12-15 14:16:29",
               "type": "search",
@@ -1327,6 +1322,11 @@
               "t": "2026-12-15 14:40:02",
               "type": "search",
               "detail": "Depo Sorgu: ONADRON %0.1 G/K 5 ML GTT."
+            },
+            {
+              "t": "2026-12-15 14:42:13",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
