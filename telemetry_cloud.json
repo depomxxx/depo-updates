@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 14:41:09",
+  "updated_at": "2026-12-15 14:41:30",
   "count": 7,
   "items": [
     {
@@ -1127,18 +1127,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-15 14:41:09",
-      "last_action": "[DESKTOP-5PFFU5S] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-15 14:41:30",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Sorgu: ONADRON %0.1 G/K 5 ML GTT.",
       "today_date": "2026-12-15",
-      "today_searches": 22,
+      "today_searches": 24,
       "today_cart_adds": 37,
-      "today_smart_orders": 55,
-      "total_searches": 1872,
+      "today_smart_orders": 57,
+      "total_searches": 1874,
       "total_cart_adds": 2875,
-      "total_smart_orders": 35506,
+      "total_smart_orders": 35508,
       "total_days_used": 36,
       "pc_count": 10,
       "devices": {
@@ -1242,37 +1242,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-15 14:39:41",
-          "last_action": "Günün Çıkışları Yenileme (TRIA • 18 Kalem)",
+          "last_seen_at": "2026-12-15 14:41:30",
+          "last_action": "Depo Sorgu: ONADRON %0.1 G/K 5 ML GTT.",
           "today_date": "2026-12-15",
-          "today_searches": 16,
+          "today_searches": 18,
           "today_cart_adds": 28,
-          "today_smart_orders": 53,
-          "total_searches": 1057,
+          "today_smart_orders": 55,
+          "total_searches": 1059,
           "total_cart_adds": 1416,
-          "total_smart_orders": 1707,
+          "total_smart_orders": 1709,
           "total_days_used": 34,
           "recent_actions": [
-            {
-              "t": "2026-12-15 13:31:39",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 17 Kalem)"
-            },
-            {
-              "t": "2026-12-15 14:16:18",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-15 14:16:18",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 17 Kalem)"
-            },
-            {
-              "t": "2026-12-15 14:16:21",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-15 14:16:24",
               "type": "search",
@@ -1327,6 +1307,26 @@
               "t": "2026-12-15 14:20:19",
               "type": "critical_stock",
               "detail": "Günün Çıkışları Yenileme (TRIA • 18 Kalem)"
+            },
+            {
+              "t": "2026-12-15 14:39:46",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-15 14:39:46",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 30 Kalem)"
+            },
+            {
+              "t": "2026-12-15 14:39:53",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-15 14:40:02",
+              "type": "search",
+              "detail": "Depo Sorgu: ONADRON %0.1 G/K 5 ML GTT."
             }
           ],
           "health": {}
