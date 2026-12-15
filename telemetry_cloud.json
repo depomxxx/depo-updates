@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 09:31:51",
+  "updated_at": "2026-12-15 09:32:04",
   "count": 7,
   "items": [
     {
@@ -1127,17 +1127,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-15 09:31:51",
-      "last_action": "[DESKTOP-M530BBB] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-15 09:32:04",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-15",
       "today_searches": 0,
-      "today_cart_adds": 6,
+      "today_cart_adds": 9,
       "today_smart_orders": 16,
       "total_searches": 1850,
-      "total_cart_adds": 2844,
+      "total_cart_adds": 2847,
       "total_smart_orders": 35467,
       "total_days_used": 36,
       "pc_count": 10,
@@ -1242,32 +1242,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-15 09:31:43",
-          "last_action": "Sepete Ekle (ALLIANCE): EXPİGMENT KREM %4 30G TÜP/KU x1",
+          "last_seen_at": "2026-12-15 09:32:04",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-15",
           "today_searches": 0,
-          "today_cart_adds": 6,
+          "today_cart_adds": 9,
           "today_smart_orders": 15,
           "total_searches": 1041,
-          "total_cart_adds": 1394,
+          "total_cart_adds": 1397,
           "total_smart_orders": 1669,
           "total_days_used": 34,
           "recent_actions": [
-            {
-              "t": "2026-12-15 09:24:37",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-15 09:24:38",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş Planlama"
-            },
-            {
-              "t": "2026-12-15 09:24:38",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (1 Ürün)"
-            },
             {
               "t": "2026-12-15 09:24:42",
               "type": "smart_order",
@@ -1327,6 +1312,21 @@
               "t": "2026-12-15 09:27:22",
               "type": "cart",
               "detail": "Sepete Ekle (ALLIANCE): EXPİGMENT KREM %4 30G TÜP/KU x1"
+            },
+            {
+              "t": "2026-12-15 09:31:44",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-15 09:31:47",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): OCEAN KOENZIM Q10 100 MG 30  x1"
+            },
+            {
+              "t": "2026-12-15 09:32:04",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
