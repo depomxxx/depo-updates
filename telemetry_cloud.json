@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 15:55:57",
+  "updated_at": "2026-12-15 15:56:30",
   "count": 7,
   "items": [
     {
@@ -1127,18 +1127,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-15 15:55:42",
-      "last_action": "[DESKTOP-5PFFU5S] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-15 15:56:30",
+      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-15",
       "today_searches": 48,
       "today_cart_adds": 55,
-      "today_smart_orders": 80,
+      "today_smart_orders": 81,
       "total_searches": 1898,
       "total_cart_adds": 2893,
-      "total_smart_orders": 35531,
+      "total_smart_orders": 35532,
       "total_days_used": 36,
       "pc_count": 10,
       "devices": {
@@ -1242,22 +1242,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-15 15:55:31",
-          "last_action": "Canlı MF Sorgulama (4 Ürün)",
+          "last_seen_at": "2026-12-15 15:56:30",
+          "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-15",
           "today_searches": 40,
           "today_cart_adds": 46,
-          "today_smart_orders": 75,
+          "today_smart_orders": 76,
           "total_searches": 1081,
           "total_cart_adds": 1434,
-          "total_smart_orders": 1729,
+          "total_smart_orders": 1730,
           "total_days_used": 34,
           "recent_actions": [
-            {
-              "t": "2026-12-15 15:35:33",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): BENEDAY ENTERİK KAPLI TABLET x1"
-            },
             {
               "t": "2026-12-15 15:35:35",
               "type": "cart",
@@ -1327,6 +1322,11 @@
               "t": "2026-12-15 15:45:23",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (4 Ürün)"
+            },
+            {
+              "t": "2026-12-15 15:56:30",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ],
           "health": {}
