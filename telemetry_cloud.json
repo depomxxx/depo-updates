@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 14:44:01",
+  "updated_at": "2026-12-15 14:44:09",
   "count": 7,
   "items": [
     {
@@ -1127,17 +1127,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-15 14:44:01",
-      "last_action": "[DESKTOP-M530BBB] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-15 14:44:09",
+      "last_action": "[DESKTOP-OTHNDUE] Toplu Sepet (ALLIANCE): 4 Kalem",
       "today_date": "2026-12-15",
-      "today_searches": 37,
-      "today_cart_adds": 37,
+      "today_searches": 38,
+      "today_cart_adds": 39,
       "today_smart_orders": 59,
-      "total_searches": 1887,
-      "total_cart_adds": 2875,
+      "total_searches": 1888,
+      "total_cart_adds": 2877,
       "total_smart_orders": 35510,
       "total_days_used": 36,
       "pc_count": 10,
@@ -1242,32 +1242,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-15 14:43:48",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-15 14:44:09",
+          "last_action": "Toplu Sepet (ALLIANCE): 4 Kalem",
           "today_date": "2026-12-15",
-          "today_searches": 31,
-          "today_cart_adds": 28,
+          "today_searches": 32,
+          "today_cart_adds": 30,
           "today_smart_orders": 57,
-          "total_searches": 1072,
-          "total_cart_adds": 1416,
+          "total_searches": 1073,
+          "total_cart_adds": 1418,
           "total_smart_orders": 1711,
           "total_days_used": 34,
           "recent_actions": [
-            {
-              "t": "2026-12-15 14:42:13",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-15 14:42:16",
-              "type": "search",
-              "detail": "Depo Sorgu: EXCIPIAL LIPO %4 200 ML LOS."
-            },
-            {
-              "t": "2026-12-15 14:42:34",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-15 14:42:36",
               "type": "search",
@@ -1327,6 +1312,21 @@
               "t": "2026-12-15 14:43:48",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-15 14:43:53",
+              "type": "search",
+              "detail": "Depo Sorgu: R.O.C.S. LEKELER İÇİN DİŞ MACUNU 60 ML"
+            },
+            {
+              "t": "2026-12-15 14:44:00",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-15 14:44:09",
+              "type": "cart",
+              "detail": "Toplu Sepet (ALLIANCE): 4 Kalem"
             }
           ],
           "health": {}
