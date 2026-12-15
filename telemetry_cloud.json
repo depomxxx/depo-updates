@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 12:24:57",
+  "updated_at": "2026-12-15 12:25:08",
   "count": 7,
   "items": [
     {
@@ -577,16 +577,16 @@
       "hwid": "F602-A07E-E462",
       "last_pc_name": "elçin",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-15 12:24:49",
-      "last_action": "Program Açık (Canlı)",
+      "last_seen_at": "2026-12-15 12:25:08",
+      "last_action": "[elçin] Depo Fiyat Sorgulama",
       "today_date": "2026-12-15",
-      "today_searches": 0,
+      "today_searches": 1,
       "today_cart_adds": 0,
-      "today_smart_orders": 0,
-      "total_searches": 463,
+      "today_smart_orders": 2,
+      "total_searches": 464,
       "total_cart_adds": 867,
       "total_days_used": 17,
-      "total_smart_orders": 4241,
+      "total_smart_orders": 4243,
       "pc_count": 6,
       "devices": {
         "2781-74E7-11C9": {
@@ -613,32 +613,17 @@
           "desk_name": "elçin",
           "local_ip": "192.168.1.50",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-15 12:24:49",
-          "last_action": "Program Açık (Canlı)",
+          "last_seen_at": "2026-12-15 12:25:08",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-15",
-          "today_searches": 0,
+          "today_searches": 1,
           "today_cart_adds": 0,
-          "today_smart_orders": 0,
-          "total_searches": 107,
+          "today_smart_orders": 2,
+          "total_searches": 108,
           "total_cart_adds": 68,
-          "total_smart_orders": 2015,
+          "total_smart_orders": 2017,
           "total_days_used": 12,
           "recent_actions": [
-            {
-              "t": "2026-12-14 15:00:37",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-14 15:00:37",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-14 15:00:40",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-14 15:00:49",
               "type": "search",
@@ -698,6 +683,21 @@
               "t": "2026-12-14 16:44:24",
               "type": "search",
               "detail": "Depo Sorgu: SERETIDE 250/50 MCG 60 DOZ DIS"
+            },
+            {
+              "t": "2026-12-15 12:24:55",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-15 12:24:55",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-15 12:25:08",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
