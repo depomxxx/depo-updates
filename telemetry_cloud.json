@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 09:26:23",
+  "updated_at": "2026-12-15 09:27:11",
   "count": 7,
   "items": [
     {
@@ -1130,14 +1130,14 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-15 09:26:23",
+      "last_seen_at": "2026-12-15 09:27:11",
       "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-15",
       "today_searches": 0,
-      "today_cart_adds": 1,
+      "today_cart_adds": 3,
       "today_smart_orders": 16,
       "total_searches": 1850,
-      "total_cart_adds": 2839,
+      "total_cart_adds": 2841,
       "total_smart_orders": 35467,
       "total_days_used": 36,
       "pc_count": 10,
@@ -1242,27 +1242,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-15 09:26:23",
+          "last_seen_at": "2026-12-15 09:27:11",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-15",
           "today_searches": 0,
-          "today_cart_adds": 1,
+          "today_cart_adds": 3,
           "today_smart_orders": 15,
           "total_searches": 1041,
-          "total_cart_adds": 1389,
+          "total_cart_adds": 1391,
           "total_smart_orders": 1669,
           "total_days_used": 34,
           "recent_actions": [
-            {
-              "t": "2026-12-14 17:29:15",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-14 17:29:15",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 68 Kalem)"
-            },
             {
               "t": "2026-12-15 09:24:12",
               "type": "critical_stock",
@@ -1325,6 +1315,16 @@
             },
             {
               "t": "2026-12-15 09:26:23",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-15 09:26:26",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): BACTOBLIS PROBİYOTİK MİKROOR x1"
+            },
+            {
+              "t": "2026-12-15 09:27:11",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
