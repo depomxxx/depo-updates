@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 09:27:18",
+  "updated_at": "2026-12-15 09:28:33",
   "count": 7,
   "items": [
     {
@@ -1127,17 +1127,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-15 09:27:18",
-      "last_action": "[DESKTOP-M530BBB] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-15 09:28:33",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ekle (ALLIANCE): EXPİGMENT KREM %4 30G TÜP/KU x1",
       "today_date": "2026-12-15",
       "today_searches": 0,
-      "today_cart_adds": 3,
+      "today_cart_adds": 6,
       "today_smart_orders": 16,
       "total_searches": 1850,
-      "total_cart_adds": 2841,
+      "total_cart_adds": 2844,
       "total_smart_orders": 35467,
       "total_days_used": 36,
       "pc_count": 10,
@@ -1242,32 +1242,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-15 09:27:11",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-15 09:28:33",
+          "last_action": "Sepete Ekle (ALLIANCE): EXPİGMENT KREM %4 30G TÜP/KU x1",
           "today_date": "2026-12-15",
           "today_searches": 0,
-          "today_cart_adds": 3,
+          "today_cart_adds": 6,
           "today_smart_orders": 15,
           "total_searches": 1041,
-          "total_cart_adds": 1391,
+          "total_cart_adds": 1394,
           "total_smart_orders": 1669,
           "total_days_used": 34,
           "recent_actions": [
-            {
-              "t": "2026-12-15 09:24:12",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-15 09:24:36",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş Planlama"
-            },
-            {
-              "t": "2026-12-15 09:24:36",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş (TRIA • 1 Kalem)"
-            },
             {
               "t": "2026-12-15 09:24:37",
               "type": "mf_resolve",
@@ -1327,6 +1312,21 @@
               "t": "2026-12-15 09:27:11",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-15 09:27:13",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): GRİNTUSS PEDİATRİK ÖKSÜRÜK Ş x2"
+            },
+            {
+              "t": "2026-12-15 09:27:19",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-15 09:27:22",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): EXPİGMENT KREM %4 30G TÜP/KU x1"
             }
           ],
           "health": {}
