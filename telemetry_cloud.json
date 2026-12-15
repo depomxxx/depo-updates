@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 15:37:40",
+  "updated_at": "2026-12-15 15:35:16",
   "count": 7,
   "items": [
     {
@@ -1130,14 +1130,14 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-15 15:34:57",
-      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-15 15:35:16",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Sorgu: BENEDAY 250/250/1/300 MG 50 TB",
       "today_date": "2026-12-15",
-      "today_searches": 42,
-      "today_cart_adds": 46,
+      "today_searches": 44,
+      "today_cart_adds": 47,
       "today_smart_orders": 76,
-      "total_searches": 1892,
-      "total_cart_adds": 2884,
+      "total_searches": 1894,
+      "total_cart_adds": 2885,
       "total_smart_orders": 35527,
       "total_days_used": 36,
       "pc_count": 10,
@@ -1242,32 +1242,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-15 15:34:57",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-15 15:35:16",
+          "last_action": "Depo Sorgu: BENEDAY 250/250/1/300 MG 50 TB",
           "today_date": "2026-12-15",
-          "today_searches": 34,
-          "today_cart_adds": 37,
+          "today_searches": 36,
+          "today_cart_adds": 38,
           "today_smart_orders": 71,
-          "total_searches": 1075,
-          "total_cart_adds": 1425,
+          "total_searches": 1077,
+          "total_cart_adds": 1426,
           "total_smart_orders": 1725,
           "total_days_used": 34,
           "recent_actions": [
-            {
-              "t": "2026-12-15 14:45:59",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-15 14:46:01",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (2 Ürün)"
-            },
-            {
-              "t": "2026-12-15 14:46:34",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-12-15 14:46:34",
               "type": "critical_stock",
@@ -1327,6 +1312,21 @@
               "t": "2026-12-15 15:34:43",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-15 15:35:01",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-15 15:35:14",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-15 15:35:16",
+              "type": "search",
+              "detail": "Depo Sorgu: BENEDAY 250/250/1/300 MG 50 TB"
             }
           ],
           "health": {}
