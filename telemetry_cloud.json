@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 12:25:08",
+  "updated_at": "2026-12-15 12:25:27",
   "count": 7,
   "items": [
     {
@@ -577,13 +577,13 @@
       "hwid": "F602-A07E-E462",
       "last_pc_name": "elçin",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-15 12:25:08",
-      "last_action": "[elçin] Depo Fiyat Sorgulama",
+      "last_seen_at": "2026-12-15 12:25:27",
+      "last_action": "[elçin] Depo Sorgu: VITEIN 30 KAPSUL",
       "today_date": "2026-12-15",
-      "today_searches": 1,
+      "today_searches": 4,
       "today_cart_adds": 0,
       "today_smart_orders": 2,
-      "total_searches": 464,
+      "total_searches": 467,
       "total_cart_adds": 867,
       "total_days_used": 17,
       "total_smart_orders": 4243,
@@ -613,32 +613,17 @@
           "desk_name": "elçin",
           "local_ip": "192.168.1.50",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-15 12:25:08",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-15 12:25:27",
+          "last_action": "Depo Sorgu: VITEIN 30 KAPSUL",
           "today_date": "2026-12-15",
-          "today_searches": 1,
+          "today_searches": 4,
           "today_cart_adds": 0,
           "today_smart_orders": 2,
-          "total_searches": 108,
+          "total_searches": 111,
           "total_cart_adds": 68,
           "total_smart_orders": 2017,
           "total_days_used": 12,
           "recent_actions": [
-            {
-              "t": "2026-12-14 15:00:49",
-              "type": "search",
-              "detail": "Depo Sorgu: DEVIT 3 10.000 IU 30 CAP."
-            },
-            {
-              "t": "2026-12-14 15:00:58",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-14 15:01:00",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-14 15:01:11",
               "type": "critical_stock",
@@ -698,6 +683,21 @@
               "t": "2026-12-15 12:25:08",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-15 12:25:25",
+              "type": "search",
+              "detail": "Depo Sorgu: VITEIN 30 KAPSUL"
+            },
+            {
+              "t": "2026-12-15 12:25:25",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-15 12:25:27",
+              "type": "search",
+              "detail": "Depo Sorgu: VITEIN 30 KAPSUL"
             }
           ],
           "health": {}
