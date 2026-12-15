@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 11:13:31",
+  "updated_at": "2026-12-15 11:11:28",
   "count": 7,
   "items": [
     {
@@ -1127,16 +1127,16 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "5834-FAC9-B71F",
-      "last_pc_name": "DESKTOP-OTHNDUE",
+      "hwid": "D719-CEB2-1542",
+      "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-15 11:10:41",
-      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları Yenileme (TRIA • 3 Kalem)",
+      "last_seen_at": "2026-12-15 11:11:28",
+      "last_action": "[DESKTOP-M530BBB] Depo Fiyat Sorgulama",
       "today_date": "2026-12-15",
-      "today_searches": 4,
+      "today_searches": 5,
       "today_cart_adds": 19,
       "today_smart_orders": 25,
-      "total_searches": 1854,
+      "total_searches": 1855,
       "total_cart_adds": 2857,
       "total_smart_orders": 35476,
       "total_days_used": 36,
@@ -1432,7 +1432,7 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-15 11:10:23",
+          "last_seen_at": "2026-12-15 11:11:09",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-15",
           "today_searches": 2,
@@ -1715,22 +1715,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-15 11:10:23",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-15 11:11:28",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-15",
-          "today_searches": 2,
+          "today_searches": 3,
           "today_cart_adds": 2,
           "today_smart_orders": 1,
-          "total_searches": 290,
+          "total_searches": 291,
           "total_cart_adds": 283,
           "total_smart_orders": 326,
           "total_days_used": 36,
           "recent_actions": [
-            {
-              "t": "2026-12-14 12:06:28",
-              "type": "cart",
-              "detail": "Eczatrend Katılım: POLİVİT ŞURUP 100ml şişe/kutu x3"
-            },
             {
               "t": "2026-12-14 12:07:09",
               "type": "cart",
@@ -1800,6 +1795,11 @@
               "t": "2026-12-15 10:12:07",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-15 11:11:28",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
