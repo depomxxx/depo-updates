@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 15:35:58",
+  "updated_at": "2026-12-15 15:36:02",
   "count": 7,
   "items": [
     {
@@ -1127,17 +1127,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-15 15:35:58",
-      "last_action": "[DESKTOP-5PFFU5S] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-15 15:36:02",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-15",
-      "today_searches": 44,
-      "today_cart_adds": 50,
+      "today_searches": 46,
+      "today_cart_adds": 52,
       "today_smart_orders": 76,
-      "total_searches": 1894,
-      "total_cart_adds": 2888,
+      "total_searches": 1896,
+      "total_cart_adds": 2890,
       "total_smart_orders": 35527,
       "total_days_used": 36,
       "pc_count": 10,
@@ -1242,37 +1242,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-15 15:35:35",
+          "last_seen_at": "2026-12-15 15:36:02",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-15",
-          "today_searches": 36,
-          "today_cart_adds": 41,
+          "today_searches": 38,
+          "today_cart_adds": 43,
           "today_smart_orders": 71,
-          "total_searches": 1077,
-          "total_cart_adds": 1429,
+          "total_searches": 1079,
+          "total_cart_adds": 1431,
           "total_smart_orders": 1725,
           "total_days_used": 34,
           "recent_actions": [
-            {
-              "t": "2026-12-15 14:48:25",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-15 14:48:25",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 30 Kalem)"
-            },
-            {
-              "t": "2026-12-15 15:18:03",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-15 15:18:03",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 35 Kalem)"
-            },
             {
               "t": "2026-12-15 15:18:03",
               "type": "mf_resolve",
@@ -1325,6 +1305,26 @@
             },
             {
               "t": "2026-12-15 15:35:35",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-15 15:35:37",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): SELECTRA 100 MG FILM KAPLI T x3"
+            },
+            {
+              "t": "2026-12-15 15:35:40",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-15 15:35:42",
+              "type": "search",
+              "detail": "Depo Sorgu: LEVMONT 2.5/4 MG CIGN TB."
+            },
+            {
+              "t": "2026-12-15 15:36:02",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
