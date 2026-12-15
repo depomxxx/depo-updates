@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 14:46:14",
+  "updated_at": "2026-12-15 14:46:34",
   "count": 7,
   "items": [
     {
@@ -1130,15 +1130,15 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-15 14:45:59",
+      "last_seen_at": "2026-12-15 14:46:34",
       "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-15",
       "today_searches": 38,
       "today_cart_adds": 43,
-      "today_smart_orders": 60,
+      "today_smart_orders": 64,
       "total_searches": 1888,
       "total_cart_adds": 2881,
-      "total_smart_orders": 35511,
+      "total_smart_orders": 35515,
       "total_days_used": 36,
       "pc_count": 10,
       "devices": {
@@ -1242,37 +1242,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-15 14:45:59",
+          "last_seen_at": "2026-12-15 14:46:34",
           "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-15",
           "today_searches": 32,
           "today_cart_adds": 34,
-          "today_smart_orders": 58,
+          "today_smart_orders": 62,
           "total_searches": 1073,
           "total_cart_adds": 1422,
-          "total_smart_orders": 1712,
+          "total_smart_orders": 1716,
           "total_days_used": 34,
           "recent_actions": [
-            {
-              "t": "2026-12-15 14:42:54",
-              "type": "search",
-              "detail": "Depo Sorgu: REDEPRA 15 MG 28 FTB"
-            },
-            {
-              "t": "2026-12-15 14:43:02",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-15 14:43:03",
-              "type": "search",
-              "detail": "Depo Sorgu: B6 VIGEN 50 MG 50 TB."
-            },
-            {
-              "t": "2026-12-15 14:43:09",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-15 14:43:23",
               "type": "search",
@@ -1325,6 +1305,26 @@
             },
             {
               "t": "2026-12-15 14:45:59",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-15 14:45:59",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 30 Kalem)"
+            },
+            {
+              "t": "2026-12-15 14:45:59",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-15 14:46:01",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (2 Ürün)"
+            },
+            {
+              "t": "2026-12-15 14:46:34",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
             }
