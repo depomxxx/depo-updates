@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 15:37:29",
+  "updated_at": "2026-12-15 15:37:45",
   "count": 7,
   "items": [
     {
@@ -1127,17 +1127,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-15 15:37:29",
-      "last_action": "[DESKTOP-5PFFU5S] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-15 15:37:45",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ekle (ALLIANCE): TRANKO-BUSKAS KAPLI TABLET 2 x2",
       "today_date": "2026-12-15",
       "today_searches": 46,
-      "today_cart_adds": 52,
+      "today_cart_adds": 53,
       "today_smart_orders": 76,
       "total_searches": 1896,
-      "total_cart_adds": 2890,
+      "total_cart_adds": 2891,
       "total_smart_orders": 35527,
       "total_days_used": 36,
       "pc_count": 10,
@@ -1242,22 +1242,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-15 15:36:02",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-15 15:37:45",
+          "last_action": "Sepete Ekle (ALLIANCE): TRANKO-BUSKAS KAPLI TABLET 2 x2",
           "today_date": "2026-12-15",
           "today_searches": 38,
-          "today_cart_adds": 43,
+          "today_cart_adds": 44,
           "today_smart_orders": 71,
           "total_searches": 1079,
-          "total_cart_adds": 1431,
+          "total_cart_adds": 1432,
           "total_smart_orders": 1725,
           "total_days_used": 34,
           "recent_actions": [
-            {
-              "t": "2026-12-15 15:18:03",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-15 15:18:12",
               "type": "mf_resolve",
@@ -1327,6 +1322,11 @@
               "t": "2026-12-15 15:36:02",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-15 15:36:04",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): TRANKO-BUSKAS KAPLI TABLET 2 x2"
             }
           ],
           "health": {}
