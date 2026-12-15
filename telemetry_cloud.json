@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 11:24:20",
+  "updated_at": "2026-12-15 11:24:58",
   "count": 7,
   "items": [
     {
@@ -1130,15 +1130,15 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-15 11:24:20",
-      "last_action": "[DESKTOP-OTHNDUE] Sepete Ekle (ALLIANCE): ATARAX 25 MG.30 FILM TB. x2",
+      "last_seen_at": "2026-12-15 11:24:58",
+      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-15",
       "today_searches": 10,
       "today_cart_adds": 29,
-      "today_smart_orders": 27,
+      "today_smart_orders": 28,
       "total_searches": 1860,
       "total_cart_adds": 2867,
-      "total_smart_orders": 35478,
+      "total_smart_orders": 35479,
       "total_days_used": 36,
       "pc_count": 10,
       "devices": {
@@ -1242,22 +1242,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-15 11:24:20",
-          "last_action": "Sepete Ekle (ALLIANCE): ATARAX 25 MG.30 FILM TB. x2",
+          "last_seen_at": "2026-12-15 11:24:58",
+          "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-15",
           "today_searches": 4,
           "today_cart_adds": 20,
-          "today_smart_orders": 25,
+          "today_smart_orders": 26,
           "total_searches": 1045,
           "total_cart_adds": 1408,
-          "total_smart_orders": 1679,
+          "total_smart_orders": 1680,
           "total_days_used": 34,
           "recent_actions": [
-            {
-              "t": "2026-12-15 10:35:53",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 3 Kalem)"
-            },
             {
               "t": "2026-12-15 11:15:38",
               "type": "critical_stock",
@@ -1327,6 +1322,11 @@
               "t": "2026-12-15 11:17:29",
               "type": "cart",
               "detail": "Sepete Ekle (ALLIANCE): ATARAX 25 MG.30 FILM TB. x2"
+            },
+            {
+              "t": "2026-12-15 11:24:58",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ],
           "health": {}
