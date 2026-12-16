@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 14:25:32",
+  "updated_at": "2026-12-16 14:25:36",
   "count": 7,
   "items": [
     {
@@ -1127,17 +1127,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D2E4-AA57-C021",
-      "last_pc_name": "DESKTOP-1N3LQF0",
+      "hwid": "D719-CEB2-1542",
+      "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-16 14:25:25",
-      "last_action": "[DESKTOP-1N3LQF0] Depo Sorgu: ASIST 1200 MG 20 SASE",
+      "last_seen_at": "2026-12-16 14:25:36",
+      "last_action": "[DESKTOP-M530BBB] Canlı MF Sorgulama (15 Ürün)",
       "today_date": "2026-12-16",
       "today_searches": 15,
-      "today_cart_adds": 10,
+      "today_cart_adds": 12,
       "today_smart_orders": 13,
       "total_searches": 1921,
-      "total_cart_adds": 2911,
+      "total_cart_adds": 2913,
       "total_smart_orders": 35576,
       "total_days_used": 37,
       "pc_count": 10,
@@ -1715,7 +1715,7 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-16 14:24:36",
+          "last_seen_at": "2026-12-16 14:25:36",
           "last_action": "Canlı MF Sorgulama (15 Ürün)",
           "today_date": "2026-12-16",
           "today_searches": 2,
@@ -1810,22 +1810,17 @@
           "desk_name": "DESKTOP-1N3LQF0",
           "local_ip": "192.168.1.123",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-16 14:25:25",
-          "last_action": "Depo Sorgu: ASIST 1200 MG 20 SASE",
+          "last_seen_at": "2026-12-16 14:25:30",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-16",
           "today_searches": 7,
-          "today_cart_adds": 0,
+          "today_cart_adds": 2,
           "today_smart_orders": 8,
           "total_searches": 115,
-          "total_cart_adds": 138,
+          "total_cart_adds": 140,
           "total_smart_orders": 215,
           "total_days_used": 20,
           "recent_actions": [
-            {
-              "t": "2026-12-16 11:11:56",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-12-16 11:11:56",
               "type": "mf_resolve",
@@ -1895,6 +1890,11 @@
               "t": "2026-12-16 14:14:18",
               "type": "search",
               "detail": "Depo Sorgu: ASIST 1200 MG 20 SASE"
+            },
+            {
+              "t": "2026-12-16 14:25:29",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
