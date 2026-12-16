@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 16:51:19",
+  "updated_at": "2026-12-16 16:51:25",
   "count": 7,
   "items": [
     {
@@ -16,15 +16,15 @@
       "hwid": "E6B1-5698-273E",
       "last_pc_name": "DESKTOP-6KFO8IF",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-16 16:49:53",
-      "last_action": "[DESKTOP-6KFO8IF] Canlı MF Sorgulama (30 Ürün)",
+      "last_seen_at": "2026-12-16 16:51:25",
+      "last_action": "[DESKTOP-6KFO8IF] Canlı MF Sorgulama (11 Ürün)",
       "today_date": "2026-12-16",
-      "today_searches": 14,
-      "today_cart_adds": 23,
-      "today_smart_orders": 31,
-      "total_searches": 1256,
-      "total_cart_adds": 1749,
-      "total_smart_orders": 2519,
+      "today_searches": 16,
+      "today_cart_adds": 25,
+      "today_smart_orders": 41,
+      "total_searches": 1258,
+      "total_cart_adds": 1751,
+      "total_smart_orders": 2529,
       "total_days_used": 35,
       "pc_count": 3,
       "devices": {
@@ -34,27 +34,17 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-16 16:49:53",
-          "last_action": "Canlı MF Sorgulama (30 Ürün)",
+          "last_seen_at": "2026-12-16 16:51:25",
+          "last_action": "Canlı MF Sorgulama (11 Ürün)",
           "today_date": "2026-12-16",
           "today_searches": 0,
           "today_cart_adds": 17,
-          "today_smart_orders": 20,
+          "today_smart_orders": 22,
           "total_searches": 38,
           "total_cart_adds": 120,
-          "total_smart_orders": 224,
+          "total_smart_orders": 226,
           "total_days_used": 18,
           "recent_actions": [
-            {
-              "t": "2026-12-16 14:34:26",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 46 Kalem)"
-            },
-            {
-              "t": "2026-12-16 14:34:26",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-16 14:34:27",
               "type": "mf_resolve",
@@ -119,6 +109,16 @@
               "t": "2026-12-16 16:49:53",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (30 Ürün)"
+            },
+            {
+              "t": "2026-12-16 16:49:53",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-16 16:50:01",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (11 Ürün)"
             }
           ],
           "health": {}
@@ -129,77 +129,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-16 16:49:36",
-          "last_action": "Sepete Ekle (ALLIANCE): VASOSERC BID TABLET 24 MG 60 x1",
+          "last_seen_at": "2026-12-16 16:51:19",
+          "last_action": "Sepete Ekle (ALLIANCE): N-CORT %0,055 NAZAL SPREY 12 x2",
           "today_date": "2026-12-16",
-          "today_searches": 14,
-          "today_cart_adds": 6,
-          "today_smart_orders": 11,
-          "total_searches": 1101,
-          "total_cart_adds": 1448,
-          "total_smart_orders": 1771,
+          "today_searches": 16,
+          "today_cart_adds": 8,
+          "today_smart_orders": 19,
+          "total_searches": 1103,
+          "total_cart_adds": 1450,
+          "total_smart_orders": 1779,
           "total_days_used": 35,
           "recent_actions": [
-            {
-              "t": "2026-12-16 16:40:41",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 52 Kalem)"
-            },
-            {
-              "t": "2026-12-16 16:40:41",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-16 16:40:45",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-16 16:40:54",
-              "type": "search",
-              "detail": "Depo Sorgu: PEDITUS 100 ML SRP."
-            },
-            {
-              "t": "2026-12-16 16:40:55",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (10 Ürün)"
-            },
-            {
-              "t": "2026-12-16 16:41:00",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-16 16:41:01",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): PEDITUS 100 ML SURUP x1"
-            },
-            {
-              "t": "2026-12-16 16:41:05",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-16 16:41:07",
-              "type": "search",
-              "detail": "Depo Sorgu: MADESCAR %1 40 GR POM."
-            },
-            {
-              "t": "2026-12-16 16:41:12",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-16 16:41:20",
-              "type": "search",
-              "detail": "Depo Sorgu: LIORESAL 10 MG 50 TB."
-            },
-            {
-              "t": "2026-12-16 16:41:29",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-16 16:41:30",
               "type": "cart",
@@ -214,6 +154,66 @@
               "t": "2026-12-16 16:42:03",
               "type": "cart",
               "detail": "Sepete Ekle (ALLIANCE): VASOSERC BID TABLET 24 MG 60 x1"
+            },
+            {
+              "t": "2026-12-16 16:50:38",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-16 16:50:38",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 55 Kalem)"
+            },
+            {
+              "t": "2026-12-16 16:50:38",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-16 16:50:46",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (9 Ürün)"
+            },
+            {
+              "t": "2026-12-16 16:51:00",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-16 16:51:00",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 55 Kalem)"
+            },
+            {
+              "t": "2026-12-16 16:51:00",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-16 16:51:08",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-16 16:51:11",
+              "type": "search",
+              "detail": "Depo Sorgu: N-CORT 55 MCG 120 DOZ NAS SPR."
+            },
+            {
+              "t": "2026-12-16 16:51:17",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-16 16:51:18",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (22 Ürün)"
+            },
+            {
+              "t": "2026-12-16 16:51:19",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): N-CORT %0,055 NAZAL SPREY 12 x2"
             }
           ]
         },
