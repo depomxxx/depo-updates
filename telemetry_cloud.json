@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 09:33:41",
+  "updated_at": "2026-12-16 09:34:49",
   "count": 7,
   "items": [
     {
@@ -1130,14 +1130,14 @@
       "hwid": "D719-CEB2-1542",
       "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-16 09:33:41",
-      "last_action": "[DESKTOP-M530BBB] Eczatrend Katılım: IBU-FORT 200 MG 100 ML SUSP. x15",
+      "last_seen_at": "2026-12-16 09:34:49",
+      "last_action": "[DESKTOP-M530BBB] Eczatrend Katılım: MOKSEFEN 400 MG 7 FTB. x5",
       "today_date": "2026-12-16",
       "today_searches": 0,
-      "today_cart_adds": 9,
+      "today_cart_adds": 10,
       "today_smart_orders": 2,
       "total_searches": 1906,
-      "total_cart_adds": 2910,
+      "total_cart_adds": 2911,
       "total_smart_orders": 35565,
       "total_days_used": 37,
       "pc_count": 10,
@@ -1432,7 +1432,7 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-16 09:33:37",
+          "last_seen_at": "2026-12-16 09:34:09",
           "last_action": "Eczatrend Katılım: CORTAIR 0.25 MG FLK. x10",
           "today_date": "2026-12-16",
           "today_searches": 0,
@@ -1715,22 +1715,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-16 09:33:41",
-          "last_action": "Eczatrend Katılım: IBU-FORT 200 MG 100 ML SUSP. x15",
+          "last_seen_at": "2026-12-16 09:34:49",
+          "last_action": "Eczatrend Katılım: MOKSEFEN 400 MG 7 FTB. x5",
           "today_date": "2026-12-16",
           "today_searches": 0,
-          "today_cart_adds": 5,
+          "today_cart_adds": 6,
           "today_smart_orders": 1,
           "total_searches": 296,
-          "total_cart_adds": 290,
+          "total_cart_adds": 291,
           "total_smart_orders": 333,
           "total_days_used": 37,
           "recent_actions": [
-            {
-              "t": "2026-12-15 15:06:47",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-15 15:06:49",
               "type": "search",
@@ -1800,6 +1795,11 @@
               "t": "2026-12-16 09:33:41",
               "type": "cart",
               "detail": "Eczatrend Katılım: IBU-FORT 200 MG 100 ML SUSP. x15"
+            },
+            {
+              "t": "2026-12-16 09:34:49",
+              "type": "cart",
+              "detail": "Eczatrend Katılım: MOKSEFEN 400 MG 7 FTB. x5"
             }
           ],
           "health": {}
