@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 16:25:13",
+  "updated_at": "2026-12-16 16:25:24",
   "count": 7,
   "items": [
     {
@@ -1127,16 +1127,16 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "D2E4-AA57-C021",
+      "last_pc_name": "DESKTOP-1N3LQF0",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-16 16:24:53",
-      "last_action": "[DESKTOP-M530BBB] Depo Fiyat Sorgulama",
+      "last_seen_at": "2026-12-16 16:25:24",
+      "last_action": "[DESKTOP-1N3LQF0] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-16",
-      "today_searches": 28,
+      "today_searches": 29,
       "today_cart_adds": 31,
       "today_smart_orders": 39,
-      "total_searches": 1934,
+      "total_searches": 1935,
       "total_cart_adds": 2932,
       "total_smart_orders": 35604,
       "total_days_used": 37,
@@ -1715,22 +1715,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-16 16:24:53",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-16 16:25:24",
+          "last_action": "Depo Sorgu: FUCİDİN H KREM 30G TÜP/KUTU",
           "today_date": "2026-12-16",
-          "today_searches": 7,
+          "today_searches": 8,
           "today_cart_adds": 8,
           "today_smart_orders": 7,
-          "total_searches": 303,
+          "total_searches": 304,
           "total_cart_adds": 293,
           "total_smart_orders": 339,
           "total_days_used": 37,
           "recent_actions": [
-            {
-              "t": "2026-12-16 09:34:49",
-              "type": "cart",
-              "detail": "Eczatrend Katılım: MOKSEFEN 400 MG 7 FTB. x5"
-            },
             {
               "t": "2026-12-16 11:43:56",
               "type": "search",
@@ -1800,6 +1795,11 @@
               "t": "2026-12-16 16:24:53",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-16 16:24:59",
+              "type": "search",
+              "detail": "Depo Sorgu: FUCİDİN H KREM 30G TÜP/KUTU"
             }
           ],
           "health": {}
@@ -1810,7 +1810,7 @@
           "desk_name": "DESKTOP-1N3LQF0",
           "local_ip": "192.168.1.123",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-16 16:23:53",
+          "last_seen_at": "2026-12-16 16:25:24",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-16",
           "today_searches": 7,
