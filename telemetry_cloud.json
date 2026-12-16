@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 16:19:51",
+  "updated_at": "2026-12-16 16:20:17",
   "count": 7,
   "items": [
     {
@@ -1127,18 +1127,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-16 16:19:21",
-      "last_action": "[DESKTOP-M530BBB] Canlı MF Sorgulama (15 Ürün)",
+      "last_seen_at": "2026-12-16 16:20:17",
+      "last_action": "[DESKTOP-6KFO8IF] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-16",
       "today_searches": 15,
-      "today_cart_adds": 12,
-      "today_smart_orders": 13,
+      "today_cart_adds": 29,
+      "today_smart_orders": 29,
       "total_searches": 1921,
-      "total_cart_adds": 2913,
-      "total_smart_orders": 35576,
+      "total_cart_adds": 2930,
+      "total_smart_orders": 35594,
       "total_days_used": 37,
       "pc_count": 10,
       "devices": {
@@ -1242,27 +1242,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-15 18:23:05",
-          "last_action": "Günün Çıkışları / Kritik Stok",
-          "today_date": "2026-12-15",
-          "today_searches": 46,
-          "today_cart_adds": 54,
-          "today_smart_orders": 104,
+          "last_seen_at": "2026-12-16 16:20:17",
+          "last_action": "Program Açık (Canlı)",
+          "today_date": "2026-12-16",
+          "today_searches": 0,
+          "today_cart_adds": 0,
+          "today_smart_orders": 0,
           "total_searches": 1087,
           "total_cart_adds": 1442,
-          "total_smart_orders": 1758,
-          "total_days_used": 34,
+          "total_smart_orders": 1760,
+          "total_days_used": 35,
           "recent_actions": [
-            {
-              "t": "2026-12-15 17:46:19",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-15 17:46:19",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 46 Kalem)"
-            },
             {
               "t": "2026-12-15 17:46:19",
               "type": "mf_resolve",
@@ -1327,6 +1317,16 @@
               "t": "2026-12-15 18:23:05",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-15 18:23:05",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 61 Kalem)"
+            },
+            {
+              "t": "2026-12-15 18:23:05",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
             }
           ],
           "health": {}
@@ -1527,91 +1527,91 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-14 18:12:32",
-          "last_action": "Canlı MF Sorgulama (3 Ürün)",
-          "today_date": "2026-12-14",
+          "last_seen_at": "2026-12-16 16:19:25",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "today_date": "2026-12-16",
           "today_searches": 0,
-          "today_cart_adds": 2,
-          "today_smart_orders": 13,
+          "today_cart_adds": 17,
+          "today_smart_orders": 16,
           "total_searches": 38,
-          "total_cart_adds": 103,
-          "total_smart_orders": 204,
-          "total_days_used": 17,
+          "total_cart_adds": 120,
+          "total_smart_orders": 220,
+          "total_days_used": 18,
           "recent_actions": [
             {
-              "t": "2026-12-14 17:37:07",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
+              "t": "2026-12-16 14:30:04",
+              "type": "cart",
+              "detail": "Toplu Sepet (ISKOOP): 1 Kalem"
             },
             {
-              "t": "2026-12-14 17:37:07",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
+              "t": "2026-12-16 14:30:20",
+              "type": "cart",
+              "detail": "Toplu Sepet (ISKOOP): 2 Kalem"
             },
             {
-              "t": "2026-12-14 17:37:17",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-14 17:37:17",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-14 17:37:45",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (30 Ürün)"
-            },
-            {
-              "t": "2026-12-14 17:37:45",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-14 17:38:07",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (30 Ürün)"
-            },
-            {
-              "t": "2026-12-14 17:38:08",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-14 17:38:13",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (9 Ürün)"
-            },
-            {
-              "t": "2026-12-14 17:40:26",
+              "t": "2026-12-16 14:31:08",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             },
             {
-              "t": "2026-12-14 17:40:30",
-              "type": "cart",
-              "detail": "Toplu Sepet (ALLIANCE): 2 Kalem"
-            },
-            {
-              "t": "2026-12-14 17:40:41",
+              "t": "2026-12-16 14:34:25",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
             },
             {
-              "t": "2026-12-14 17:40:41",
+              "t": "2026-12-16 14:34:26",
               "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 72 Kalem)"
+              "detail": "Günün Çıkışları Yenileme (TRIA • 46 Kalem)"
             },
             {
-              "t": "2026-12-14 17:40:41",
+              "t": "2026-12-16 14:34:26",
               "type": "mf_resolve",
               "detail": "Canlı MF Taraması"
             },
             {
-              "t": "2026-12-14 17:40:44",
+              "t": "2026-12-16 14:34:27",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (3 Ürün)"
+            },
+            {
+              "t": "2026-12-16 15:30:53",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-16 15:30:53",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-16 15:31:12",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (30 Ürün)"
+            },
+            {
+              "t": "2026-12-16 15:31:12",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-16 15:31:14",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (3 Ürün)"
+            },
+            {
+              "t": "2026-12-16 15:31:19",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-16 15:31:23",
+              "type": "cart",
+              "detail": "Toplu Sepet (ALLIANCE): 1 Kalem"
+            },
+            {
+              "t": "2026-12-16 15:31:26",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ]
         },
