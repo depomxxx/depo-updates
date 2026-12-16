@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 16:51:53",
+  "updated_at": "2026-12-16 16:49:36",
   "count": 7,
   "items": [
     {
@@ -1127,18 +1127,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-16 16:49:08",
-      "last_action": "[DESKTOP-5PFFU5S] Depo Sorgu: MATOFIN XR 500 MG 100 TB.",
+      "last_seen_at": "2026-12-16 16:49:36",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ekle (ALLIANCE): VASOSERC BID TABLET 24 MG 60 x1",
       "today_date": "2026-12-16",
       "today_searches": 35,
       "today_cart_adds": 37,
-      "today_smart_orders": 43,
+      "today_smart_orders": 46,
       "total_searches": 1941,
       "total_cart_adds": 2938,
-      "total_smart_orders": 35608,
+      "total_smart_orders": 35611,
       "total_days_used": 37,
       "pc_count": 10,
       "devices": {
@@ -1242,7 +1242,7 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-16 16:48:05",
+          "last_seen_at": "2026-12-16 16:49:36",
           "last_action": "Sepete Ekle (ALLIANCE): VASOSERC BID TABLET 24 MG 60 x1",
           "today_date": "2026-12-16",
           "today_searches": 14,
@@ -1527,32 +1527,17 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-16 16:47:56",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-16 16:49:34",
+          "last_action": "Canlı MF Taraması",
           "today_date": "2026-12-16",
           "today_searches": 0,
           "today_cart_adds": 17,
-          "today_smart_orders": 16,
+          "today_smart_orders": 19,
           "total_searches": 38,
           "total_cart_adds": 120,
-          "total_smart_orders": 220,
+          "total_smart_orders": 223,
           "total_days_used": 18,
           "recent_actions": [
-            {
-              "t": "2026-12-16 14:30:04",
-              "type": "cart",
-              "detail": "Toplu Sepet (ISKOOP): 1 Kalem"
-            },
-            {
-              "t": "2026-12-16 14:30:20",
-              "type": "cart",
-              "detail": "Toplu Sepet (ISKOOP): 2 Kalem"
-            },
-            {
-              "t": "2026-12-16 14:31:08",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-16 14:34:25",
               "type": "critical_stock",
@@ -1612,6 +1597,21 @@
               "t": "2026-12-16 15:31:26",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-16 16:49:34",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-16 16:49:34",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 55 Kalem)"
+            },
+            {
+              "t": "2026-12-16 16:49:34",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
             }
           ]
         },
