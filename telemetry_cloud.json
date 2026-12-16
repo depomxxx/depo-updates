@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 09:19:44",
+  "updated_at": "2026-12-16 09:20:11",
   "count": 7,
   "items": [
     {
@@ -1130,14 +1130,14 @@
       "hwid": "B446-9737-94C4",
       "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-16 09:19:44",
-      "last_action": "[DESKTOP-5PFFU5S] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-16 09:20:11",
+      "last_action": "[DESKTOP-5PFFU5S] Eczatrend Katılım: BRELAX 1,5 MG+66,5 MG 100 ML S x5",
       "today_date": "2026-12-16",
       "today_searches": 0,
-      "today_cart_adds": 0,
+      "today_cart_adds": 1,
       "today_smart_orders": 1,
       "total_searches": 1906,
-      "total_cart_adds": 2901,
+      "total_cart_adds": 2902,
       "total_smart_orders": 35564,
       "total_days_used": 36,
       "pc_count": 10,
@@ -1432,22 +1432,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-16 09:19:44",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-16 09:20:11",
+          "last_action": "Eczatrend Katılım: BRELAX 1,5 MG+66,5 MG 100 ML S x5",
           "today_date": "2026-12-16",
           "today_searches": 0,
-          "today_cart_adds": 0,
+          "today_cart_adds": 1,
           "today_smart_orders": 1,
           "total_searches": 178,
-          "total_cart_adds": 775,
+          "total_cart_adds": 776,
           "total_smart_orders": 426,
           "total_days_used": 26,
           "recent_actions": [
-            {
-              "t": "2026-12-14 11:04:15",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-14 11:04:20",
               "type": "mf_resolve",
@@ -1517,6 +1512,11 @@
               "t": "2026-12-16 09:19:44",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-16 09:20:11",
+              "type": "cart",
+              "detail": "Eczatrend Katılım: BRELAX 1,5 MG+66,5 MG 100 ML S x5"
             }
           ],
           "health": {}
