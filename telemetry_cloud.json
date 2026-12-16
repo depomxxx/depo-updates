@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 16:51:12",
+  "updated_at": "2026-12-16 16:51:19",
   "count": 7,
   "items": [
     {
@@ -1127,18 +1127,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D2E4-AA57-C021",
-      "last_pc_name": "DESKTOP-1N3LQF0",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-16 16:51:12",
-      "last_action": "[DESKTOP-1N3LQF0] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-16 16:51:19",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ekle (ALLIANCE): N-CORT %0,055 NAZAL SPREY 12 x2",
       "today_date": "2026-12-16",
-      "today_searches": 35,
-      "today_cart_adds": 37,
-      "today_smart_orders": 54,
-      "total_searches": 1941,
-      "total_cart_adds": 2938,
-      "total_smart_orders": 35619,
+      "today_searches": 37,
+      "today_cart_adds": 39,
+      "today_smart_orders": 57,
+      "total_searches": 1943,
+      "total_cart_adds": 2940,
+      "total_smart_orders": 35622,
       "total_days_used": 37,
       "pc_count": 10,
       "devices": {
@@ -1242,52 +1242,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-16 16:51:00",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-16 16:51:19",
+          "last_action": "Sepete Ekle (ALLIANCE): N-CORT %0,055 NAZAL SPREY 12 x2",
           "today_date": "2026-12-16",
-          "today_searches": 14,
-          "today_cart_adds": 6,
-          "today_smart_orders": 16,
-          "total_searches": 1101,
-          "total_cart_adds": 1448,
-          "total_smart_orders": 1776,
+          "today_searches": 16,
+          "today_cart_adds": 8,
+          "today_smart_orders": 19,
+          "total_searches": 1103,
+          "total_cart_adds": 1450,
+          "total_smart_orders": 1779,
           "total_days_used": 35,
           "recent_actions": [
-            {
-              "t": "2026-12-16 16:41:00",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-16 16:41:01",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): PEDITUS 100 ML SURUP x1"
-            },
-            {
-              "t": "2026-12-16 16:41:05",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-16 16:41:07",
-              "type": "search",
-              "detail": "Depo Sorgu: MADESCAR %1 40 GR POM."
-            },
-            {
-              "t": "2026-12-16 16:41:12",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-16 16:41:20",
-              "type": "search",
-              "detail": "Depo Sorgu: LIORESAL 10 MG 50 TB."
-            },
-            {
-              "t": "2026-12-16 16:41:29",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-16 16:41:30",
               "type": "cart",
@@ -1327,6 +1292,41 @@
               "t": "2026-12-16 16:51:00",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-16 16:51:00",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 55 Kalem)"
+            },
+            {
+              "t": "2026-12-16 16:51:00",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-16 16:51:08",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-16 16:51:11",
+              "type": "search",
+              "detail": "Depo Sorgu: N-CORT 55 MCG 120 DOZ NAS SPR."
+            },
+            {
+              "t": "2026-12-16 16:51:17",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-16 16:51:18",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (22 Ürün)"
+            },
+            {
+              "t": "2026-12-16 16:51:19",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): N-CORT %0,055 NAZAL SPREY 12 x2"
             }
           ],
           "health": {}
