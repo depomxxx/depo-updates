@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 11:12:15",
+  "updated_at": "2026-12-16 11:12:35",
   "count": 7,
   "items": [
     {
@@ -1130,15 +1130,15 @@
       "hwid": "D2E4-AA57-C021",
       "last_pc_name": "DESKTOP-1N3LQF0",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-16 11:12:15",
-      "last_action": "[DESKTOP-1N3LQF0] Depo Fiyat Sorgulama",
+      "last_seen_at": "2026-12-16 11:12:35",
+      "last_action": "[DESKTOP-1N3LQF0] Depo Sorgu: ENFLUVIR 75 MG 10 CAP.",
       "today_date": "2026-12-16",
-      "today_searches": 7,
+      "today_searches": 9,
       "today_cart_adds": 10,
-      "today_smart_orders": 4,
-      "total_searches": 1913,
+      "today_smart_orders": 7,
+      "total_searches": 1915,
       "total_cart_adds": 2911,
-      "total_smart_orders": 35567,
+      "total_smart_orders": 35570,
       "total_days_used": 37,
       "pc_count": 10,
       "devices": {
@@ -1810,42 +1810,17 @@
           "desk_name": "DESKTOP-1N3LQF0",
           "local_ip": "192.168.1.123",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-16 11:12:15",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-16 11:12:35",
+          "last_action": "Depo Sorgu: ENFLUVIR 75 MG 10 CAP.",
           "today_date": "2026-12-16",
-          "today_searches": 1,
+          "today_searches": 3,
           "today_cart_adds": 0,
-          "today_smart_orders": 2,
-          "total_searches": 109,
+          "today_smart_orders": 5,
+          "total_searches": 111,
           "total_cart_adds": 138,
-          "total_smart_orders": 209,
+          "total_smart_orders": 212,
           "total_days_used": 20,
           "recent_actions": [
-            {
-              "t": "2026-12-12 11:43:58",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (30 Ürün)"
-            },
-            {
-              "t": "2026-12-12 11:43:59",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-12 11:44:10",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (16 Ürün)"
-            },
-            {
-              "t": "2026-12-12 11:44:13",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-12 11:44:21",
-              "type": "search",
-              "detail": "Depo Sorgu: YASMIN 3/0.03 MG 63 FTB."
-            },
             {
               "t": "2026-12-12 12:15:25",
               "type": "search",
@@ -1895,6 +1870,31 @@
               "t": "2026-12-16 11:12:01",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-16 11:12:22",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-16 11:12:22",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-16 11:12:27",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-16 11:12:31",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (5 Ürün)"
+            },
+            {
+              "t": "2026-12-16 11:12:35",
+              "type": "search",
+              "detail": "Depo Sorgu: ENFLUVIR 75 MG 10 CAP."
             }
           ],
           "health": {}
