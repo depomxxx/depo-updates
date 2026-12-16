@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 17:47:22",
+  "updated_at": "2026-12-16 17:47:44",
   "count": 7,
   "items": [
     {
@@ -1127,18 +1127,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D2E4-AA57-C021",
-      "last_pc_name": "DESKTOP-1N3LQF0",
+      "hwid": "B446-9737-94C4",
+      "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-16 17:47:22",
-      "last_action": "[DESKTOP-1N3LQF0] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-16 17:47:44",
+      "last_action": "[DESKTOP-5PFFU5S] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-16",
       "today_searches": 49,
       "today_cart_adds": 41,
-      "today_smart_orders": 61,
+      "today_smart_orders": 62,
       "total_searches": 1955,
       "total_cart_adds": 2942,
-      "total_smart_orders": 35626,
+      "total_smart_orders": 35627,
       "total_days_used": 37,
       "pc_count": 10,
       "devices": {
@@ -1432,22 +1432,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-16 17:46:48",
-          "last_action": "Depo Sorgu: MATOFIN XR 500 MG 100 TB.",
+          "last_seen_at": "2026-12-16 17:47:44",
+          "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-16",
           "today_searches": 6,
           "today_cart_adds": 4,
-          "today_smart_orders": 1,
+          "today_smart_orders": 2,
           "total_searches": 184,
           "total_cart_adds": 779,
-          "total_smart_orders": 426,
+          "total_smart_orders": 427,
           "total_days_used": 26,
           "recent_actions": [
-            {
-              "t": "2026-12-15 10:24:24",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-12-15 10:24:35",
               "type": "search",
@@ -1517,6 +1512,11 @@
               "t": "2026-12-16 10:12:10",
               "type": "search",
               "detail": "Depo Sorgu: MATOFIN XR 500 MG 100 TB."
+            },
+            {
+              "t": "2026-12-16 17:47:44",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ],
           "health": {}
@@ -1715,7 +1715,7 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-16 17:47:15",
+          "last_seen_at": "2026-12-16 17:47:37",
           "last_action": "Depo Sorgu: FUCİDİN H KREM 30G TÜP/KUTU",
           "today_date": "2026-12-16",
           "today_searches": 8,
