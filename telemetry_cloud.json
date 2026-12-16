@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 16:24:36",
+  "updated_at": "2026-12-16 16:22:11",
   "count": 7,
   "items": [
     {
@@ -16,15 +16,15 @@
       "hwid": "E6B1-5698-273E",
       "last_pc_name": "DESKTOP-6KFO8IF",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-16 16:20:40",
+      "last_seen_at": "2026-12-16 16:22:11",
       "last_action": "[DESKTOP-6KFO8IF] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-16",
-      "today_searches": 0,
+      "today_searches": 8,
       "today_cart_adds": 17,
-      "today_smart_orders": 20,
-      "total_searches": 1242,
+      "today_smart_orders": 23,
+      "total_searches": 1250,
       "total_cart_adds": 1743,
-      "total_smart_orders": 2508,
+      "total_smart_orders": 2511,
       "total_days_used": 35,
       "pc_count": 3,
       "devices": {
@@ -34,7 +34,7 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-16 16:20:40",
+          "last_seen_at": "2026-12-16 16:22:11",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-16",
           "today_searches": 0,
@@ -129,72 +129,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-16 16:20:27",
-          "last_action": "Günün Çıkışları Yenileme (TRIA • 56 Kalem)",
+          "last_seen_at": "2026-12-16 16:22:03",
+          "last_action": "Depo Sorgu: KETYA 25 MG 30 FTB.",
           "today_date": "2026-12-16",
-          "today_searches": 0,
+          "today_searches": 8,
           "today_cart_adds": 0,
-          "today_smart_orders": 4,
-          "total_searches": 1087,
+          "today_smart_orders": 7,
+          "total_searches": 1095,
           "total_cart_adds": 1442,
-          "total_smart_orders": 1764,
+          "total_smart_orders": 1767,
           "total_days_used": 35,
           "recent_actions": [
-            {
-              "t": "2026-12-15 17:48:34",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-15 17:48:37",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (4 Ürün)"
-            },
-            {
-              "t": "2026-12-15 17:48:44",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-15 17:48:58",
-              "type": "search",
-              "detail": "Depo Sorgu: BAYBAY DAMLA MELİSA EKSTRESİ İÇEREN SI"
-            },
-            {
-              "t": "2026-12-15 17:49:00",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-15 17:49:02",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): BAYBAY DAMLA MELİSA EKSTRESİ x1"
-            },
-            {
-              "t": "2026-12-15 17:49:07",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-15 17:49:09",
-              "type": "search",
-              "detail": "Depo Sorgu: SIVEX %10 50 ML LOS."
-            },
-            {
-              "t": "2026-12-15 18:23:05",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-15 18:23:05",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 61 Kalem)"
-            },
-            {
-              "t": "2026-12-15 18:23:05",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-16 16:20:24",
               "type": "critical_stock",
@@ -214,6 +159,61 @@
               "t": "2026-12-16 16:20:27",
               "type": "critical_stock",
               "detail": "Günün Çıkışları Yenileme (TRIA • 56 Kalem)"
+            },
+            {
+              "t": "2026-12-16 16:20:44",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-16 16:20:48",
+              "type": "search",
+              "detail": "Depo Sorgu: ISOPTIN 40 MG 30 TB."
+            },
+            {
+              "t": "2026-12-16 16:20:58",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (30 Ürün)"
+            },
+            {
+              "t": "2026-12-16 16:20:59",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-16 16:21:02",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-16 16:21:04",
+              "type": "search",
+              "detail": "Depo Sorgu: ARIPA 20 MG 28 TB."
+            },
+            {
+              "t": "2026-12-16 16:21:09",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (26 Ürün)"
+            },
+            {
+              "t": "2026-12-16 16:21:19",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-16 16:21:22",
+              "type": "search",
+              "detail": "Depo Sorgu: MADESCAR %1 40 GR POM."
+            },
+            {
+              "t": "2026-12-16 16:21:28",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-16 16:21:30",
+              "type": "search",
+              "detail": "Depo Sorgu: KETYA 25 MG 30 FTB."
             }
           ]
         },
