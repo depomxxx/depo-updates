@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 09:31:11",
+  "updated_at": "2026-12-16 09:31:24",
   "count": 7,
   "items": [
     {
@@ -1127,17 +1127,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "B446-9737-94C4",
+      "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-16 09:31:11",
-      "last_action": "[DESKTOP-M530BBB] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-16 09:31:24",
+      "last_action": "[DESKTOP-5PFFU5S] Eczatrend Katılım: CORTAIR 0.25 MG FLK. x10",
       "today_date": "2026-12-16",
       "today_searches": 0,
-      "today_cart_adds": 4,
+      "today_cart_adds": 5,
       "today_smart_orders": 2,
       "total_searches": 1906,
-      "total_cart_adds": 2905,
+      "total_cart_adds": 2906,
       "total_smart_orders": 35565,
       "total_days_used": 37,
       "pc_count": 10,
@@ -1432,7 +1432,7 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-16 09:30:59",
+          "last_seen_at": "2026-12-16 09:31:24",
           "last_action": "Eczatrend Katılım: CORTAIR 0.25 MG FLK. x10",
           "today_date": "2026-12-16",
           "today_searches": 0,
@@ -1715,22 +1715,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-16 09:31:11",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-16 09:31:19",
+          "last_action": "Eczatrend Katılım: BALABAN POMAD %2 15g tüp/kutu x10",
           "today_date": "2026-12-16",
           "today_searches": 0,
-          "today_cart_adds": 0,
+          "today_cart_adds": 1,
           "today_smart_orders": 1,
           "total_searches": 296,
-          "total_cart_adds": 285,
+          "total_cart_adds": 286,
           "total_smart_orders": 333,
           "total_days_used": 37,
           "recent_actions": [
-            {
-              "t": "2026-12-15 10:12:07",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-15 11:11:28",
               "type": "search",
@@ -1800,6 +1795,11 @@
               "t": "2026-12-16 09:28:17",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-16 09:31:19",
+              "type": "cart",
+              "detail": "Eczatrend Katılım: BALABAN POMAD %2 15g tüp/kutu x10"
             }
           ],
           "health": {}
