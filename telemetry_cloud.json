@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 13:44:35",
+  "updated_at": "2026-12-16 13:44:56",
   "count": 7,
   "items": [
     {
@@ -1130,15 +1130,15 @@
       "hwid": "D719-CEB2-1542",
       "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-16 13:44:35",
-      "last_action": "[DESKTOP-M530BBB] Depo Sorgu: LIGONE KIDS SURUP 200ML SISE/KUTU",
+      "last_seen_at": "2026-12-16 13:44:56",
+      "last_action": "[DESKTOP-M530BBB] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-16",
       "today_searches": 13,
       "today_cart_adds": 10,
-      "today_smart_orders": 7,
+      "today_smart_orders": 8,
       "total_searches": 1919,
       "total_cart_adds": 2911,
-      "total_smart_orders": 35570,
+      "total_smart_orders": 35571,
       "total_days_used": 37,
       "pc_count": 10,
       "devices": {
@@ -1715,22 +1715,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-16 13:44:35",
-          "last_action": "Depo Sorgu: LIGONE KIDS SURUP 200ML SISE/KUTU",
+          "last_seen_at": "2026-12-16 13:44:56",
+          "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-16",
           "today_searches": 2,
           "today_cart_adds": 6,
-          "today_smart_orders": 1,
+          "today_smart_orders": 2,
           "total_searches": 298,
           "total_cart_adds": 291,
-          "total_smart_orders": 333,
+          "total_smart_orders": 334,
           "total_days_used": 37,
           "recent_actions": [
-            {
-              "t": "2026-12-15 15:07:03",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (9 Ürün)"
-            },
             {
               "t": "2026-12-15 17:49:14",
               "type": "critical_stock",
@@ -1800,6 +1795,11 @@
               "t": "2026-12-16 11:44:05",
               "type": "search",
               "detail": "Depo Sorgu: LIGONE KIDS SURUP 200ML SISE/KUTU"
+            },
+            {
+              "t": "2026-12-16 13:44:56",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ],
           "health": {}
