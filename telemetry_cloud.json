@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 15:31:21",
+  "updated_at": "2026-12-16 15:31:43",
   "count": 7,
   "items": [
     {
@@ -16,15 +16,15 @@
       "hwid": "E6B1-5698-273E",
       "last_pc_name": "DESKTOP-6KFO8IF",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-16 15:31:12",
-      "last_action": "[DESKTOP-6KFO8IF] Canlı MF Sorgulama (30 Ürün)",
+      "last_seen_at": "2026-12-16 15:31:43",
+      "last_action": "[DESKTOP-6KFO8IF] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-16",
       "today_searches": 0,
-      "today_cart_adds": 12,
-      "today_smart_orders": 14,
+      "today_cart_adds": 16,
+      "today_smart_orders": 16,
       "total_searches": 1196,
-      "total_cart_adds": 1684,
-      "total_smart_orders": 2396,
+      "total_cart_adds": 1688,
+      "total_smart_orders": 2398,
       "total_days_used": 33,
       "pc_count": 3,
       "devices": {
@@ -34,42 +34,17 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-16 15:31:12",
-          "last_action": "Canlı MF Sorgulama (30 Ürün)",
+          "last_seen_at": "2026-12-16 15:31:43",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-16",
           "today_searches": 0,
-          "today_cart_adds": 12,
-          "today_smart_orders": 14,
+          "today_cart_adds": 16,
+          "today_smart_orders": 16,
           "total_searches": 38,
-          "total_cart_adds": 115,
-          "total_smart_orders": 218,
+          "total_cart_adds": 119,
+          "total_smart_orders": 220,
           "total_days_used": 18,
           "recent_actions": [
-            {
-              "t": "2026-12-16 14:21:18",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (15 Ürün)"
-            },
-            {
-              "t": "2026-12-16 14:27:18",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-16 14:27:58",
-              "type": "cart",
-              "detail": "Toplu Sepet (ALLIANCE): 20 Kalem"
-            },
-            {
-              "t": "2026-12-16 14:28:18",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-16 14:29:34",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-16 14:30:04",
               "type": "cart",
@@ -119,6 +94,31 @@
               "t": "2026-12-16 15:31:12",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (30 Ürün)"
+            },
+            {
+              "t": "2026-12-16 15:31:12",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-16 15:31:14",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (3 Ürün)"
+            },
+            {
+              "t": "2026-12-16 15:31:19",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-16 15:31:23",
+              "type": "cart",
+              "detail": "Toplu Sepet (ALLIANCE): 1 Kalem"
+            },
+            {
+              "t": "2026-12-16 15:31:26",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
