@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 18:13:55",
+  "updated_at": "2026-12-16 18:14:00",
   "count": 7,
   "items": [
     {
@@ -1127,17 +1127,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "D719-CEB2-1542",
+      "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-16 18:13:55",
-      "last_action": "[DESKTOP-5PFFU5S] Depo Fiyat Sorgulama",
+      "last_seen_at": "2026-12-16 18:14:00",
+      "last_action": "[DESKTOP-M530BBB] Eczatrend Katılım: FLİXON İNHALER 125 mcg 120 doz x5",
       "today_date": "2026-12-16",
       "today_searches": 52,
-      "today_cart_adds": 42,
+      "today_cart_adds": 43,
       "today_smart_orders": 76,
       "total_searches": 1958,
-      "total_cart_adds": 2943,
+      "total_cart_adds": 2944,
       "total_smart_orders": 35641,
       "total_days_used": 37,
       "pc_count": 10,
@@ -1432,7 +1432,7 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-16 18:13:55",
+          "last_seen_at": "2026-12-16 18:13:59",
           "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-16",
           "today_searches": 9,
@@ -1715,22 +1715,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-16 18:13:50",
-          "last_action": "Eczatrend Katılım: VENTOLIN NEB. 2.5 MG 2.5 ML 20 x20",
+          "last_seen_at": "2026-12-16 18:14:00",
+          "last_action": "Eczatrend Katılım: FLİXON İNHALER 125 mcg 120 doz x5",
           "today_date": "2026-12-16",
           "today_searches": 8,
-          "today_cart_adds": 9,
+          "today_cart_adds": 10,
           "today_smart_orders": 10,
           "total_searches": 304,
-          "total_cart_adds": 294,
+          "total_cart_adds": 295,
           "total_smart_orders": 342,
           "total_days_used": 37,
           "recent_actions": [
-            {
-              "t": "2026-12-16 13:45:06",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (15 Ürün)"
-            },
             {
               "t": "2026-12-16 16:22:27",
               "type": "search",
@@ -1800,6 +1795,11 @@
               "t": "2026-12-16 18:12:38",
               "type": "cart",
               "detail": "Eczatrend Katılım: VENTOLIN NEB. 2.5 MG 2.5 ML 20 x20"
+            },
+            {
+              "t": "2026-12-16 18:14:00",
+              "type": "cart",
+              "detail": "Eczatrend Katılım: FLİXON İNHALER 125 mcg 120 doz x5"
             }
           ],
           "health": {}
