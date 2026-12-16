@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 11:13:46",
+  "updated_at": "2026-12-16 11:13:55",
   "count": 7,
   "items": [
     {
@@ -1127,16 +1127,16 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "D2E4-AA57-C021",
+      "last_pc_name": "DESKTOP-1N3LQF0",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-16 11:13:46",
-      "last_action": "[DESKTOP-5PFFU5S] Depo Sorgu: MATOFIN XR 500 MG 100 TB.",
+      "last_seen_at": "2026-12-16 11:13:55",
+      "last_action": "[DESKTOP-1N3LQF0] Depo Fiyat Sorgulama",
       "today_date": "2026-12-16",
-      "today_searches": 9,
+      "today_searches": 10,
       "today_cart_adds": 10,
       "today_smart_orders": 7,
-      "total_searches": 1915,
+      "total_searches": 1916,
       "total_cart_adds": 2911,
       "total_smart_orders": 35570,
       "total_days_used": 37,
@@ -1810,22 +1810,17 @@
           "desk_name": "DESKTOP-1N3LQF0",
           "local_ip": "192.168.1.123",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-16 11:13:44",
-          "last_action": "Depo Sorgu: ENFLUVIR 75 MG 10 CAP.",
+          "last_seen_at": "2026-12-16 11:13:55",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-16",
-          "today_searches": 3,
+          "today_searches": 4,
           "today_cart_adds": 0,
           "today_smart_orders": 5,
-          "total_searches": 111,
+          "total_searches": 112,
           "total_cart_adds": 138,
           "total_smart_orders": 212,
           "total_days_used": 20,
           "recent_actions": [
-            {
-              "t": "2026-12-12 12:15:25",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-12 12:15:32",
               "type": "search",
@@ -1895,6 +1890,11 @@
               "t": "2026-12-16 11:12:35",
               "type": "search",
               "detail": "Depo Sorgu: ENFLUVIR 75 MG 10 CAP."
+            },
+            {
+              "t": "2026-12-16 11:13:55",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
