@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 09:32:11",
+  "updated_at": "2026-12-16 09:32:59",
   "count": 7,
   "items": [
     {
@@ -1130,14 +1130,14 @@
       "hwid": "D719-CEB2-1542",
       "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-16 09:32:11",
-      "last_action": "[DESKTOP-M530BBB] Eczatrend Katılım: TENSART PLUS 32 MG/12.5 MG 28  x6",
+      "last_seen_at": "2026-12-16 09:32:59",
+      "last_action": "[DESKTOP-M530BBB] Eczatrend Katılım: BACTROBAN POMAD %2 15g tüp/kut x6",
       "today_date": "2026-12-16",
       "today_searches": 0,
-      "today_cart_adds": 7,
+      "today_cart_adds": 8,
       "today_smart_orders": 2,
       "total_searches": 1906,
-      "total_cart_adds": 2908,
+      "total_cart_adds": 2909,
       "total_smart_orders": 35565,
       "total_days_used": 37,
       "pc_count": 10,
@@ -1432,7 +1432,7 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-16 09:32:06",
+          "last_seen_at": "2026-12-16 09:32:39",
           "last_action": "Eczatrend Katılım: CORTAIR 0.25 MG FLK. x10",
           "today_date": "2026-12-16",
           "today_searches": 0,
@@ -1715,22 +1715,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-16 09:32:11",
-          "last_action": "Eczatrend Katılım: TENSART PLUS 32 MG/12.5 MG 28  x6",
+          "last_seen_at": "2026-12-16 09:32:59",
+          "last_action": "Eczatrend Katılım: BACTROBAN POMAD %2 15g tüp/kut x6",
           "today_date": "2026-12-16",
           "today_searches": 0,
-          "today_cart_adds": 3,
+          "today_cart_adds": 4,
           "today_smart_orders": 1,
           "total_searches": 296,
-          "total_cart_adds": 288,
+          "total_cart_adds": 289,
           "total_smart_orders": 333,
           "total_days_used": 37,
           "recent_actions": [
-            {
-              "t": "2026-12-15 11:11:40",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-15 15:06:47",
               "type": "critical_stock",
@@ -1800,6 +1795,11 @@
               "t": "2026-12-16 09:32:11",
               "type": "cart",
               "detail": "Eczatrend Katılım: TENSART PLUS 32 MG/12.5 MG 28  x6"
+            },
+            {
+              "t": "2026-12-16 09:32:59",
+              "type": "cart",
+              "detail": "Eczatrend Katılım: BACTROBAN POMAD %2 15g tüp/kut x6"
             }
           ],
           "health": {}
