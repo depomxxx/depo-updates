@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 10:12:01",
+  "updated_at": "2026-12-16 10:12:36",
   "count": 7,
   "items": [
     {
@@ -1127,16 +1127,16 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "D719-CEB2-1542",
+      "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-16 10:12:01",
-      "last_action": "[DESKTOP-5PFFU5S] Depo Fiyat Sorgulama",
+      "last_seen_at": "2026-12-16 10:12:36",
+      "last_action": "[DESKTOP-M530BBB] Eczatrend Katılım: MOKSEFEN 400 MG 7 FTB. x5",
       "today_date": "2026-12-16",
-      "today_searches": 1,
+      "today_searches": 6,
       "today_cart_adds": 10,
       "today_smart_orders": 2,
-      "total_searches": 1907,
+      "total_searches": 1912,
       "total_cart_adds": 2911,
       "total_smart_orders": 35565,
       "total_days_used": 37,
@@ -1432,42 +1432,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-16 10:12:01",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-16 10:12:14",
+          "last_action": "Depo Sorgu: MATOFIN XR 500 MG 100 TB.",
           "today_date": "2026-12-16",
-          "today_searches": 1,
+          "today_searches": 6,
           "today_cart_adds": 4,
           "today_smart_orders": 1,
-          "total_searches": 179,
+          "total_searches": 184,
           "total_cart_adds": 779,
           "total_smart_orders": 426,
           "total_days_used": 26,
           "recent_actions": [
-            {
-              "t": "2026-12-14 11:27:29",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-14 11:27:40",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (17 Ürün)"
-            },
-            {
-              "t": "2026-12-14 11:28:09",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-14 11:28:09",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-14 11:28:10",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (1 Ürün)"
-            },
             {
               "t": "2026-12-15 10:24:24",
               "type": "critical_stock",
@@ -1517,6 +1492,31 @@
               "t": "2026-12-16 10:12:01",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-16 10:12:08",
+              "type": "search",
+              "detail": "Depo Sorgu: MATOFIN XR 500 MG 100 TB."
+            },
+            {
+              "t": "2026-12-16 10:12:08",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-16 10:12:09",
+              "type": "search",
+              "detail": "Depo Sorgu: MATOFIN XR 500 MG 100 TB."
+            },
+            {
+              "t": "2026-12-16 10:12:09",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-16 10:12:10",
+              "type": "search",
+              "detail": "Depo Sorgu: MATOFIN XR 500 MG 100 TB."
             }
           ],
           "health": {}
@@ -1715,7 +1715,7 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-16 10:11:37",
+          "last_seen_at": "2026-12-16 10:12:36",
           "last_action": "Eczatrend Katılım: MOKSEFEN 400 MG 7 FTB. x5",
           "today_date": "2026-12-16",
           "today_searches": 0,
