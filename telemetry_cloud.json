@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 16:23:05",
+  "updated_at": "2026-12-16 16:20:40",
   "count": 7,
   "items": [
     {
@@ -16,16 +16,16 @@
       "hwid": "E6B1-5698-273E",
       "last_pc_name": "DESKTOP-6KFO8IF",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-16 16:19:09",
+      "last_seen_at": "2026-12-16 16:20:40",
       "last_action": "[DESKTOP-6KFO8IF] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-16",
       "today_searches": 0,
       "today_cart_adds": 17,
-      "today_smart_orders": 16,
-      "total_searches": 1196,
-      "total_cart_adds": 1689,
-      "total_smart_orders": 2398,
-      "total_days_used": 33,
+      "today_smart_orders": 20,
+      "total_searches": 1242,
+      "total_cart_adds": 1743,
+      "total_smart_orders": 2508,
+      "total_days_used": 35,
       "pc_count": 3,
       "devices": {
         "E6B1-5698-273E": {
@@ -34,7 +34,7 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-16 16:19:09",
+          "last_seen_at": "2026-12-16 16:20:40",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-16",
           "today_searches": 0,
@@ -129,91 +129,91 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-14 18:11:22",
-          "last_action": "Günün Çıkışları Yenileme (TRIA • 68 Kalem)",
-          "today_date": "2026-12-14",
-          "today_searches": 94,
-          "today_cart_adds": 63,
-          "today_smart_orders": 49,
-          "total_searches": 1041,
-          "total_cart_adds": 1388,
-          "total_smart_orders": 1654,
-          "total_days_used": 33,
+          "last_seen_at": "2026-12-16 16:20:27",
+          "last_action": "Günün Çıkışları Yenileme (TRIA • 56 Kalem)",
+          "today_date": "2026-12-16",
+          "today_searches": 0,
+          "today_cart_adds": 0,
+          "today_smart_orders": 4,
+          "total_searches": 1087,
+          "total_cart_adds": 1442,
+          "total_smart_orders": 1764,
+          "total_days_used": 35,
           "recent_actions": [
             {
-              "t": "2026-12-14 16:49:18",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 67 Kalem)"
+              "t": "2026-12-15 17:48:34",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
             },
             {
-              "t": "2026-12-14 16:49:29",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
+              "t": "2026-12-15 17:48:37",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (4 Ürün)"
             },
             {
-              "t": "2026-12-14 16:49:29",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 67 Kalem)"
+              "t": "2026-12-15 17:48:44",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             },
             {
-              "t": "2026-12-14 16:49:36",
+              "t": "2026-12-15 17:48:58",
+              "type": "search",
+              "detail": "Depo Sorgu: BAYBAY DAMLA MELİSA EKSTRESİ İÇEREN SI"
+            },
+            {
+              "t": "2026-12-15 17:49:00",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             },
             {
-              "t": "2026-12-14 16:49:36",
+              "t": "2026-12-15 17:49:02",
               "type": "cart",
-              "detail": "Sepete Ekle (SELCUK): AZEKAZ 137 MCG + 50 MCG BURU x1"
+              "detail": "Sepete Ekle (ALLIANCE): BAYBAY DAMLA MELİSA EKSTRESİ x1"
             },
             {
-              "t": "2026-12-14 17:13:06",
+              "t": "2026-12-15 17:49:07",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-15 17:49:09",
+              "type": "search",
+              "detail": "Depo Sorgu: SIVEX %10 50 ML LOS."
+            },
+            {
+              "t": "2026-12-15 18:23:05",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
             },
             {
-              "t": "2026-12-14 17:13:06",
+              "t": "2026-12-15 18:23:05",
               "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 66 Kalem)"
+              "detail": "Günün Çıkışları Yenileme (TRIA • 61 Kalem)"
             },
             {
-              "t": "2026-12-14 17:13:09",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
+              "t": "2026-12-15 18:23:05",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
             },
             {
-              "t": "2026-12-14 17:13:12",
-              "type": "search",
-              "detail": "Depo Sorgu: UROREC 8 MG 30 CAP."
-            },
-            {
-              "t": "2026-12-14 17:13:46",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-14 17:13:48",
-              "type": "search",
-              "detail": "Depo Sorgu: MAXIMUS 100 MG 15 TB."
-            },
-            {
-              "t": "2026-12-14 17:14:01",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-14 17:14:02",
-              "type": "search",
-              "detail": "Depo Sorgu: UROREC 8 MG 30 CAP."
-            },
-            {
-              "t": "2026-12-14 17:29:15",
+              "t": "2026-12-16 16:20:24",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
             },
             {
-              "t": "2026-12-14 17:29:15",
+              "t": "2026-12-16 16:20:24",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-16 16:20:27",
               "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 68 Kalem)"
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-16 16:20:27",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 56 Kalem)"
             }
           ]
         },
