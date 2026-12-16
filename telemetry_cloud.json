@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 16:41:04",
+  "updated_at": "2026-12-16 16:41:20",
   "count": 7,
   "items": [
     {
@@ -1130,15 +1130,15 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-16 16:40:54",
-      "last_action": "[DESKTOP-OTHNDUE] Depo Sorgu: PEDITUS 100 ML SRP.",
+      "last_seen_at": "2026-12-16 16:41:20",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Sorgu: LIORESAL 10 MG 50 TB.",
       "today_date": "2026-12-16",
-      "today_searches": 31,
-      "today_cart_adds": 31,
-      "today_smart_orders": 42,
-      "total_searches": 1937,
-      "total_cart_adds": 2932,
-      "total_smart_orders": 35607,
+      "today_searches": 35,
+      "today_cart_adds": 33,
+      "today_smart_orders": 43,
+      "total_searches": 1941,
+      "total_cart_adds": 2934,
+      "total_smart_orders": 35608,
       "total_days_used": 37,
       "pc_count": 10,
       "devices": {
@@ -1242,52 +1242,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-16 16:40:54",
-          "last_action": "Depo Sorgu: PEDITUS 100 ML SRP.",
+          "last_seen_at": "2026-12-16 16:41:20",
+          "last_action": "Depo Sorgu: LIORESAL 10 MG 50 TB.",
           "today_date": "2026-12-16",
-          "today_searches": 10,
-          "today_cart_adds": 0,
-          "today_smart_orders": 10,
-          "total_searches": 1097,
-          "total_cart_adds": 1442,
-          "total_smart_orders": 1770,
+          "today_searches": 14,
+          "today_cart_adds": 2,
+          "today_smart_orders": 11,
+          "total_searches": 1101,
+          "total_cart_adds": 1444,
+          "total_smart_orders": 1771,
           "total_days_used": 35,
           "recent_actions": [
-            {
-              "t": "2026-12-16 16:20:48",
-              "type": "search",
-              "detail": "Depo Sorgu: ISOPTIN 40 MG 30 TB."
-            },
-            {
-              "t": "2026-12-16 16:20:58",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (30 Ürün)"
-            },
-            {
-              "t": "2026-12-16 16:20:59",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-16 16:21:02",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-16 16:21:04",
-              "type": "search",
-              "detail": "Depo Sorgu: ARIPA 20 MG 28 TB."
-            },
-            {
-              "t": "2026-12-16 16:21:09",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (26 Ürün)"
-            },
-            {
-              "t": "2026-12-16 16:21:19",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-16 16:21:22",
               "type": "search",
@@ -1327,6 +1292,41 @@
               "t": "2026-12-16 16:40:54",
               "type": "search",
               "detail": "Depo Sorgu: PEDITUS 100 ML SRP."
+            },
+            {
+              "t": "2026-12-16 16:40:55",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (10 Ürün)"
+            },
+            {
+              "t": "2026-12-16 16:41:00",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-16 16:41:01",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): PEDITUS 100 ML SURUP x1"
+            },
+            {
+              "t": "2026-12-16 16:41:05",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-16 16:41:07",
+              "type": "search",
+              "detail": "Depo Sorgu: MADESCAR %1 40 GR POM."
+            },
+            {
+              "t": "2026-12-16 16:41:12",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-16 16:41:20",
+              "type": "search",
+              "detail": "Depo Sorgu: LIORESAL 10 MG 50 TB."
             }
           ],
           "health": {}
