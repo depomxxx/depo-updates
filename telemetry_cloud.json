@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 18:12:36",
+  "updated_at": "2026-12-16 18:12:38",
   "count": 7,
   "items": [
     {
@@ -1127,17 +1127,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "D719-CEB2-1542",
+      "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-16 18:12:36",
-      "last_action": "[DESKTOP-5PFFU5S] Canlı MF Sorgulama (23 Ürün)",
+      "last_seen_at": "2026-12-16 18:12:38",
+      "last_action": "[DESKTOP-M530BBB] Eczatrend Katılım: VENTOLIN NEB. 2.5 MG 2.5 ML 20 x20",
       "today_date": "2026-12-16",
       "today_searches": 51,
-      "today_cart_adds": 41,
+      "today_cart_adds": 42,
       "today_smart_orders": 76,
       "total_searches": 1957,
-      "total_cart_adds": 2942,
+      "total_cart_adds": 2943,
       "total_smart_orders": 35641,
       "total_days_used": 37,
       "pc_count": 10,
@@ -1715,22 +1715,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-16 18:12:35",
-          "last_action": "Canlı MF Sorgulama (23 Ürün)",
+          "last_seen_at": "2026-12-16 18:12:38",
+          "last_action": "Eczatrend Katılım: VENTOLIN NEB. 2.5 MG 2.5 ML 20 x20",
           "today_date": "2026-12-16",
           "today_searches": 8,
-          "today_cart_adds": 8,
+          "today_cart_adds": 9,
           "today_smart_orders": 10,
           "total_searches": 304,
-          "total_cart_adds": 293,
+          "total_cart_adds": 294,
           "total_smart_orders": 342,
           "total_days_used": 37,
           "recent_actions": [
-            {
-              "t": "2026-12-16 13:44:56",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-16 13:45:06",
               "type": "mf_resolve",
@@ -1800,6 +1795,11 @@
               "t": "2026-12-16 18:10:20",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (23 Ürün)"
+            },
+            {
+              "t": "2026-12-16 18:12:38",
+              "type": "cart",
+              "detail": "Eczatrend Katılım: VENTOLIN NEB. 2.5 MG 2.5 ML 20 x20"
             }
           ],
           "health": {}
