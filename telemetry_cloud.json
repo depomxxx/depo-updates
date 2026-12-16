@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 16:41:52",
+  "updated_at": "2026-12-16 16:42:01",
   "count": 7,
   "items": [
     {
@@ -1127,17 +1127,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-16 16:41:33",
-      "last_action": "[DESKTOP-5PFFU5S] Depo Sorgu: MATOFIN XR 500 MG 100 TB.",
+      "last_seen_at": "2026-12-16 16:42:01",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-16",
       "today_searches": 35,
-      "today_cart_adds": 33,
+      "today_cart_adds": 36,
       "today_smart_orders": 43,
       "total_searches": 1941,
-      "total_cart_adds": 2934,
+      "total_cart_adds": 2937,
       "total_smart_orders": 35608,
       "total_days_used": 37,
       "pc_count": 10,
@@ -1242,32 +1242,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-16 16:41:20",
-          "last_action": "Depo Sorgu: LIORESAL 10 MG 50 TB.",
+          "last_seen_at": "2026-12-16 16:42:01",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-16",
           "today_searches": 14,
-          "today_cart_adds": 2,
+          "today_cart_adds": 5,
           "today_smart_orders": 11,
           "total_searches": 1101,
-          "total_cart_adds": 1444,
+          "total_cart_adds": 1447,
           "total_smart_orders": 1771,
           "total_days_used": 35,
           "recent_actions": [
-            {
-              "t": "2026-12-16 16:21:22",
-              "type": "search",
-              "detail": "Depo Sorgu: MADESCAR %1 40 GR POM."
-            },
-            {
-              "t": "2026-12-16 16:21:28",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-16 16:21:30",
-              "type": "search",
-              "detail": "Depo Sorgu: KETYA 25 MG 30 FTB."
-            },
             {
               "t": "2026-12-16 16:40:41",
               "type": "critical_stock",
@@ -1327,6 +1312,21 @@
               "t": "2026-12-16 16:41:20",
               "type": "search",
               "detail": "Depo Sorgu: LIORESAL 10 MG 50 TB."
+            },
+            {
+              "t": "2026-12-16 16:41:29",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-16 16:41:30",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): LIORESAL 10 MG 50 TABLET x3"
+            },
+            {
+              "t": "2026-12-16 16:42:01",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
@@ -1527,7 +1527,7 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-16 16:40:25",
+          "last_seen_at": "2026-12-16 16:41:52",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-16",
           "today_searches": 0,
