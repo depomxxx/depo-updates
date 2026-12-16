@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 16:22:53",
+  "updated_at": "2026-12-16 16:23:21",
   "count": 7,
   "items": [
     {
@@ -1127,18 +1127,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "5834-FAC9-B71F",
-      "last_pc_name": "DESKTOP-OTHNDUE",
+      "hwid": "B446-9737-94C4",
+      "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-16 16:22:53",
-      "last_action": "[DESKTOP-OTHNDUE] Depo Sorgu: KETYA 25 MG 30 FTB.",
+      "last_seen_at": "2026-12-16 16:23:21",
+      "last_action": "[DESKTOP-5PFFU5S] Depo Sorgu: MATOFIN XR 500 MG 100 TB.",
       "today_date": "2026-12-16",
-      "today_searches": 25,
-      "today_cart_adds": 29,
-      "today_smart_orders": 37,
-      "total_searches": 1931,
-      "total_cart_adds": 2930,
-      "total_smart_orders": 35602,
+      "today_searches": 27,
+      "today_cart_adds": 31,
+      "today_smart_orders": 39,
+      "total_searches": 1933,
+      "total_cart_adds": 2932,
+      "total_smart_orders": 35604,
       "total_days_used": 37,
       "pc_count": 10,
       "devices": {
@@ -1432,7 +1432,7 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-16 16:21:50",
+          "last_seen_at": "2026-12-16 16:23:21",
           "last_action": "Depo Sorgu: MATOFIN XR 500 MG 100 TB.",
           "today_date": "2026-12-16",
           "today_searches": 6,
@@ -1715,42 +1715,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-16 16:22:47",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-16 16:23:14",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-16",
-          "today_searches": 4,
-          "today_cart_adds": 6,
-          "today_smart_orders": 5,
-          "total_searches": 300,
-          "total_cart_adds": 291,
-          "total_smart_orders": 337,
+          "today_searches": 6,
+          "today_cart_adds": 8,
+          "today_smart_orders": 7,
+          "total_searches": 302,
+          "total_cart_adds": 293,
+          "total_smart_orders": 339,
           "total_days_used": 37,
           "recent_actions": [
-            {
-              "t": "2026-12-16 09:28:17",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-16 09:31:19",
-              "type": "cart",
-              "detail": "Eczatrend Katılım: BALABAN POMAD %2 15g tüp/kutu x10"
-            },
-            {
-              "t": "2026-12-16 09:31:49",
-              "type": "cart",
-              "detail": "Eczatrend Katılım: ECOPIRIN 100 MG 30 TB. x20"
-            },
-            {
-              "t": "2026-12-16 09:32:11",
-              "type": "cart",
-              "detail": "Eczatrend Katılım: TENSART PLUS 32 MG/12.5 MG 28  x6"
-            },
-            {
-              "t": "2026-12-16 09:32:59",
-              "type": "cart",
-              "detail": "Eczatrend Katılım: BACTROBAN POMAD %2 15g tüp/kut x6"
-            },
             {
               "t": "2026-12-16 09:33:41",
               "type": "cart",
@@ -1800,6 +1775,31 @@
               "t": "2026-12-16 16:22:47",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-16 16:22:47",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-16 16:22:50",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-16 16:22:51",
+              "type": "search",
+              "detail": "Depo Sorgu: ACTINOMA %3 30 GR JEL"
+            },
+            {
+              "t": "2026-12-16 16:22:55",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (9 Ürün)"
+            },
+            {
+              "t": "2026-12-16 16:23:00",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
