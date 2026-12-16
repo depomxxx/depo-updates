@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 16:20:40",
+  "updated_at": "2026-12-16 16:20:44",
   "count": 7,
   "items": [
     {
@@ -1127,18 +1127,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-16 16:20:19",
-      "last_action": "[DESKTOP-5PFFU5S] Depo Sorgu: MATOFIN XR 500 MG 100 TB.",
+      "last_seen_at": "2026-12-16 16:20:44",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-16",
-      "today_searches": 15,
+      "today_searches": 16,
       "today_cart_adds": 29,
-      "today_smart_orders": 29,
-      "total_searches": 1921,
+      "today_smart_orders": 33,
+      "total_searches": 1922,
       "total_cart_adds": 2930,
-      "total_smart_orders": 35594,
+      "total_smart_orders": 35598,
       "total_days_used": 37,
       "pc_count": 10,
       "devices": {
@@ -1242,42 +1242,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-16 16:20:17",
-          "last_action": "Program Açık (Canlı)",
+          "last_seen_at": "2026-12-16 16:20:44",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-16",
-          "today_searches": 0,
+          "today_searches": 1,
           "today_cart_adds": 0,
-          "today_smart_orders": 0,
-          "total_searches": 1087,
+          "today_smart_orders": 4,
+          "total_searches": 1088,
           "total_cart_adds": 1442,
-          "total_smart_orders": 1760,
+          "total_smart_orders": 1764,
           "total_days_used": 35,
           "recent_actions": [
-            {
-              "t": "2026-12-15 17:46:19",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-15 17:46:33",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (20 Ürün)"
-            },
-            {
-              "t": "2026-12-15 17:48:33",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-15 17:48:33",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 48 Kalem)"
-            },
-            {
-              "t": "2026-12-15 17:48:34",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-15 17:48:37",
               "type": "mf_resolve",
@@ -1327,6 +1302,31 @@
               "t": "2026-12-15 18:23:05",
               "type": "mf_resolve",
               "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-16 16:20:24",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-16 16:20:24",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-16 16:20:27",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-16 16:20:27",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 56 Kalem)"
+            },
+            {
+              "t": "2026-12-16 16:20:44",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
@@ -1527,7 +1527,7 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-16 16:19:25",
+          "last_seen_at": "2026-12-16 16:20:40",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-16",
           "today_searches": 0,
