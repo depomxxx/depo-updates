@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 14:14:03",
+  "updated_at": "2026-12-16 14:14:18",
   "count": 7,
   "items": [
     {
@@ -1130,15 +1130,15 @@
       "hwid": "D2E4-AA57-C021",
       "last_pc_name": "DESKTOP-1N3LQF0",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-16 14:13:57",
-      "last_action": "[DESKTOP-1N3LQF0] Canlı MF Taraması",
+      "last_seen_at": "2026-12-16 14:14:18",
+      "last_action": "[DESKTOP-1N3LQF0] Depo Sorgu: ASIST 1200 MG 20 SASE",
       "today_date": "2026-12-16",
-      "today_searches": 13,
+      "today_searches": 15,
       "today_cart_adds": 10,
-      "today_smart_orders": 12,
-      "total_searches": 1919,
+      "today_smart_orders": 13,
+      "total_searches": 1921,
       "total_cart_adds": 2911,
-      "total_smart_orders": 35575,
+      "total_smart_orders": 35576,
       "total_days_used": 37,
       "pc_count": 10,
       "devices": {
@@ -1810,32 +1810,17 @@
           "desk_name": "DESKTOP-1N3LQF0",
           "local_ip": "192.168.1.123",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-16 14:13:57",
-          "last_action": "Canlı MF Taraması",
+          "last_seen_at": "2026-12-16 14:14:18",
+          "last_action": "Depo Sorgu: ASIST 1200 MG 20 SASE",
           "today_date": "2026-12-16",
-          "today_searches": 5,
+          "today_searches": 7,
           "today_cart_adds": 0,
-          "today_smart_orders": 7,
-          "total_searches": 113,
+          "today_smart_orders": 8,
+          "total_searches": 115,
           "total_cart_adds": 138,
-          "total_smart_orders": 214,
+          "total_smart_orders": 215,
           "total_days_used": 20,
           "recent_actions": [
-            {
-              "t": "2026-12-12 12:15:44",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-12 12:18:49",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-12 12:18:55",
-              "type": "search",
-              "detail": "Depo Sorgu: DYMISTA 137+50 MCG 23 GR NAS S"
-            },
             {
               "t": "2026-12-16 11:11:56",
               "type": "critical_stock",
@@ -1895,6 +1880,21 @@
               "t": "2026-12-16 14:13:57",
               "type": "mf_resolve",
               "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-16 14:14:06",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (10 Ürün)"
+            },
+            {
+              "t": "2026-12-16 14:14:11",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-16 14:14:18",
+              "type": "search",
+              "detail": "Depo Sorgu: ASIST 1200 MG 20 SASE"
             }
           ],
           "health": {}
