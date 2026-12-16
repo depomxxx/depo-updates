@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 16:51:25",
+  "updated_at": "2026-12-16 16:51:40",
   "count": 7,
   "items": [
     {
@@ -1130,13 +1130,13 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-16 16:51:19",
-      "last_action": "[DESKTOP-OTHNDUE] Sepete Ekle (ALLIANCE): N-CORT %0,055 NAZAL SPREY 12 x2",
+      "last_seen_at": "2026-12-16 16:51:40",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-16",
-      "today_searches": 37,
+      "today_searches": 40,
       "today_cart_adds": 39,
       "today_smart_orders": 57,
-      "total_searches": 1943,
+      "total_searches": 1946,
       "total_cart_adds": 2940,
       "total_smart_orders": 35622,
       "total_days_used": 37,
@@ -1242,32 +1242,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-16 16:51:19",
-          "last_action": "Sepete Ekle (ALLIANCE): N-CORT %0,055 NAZAL SPREY 12 x2",
+          "last_seen_at": "2026-12-16 16:51:40",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-16",
-          "today_searches": 16,
+          "today_searches": 19,
           "today_cart_adds": 8,
           "today_smart_orders": 19,
-          "total_searches": 1103,
+          "total_searches": 1106,
           "total_cart_adds": 1450,
           "total_smart_orders": 1779,
           "total_days_used": 35,
           "recent_actions": [
-            {
-              "t": "2026-12-16 16:41:30",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): LIORESAL 10 MG 50 TABLET x3"
-            },
-            {
-              "t": "2026-12-16 16:42:01",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-16 16:42:03",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): VASOSERC BID TABLET 24 MG 60 x1"
-            },
             {
               "t": "2026-12-16 16:50:38",
               "type": "critical_stock",
@@ -1327,6 +1312,21 @@
               "t": "2026-12-16 16:51:19",
               "type": "cart",
               "detail": "Sepete Ekle (ALLIANCE): N-CORT %0,055 NAZAL SPREY 12 x2"
+            },
+            {
+              "t": "2026-12-16 16:51:31",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-16 16:51:33",
+              "type": "search",
+              "detail": "Depo Sorgu: MADESCAR %1 40 GR POM."
+            },
+            {
+              "t": "2026-12-16 16:51:40",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
@@ -1527,7 +1527,7 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-16 16:50:58",
+          "last_seen_at": "2026-12-16 16:51:25",
           "last_action": "Canlı MF Sorgulama (11 Ürün)",
           "today_date": "2026-12-16",
           "today_searches": 0,
