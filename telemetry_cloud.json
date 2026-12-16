@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 11:11:48",
+  "updated_at": "2026-12-16 11:12:09",
   "count": 7,
   "items": [
     {
@@ -1127,18 +1127,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D2E4-AA57-C021",
-      "last_pc_name": "DESKTOP-1N3LQF0",
-      "app_version": "1.9.27",
-      "last_seen_at": "2026-12-16 11:11:47",
-      "last_action": "[DESKTOP-M530BBB] Eczatrend Katılım: MOKSEFEN 400 MG 7 FTB. x5",
+      "hwid": "B446-9737-94C4",
+      "last_pc_name": "DESKTOP-5PFFU5S",
+      "app_version": "1.9.28",
+      "last_seen_at": "2026-12-16 11:12:09",
+      "last_action": "[DESKTOP-5PFFU5S] Depo Sorgu: MATOFIN XR 500 MG 100 TB.",
       "today_date": "2026-12-16",
-      "today_searches": 6,
+      "today_searches": 7,
       "today_cart_adds": 10,
-      "today_smart_orders": 2,
-      "total_searches": 1912,
+      "today_smart_orders": 4,
+      "total_searches": 1913,
       "total_cart_adds": 2911,
-      "total_smart_orders": 35565,
+      "total_smart_orders": 35567,
       "total_days_used": 37,
       "pc_count": 10,
       "devices": {
@@ -1432,7 +1432,7 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-16 11:11:09",
+          "last_seen_at": "2026-12-16 11:12:09",
           "last_action": "Depo Sorgu: MATOFIN XR 500 MG 100 TB.",
           "today_date": "2026-12-16",
           "today_searches": 6,
@@ -1809,33 +1809,18 @@
           "pc_name": "DESKTOP-1N3LQF0",
           "desk_name": "DESKTOP-1N3LQF0",
           "local_ip": "192.168.1.123",
-          "app_version": "1.9.27",
-          "last_seen_at": "2026-12-16 11:11:47",
-          "last_action": "Program Açık (Canlı)",
+          "app_version": "1.9.28",
+          "last_seen_at": "2026-12-16 11:12:01",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-16",
-          "today_searches": 0,
+          "today_searches": 1,
           "today_cart_adds": 0,
-          "today_smart_orders": 0,
-          "total_searches": 108,
+          "today_smart_orders": 2,
+          "total_searches": 109,
           "total_cart_adds": 138,
-          "total_smart_orders": 207,
+          "total_smart_orders": 209,
           "total_days_used": 20,
           "recent_actions": [
-            {
-              "t": "2026-12-12 11:43:16",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-12 11:43:38",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (30 Ürün)"
-            },
-            {
-              "t": "2026-12-12 11:43:38",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-12 11:43:58",
               "type": "mf_resolve",
@@ -1895,6 +1880,21 @@
               "t": "2026-12-12 12:18:55",
               "type": "search",
               "detail": "Depo Sorgu: DYMISTA 137+50 MCG 23 GR NAS S"
+            },
+            {
+              "t": "2026-12-16 11:11:56",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-16 11:11:56",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-16 11:12:01",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
