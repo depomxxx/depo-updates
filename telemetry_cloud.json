@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 18:13:10",
+  "updated_at": "2026-12-16 18:13:55",
   "count": 7,
   "items": [
     {
@@ -1130,13 +1130,13 @@
       "hwid": "B446-9737-94C4",
       "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-16 18:13:11",
-      "last_action": "[DESKTOP-5PFFU5S] Canlı MF Sorgulama (23 Ürün)",
+      "last_seen_at": "2026-12-16 18:13:55",
+      "last_action": "[DESKTOP-5PFFU5S] Depo Fiyat Sorgulama",
       "today_date": "2026-12-16",
-      "today_searches": 51,
+      "today_searches": 52,
       "today_cart_adds": 42,
       "today_smart_orders": 76,
-      "total_searches": 1957,
+      "total_searches": 1958,
       "total_cart_adds": 2943,
       "total_smart_orders": 35641,
       "total_days_used": 37,
@@ -1432,22 +1432,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-16 18:13:11",
-          "last_action": "Canlı MF Sorgulama (23 Ürün)",
+          "last_seen_at": "2026-12-16 18:13:55",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-16",
-          "today_searches": 8,
+          "today_searches": 9,
           "today_cart_adds": 4,
           "today_smart_orders": 4,
-          "total_searches": 186,
+          "total_searches": 187,
           "total_cart_adds": 779,
           "total_smart_orders": 429,
           "total_days_used": 26,
           "recent_actions": [
-            {
-              "t": "2026-12-16 09:20:11",
-              "type": "cart",
-              "detail": "Eczatrend Katılım: BRELAX 1,5 MG+66,5 MG 100 ML S x5"
-            },
             {
               "t": "2026-12-16 09:20:24",
               "type": "cart",
@@ -1517,6 +1512,11 @@
               "t": "2026-12-16 17:48:07",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (23 Ürün)"
+            },
+            {
+              "t": "2026-12-16 18:13:55",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
@@ -1715,7 +1715,7 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-16 18:13:01",
+          "last_seen_at": "2026-12-16 18:13:50",
           "last_action": "Eczatrend Katılım: VENTOLIN NEB. 2.5 MG 2.5 ML 20 x20",
           "today_date": "2026-12-16",
           "today_searches": 8,
