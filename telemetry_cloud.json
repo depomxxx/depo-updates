@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 09:20:11",
+  "updated_at": "2026-12-16 09:21:49",
   "count": 7,
   "items": [
     {
@@ -1130,14 +1130,14 @@
       "hwid": "B446-9737-94C4",
       "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-16 09:20:11",
-      "last_action": "[DESKTOP-5PFFU5S] Eczatrend Katılım: BRELAX 1,5 MG+66,5 MG 100 ML S x5",
+      "last_seen_at": "2026-12-16 09:21:49",
+      "last_action": "[DESKTOP-5PFFU5S] Eczatrend Katılım: BUSCOPAN DRAJE 10 mg 20 draje/ x5",
       "today_date": "2026-12-16",
       "today_searches": 0,
-      "today_cart_adds": 1,
+      "today_cart_adds": 2,
       "today_smart_orders": 1,
       "total_searches": 1906,
-      "total_cart_adds": 2902,
+      "total_cart_adds": 2903,
       "total_smart_orders": 35564,
       "total_days_used": 36,
       "pc_count": 10,
@@ -1432,22 +1432,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-16 09:20:11",
-          "last_action": "Eczatrend Katılım: BRELAX 1,5 MG+66,5 MG 100 ML S x5",
+          "last_seen_at": "2026-12-16 09:21:49",
+          "last_action": "Eczatrend Katılım: BUSCOPAN DRAJE 10 mg 20 draje/ x5",
           "today_date": "2026-12-16",
           "today_searches": 0,
-          "today_cart_adds": 1,
+          "today_cart_adds": 2,
           "today_smart_orders": 1,
           "total_searches": 178,
-          "total_cart_adds": 776,
+          "total_cart_adds": 777,
           "total_smart_orders": 426,
           "total_days_used": 26,
           "recent_actions": [
-            {
-              "t": "2026-12-14 11:04:20",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (30 Ürün)"
-            },
             {
               "t": "2026-12-14 11:04:20",
               "type": "mf_resolve",
@@ -1517,6 +1512,11 @@
               "t": "2026-12-16 09:20:11",
               "type": "cart",
               "detail": "Eczatrend Katılım: BRELAX 1,5 MG+66,5 MG 100 ML S x5"
+            },
+            {
+              "t": "2026-12-16 09:20:24",
+              "type": "cart",
+              "detail": "Eczatrend Katılım: BUSCOPAN DRAJE 10 mg 20 draje/ x5"
             }
           ],
           "health": {}
