@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 14:52:02",
+  "updated_at": "2026-12-17 14:52:18",
   "count": 7,
   "items": [
     {
@@ -1130,13 +1130,13 @@
       "hwid": "D719-CEB2-1542",
       "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-17 14:51:27",
+      "last_seen_at": "2026-12-17 14:52:18",
       "last_action": "[DESKTOP-M530BBB] Depo Fiyat Sorgulama",
       "today_date": "2026-12-17",
-      "today_searches": 31,
+      "today_searches": 33,
       "today_cart_adds": 39,
       "today_smart_orders": 23,
-      "total_searches": 1990,
+      "total_searches": 1992,
       "total_cart_adds": 2984,
       "total_smart_orders": 35664,
       "total_days_used": 38,
@@ -1715,27 +1715,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-17 14:51:27",
+          "last_seen_at": "2026-12-17 14:52:18",
           "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-17",
-          "today_searches": 3,
+          "today_searches": 5,
           "today_cart_adds": 6,
           "today_smart_orders": 1,
-          "total_searches": 307,
+          "total_searches": 309,
           "total_cart_adds": 302,
           "total_smart_orders": 343,
           "total_days_used": 38,
           "recent_actions": [
-            {
-              "t": "2026-12-16 18:10:05",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-16 18:10:05",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-16 18:10:20",
               "type": "mf_resolve",
@@ -1798,6 +1788,16 @@
             },
             {
               "t": "2026-12-17 14:51:27",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-17 14:51:41",
+              "type": "search",
+              "detail": "Depo Sorgu: NOVAQUA TEK DOZ 30 FLK."
+            },
+            {
+              "t": "2026-12-17 14:52:18",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
             }
