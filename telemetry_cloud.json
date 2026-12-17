@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 10:50:40",
+  "updated_at": "2026-12-17 10:50:50",
   "count": 7,
   "items": [
     {
@@ -577,13 +577,13 @@
       "hwid": "F602-A07E-E462",
       "last_pc_name": "elçin",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-17 10:50:24",
-      "last_action": "[elçin] Depo Sorgu: CUTMIRAT 7.5MG/5ML 100ML ŞURUP",
+      "last_seen_at": "2026-12-17 10:50:50",
+      "last_action": "[elçin] Depo Fiyat Sorgulama",
       "today_date": "2026-12-17",
-      "today_searches": 4,
+      "today_searches": 5,
       "today_cart_adds": 0,
       "today_smart_orders": 3,
-      "total_searches": 481,
+      "total_searches": 482,
       "total_cart_adds": 871,
       "total_days_used": 17,
       "total_smart_orders": 4253,
@@ -613,22 +613,17 @@
           "desk_name": "elçin",
           "local_ip": "192.168.1.34",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-17 10:50:24",
-          "last_action": "Depo Sorgu: CUTMIRAT 7.5MG/5ML 100ML ŞURUP",
+          "last_seen_at": "2026-12-17 10:50:50",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-17",
-          "today_searches": 4,
+          "today_searches": 5,
           "today_cart_adds": 0,
           "today_smart_orders": 3,
-          "total_searches": 125,
+          "total_searches": 126,
           "total_cart_adds": 72,
           "total_smart_orders": 2027,
           "total_days_used": 14,
           "recent_actions": [
-            {
-              "t": "2026-12-16 13:53:57",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-16 13:54:15",
               "type": "search",
@@ -698,6 +693,11 @@
               "t": "2026-12-17 09:19:14",
               "type": "search",
               "detail": "Depo Sorgu: CUTMIRAT 7.5MG/5ML 100ML ŞURUP"
+            },
+            {
+              "t": "2026-12-17 10:50:50",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
