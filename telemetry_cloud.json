@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 11:55:44",
+  "updated_at": "2026-12-17 11:56:28",
   "count": 7,
   "items": [
     {
@@ -16,13 +16,13 @@
       "hwid": "E6B1-5698-273E",
       "last_pc_name": "DESKTOP-6KFO8IF",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-17 11:55:01",
-      "last_action": "[DESKTOP-6KFO8IF] Depo Fiyat Sorgulama",
+      "last_seen_at": "2026-12-17 11:56:28",
+      "last_action": "[DESKTOP-6KFO8IF] Depo Sorgu: NOTUSS SR 50 MG 20 TB",
       "today_date": "2026-12-17",
-      "today_searches": 3,
+      "today_searches": 4,
       "today_cart_adds": 0,
       "today_smart_orders": 5,
-      "total_searches": 1273,
+      "total_searches": 1274,
       "total_cart_adds": 1753,
       "total_smart_orders": 2544,
       "total_days_used": 35,
@@ -34,22 +34,17 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-17 11:55:01",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-17 11:56:28",
+          "last_action": "Depo Sorgu: NOTUSS SR 50 MG 20 TB",
           "today_date": "2026-12-17",
-          "today_searches": 3,
+          "today_searches": 4,
           "today_cart_adds": 0,
           "today_smart_orders": 5,
-          "total_searches": 41,
+          "total_searches": 42,
           "total_cart_adds": 120,
           "total_smart_orders": 237,
           "total_days_used": 19,
           "recent_actions": [
-            {
-              "t": "2026-12-16 16:50:01",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (11 Ürün)"
-            },
             {
               "t": "2026-12-16 17:58:38",
               "type": "critical_stock",
@@ -119,6 +114,11 @@
               "t": "2026-12-17 11:55:01",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-17 11:55:05",
+              "type": "search",
+              "detail": "Depo Sorgu: NOTUSS SR 50 MG 20 TB"
             }
           ],
           "health": {}
