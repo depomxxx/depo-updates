@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 16:38:13",
+  "updated_at": "2026-12-17 16:35:47",
   "count": 7,
   "items": [
     {
@@ -1130,14 +1130,14 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-17 16:35:25",
-      "last_action": "[DESKTOP-OTHNDUE] Depo Sorgu: ZOVIRAX %5 2 GR UCUK KR",
+      "last_seen_at": "2026-12-17 16:35:47",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-17",
-      "today_searches": 50,
-      "today_cart_adds": 55,
+      "today_searches": 51,
+      "today_cart_adds": 57,
       "today_smart_orders": 41,
-      "total_searches": 2009,
-      "total_cart_adds": 3000,
+      "total_searches": 2010,
+      "total_cart_adds": 3002,
       "total_smart_orders": 35682,
       "total_days_used": 38,
       "pc_count": 10,
@@ -1242,32 +1242,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-17 16:35:25",
-          "last_action": "Depo Sorgu: ZOVIRAX %5 2 GR UCUK KR",
+          "last_seen_at": "2026-12-17 16:35:47",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-17",
-          "today_searches": 36,
-          "today_cart_adds": 31,
+          "today_searches": 37,
+          "today_cart_adds": 33,
           "today_smart_orders": 29,
-          "total_searches": 1151,
-          "total_cart_adds": 1483,
+          "total_searches": 1152,
+          "total_cart_adds": 1485,
           "total_smart_orders": 1812,
           "total_days_used": 36,
           "recent_actions": [
-            {
-              "t": "2026-12-17 16:16:12",
-              "type": "search",
-              "detail": "Depo Sorgu: MAJEZIK %0.25 30 ML ORAL SPR."
-            },
-            {
-              "t": "2026-12-17 16:16:16",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-17 16:16:18",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): MAJEZIK %0.25 ORAL SPREY 30  x10"
-            },
             {
               "t": "2026-12-17 16:16:45",
               "type": "search",
@@ -1327,6 +1312,21 @@
               "t": "2026-12-17 16:35:25",
               "type": "search",
               "detail": "Depo Sorgu: ZOVIRAX %5 2 GR UCUK KR"
+            },
+            {
+              "t": "2026-12-17 16:35:37",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-17 16:35:38",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): ZOVİRAX KREM %5 2G TÜP/KUTU x2"
+            },
+            {
+              "t": "2026-12-17 16:35:47",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
