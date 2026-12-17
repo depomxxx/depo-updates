@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 14:35:56",
+  "updated_at": "2026-12-17 14:36:01",
   "count": 7,
   "items": [
     {
@@ -1127,17 +1127,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-17 14:35:56",
-      "last_action": "[DESKTOP-M530BBB] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-17 14:36:01",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-17",
-      "today_searches": 22,
-      "today_cart_adds": 34,
+      "today_searches": 26,
+      "today_cart_adds": 36,
       "today_smart_orders": 23,
-      "total_searches": 1981,
-      "total_cart_adds": 2979,
+      "total_searches": 1985,
+      "total_cart_adds": 2981,
       "total_smart_orders": 35664,
       "total_days_used": 38,
       "pc_count": 10,
@@ -1242,47 +1242,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-17 14:35:39",
+          "last_seen_at": "2026-12-17 14:36:01",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-17",
-          "today_searches": 14,
-          "today_cart_adds": 12,
+          "today_searches": 18,
+          "today_cart_adds": 14,
           "today_smart_orders": 11,
-          "total_searches": 1129,
-          "total_cart_adds": 1464,
+          "total_searches": 1133,
+          "total_cart_adds": 1466,
           "total_smart_orders": 1794,
           "total_days_used": 36,
           "recent_actions": [
-            {
-              "t": "2026-12-17 14:29:02",
-              "type": "cart",
-              "detail": "Toplu Sepet (NEVZAT): 1 Kalem"
-            },
-            {
-              "t": "2026-12-17 14:29:04",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-17 14:33:36",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-17 14:33:36",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 36 Kalem)"
-            },
-            {
-              "t": "2026-12-17 14:33:36",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-17 14:33:39",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-17 14:33:39",
               "type": "mf_resolve",
@@ -1325,6 +1295,36 @@
             },
             {
               "t": "2026-12-17 14:35:39",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-17 14:35:41",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): KARAZEPİN TABLET 200 MG 25 T x1"
+            },
+            {
+              "t": "2026-12-17 14:35:42",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-17 14:35:43",
+              "type": "search",
+              "detail": "Depo Sorgu: SULINEX XR 150 MG 28 TB"
+            },
+            {
+              "t": "2026-12-17 14:35:52",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-17 14:35:54",
+              "type": "search",
+              "detail": "Depo Sorgu: REXAPIN 2.5 MG 28 TB"
+            },
+            {
+              "t": "2026-12-17 14:36:01",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
@@ -1527,7 +1527,7 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-17 14:34:09",
+          "last_seen_at": "2026-12-17 14:35:40",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-17",
           "today_searches": 6,
