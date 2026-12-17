@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 12:02:20",
+  "updated_at": "2026-12-17 11:59:58",
   "count": 7,
   "items": [
     {
@@ -16,14 +16,14 @@
       "hwid": "E6B1-5698-273E",
       "last_pc_name": "DESKTOP-6KFO8IF",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-17 11:59:01",
-      "last_action": "[DESKTOP-6KFO8IF] Toplu Sepet (ALLIANCE): 14 Kalem",
+      "last_seen_at": "2026-12-17 11:59:58",
+      "last_action": "[DESKTOP-6KFO8IF] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-17",
       "today_searches": 6,
-      "today_cart_adds": 2,
+      "today_cart_adds": 7,
       "today_smart_orders": 5,
       "total_searches": 1276,
-      "total_cart_adds": 1755,
+      "total_cart_adds": 1760,
       "total_smart_orders": 2544,
       "total_days_used": 35,
       "pc_count": 3,
@@ -34,32 +34,17 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-17 11:59:01",
-          "last_action": "Toplu Sepet (ALLIANCE): 14 Kalem",
+          "last_seen_at": "2026-12-17 11:59:58",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-17",
           "today_searches": 6,
-          "today_cart_adds": 2,
+          "today_cart_adds": 7,
           "today_smart_orders": 5,
           "total_searches": 44,
-          "total_cart_adds": 122,
+          "total_cart_adds": 127,
           "total_smart_orders": 237,
           "total_days_used": 19,
           "recent_actions": [
-            {
-              "t": "2026-12-16 17:58:57",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-16 17:59:00",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (5 Ürün)"
-            },
-            {
-              "t": "2026-12-17 11:53:08",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-12-17 11:53:08",
               "type": "mf_resolve",
@@ -119,6 +104,21 @@
               "t": "2026-12-17 11:59:01",
               "type": "cart",
               "detail": "Toplu Sepet (ALLIANCE): 14 Kalem"
+            },
+            {
+              "t": "2026-12-17 11:59:07",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-17 11:59:10",
+              "type": "cart",
+              "detail": "Toplu Sepet (ISKOOP): 1 Kalem"
+            },
+            {
+              "t": "2026-12-17 11:59:16",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
