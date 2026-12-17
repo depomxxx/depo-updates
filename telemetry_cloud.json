@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 16:15:01",
+  "updated_at": "2026-12-17 16:15:16",
   "count": 7,
   "items": [
     {
@@ -1127,17 +1127,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-17 16:15:01",
-      "last_action": "[DESKTOP-M530BBB] Depo Sorgu: EYESTIL %0.15 TEK DOZ 20 FL",
+      "last_seen_at": "2026-12-17 16:15:16",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-17",
-      "today_searches": 36,
-      "today_cart_adds": 42,
+      "today_searches": 38,
+      "today_cart_adds": 46,
       "today_smart_orders": 35,
-      "total_searches": 1995,
-      "total_cart_adds": 2987,
+      "total_searches": 1997,
+      "total_cart_adds": 2991,
       "total_smart_orders": 35676,
       "total_days_used": 38,
       "pc_count": 10,
@@ -1242,47 +1242,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-17 16:14:50",
+          "last_seen_at": "2026-12-17 16:15:16",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-17",
-          "today_searches": 22,
-          "today_cart_adds": 18,
+          "today_searches": 24,
+          "today_cart_adds": 22,
           "today_smart_orders": 23,
-          "total_searches": 1137,
-          "total_cart_adds": 1470,
+          "total_searches": 1139,
+          "total_cart_adds": 1474,
           "total_smart_orders": 1806,
           "total_days_used": 36,
           "recent_actions": [
-            {
-              "t": "2026-12-17 14:36:23",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-17 14:36:24",
-              "type": "search",
-              "detail": "Depo Sorgu: PEDIFEN 100 MG 100 ML SRP."
-            },
-            {
-              "t": "2026-12-17 15:36:41",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-17 15:36:41",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 49 Kalem)"
-            },
-            {
-              "t": "2026-12-17 15:36:41",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-17 15:37:00",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (30 Ürün)"
-            },
             {
               "t": "2026-12-17 15:37:01",
               "type": "mf_resolve",
@@ -1325,6 +1295,36 @@
             },
             {
               "t": "2026-12-17 16:14:50",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-17 16:14:53",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): CITOLES 20 MG 56 FTB (SSRI) x2"
+            },
+            {
+              "t": "2026-12-17 16:14:57",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-17 16:15:01",
+              "type": "search",
+              "detail": "Depo Sorgu: CEFTINEX 125 MG 100 ML SUSP."
+            },
+            {
+              "t": "2026-12-17 16:15:01",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-17 16:15:05",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): DEKORT TABLET 0.5 MG 20 TABL x1"
+            },
+            {
+              "t": "2026-12-17 16:15:16",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
