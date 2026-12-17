@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 14:52:07",
+  "updated_at": "2026-12-17 14:50:04",
   "count": 7,
   "items": [
     {
@@ -577,16 +577,16 @@
       "hwid": "F602-A07E-E462",
       "last_pc_name": "elçin",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-17 14:48:39",
-      "last_action": "[elçin] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-17 14:50:04",
+      "last_action": "[elçin] Canlı MF Sorgulama (6 Ürün)",
       "today_date": "2026-12-17",
       "today_searches": 10,
       "today_cart_adds": 6,
-      "today_smart_orders": 9,
+      "today_smart_orders": 12,
       "total_searches": 487,
       "total_cart_adds": 877,
       "total_days_used": 17,
-      "total_smart_orders": 4259,
+      "total_smart_orders": 4262,
       "pc_count": 6,
       "devices": {
         "2781-74E7-11C9": {
@@ -613,32 +613,17 @@
           "desk_name": "elçin",
           "local_ip": "192.168.1.34",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-17 14:48:39",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-17 14:50:04",
+          "last_action": "Canlı MF Sorgulama (6 Ürün)",
           "today_date": "2026-12-17",
           "today_searches": 10,
           "today_cart_adds": 6,
-          "today_smart_orders": 9,
+          "today_smart_orders": 12,
           "total_searches": 131,
           "total_cart_adds": 78,
-          "total_smart_orders": 2033,
+          "total_smart_orders": 2036,
           "total_days_used": 14,
           "recent_actions": [
-            {
-              "t": "2026-12-17 09:19:14",
-              "type": "search",
-              "detail": "Depo Sorgu: CUTMIRAT 7.5MG/5ML 100ML ŞURUP"
-            },
-            {
-              "t": "2026-12-17 10:50:50",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-17 10:50:54",
-              "type": "search",
-              "detail": "Depo Sorgu: KETOBER %0.16 30 ML SPR."
-            },
             {
               "t": "2026-12-17 10:51:07",
               "type": "cart",
@@ -698,6 +683,21 @@
               "t": "2026-12-17 14:48:39",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-17 14:48:39",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (BOTANIK • 57 Kalem)"
+            },
+            {
+              "t": "2026-12-17 14:48:39",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-17 14:48:46",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (6 Ürün)"
             }
           ],
           "health": {}
