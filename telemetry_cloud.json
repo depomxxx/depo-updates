@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 14:26:25",
+  "updated_at": "2026-12-17 14:26:30",
   "count": 7,
   "items": [
     {
@@ -1130,14 +1130,14 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-17 14:25:57",
-      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
+      "last_seen_at": "2026-12-17 14:26:30",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-17",
-      "today_searches": 13,
-      "today_cart_adds": 22,
+      "today_searches": 16,
+      "today_cart_adds": 23,
       "today_smart_orders": 19,
-      "total_searches": 1972,
-      "total_cart_adds": 2967,
+      "total_searches": 1975,
+      "total_cart_adds": 2968,
       "total_smart_orders": 35660,
       "total_days_used": 38,
       "pc_count": 10,
@@ -1242,37 +1242,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-17 14:25:57",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-17 14:26:30",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-17",
-          "today_searches": 5,
-          "today_cart_adds": 0,
+          "today_searches": 8,
+          "today_cart_adds": 1,
           "today_smart_orders": 7,
-          "total_searches": 1120,
-          "total_cart_adds": 1452,
+          "total_searches": 1123,
+          "total_cart_adds": 1453,
           "total_smart_orders": 1790,
           "total_days_used": 36,
           "recent_actions": [
-            {
-              "t": "2026-12-16 17:06:31",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-16 17:06:33",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): NOTUSS 7.5 MG/5 ML 100 ML SR x5"
-            },
-            {
-              "t": "2026-12-16 17:06:48",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-16 17:06:49",
-              "type": "search",
-              "detail": "Depo Sorgu: ANZYL 10 MG 28 FTB."
-            },
             {
               "t": "2026-12-17 14:24:40",
               "type": "critical_stock",
@@ -1327,6 +1307,26 @@
               "t": "2026-12-17 14:25:57",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-17 14:26:01",
+              "type": "search",
+              "detail": "Depo Sorgu: SEROQUEL 25 MG 30 TB."
+            },
+            {
+              "t": "2026-12-17 14:26:05",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-17 14:26:08",
+              "type": "search",
+              "detail": "Depo Sorgu: TRAVAZOL %1+0.1 15 GR KR."
+            },
+            {
+              "t": "2026-12-17 14:26:30",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
