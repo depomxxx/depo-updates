@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 16:32:02",
+  "updated_at": "2026-12-17 16:32:09",
   "count": 7,
   "items": [
     {
@@ -1127,17 +1127,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-17 16:31:40",
-      "last_action": "[DESKTOP-M530BBB] Depo Sorgu: EYESTIL %0.15 TEK DOZ 20 FL",
+      "last_seen_at": "2026-12-17 16:32:09",
+      "last_action": "[DESKTOP-OTHNDUE] Toplu Sepet (ALLIANCE): 2 Kalem",
       "today_date": "2026-12-17",
       "today_searches": 48,
-      "today_cart_adds": 54,
+      "today_cart_adds": 55,
       "today_smart_orders": 37,
       "total_searches": 2007,
-      "total_cart_adds": 2999,
+      "total_cart_adds": 3000,
       "total_smart_orders": 35678,
       "total_days_used": 38,
       "pc_count": 10,
@@ -1242,22 +1242,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-17 16:30:41",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-17 16:32:09",
+          "last_action": "Toplu Sepet (ALLIANCE): 2 Kalem",
           "today_date": "2026-12-17",
           "today_searches": 34,
-          "today_cart_adds": 30,
+          "today_cart_adds": 31,
           "today_smart_orders": 25,
           "total_searches": 1149,
-          "total_cart_adds": 1482,
+          "total_cart_adds": 1483,
           "total_smart_orders": 1808,
           "total_days_used": 36,
           "recent_actions": [
-            {
-              "t": "2026-12-17 16:15:36",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-17 16:15:37",
               "type": "cart",
@@ -1327,6 +1322,11 @@
               "t": "2026-12-17 16:30:41",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-17 16:30:45",
+              "type": "cart",
+              "detail": "Toplu Sepet (ALLIANCE): 2 Kalem"
             }
           ],
           "health": {}
@@ -1527,7 +1527,7 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-17 16:29:16",
+          "last_seen_at": "2026-12-17 16:30:47",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-17",
           "today_searches": 6,
