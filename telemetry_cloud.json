@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 11:54:18",
+  "updated_at": "2026-12-17 11:55:01",
   "count": 7,
   "items": [
     {
@@ -16,13 +16,13 @@
       "hwid": "E6B1-5698-273E",
       "last_pc_name": "DESKTOP-6KFO8IF",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-17 11:54:17",
+      "last_seen_at": "2026-12-17 11:55:01",
       "last_action": "[DESKTOP-6KFO8IF] Depo Fiyat Sorgulama",
       "today_date": "2026-12-17",
-      "today_searches": 1,
+      "today_searches": 3,
       "today_cart_adds": 0,
       "today_smart_orders": 5,
-      "total_searches": 1271,
+      "total_searches": 1273,
       "total_cart_adds": 1753,
       "total_smart_orders": 2544,
       "total_days_used": 35,
@@ -34,27 +34,17 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-17 11:54:17",
+          "last_seen_at": "2026-12-17 11:55:01",
           "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-17",
-          "today_searches": 1,
+          "today_searches": 3,
           "today_cart_adds": 0,
           "today_smart_orders": 5,
-          "total_searches": 39,
+          "total_searches": 41,
           "total_cart_adds": 120,
           "total_smart_orders": 237,
           "total_days_used": 19,
           "recent_actions": [
-            {
-              "t": "2026-12-16 16:49:53",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (30 Ürün)"
-            },
-            {
-              "t": "2026-12-16 16:49:53",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-16 16:50:01",
               "type": "mf_resolve",
@@ -117,6 +107,16 @@
             },
             {
               "t": "2026-12-17 11:54:17",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-17 11:54:23",
+              "type": "search",
+              "detail": "Depo Sorgu: TOLVON 10 MG 30 TB."
+            },
+            {
+              "t": "2026-12-17 11:55:01",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
             }
