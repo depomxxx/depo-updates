@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 14:33:59",
+  "updated_at": "2026-12-17 14:34:09",
   "count": 7,
   "items": [
     {
@@ -8,23 +8,23 @@
       "pharmacist_name": "GAMZE ASLAN",
       "phone": "05344064108",
       "city": "SAMSUN/ATAKUM",
-      "gln_no": "8680001134861",
+      "gln_no": "8680001000000",
       "otomasyon": "TRIA",
       "plan": "PRO_YILLIK",
       "expires_at": "2027-10-24",
       "status": "AKTIF",
-      "hwid": "E4F7-229A-BABD",
-      "last_pc_name": "ChagriBeg",
+      "hwid": "E6B1-5698-273E",
+      "last_pc_name": "DESKTOP-6KFO8IF",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-17 14:33:59",
-      "last_action": "[ChagriBeg] Depo Sorgu: ORCAFIL 20 MG 4 FTB.",
+      "last_seen_at": "2026-12-17 14:34:09",
+      "last_action": "[DESKTOP-6KFO8IF] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-17",
-      "today_searches": 22,
+      "today_searches": 26,
       "today_cart_adds": 25,
-      "today_smart_orders": 23,
-      "total_searches": 1292,
+      "today_smart_orders": 27,
+      "total_searches": 1296,
       "total_cart_adds": 1778,
-      "total_smart_orders": 2562,
+      "total_smart_orders": 2566,
       "total_days_used": 36,
       "pc_count": 3,
       "devices": {
@@ -34,7 +34,7 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-17 14:32:39",
+          "last_seen_at": "2026-12-17 14:34:09",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-17",
           "today_searches": 6,
@@ -129,57 +129,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-17 14:32:32",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-17 14:33:56",
+          "last_action": "Depo Sorgu: IBURAMIN COLD 200/30/2 MG 24 F",
           "today_date": "2026-12-17",
-          "today_searches": 8,
+          "today_searches": 12,
           "today_cart_adds": 9,
-          "today_smart_orders": 7,
-          "total_searches": 1123,
+          "today_smart_orders": 11,
+          "total_searches": 1127,
           "total_cart_adds": 1461,
-          "total_smart_orders": 1790,
+          "total_smart_orders": 1794,
           "total_days_used": 36,
           "recent_actions": [
-            {
-              "t": "2026-12-17 14:24:57",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-17 14:25:00",
-              "type": "search",
-              "detail": "Depo Sorgu: AFERIN SINUS 500/30/1.25 MG 20"
-            },
-            {
-              "t": "2026-12-17 14:25:11",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (30 Ürün)"
-            },
-            {
-              "t": "2026-12-17 14:25:12",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-17 14:25:12",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (4 Ürün)"
-            },
-            {
-              "t": "2026-12-17 14:25:57",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-17 14:26:01",
-              "type": "search",
-              "detail": "Depo Sorgu: SEROQUEL 25 MG 30 TB."
-            },
-            {
-              "t": "2026-12-17 14:26:05",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-17 14:26:08",
               "type": "search",
@@ -214,6 +174,46 @@
               "t": "2026-12-17 14:29:04",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-17 14:33:36",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-17 14:33:36",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 36 Kalem)"
+            },
+            {
+              "t": "2026-12-17 14:33:36",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-17 14:33:39",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-17 14:33:39",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (4 Ürün)"
+            },
+            {
+              "t": "2026-12-17 14:33:41",
+              "type": "search",
+              "detail": "Depo Sorgu: KARAZEPIN 200 MG 25 TB."
+            },
+            {
+              "t": "2026-12-17 14:33:54",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-17 14:33:56",
+              "type": "search",
+              "detail": "Depo Sorgu: IBURAMIN COLD 200/30/2 MG 24 F"
             }
           ]
         },
@@ -223,7 +223,7 @@
           "desk_name": "ChagriBeg",
           "local_ip": "192.168.1.11",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-17 14:33:59",
+          "last_seen_at": "2026-12-17 14:34:02",
           "last_action": "Depo Sorgu: ORCAFIL 20 MG 4 FTB.",
           "today_date": "2026-12-17",
           "today_searches": 8,
