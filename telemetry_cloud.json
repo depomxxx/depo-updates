@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 13:26:19",
+  "updated_at": "2026-12-17 13:26:40",
   "count": 7,
   "items": [
     {
@@ -16,14 +16,14 @@
       "hwid": "E6B1-5698-273E",
       "last_pc_name": "DESKTOP-6KFO8IF",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-17 13:26:19",
+      "last_seen_at": "2026-12-17 13:26:40",
       "last_action": "[DESKTOP-6KFO8IF] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-17",
       "today_searches": 14,
-      "today_cart_adds": 9,
+      "today_cart_adds": 13,
       "today_smart_orders": 16,
       "total_searches": 1284,
-      "total_cart_adds": 1762,
+      "total_cart_adds": 1766,
       "total_smart_orders": 2555,
       "total_days_used": 35,
       "pc_count": 3,
@@ -34,37 +34,17 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-17 13:26:19",
+          "last_seen_at": "2026-12-17 13:26:40",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-17",
           "today_searches": 6,
-          "today_cart_adds": 9,
+          "today_cart_adds": 13,
           "today_smart_orders": 11,
           "total_searches": 44,
-          "total_cart_adds": 129,
+          "total_cart_adds": 133,
           "total_smart_orders": 243,
           "total_days_used": 19,
           "recent_actions": [
-            {
-              "t": "2026-12-17 11:55:05",
-              "type": "search",
-              "detail": "Depo Sorgu: NOTUSS SR 50 MG 20 TB"
-            },
-            {
-              "t": "2026-12-17 11:57:07",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-17 11:57:10",
-              "type": "search",
-              "detail": "Depo Sorgu: BELOC ZOK 50 MG 20 FTB."
-            },
-            {
-              "t": "2026-12-17 11:58:33",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-17 11:59:01",
               "type": "cart",
@@ -117,6 +97,26 @@
             },
             {
               "t": "2026-12-17 13:26:19",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-17 13:26:22",
+              "type": "cart",
+              "detail": "Toplu Sepet (ALLIANCE): 1 Kalem"
+            },
+            {
+              "t": "2026-12-17 13:26:30",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-17 13:26:35",
+              "type": "cart",
+              "detail": "Toplu Sepet (ISKOOP): 1 Kalem"
+            },
+            {
+              "t": "2026-12-17 13:26:40",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
