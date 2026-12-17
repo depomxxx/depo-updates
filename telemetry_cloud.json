@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 08:38:21",
+  "updated_at": "2026-12-17 08:39:18",
   "count": 7,
   "items": [
     {
@@ -1127,18 +1127,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "B446-9737-94C4",
+      "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-17 08:38:21",
-      "last_action": "Program Açık (Canlı)",
+      "last_seen_at": "2026-12-17 08:39:18",
+      "last_action": "[DESKTOP-M530BBB] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-17",
       "today_searches": 0,
       "today_cart_adds": 0,
-      "today_smart_orders": 0,
+      "today_smart_orders": 1,
       "total_searches": 1959,
       "total_cart_adds": 2945,
-      "total_smart_orders": 35641,
+      "total_smart_orders": 35642,
       "total_days_used": 38,
       "pc_count": 10,
       "devices": {
@@ -1432,7 +1432,7 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-17 08:37:47",
+          "last_seen_at": "2026-12-17 08:39:18",
           "last_action": "Program Açık (Canlı)",
           "today_date": "2026-12-17",
           "today_searches": 0,
@@ -1715,22 +1715,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-17 08:38:21",
-          "last_action": "Program Açık (Canlı)",
+          "last_seen_at": "2026-12-17 08:38:53",
+          "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-17",
           "today_searches": 0,
           "today_cart_adds": 0,
-          "today_smart_orders": 0,
+          "today_smart_orders": 1,
           "total_searches": 304,
           "total_cart_adds": 296,
-          "total_smart_orders": 342,
+          "total_smart_orders": 343,
           "total_days_used": 38,
           "recent_actions": [
-            {
-              "t": "2026-12-16 16:22:34",
-              "type": "search",
-              "detail": "Depo Sorgu: ACTINOMA %3 30 GR JEL"
-            },
             {
               "t": "2026-12-16 16:22:47",
               "type": "critical_stock",
@@ -1800,6 +1795,11 @@
               "t": "2026-12-16 18:14:42",
               "type": "cart",
               "detail": "Eczatrend Katılım: CORTAIR 0,5 MG FLK. x9"
+            },
+            {
+              "t": "2026-12-17 08:38:27",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ],
           "health": {}
