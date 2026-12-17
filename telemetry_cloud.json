@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 14:29:26",
+  "updated_at": "2026-12-17 14:29:31",
   "count": 7,
   "items": [
     {
@@ -1130,14 +1130,14 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-17 14:28:58",
+      "last_seen_at": "2026-12-17 14:29:30",
       "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-17",
       "today_searches": 16,
-      "today_cart_adds": 25,
+      "today_cart_adds": 30,
       "today_smart_orders": 19,
       "total_searches": 1975,
-      "total_cart_adds": 2970,
+      "total_cart_adds": 2975,
       "total_smart_orders": 35660,
       "total_days_used": 38,
       "pc_count": 10,
@@ -1242,32 +1242,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-17 14:28:58",
+          "last_seen_at": "2026-12-17 14:29:30",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-17",
           "today_searches": 8,
-          "today_cart_adds": 3,
+          "today_cart_adds": 8,
           "today_smart_orders": 7,
           "total_searches": 1123,
-          "total_cart_adds": 1455,
+          "total_cart_adds": 1460,
           "total_smart_orders": 1790,
           "total_days_used": 36,
           "recent_actions": [
-            {
-              "t": "2026-12-17 14:24:40",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-17 14:24:47",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-17 14:24:53",
-              "type": "search",
-              "detail": "Depo Sorgu: ETOLAX 500 MG/8 MG 14 FTB"
-            },
             {
               "t": "2026-12-17 14:24:57",
               "type": "search",
@@ -1325,6 +1310,21 @@
             },
             {
               "t": "2026-12-17 14:28:58",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-17 14:29:00",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-17 14:29:02",
+              "type": "cart",
+              "detail": "Toplu Sepet (NEVZAT): 1 Kalem"
+            },
+            {
+              "t": "2026-12-17 14:29:04",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
