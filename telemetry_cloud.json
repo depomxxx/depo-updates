@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 08:50:48",
+  "updated_at": "2026-12-18 08:50:50",
   "count": 7,
   "items": [
     {
@@ -1127,18 +1127,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "5834-FAC9-B71F",
-      "last_pc_name": "DESKTOP-OTHNDUE",
+      "hwid": "D719-CEB2-1542",
+      "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-18 08:50:48",
-      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-18 08:50:50",
+      "last_action": "[DESKTOP-M530BBB] Eczatrend Katılım: TRAVAZOL DERİ KREMİ 15g tüp/ku x10",
       "today_date": "2026-12-18",
       "today_searches": 0,
-      "today_cart_adds": 0,
-      "today_smart_orders": 2,
+      "today_cart_adds": 1,
+      "today_smart_orders": 3,
       "total_searches": 2015,
-      "total_cart_adds": 3010,
-      "total_smart_orders": 35692,
+      "total_cart_adds": 3011,
+      "total_smart_orders": 35693,
       "total_days_used": 39,
       "pc_count": 10,
       "devices": {
@@ -1715,27 +1715,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-18 08:49:37",
-          "last_action": "Program Açık (Canlı)",
+          "last_seen_at": "2026-12-18 08:50:50",
+          "last_action": "Eczatrend Katılım: TRAVAZOL DERİ KREMİ 15g tüp/ku x10",
           "today_date": "2026-12-18",
           "today_searches": 0,
-          "today_cart_adds": 0,
-          "today_smart_orders": 0,
+          "today_cart_adds": 1,
+          "today_smart_orders": 1,
           "total_searches": 316,
-          "total_cart_adds": 310,
-          "total_smart_orders": 343,
+          "total_cart_adds": 311,
+          "total_smart_orders": 344,
           "total_days_used": 39,
           "recent_actions": [
-            {
-              "t": "2026-12-17 12:06:01",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-17 14:51:27",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-17 14:51:41",
               "type": "search",
@@ -1800,6 +1790,16 @@
               "t": "2026-12-17 17:11:11",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-18 08:49:44",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-18 08:50:50",
+              "type": "cart",
+              "detail": "Eczatrend Katılım: TRAVAZOL DERİ KREMİ 15g tüp/ku x10"
             }
           ],
           "health": {}
