@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 11:48:57",
+  "updated_at": "2026-12-18 11:51:55",
   "count": 7,
   "items": [
     {
@@ -2355,12 +2355,12 @@
       "hwid": "4F8E-903D-4844",
       "last_pc_name": "DESKTOP-T4EAUS3",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-18 11:50:54",
-      "last_action": "[DESKTOP-T4EAUS3] Depo Sorgu: BREATHE RIGHT ORIGINAL BURUN BANTLARI ",
+      "last_seen_at": "2026-12-18 11:51:55",
+      "last_action": "[DESKTOP-T4EAUS3] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-18",
       "today_searches": 16,
       "today_cart_adds": 10,
-      "today_smart_orders": 9,
+      "today_smart_orders": 10,
       "total_searches": 307,
       "total_cart_adds": 998,
       "total_days_used": 23,
@@ -2447,22 +2447,17 @@
           "desk_name": "DESKTOP-T4EAUS3",
           "local_ip": "192.168.1.44",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-18 11:50:54",
-          "last_action": "Depo Sorgu: BREATHE RIGHT ORIGINAL BURUN BANTLARI ",
+          "last_seen_at": "2026-12-18 11:51:55",
+          "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-18",
           "today_searches": 16,
           "today_cart_adds": 10,
-          "today_smart_orders": 9,
+          "today_smart_orders": 10,
           "total_searches": 203,
           "total_cart_adds": 684,
           "total_smart_orders": 612,
           "total_days_used": 23,
           "recent_actions": [
-            {
-              "t": "2026-12-18 10:42:01",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (9 Ürün)"
-            },
             {
               "t": "2026-12-18 10:42:02",
               "type": "search",
@@ -2532,6 +2527,11 @@
               "t": "2026-12-18 11:12:58",
               "type": "search",
               "detail": "Depo Sorgu: BREATHE RIGHT ORIGINAL BURUN BANTLARI "
+            },
+            {
+              "t": "2026-12-18 11:51:55",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ],
           "health": {}
