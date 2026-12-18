@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 14:20:20",
+  "updated_at": "2026-12-18 14:20:48",
   "count": 7,
   "items": [
     {
@@ -577,14 +577,14 @@
       "hwid": "F602-A07E-E462",
       "last_pc_name": "elçin",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-18 14:19:18",
+      "last_seen_at": "2026-12-18 14:20:48",
       "last_action": "[elçin] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-18",
       "today_searches": 0,
-      "today_cart_adds": 1,
+      "today_cart_adds": 4,
       "today_smart_orders": 5,
       "total_searches": 491,
-      "total_cart_adds": 880,
+      "total_cart_adds": 883,
       "total_days_used": 17,
       "total_smart_orders": 4267,
       "pc_count": 6,
@@ -613,27 +613,17 @@
           "desk_name": "elçin",
           "local_ip": "192.168.1.34",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-18 14:19:18",
+          "last_seen_at": "2026-12-18 14:20:48",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-18",
           "today_searches": 0,
-          "today_cart_adds": 1,
+          "today_cart_adds": 4,
           "today_smart_orders": 5,
           "total_searches": 135,
-          "total_cart_adds": 81,
+          "total_cart_adds": 84,
           "total_smart_orders": 2041,
           "total_days_used": 15,
           "recent_actions": [
-            {
-              "t": "2026-12-17 14:48:39",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-17 14:48:39",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (BOTANIK • 57 Kalem)"
-            },
             {
               "t": "2026-12-17 14:48:39",
               "type": "mf_resolve",
@@ -696,6 +686,16 @@
             },
             {
               "t": "2026-12-18 14:19:18",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-18 14:19:22",
+              "type": "cart",
+              "detail": "Toplu Sepet (ISKOOP): 1 Kalem"
+            },
+            {
+              "t": "2026-12-18 14:19:29",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
