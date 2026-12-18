@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 10:41:10",
+  "updated_at": "2026-12-18 10:41:38",
   "count": 7,
   "items": [
     {
@@ -2355,10 +2355,10 @@
       "hwid": "4F8E-903D-4844",
       "last_pc_name": "DESKTOP-T4EAUS3",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-18 10:41:10",
-      "last_action": "[DESKTOP-T4EAUS3] Depo Sorgu: HUMALOG 100 IU 3 ML 5 KARTUS",
+      "last_seen_at": "2026-12-18 10:41:38",
+      "last_action": "[DESKTOP-T4EAUS3] Depo Fiyat Sorgulama",
       "today_date": "2026-12-18",
-      "today_searches": 10,
+      "today_searches": 11,
       "today_cart_adds": 2,
       "today_smart_orders": 1,
       "total_searches": 307,
@@ -2447,10 +2447,10 @@
           "desk_name": "DESKTOP-T4EAUS3",
           "local_ip": "192.168.1.44",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-18 10:41:10",
-          "last_action": "Depo Sorgu: HUMALOG 100 IU 3 ML 5 KARTUS",
+          "last_seen_at": "2026-12-18 10:41:38",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-18",
-          "today_searches": 10,
+          "today_searches": 11,
           "today_cart_adds": 2,
           "today_smart_orders": 1,
           "total_searches": 203,
@@ -2458,11 +2458,6 @@
           "total_smart_orders": 612,
           "total_days_used": 23,
           "recent_actions": [
-            {
-              "t": "2026-12-17 17:03:35",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-17 17:03:38",
               "type": "cart",
@@ -2532,6 +2527,11 @@
               "t": "2026-12-18 08:42:59",
               "type": "search",
               "detail": "Depo Sorgu: HUMALOG 100 IU 3 ML 5 KARTUS"
+            },
+            {
+              "t": "2026-12-18 10:41:38",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
