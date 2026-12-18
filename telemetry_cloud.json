@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 16:51:18",
+  "updated_at": "2026-12-18 16:54:14",
   "count": 7,
   "items": [
     {
@@ -2355,11 +2355,11 @@
       "hwid": "4F8E-903D-4844",
       "last_pc_name": "DESKTOP-T4EAUS3",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-18 16:53:46",
-      "last_action": "[DESKTOP-T4EAUS3] Canlı MF Sorgulama (20 Ürün)",
+      "last_seen_at": "2026-12-18 16:54:14",
+      "last_action": "[DESKTOP-T4EAUS3] Toplu Sepet (ALLIANCE): 12 Kalem",
       "today_date": "2026-12-18",
       "today_searches": 22,
-      "today_cart_adds": 30,
+      "today_cart_adds": 32,
       "today_smart_orders": 23,
       "total_searches": 307,
       "total_cart_adds": 998,
@@ -2447,27 +2447,17 @@
           "desk_name": "DESKTOP-T4EAUS3",
           "local_ip": "192.168.1.44",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-18 16:53:46",
-          "last_action": "Canlı MF Sorgulama (20 Ürün)",
+          "last_seen_at": "2026-12-18 16:54:14",
+          "last_action": "Toplu Sepet (ALLIANCE): 12 Kalem",
           "today_date": "2026-12-18",
           "today_searches": 22,
-          "today_cart_adds": 30,
+          "today_cart_adds": 32,
           "today_smart_orders": 23,
           "total_searches": 203,
           "total_cart_adds": 684,
           "total_smart_orders": 612,
           "total_days_used": 23,
           "recent_actions": [
-            {
-              "t": "2026-12-18 15:50:29",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-18 15:50:32",
-              "type": "search",
-              "detail": "Depo Sorgu: TUBA NASIR YAKISI 7 FLASTER/KUTU"
-            },
             {
               "t": "2026-12-18 15:50:44",
               "type": "search",
@@ -2532,6 +2522,16 @@
               "t": "2026-12-18 16:52:22",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (20 Ürün)"
+            },
+            {
+              "t": "2026-12-18 16:53:48",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-18 16:54:14",
+              "type": "cart",
+              "detail": "Toplu Sepet (ALLIANCE): 12 Kalem"
             }
           ],
           "health": {}
