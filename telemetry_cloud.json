@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 14:26:35",
+  "updated_at": "2026-12-18 14:26:58",
   "count": 7,
   "items": [
     {
@@ -1130,15 +1130,15 @@
       "hwid": "D2E4-AA57-C021",
       "last_pc_name": "DESKTOP-1N3LQF0",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-18 14:26:34",
-      "last_action": "[DESKTOP-M530BBB] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-18 14:26:58",
+      "last_action": "[DESKTOP-1N3LQF0] Depo Sorgu: REFLOR 250 MG 10 CAP.",
       "today_date": "2026-12-18",
-      "today_searches": 2,
+      "today_searches": 4,
       "today_cart_adds": 8,
-      "today_smart_orders": 9,
-      "total_searches": 2017,
+      "today_smart_orders": 11,
+      "total_searches": 2019,
       "total_cart_adds": 3018,
-      "total_smart_orders": 35699,
+      "total_smart_orders": 35701,
       "total_days_used": 39,
       "pc_count": 10,
       "devices": {
@@ -1810,37 +1810,17 @@
           "desk_name": "DESKTOP-1N3LQF0",
           "local_ip": "192.168.1.123",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-18 14:26:34",
-          "last_action": "Program Açık (Canlı)",
+          "last_seen_at": "2026-12-18 14:26:58",
+          "last_action": "Depo Sorgu: REFLOR 250 MG 10 CAP.",
           "today_date": "2026-12-18",
-          "today_searches": 0,
+          "today_searches": 2,
           "today_cart_adds": 0,
-          "today_smart_orders": 0,
-          "total_searches": 115,
+          "today_smart_orders": 2,
+          "total_searches": 117,
           "total_cart_adds": 140,
-          "total_smart_orders": 218,
+          "total_smart_orders": 220,
           "total_days_used": 21,
           "recent_actions": [
-            {
-              "t": "2026-12-16 11:12:22",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-16 11:12:27",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-16 11:12:31",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (5 Ürün)"
-            },
-            {
-              "t": "2026-12-16 11:12:35",
-              "type": "search",
-              "detail": "Depo Sorgu: ENFLUVIR 75 MG 10 CAP."
-            },
             {
               "t": "2026-12-16 11:13:55",
               "type": "search",
@@ -1895,6 +1875,26 @@
               "t": "2026-12-16 18:05:13",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (19 Ürün)"
+            },
+            {
+              "t": "2026-12-18 14:26:38",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-18 14:26:39",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-18 14:26:41",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-18 14:26:58",
+              "type": "search",
+              "detail": "Depo Sorgu: REFLOR 250 MG 10 CAP."
             }
           ],
           "health": {}
