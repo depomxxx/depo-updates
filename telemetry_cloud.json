@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 14:47:45",
+  "updated_at": "2026-12-18 14:47:57",
   "count": 7,
   "items": [
     {
@@ -1127,18 +1127,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-18 14:47:45",
-      "last_action": "[DESKTOP-M530BBB] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-18 14:47:57",
+      "last_action": "[DESKTOP-OTHNDUE] Canlı MF Sorgulama (4 Ürün)",
       "today_date": "2026-12-18",
       "today_searches": 4,
       "today_cart_adds": 8,
-      "today_smart_orders": 13,
+      "today_smart_orders": 18,
       "total_searches": 2019,
       "total_cart_adds": 3018,
-      "total_smart_orders": 35703,
+      "total_smart_orders": 35708,
       "total_days_used": 39,
       "pc_count": 10,
       "devices": {
@@ -1242,42 +1242,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-18 14:46:28",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-18 14:47:57",
+          "last_action": "Canlı MF Sorgulama (4 Ürün)",
           "today_date": "2026-12-18",
           "today_searches": 0,
           "today_cart_adds": 0,
-          "today_smart_orders": 3,
+          "today_smart_orders": 8,
           "total_searches": 1153,
           "total_cart_adds": 1487,
-          "total_smart_orders": 1823,
+          "total_smart_orders": 1828,
           "total_days_used": 37,
           "recent_actions": [
-            {
-              "t": "2026-12-17 16:35:38",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): ZOVİRAX KREM %5 2G TÜP/KUTU x2"
-            },
-            {
-              "t": "2026-12-17 16:35:47",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-17 16:35:50",
-              "type": "search",
-              "detail": "Depo Sorgu: KATARIN 250/100/2 MG 30 CAP."
-            },
-            {
-              "t": "2026-12-17 16:36:38",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-17 16:36:38",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (TRIA • 54 Kalem)"
-            },
             {
               "t": "2026-12-17 16:45:26",
               "type": "critical_stock",
@@ -1327,6 +1302,31 @@
               "t": "2026-12-18 14:46:28",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-18 14:46:28",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 4 Kalem)"
+            },
+            {
+              "t": "2026-12-18 14:46:28",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-18 14:46:35",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-18 14:46:35",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (TRIA • 4 Kalem)"
+            },
+            {
+              "t": "2026-12-18 14:46:37",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (4 Ürün)"
             }
           ],
           "health": {}
