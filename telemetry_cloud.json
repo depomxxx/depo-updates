@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 08:44:11",
+  "updated_at": "2026-12-18 08:42:32",
   "count": 7,
   "items": [
     {
@@ -1130,15 +1130,15 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-18 08:41:10",
-      "last_action": "Program Açık (Canlı)",
+      "last_seen_at": "2026-12-18 08:42:32",
+      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-18",
       "today_searches": 0,
       "today_cart_adds": 0,
-      "today_smart_orders": 0,
+      "today_smart_orders": 2,
       "total_searches": 2015,
       "total_cart_adds": 3010,
-      "total_smart_orders": 35690,
+      "total_smart_orders": 35692,
       "total_days_used": 38,
       "pc_count": 10,
       "devices": {
@@ -1242,22 +1242,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-18 08:41:10",
-          "last_action": "Program Açık (Canlı)",
+          "last_seen_at": "2026-12-18 08:42:32",
+          "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-18",
           "today_searches": 0,
           "today_cart_adds": 0,
-          "today_smart_orders": 0,
+          "today_smart_orders": 2,
           "total_searches": 1153,
           "total_cart_adds": 1487,
-          "total_smart_orders": 1820,
+          "total_smart_orders": 1822,
           "total_days_used": 37,
           "recent_actions": [
-            {
-              "t": "2026-12-17 16:35:25",
-              "type": "search",
-              "detail": "Depo Sorgu: ZOVIRAX %5 2 GR UCUK KR"
-            },
             {
               "t": "2026-12-17 16:35:37",
               "type": "cart",
@@ -1327,6 +1322,11 @@
               "t": "2026-12-17 16:45:48",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (2 Ürün)"
+            },
+            {
+              "t": "2026-12-18 08:41:18",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ],
           "health": {}
