@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 16:52:00",
+  "updated_at": "2026-12-18 16:54:41",
   "count": 7,
   "items": [
     {
@@ -2355,11 +2355,11 @@
       "hwid": "4F8E-903D-4844",
       "last_pc_name": "DESKTOP-T4EAUS3",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-18 16:54:14",
-      "last_action": "[DESKTOP-T4EAUS3] Toplu Sepet (ALLIANCE): 12 Kalem",
+      "last_seen_at": "2026-12-18 16:54:41",
+      "last_action": "[DESKTOP-T4EAUS3] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-18",
       "today_searches": 22,
-      "today_cart_adds": 32,
+      "today_cart_adds": 35,
       "today_smart_orders": 23,
       "total_searches": 307,
       "total_cart_adds": 998,
@@ -2447,32 +2447,17 @@
           "desk_name": "DESKTOP-T4EAUS3",
           "local_ip": "192.168.1.44",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-18 16:54:14",
-          "last_action": "Toplu Sepet (ALLIANCE): 12 Kalem",
+          "last_seen_at": "2026-12-18 16:54:41",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-18",
           "today_searches": 22,
-          "today_cart_adds": 32,
+          "today_cart_adds": 35,
           "today_smart_orders": 23,
           "total_searches": 203,
           "total_cart_adds": 684,
           "total_smart_orders": 612,
           "total_days_used": 23,
           "recent_actions": [
-            {
-              "t": "2026-12-18 15:50:44",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-18 15:50:47",
-              "type": "search",
-              "detail": "Depo Sorgu: B-GOOD NASIR BANDI 6 ADET"
-            },
-            {
-              "t": "2026-12-18 15:51:09",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-18 15:51:11",
               "type": "search",
@@ -2532,6 +2517,21 @@
               "t": "2026-12-18 16:54:14",
               "type": "cart",
               "detail": "Toplu Sepet (ALLIANCE): 12 Kalem"
+            },
+            {
+              "t": "2026-12-18 16:54:24",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-18 16:54:28",
+              "type": "cart",
+              "detail": "Toplu Sepet (ISKOOP): 1 Kalem"
+            },
+            {
+              "t": "2026-12-18 16:54:41",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
