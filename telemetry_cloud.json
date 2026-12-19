@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 14:19:41",
+  "updated_at": "2026-12-19 14:20:00",
   "count": 7,
   "items": [
     {
@@ -1130,14 +1130,14 @@
       "hwid": "83F3-13F8-E632",
       "last_pc_name": "Eskienes",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-19 14:19:41",
-      "last_action": "[Eskienes] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-19 14:20:00",
+      "last_action": "[Eskienes] Sepete Ekle (NEVZAT): NOVAQUA TEK DOZ GOZ DAMLASI x5",
       "today_date": "2026-12-19",
       "today_searches": 2,
-      "today_cart_adds": 1,
+      "today_cart_adds": 9,
       "today_smart_orders": 14,
       "total_searches": 2021,
-      "total_cart_adds": 3019,
+      "total_cart_adds": 3027,
       "total_smart_orders": 35736,
       "total_days_used": 39,
       "pc_count": 10,
@@ -1148,32 +1148,17 @@
           "desk_name": "Eskienes",
           "local_ip": "192.168.1.117",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-19 14:19:41",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-19 14:20:00",
+          "last_action": "Sepete Ekle (NEVZAT): NOVAQUA TEK DOZ GOZ DAMLASI x5",
           "today_date": "2026-12-19",
           "today_searches": 2,
-          "today_cart_adds": 1,
+          "today_cart_adds": 9,
           "today_smart_orders": 14,
           "total_searches": 64,
-          "total_cart_adds": 55,
+          "total_cart_adds": 63,
           "total_smart_orders": 74,
           "total_days_used": 10,
           "recent_actions": [
-            {
-              "t": "2026-12-19 14:17:20",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-19 14:17:20",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş Planlama"
-            },
-            {
-              "t": "2026-12-19 14:17:20",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş (TRIA • 246 Kalem)"
-            },
             {
               "t": "2026-12-19 14:17:21",
               "type": "mf_resolve",
@@ -1233,6 +1218,21 @@
               "t": "2026-12-19 14:19:41",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-19 14:19:49",
+              "type": "cart",
+              "detail": "Sepete Ekle (NEVZAT): NOVAQUA TEK DOZ GOZ DAMLASI x1"
+            },
+            {
+              "t": "2026-12-19 14:19:59",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-19 14:20:00",
+              "type": "cart",
+              "detail": "Sepete Ekle (NEVZAT): NOVAQUA TEK DOZ GOZ DAMLASI x5"
             }
           ],
           "health": {}
