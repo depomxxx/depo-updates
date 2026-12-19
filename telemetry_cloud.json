@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 17:14:39",
+  "updated_at": "2026-12-19 17:15:19",
   "count": 7,
   "items": [
     {
@@ -1130,14 +1130,14 @@
       "hwid": "D719-CEB2-1542",
       "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-19 17:14:39",
-      "last_action": "[DESKTOP-M530BBB] Eczatrend Katılım: AUGMENTIN ES 600 MG 100 ML SUS x10",
+      "last_seen_at": "2026-12-19 17:15:19",
+      "last_action": "[DESKTOP-M530BBB] Eczatrend Katılım: IBURAMIN COLD 100/15/1 MG 100  x15",
       "today_date": "2026-12-19",
       "today_searches": 2,
-      "today_cart_adds": 13,
+      "today_cart_adds": 15,
       "today_smart_orders": 18,
       "total_searches": 2021,
-      "total_cart_adds": 3031,
+      "total_cart_adds": 3033,
       "total_smart_orders": 35740,
       "total_days_used": 40,
       "pc_count": 10,
@@ -1716,27 +1716,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-19 17:14:39",
-          "last_action": "Eczatrend Katılım: AUGMENTIN ES 600 MG 100 ML SUS x10",
+          "last_seen_at": "2026-12-19 17:15:19",
+          "last_action": "Eczatrend Katılım: IBURAMIN COLD 100/15/1 MG 100  x15",
           "today_date": "2026-12-19",
           "today_searches": 0,
-          "today_cart_adds": 2,
+          "today_cart_adds": 4,
           "today_smart_orders": 3,
           "total_searches": 318,
-          "total_cart_adds": 320,
+          "total_cart_adds": 322,
           "total_smart_orders": 353,
           "total_days_used": 40,
           "recent_actions": [
-            {
-              "t": "2026-12-18 09:03:32",
-              "type": "cart",
-              "detail": "Eczatrend Katılım: DEXDAY 50 MG 30 EFF TB. x10"
-            },
-            {
-              "t": "2026-12-18 09:12:09",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş Planlama"
-            },
             {
               "t": "2026-12-18 09:12:09",
               "type": "smart_order",
@@ -1801,6 +1791,16 @@
               "t": "2026-12-19 17:12:59",
               "type": "cart",
               "detail": "Eczatrend Katılım: AUGMENTIN ES 600 MG 100 ML SUS x10"
+            },
+            {
+              "t": "2026-12-19 17:14:53",
+              "type": "cart",
+              "detail": "Eczatrend Katılım: ILIADIN %0.025 10 ML PED. SPR. x10"
+            },
+            {
+              "t": "2026-12-19 17:15:19",
+              "type": "cart",
+              "detail": "Eczatrend Katılım: IBURAMIN COLD 100/15/1 MG 100  x15"
             }
           ],
           "health": {}
