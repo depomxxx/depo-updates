@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 16:19:25",
+  "updated_at": "2026-12-19 16:22:08",
   "count": 7,
   "items": [
     {
@@ -2356,11 +2356,11 @@
       "hwid": "4F8E-903D-4844",
       "last_pc_name": "DESKTOP-T4EAUS3",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-19 16:21:34",
-      "last_action": "[DESKTOP-T4EAUS3] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-19 16:22:08",
+      "last_action": "[DESKTOP-T4EAUS3] Depo Fiyat Sorgulama",
       "today_date": "2026-12-19",
-      "today_searches": 8,
-      "today_cart_adds": 18,
+      "today_searches": 9,
+      "today_cart_adds": 21,
       "today_smart_orders": 17,
       "total_searches": 307,
       "total_cart_adds": 998,
@@ -2448,32 +2448,17 @@
           "desk_name": "DESKTOP-T4EAUS3",
           "local_ip": "192.168.1.44",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-19 16:21:34",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-19 16:22:08",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-19",
-          "today_searches": 8,
-          "today_cart_adds": 18,
+          "today_searches": 9,
+          "today_cart_adds": 21,
           "today_smart_orders": 17,
           "total_searches": 203,
           "total_cart_adds": 684,
           "total_smart_orders": 612,
           "total_days_used": 23,
           "recent_actions": [
-            {
-              "t": "2026-12-19 15:57:01",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-19 15:57:01",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (BOTANIK • 17 Kalem)"
-            },
-            {
-              "t": "2026-12-19 15:57:01",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-19 15:57:14",
               "type": "mf_resolve",
@@ -2533,6 +2518,21 @@
               "t": "2026-12-19 16:21:34",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-19 16:21:41",
+              "type": "cart",
+              "detail": "Toplu Sepet (ALLIANCE): 4 Kalem"
+            },
+            {
+              "t": "2026-12-19 16:21:43",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-19 16:22:08",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
