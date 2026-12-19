@@ -2349,19 +2349,19 @@
       "phone": "05050000029",
       "city": "SINOP SARAYDÜZÜ",
       "gln_no": "8680001111111",
-      "otomasyon": "BOTANIK",
-      "plan": "PRO_YILLIK",
-      "expires_at": "2027-05-17",
+      "otomasyon": "HAVAN",
+      "plan": "DENEME_30GUN",
+      "expires_at": "2026-12-02",
       "status": "AKTIF",
-      "hwid": "4F8E-903D-4844",
-      "last_pc_name": "DESKTOP-T4EAUS3",
+      "hwid": "1A4A-8625-6A54",
+      "last_pc_name": "Cicobey",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-19 16:51:44",
-      "last_action": "[DESKTOP-T4EAUS3] Depo Sorgu: EYESTIL %0.015 10 ML GOZ GT",
+      "last_seen_at": "2026-12-19 17:39:26",
+      "last_action": "[Cicobey] Toplu Sipariş (HAVAN • 50 Kalem)",
       "today_date": "2026-12-19",
       "today_searches": 12,
       "today_cart_adds": 21,
-      "today_smart_orders": 17,
+      "today_smart_orders": 18,
       "total_searches": 307,
       "total_cart_adds": 998,
       "total_days_used": 23,
@@ -2541,24 +2541,19 @@
           "hwid": "1A4A-8625-6A54",
           "pc_name": "Cicobey",
           "desk_name": "Cicobey",
-          "local_ip": "192.168.1.197",
-          "app_version": "1.5.9",
-          "last_seen_at": "2026-12-05 18:15:42",
-          "last_action": "Program Açık (Canlı)",
-          "today_date": "2026-12-05",
+          "local_ip": "192.168.1.179",
+          "app_version": "1.9.28",
+          "last_seen_at": "2026-12-19 17:39:26",
+          "last_action": "Toplu Sipariş (HAVAN • 50 Kalem)",
+          "today_date": "2026-12-19",
           "today_searches": 0,
           "today_cart_adds": 0,
-          "today_smart_orders": 0,
+          "today_smart_orders": 1,
           "total_searches": 70,
           "total_cart_adds": 118,
           "total_smart_orders": 194,
           "total_days_used": 21,
           "recent_actions": [
-            {
-              "t": "2026-11-26 15:48:03",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (29 Ürün)"
-            },
             {
               "t": "2026-11-26 15:48:15",
               "type": "search",
@@ -2628,42 +2623,17 @@
               "t": "2026-12-02 09:44:37",
               "type": "smart_order",
               "detail": "Toplu Sipariş Planlama"
+            },
+            {
+              "t": "2026-12-19 17:39:26",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş (HAVAN • 50 Kalem)"
             }
           ],
-          "health": {
-            "overall": "ERROR",
-            "otomasyon": "BOTANIK",
-            "otomasyon_ok": false,
-            "otomasyon_ms": 4996.6,
-            "depots_ok": 2,
-            "depots_total": 6,
-            "depots_failed": [
-              "ECZATREND",
-              "ECZANETAKAS",
-              "FARMAZON",
-              "ECZA1"
-            ],
-            "last_error": "Otomasyon (BOTANIK): BOTANIK sunucusuna erişilemiyor (Botanik SQL bağlantı hatası: ('08001', '[08001] [Microsoft][ODBC SQL Server Driver][DBNETLIB]SQL Server yok veya erişim ).",
-            "checked_at": "2026-12-02 10:08:53"
-          }
+          "health": {}
         }
       },
-      "health": {
-        "overall": "ERROR",
-        "otomasyon": "BOTANIK",
-        "otomasyon_ok": false,
-        "otomasyon_ms": 4996.6,
-        "depots_ok": 2,
-        "depots_total": 6,
-        "depots_failed": [
-          "ECZATREND",
-          "ECZANETAKAS",
-          "FARMAZON",
-          "ECZA1"
-        ],
-        "last_error": "Otomasyon (BOTANIK): BOTANIK sunucusuna erişilemiyor (Botanik SQL bağlantı hatası: ('08001', '[08001] [Microsoft][ODBC SQL Server Driver][DBNETLIB]SQL Server yok veya erişim ).",
-        "checked_at": "2026-12-02 10:08:53"
-      }
+      "health": {}
     }
   ]
 }
