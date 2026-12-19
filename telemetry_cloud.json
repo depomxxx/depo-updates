@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 17:11:38",
+  "updated_at": "2026-12-19 17:12:05",
   "count": 7,
   "items": [
     {
@@ -1130,15 +1130,15 @@
       "hwid": "D719-CEB2-1542",
       "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-19 17:11:38",
-      "last_action": "[Eskienes] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-19 17:12:04",
+      "last_action": "[DESKTOP-M530BBB] Canlı MF Sorgulama (16 Ürün)",
       "today_date": "2026-12-19",
       "today_searches": 2,
       "today_cart_adds": 11,
-      "today_smart_orders": 14,
+      "today_smart_orders": 17,
       "total_searches": 2021,
       "total_cart_adds": 3029,
-      "total_smart_orders": 35736,
+      "total_smart_orders": 35739,
       "total_days_used": 40,
       "pc_count": 10,
       "devices": {
@@ -1716,32 +1716,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.105",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-19 17:11:38",
-          "last_action": "Program Açık (Canlı)",
+          "last_seen_at": "2026-12-19 17:12:04",
+          "last_action": "Canlı MF Sorgulama (16 Ürün)",
           "today_date": "2026-12-19",
           "today_searches": 0,
           "today_cart_adds": 0,
-          "today_smart_orders": 0,
+          "today_smart_orders": 3,
           "total_searches": 318,
           "total_cart_adds": 318,
-          "total_smart_orders": 350,
+          "total_smart_orders": 353,
           "total_days_used": 40,
           "recent_actions": [
-            {
-              "t": "2026-12-18 08:50:50",
-              "type": "cart",
-              "detail": "Eczatrend Katılım: TRAVAZOL DERİ KREMİ 15g tüp/ku x10"
-            },
-            {
-              "t": "2026-12-18 08:51:34",
-              "type": "cart",
-              "detail": "Eczatrend Katılım: AERIUS 5 MG 20 FTB x8"
-            },
-            {
-              "t": "2026-12-18 08:52:25",
-              "type": "cart",
-              "detail": "Eczatrend Katılım: GYNO FERRO SANOL 30 CAP. x10"
-            },
             {
               "t": "2026-12-18 09:01:25",
               "type": "cart",
@@ -1801,6 +1786,21 @@
               "t": "2026-12-18 13:03:23",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-19 17:11:44",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-19 17:11:44",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-19 17:12:04",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (16 Ürün)"
             }
           ],
           "health": {}
