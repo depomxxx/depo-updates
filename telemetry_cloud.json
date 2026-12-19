@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 16:20:46",
+  "updated_at": "2026-12-19 16:23:30",
   "count": 7,
   "items": [
     {
@@ -2356,10 +2356,10 @@
       "hwid": "4F8E-903D-4844",
       "last_pc_name": "DESKTOP-T4EAUS3",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-19 16:22:08",
-      "last_action": "[DESKTOP-T4EAUS3] Depo Fiyat Sorgulama",
+      "last_seen_at": "2026-12-19 16:23:30",
+      "last_action": "[DESKTOP-T4EAUS3] Depo Sorgu: EYESTIL %0.015 10 ML GOZ GT",
       "today_date": "2026-12-19",
-      "today_searches": 9,
+      "today_searches": 12,
       "today_cart_adds": 21,
       "today_smart_orders": 17,
       "total_searches": 307,
@@ -2448,10 +2448,10 @@
           "desk_name": "DESKTOP-T4EAUS3",
           "local_ip": "192.168.1.44",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-19 16:22:08",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-19 16:23:30",
+          "last_action": "Depo Sorgu: EYESTIL %0.015 10 ML GOZ GT",
           "today_date": "2026-12-19",
-          "today_searches": 9,
+          "today_searches": 12,
           "today_cart_adds": 21,
           "today_smart_orders": 17,
           "total_searches": 203,
@@ -2459,11 +2459,6 @@
           "total_smart_orders": 612,
           "total_days_used": 23,
           "recent_actions": [
-            {
-              "t": "2026-12-19 15:57:14",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (15 Ürün)"
-            },
             {
               "t": "2026-12-19 15:57:30",
               "type": "cart",
@@ -2533,6 +2528,11 @@
               "t": "2026-12-19 16:22:08",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-19 16:22:11",
+              "type": "search",
+              "detail": "Depo Sorgu: EYESTIL %0.015 10 ML GOZ GT"
             }
           ],
           "health": {}
