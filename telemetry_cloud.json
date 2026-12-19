@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 14:17:41",
+  "updated_at": "2026-12-19 14:18:28",
   "count": 7,
   "items": [
     {
@@ -1130,15 +1130,15 @@
       "hwid": "83F3-13F8-E632",
       "last_pc_name": "Eskienes",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-19 14:17:41",
-      "last_action": "[Eskienes] Toplu Sipariş (TRIA • 247 Kalem)",
+      "last_seen_at": "2026-12-19 14:18:28",
+      "last_action": "[Eskienes] Toplu Sipariş Planlama",
       "today_date": "2026-12-19",
       "today_searches": 0,
       "today_cart_adds": 0,
-      "today_smart_orders": 7,
+      "today_smart_orders": 9,
       "total_searches": 2019,
       "total_cart_adds": 3018,
-      "total_smart_orders": 35729,
+      "total_smart_orders": 35731,
       "total_days_used": 39,
       "pc_count": 10,
       "devices": {
@@ -1148,27 +1148,17 @@
           "desk_name": "Eskienes",
           "local_ip": "192.168.1.117",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-19 14:17:41",
-          "last_action": "Toplu Sipariş (TRIA • 247 Kalem)",
+          "last_seen_at": "2026-12-19 14:18:28",
+          "last_action": "Toplu Sipariş Planlama",
           "today_date": "2026-12-19",
           "today_searches": 0,
           "today_cart_adds": 0,
-          "today_smart_orders": 7,
+          "today_smart_orders": 9,
           "total_searches": 62,
           "total_cart_adds": 54,
-          "total_smart_orders": 67,
+          "total_smart_orders": 69,
           "total_days_used": 10,
           "recent_actions": [
-            {
-              "t": "2026-11-18 11:38:01",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-11-18 11:38:01",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-11-18 11:38:30",
               "type": "critical_stock",
@@ -1233,6 +1223,16 @@
               "t": "2026-12-19 14:17:21",
               "type": "smart_order",
               "detail": "Toplu Sipariş (TRIA • 247 Kalem)"
+            },
+            {
+              "t": "2026-12-19 14:17:49",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-19 14:18:28",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş Planlama"
             }
           ],
           "health": {}
