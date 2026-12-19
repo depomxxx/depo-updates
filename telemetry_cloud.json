@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 14:18:49",
+  "updated_at": "2026-12-19 14:19:15",
   "count": 7,
   "items": [
     {
@@ -1130,15 +1130,15 @@
       "hwid": "83F3-13F8-E632",
       "last_pc_name": "Eskienes",
       "app_version": "1.9.28",
-      "last_seen_at": "2026-12-19 14:18:49",
-      "last_action": "[Eskienes] Canlı MF Sorgulama (35 Ürün)",
+      "last_seen_at": "2026-12-19 14:19:15",
+      "last_action": "[Eskienes] Depo Fiyat Sorgulama",
       "today_date": "2026-12-19",
-      "today_searches": 0,
+      "today_searches": 1,
       "today_cart_adds": 0,
-      "today_smart_orders": 12,
-      "total_searches": 2019,
+      "today_smart_orders": 13,
+      "total_searches": 2020,
       "total_cart_adds": 3018,
-      "total_smart_orders": 35734,
+      "total_smart_orders": 35735,
       "total_days_used": 39,
       "pc_count": 10,
       "devices": {
@@ -1148,27 +1148,17 @@
           "desk_name": "Eskienes",
           "local_ip": "192.168.1.117",
           "app_version": "1.9.28",
-          "last_seen_at": "2026-12-19 14:18:49",
-          "last_action": "Canlı MF Sorgulama (35 Ürün)",
+          "last_seen_at": "2026-12-19 14:19:15",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-19",
-          "today_searches": 0,
+          "today_searches": 1,
           "today_cart_adds": 0,
-          "today_smart_orders": 12,
-          "total_searches": 62,
+          "today_smart_orders": 13,
+          "total_searches": 63,
           "total_cart_adds": 54,
-          "total_smart_orders": 72,
+          "total_smart_orders": 73,
           "total_days_used": 10,
           "recent_actions": [
-            {
-              "t": "2026-11-18 12:05:50",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-11-18 12:41:07",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-11-18 13:25:08",
               "type": "critical_stock",
@@ -1233,6 +1223,16 @@
               "t": "2026-12-19 14:18:49",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (35 Ürün)"
+            },
+            {
+              "t": "2026-12-19 14:18:51",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-19 14:19:15",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
