@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 15:45:06",
+  "updated_at": "2026-12-21 15:45:27",
   "count": 7,
   "items": [
     {
@@ -1130,14 +1130,14 @@
       "hwid": "D719-CEB2-1542",
       "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.29",
-      "last_seen_at": "2026-12-21 15:45:06",
-      "last_action": "[DESKTOP-M530BBB] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-21 15:45:27",
+      "last_action": "[DESKTOP-M530BBB] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-21",
-      "today_searches": 20,
-      "today_cart_adds": 25,
+      "today_searches": 22,
+      "today_cart_adds": 26,
       "today_smart_orders": 51,
-      "total_searches": 2041,
-      "total_cart_adds": 3058,
+      "total_searches": 2043,
+      "total_cart_adds": 3059,
       "total_smart_orders": 35792,
       "total_days_used": 41,
       "pc_count": 10,
@@ -1433,7 +1433,7 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.29",
-          "last_seen_at": "2026-12-21 15:44:24",
+          "last_seen_at": "2026-12-21 15:45:11",
           "last_action": "Canlı MF Sorgulama (35 Ürün)",
           "today_date": "2026-12-21",
           "today_searches": 6,
@@ -1716,32 +1716,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.113",
           "app_version": "1.9.29",
-          "last_seen_at": "2026-12-21 15:45:06",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-21 15:45:27",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-21",
-          "today_searches": 2,
-          "today_cart_adds": 5,
+          "today_searches": 4,
+          "today_cart_adds": 6,
           "today_smart_orders": 5,
-          "total_searches": 320,
-          "total_cart_adds": 327,
+          "total_searches": 322,
+          "total_cart_adds": 328,
           "total_smart_orders": 358,
           "total_days_used": 41,
           "recent_actions": [
-            {
-              "t": "2026-12-19 17:12:04",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (16 Ürün)"
-            },
-            {
-              "t": "2026-12-19 17:12:20",
-              "type": "cart",
-              "detail": "Eczatrend Katılım: ZOVIRAX %5 2 GR UCUK KR x10"
-            },
-            {
-              "t": "2026-12-19 17:12:59",
-              "type": "cart",
-              "detail": "Eczatrend Katılım: AUGMENTIN ES 600 MG 100 ML SUS x10"
-            },
             {
               "t": "2026-12-19 17:14:53",
               "type": "cart",
@@ -1801,6 +1786,21 @@
               "t": "2026-12-21 15:43:33",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-21 15:45:08",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-21 15:45:14",
+              "type": "search",
+              "detail": "Depo Sorgu: CARDOPAN 160 MG 28 FTB."
+            },
+            {
+              "t": "2026-12-21 15:45:27",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
