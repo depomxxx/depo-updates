@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 18:09:46",
+  "updated_at": "2026-12-21 18:10:06",
   "count": 7,
   "items": [
     {
@@ -1130,14 +1130,14 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.29",
-      "last_seen_at": "2026-12-21 18:09:46",
+      "last_seen_at": "2026-12-21 18:10:06",
       "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-21",
       "today_searches": 30,
-      "today_cart_adds": 42,
+      "today_cart_adds": 45,
       "today_smart_orders": 75,
       "total_searches": 2051,
-      "total_cart_adds": 3075,
+      "total_cart_adds": 3078,
       "total_smart_orders": 35816,
       "total_days_used": 41,
       "pc_count": 10,
@@ -1243,22 +1243,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.29",
-          "last_seen_at": "2026-12-21 18:09:46",
+          "last_seen_at": "2026-12-21 18:10:06",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-21",
           "today_searches": 14,
-          "today_cart_adds": 28,
+          "today_cart_adds": 31,
           "today_smart_orders": 60,
           "total_searches": 1167,
-          "total_cart_adds": 1515,
+          "total_cart_adds": 1518,
           "total_smart_orders": 1902,
           "total_days_used": 38,
           "recent_actions": [
-            {
-              "t": "2026-12-21 18:05:54",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-12-21 18:05:55",
               "type": "critical_stock",
@@ -1326,6 +1321,11 @@
             },
             {
               "t": "2026-12-21 18:09:15",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-21 18:10:02",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
