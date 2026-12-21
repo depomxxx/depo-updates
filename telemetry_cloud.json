@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 11:32:28",
+  "updated_at": "2026-12-21 11:30:12",
   "count": 7,
   "items": [
     {
@@ -1130,13 +1130,13 @@
       "hwid": "D719-CEB2-1542",
       "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.29",
-      "last_seen_at": "2026-12-21 11:28:34",
-      "last_action": "[DESKTOP-M530BBB] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-21 11:30:12",
+      "last_action": "[DESKTOP-M530BBB] Depo Sorgu: DUXET 30 MG 28 CAP.",
       "today_date": "2026-12-21",
-      "today_searches": 0,
+      "today_searches": 2,
       "today_cart_adds": 3,
       "today_smart_orders": 3,
-      "total_searches": 2021,
+      "total_searches": 2023,
       "total_cart_adds": 3036,
       "total_smart_orders": 35744,
       "total_days_used": 41,
@@ -1716,27 +1716,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.113",
           "app_version": "1.9.29",
-          "last_seen_at": "2026-12-21 11:28:34",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-21 11:30:12",
+          "last_action": "Depo Sorgu: DUXET 30 MG 28 CAP.",
           "today_date": "2026-12-21",
-          "today_searches": 0,
+          "today_searches": 2,
           "today_cart_adds": 3,
           "today_smart_orders": 3,
-          "total_searches": 318,
+          "total_searches": 320,
           "total_cart_adds": 325,
           "total_smart_orders": 356,
           "total_days_used": 41,
           "recent_actions": [
-            {
-              "t": "2026-12-18 13:03:10",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-18 13:03:18",
-              "type": "search",
-              "detail": "Depo Sorgu: SYMRA 225 MG 56 CAP.**"
-            },
             {
               "t": "2026-12-18 13:03:23",
               "type": "cart",
@@ -1801,6 +1791,16 @@
               "t": "2026-12-21 11:28:34",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-21 11:28:38",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-21 11:28:46",
+              "type": "search",
+              "detail": "Depo Sorgu: DUXET 30 MG 28 CAP."
             }
           ],
           "health": {}
