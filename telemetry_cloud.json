@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 13:07:40",
+  "updated_at": "2026-12-21 13:07:42",
   "count": 7,
   "items": [
     {
@@ -1123,21 +1123,21 @@
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
       "gln_no": "8680001000000",
-      "otomasyon": "TRIA",
+      "otomasyon": "HAVAN",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.29",
-      "last_seen_at": "2026-12-21 13:07:40",
-      "last_action": "[DESKTOP-M530BBB] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-21 13:07:42",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-21",
-      "today_searches": 12,
-      "today_cart_adds": 12,
+      "today_searches": 14,
+      "today_cart_adds": 13,
       "today_smart_orders": 27,
-      "total_searches": 2033,
-      "total_cart_adds": 3045,
+      "total_searches": 2035,
+      "total_cart_adds": 3046,
       "total_smart_orders": 35768,
       "total_days_used": 41,
       "pc_count": 10,
@@ -1243,32 +1243,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.29",
-          "last_seen_at": "2026-12-21 13:07:14",
-          "last_action": "Depo Sorgu: SANTADINE 6 MG 10 CAP.",
+          "last_seen_at": "2026-12-21 13:07:42",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-21",
-          "today_searches": 10,
-          "today_cart_adds": 7,
+          "today_searches": 12,
+          "today_cart_adds": 8,
           "today_smart_orders": 24,
-          "total_searches": 1163,
-          "total_cart_adds": 1494,
+          "total_searches": 1165,
+          "total_cart_adds": 1495,
           "total_smart_orders": 1866,
           "total_days_used": 38,
           "recent_actions": [
-            {
-              "t": "2026-12-21 12:53:46",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (2 Ürün)"
-            },
-            {
-              "t": "2026-12-21 12:54:00",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-21 12:54:03",
-              "type": "search",
-              "detail": "Depo Sorgu: NORVASC 5 MG 90 TB."
-            },
             {
               "t": "2026-12-21 12:56:19",
               "type": "search",
@@ -1328,6 +1313,21 @@
               "t": "2026-12-21 13:02:15",
               "type": "search",
               "detail": "Depo Sorgu: SANTADINE 6 MG 10 CAP."
+            },
+            {
+              "t": "2026-12-21 13:07:22",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-21 13:07:25",
+              "type": "search",
+              "detail": "Depo Sorgu: DUXET 30 MG 28 CAP."
+            },
+            {
+              "t": "2026-12-21 13:07:42",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
