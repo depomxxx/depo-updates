@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 15:45:27",
+  "updated_at": "2026-12-21 15:45:54",
   "count": 7,
   "items": [
     {
@@ -1130,14 +1130,14 @@
       "hwid": "D719-CEB2-1542",
       "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.29",
-      "last_seen_at": "2026-12-21 15:45:27",
-      "last_action": "[DESKTOP-M530BBB] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-21 15:45:54",
+      "last_action": "[DESKTOP-M530BBB] Depo Fiyat Sorgulama",
       "today_date": "2026-12-21",
-      "today_searches": 22,
-      "today_cart_adds": 26,
+      "today_searches": 23,
+      "today_cart_adds": 27,
       "today_smart_orders": 51,
-      "total_searches": 2043,
-      "total_cart_adds": 3059,
+      "total_searches": 2044,
+      "total_cart_adds": 3060,
       "total_smart_orders": 35792,
       "total_days_used": 41,
       "pc_count": 10,
@@ -1716,22 +1716,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.113",
           "app_version": "1.9.29",
-          "last_seen_at": "2026-12-21 15:45:27",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-21 15:45:54",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-21",
-          "today_searches": 4,
-          "today_cart_adds": 6,
+          "today_searches": 5,
+          "today_cart_adds": 7,
           "today_smart_orders": 5,
-          "total_searches": 322,
-          "total_cart_adds": 328,
+          "total_searches": 323,
+          "total_cart_adds": 329,
           "total_smart_orders": 358,
           "total_days_used": 41,
           "recent_actions": [
-            {
-              "t": "2026-12-19 17:14:53",
-              "type": "cart",
-              "detail": "Eczatrend Katılım: ILIADIN %0.025 10 ML PED. SPR. x10"
-            },
             {
               "t": "2026-12-19 17:15:19",
               "type": "cart",
@@ -1801,6 +1796,11 @@
               "t": "2026-12-21 15:45:27",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-21 15:45:54",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
