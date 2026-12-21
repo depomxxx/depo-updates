@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 12:58:40",
+  "updated_at": "2026-12-21 12:59:24",
   "count": 7,
   "items": [
     {
@@ -1123,20 +1123,20 @@
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
       "gln_no": "8680001000000",
-      "otomasyon": "TRIA",
+      "otomasyon": "HAVAN",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.29",
-      "last_seen_at": "2026-12-21 12:58:40",
-      "last_action": "[DESKTOP-M530BBB] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-21 12:59:24",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-21",
-      "today_searches": 6,
+      "today_searches": 7,
       "today_cart_adds": 10,
       "today_smart_orders": 27,
-      "total_searches": 2027,
+      "total_searches": 2028,
       "total_cart_adds": 3043,
       "total_smart_orders": 35768,
       "total_days_used": 41,
@@ -1243,22 +1243,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.29",
-          "last_seen_at": "2026-12-21 12:58:14",
-          "last_action": "Sepete Ekle (NEVZAT): KLAMOKS ES 600/42.9MG 150ML  x4",
+          "last_seen_at": "2026-12-21 12:59:24",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-21",
-          "today_searches": 4,
+          "today_searches": 5,
           "today_cart_adds": 5,
           "today_smart_orders": 24,
-          "total_searches": 1157,
+          "total_searches": 1158,
           "total_cart_adds": 1492,
           "total_smart_orders": 1866,
           "total_days_used": 38,
           "recent_actions": [
-            {
-              "t": "2026-12-21 12:52:33",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (24 Ürün)"
-            },
             {
               "t": "2026-12-21 12:52:53",
               "type": "critical_stock",
@@ -1328,6 +1323,11 @@
               "t": "2026-12-21 12:56:48",
               "type": "cart",
               "detail": "Sepete Ekle (NEVZAT): KLAMOKS ES 600/42.9MG 150ML  x4"
+            },
+            {
+              "t": "2026-12-21 12:59:24",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
