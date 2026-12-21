@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 14:05:16",
+  "updated_at": "2026-12-21 14:05:27",
   "count": 7,
   "items": [
     {
@@ -1127,18 +1127,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "D719-CEB2-1542",
+      "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.29",
-      "last_seen_at": "2026-12-21 14:05:16",
-      "last_action": "[DESKTOP-5PFFU5S] Canlı MF Sorgulama (35 Ürün)",
+      "last_seen_at": "2026-12-21 14:05:27",
+      "last_action": "[DESKTOP-M530BBB] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-21",
       "today_searches": 20,
       "today_cart_adds": 25,
-      "today_smart_orders": 48,
+      "today_smart_orders": 49,
       "total_searches": 2041,
       "total_cart_adds": 3058,
-      "total_smart_orders": 35789,
+      "total_smart_orders": 35790,
       "total_days_used": 41,
       "pc_count": 10,
       "devices": {
@@ -1434,21 +1434,16 @@
           "local_ip": "192.168.1.114",
           "app_version": "1.9.29",
           "last_seen_at": "2026-12-21 14:05:16",
-          "last_action": "Canlı MF Sorgulama (35 Ürün)",
+          "last_action": "Canlı MF Taraması",
           "today_date": "2026-12-21",
           "today_searches": 6,
           "today_cart_adds": 5,
-          "today_smart_orders": 8,
+          "today_smart_orders": 9,
           "total_searches": 194,
           "total_cart_adds": 784,
-          "total_smart_orders": 437,
+          "total_smart_orders": 438,
           "total_days_used": 28,
           "recent_actions": [
-            {
-              "t": "2026-12-21 14:02:52",
-              "type": "search",
-              "detail": "Depo Sorgu: HYONAT %0.15 GOZ DAMLASI"
-            },
             {
               "t": "2026-12-21 14:02:52",
               "type": "search",
@@ -1518,6 +1513,11 @@
               "t": "2026-12-21 14:05:16",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (35 Ürün)"
+            },
+            {
+              "t": "2026-12-21 14:05:16",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
             }
           ],
           "health": {}
@@ -1716,7 +1716,7 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.113",
           "app_version": "1.9.29",
-          "last_seen_at": "2026-12-21 14:03:56",
+          "last_seen_at": "2026-12-21 14:05:27",
           "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-21",
           "today_searches": 2,
