@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 14:05:54",
+  "updated_at": "2026-12-21 14:03:37",
   "count": 7,
   "items": [
     {
@@ -1123,20 +1123,20 @@
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
       "gln_no": "8680001000000",
-      "otomasyon": "HAVAN",
+      "otomasyon": "TRIA",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "5834-FAC9-B71F",
-      "last_pc_name": "DESKTOP-OTHNDUE",
+      "hwid": "B446-9737-94C4",
+      "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.29",
-      "last_seen_at": "2026-12-21 14:03:23",
-      "last_action": "[DESKTOP-OTHNDUE] Canlı MF Sorgulama (24 Ürün)",
+      "last_seen_at": "2026-12-21 14:03:37",
+      "last_action": "[DESKTOP-5PFFU5S] Depo Fiyat Sorgulama",
       "today_date": "2026-12-21",
-      "today_searches": 15,
+      "today_searches": 19,
       "today_cart_adds": 20,
       "today_smart_orders": 42,
-      "total_searches": 2036,
+      "total_searches": 2040,
       "total_cart_adds": 3053,
       "total_smart_orders": 35783,
       "total_days_used": 41,
@@ -1433,37 +1433,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.29",
-          "last_seen_at": "2026-12-21 14:02:44",
+          "last_seen_at": "2026-12-21 14:03:37",
           "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-21",
-          "today_searches": 1,
+          "today_searches": 5,
           "today_cart_adds": 0,
           "today_smart_orders": 2,
-          "total_searches": 189,
+          "total_searches": 193,
           "total_cart_adds": 779,
           "total_smart_orders": 431,
           "total_days_used": 28,
           "recent_actions": [
-            {
-              "t": "2026-12-16 10:12:08",
-              "type": "search",
-              "detail": "Depo Sorgu: MATOFIN XR 500 MG 100 TB."
-            },
-            {
-              "t": "2026-12-16 10:12:08",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-16 10:12:09",
-              "type": "search",
-              "detail": "Depo Sorgu: MATOFIN XR 500 MG 100 TB."
-            },
-            {
-              "t": "2026-12-16 10:12:09",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-16 10:12:10",
               "type": "search",
@@ -1516,6 +1496,26 @@
             },
             {
               "t": "2026-12-21 14:02:44",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-21 14:02:52",
+              "type": "search",
+              "detail": "Depo Sorgu: HYONAT %0.15 GOZ DAMLASI"
+            },
+            {
+              "t": "2026-12-21 14:02:52",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-21 14:02:53",
+              "type": "search",
+              "detail": "Depo Sorgu: HYONAT %0.15 GOZ DAMLASI"
+            },
+            {
+              "t": "2026-12-21 14:03:37",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
             }
