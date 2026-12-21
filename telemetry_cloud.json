@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 13:06:47",
+  "updated_at": "2026-12-21 13:04:18",
   "count": 7,
   "items": [
     {
@@ -1123,20 +1123,20 @@
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
       "gln_no": "8680001000000",
-      "otomasyon": "TRIA",
+      "otomasyon": "HAVAN",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.29",
-      "last_seen_at": "2026-12-21 13:03:16",
-      "last_action": "[DESKTOP-M530BBB] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-21 13:04:18",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Sorgu: SANTADINE 6 MG 10 CAP.",
       "today_date": "2026-12-21",
-      "today_searches": 11,
+      "today_searches": 12,
       "today_cart_adds": 12,
       "today_smart_orders": 27,
-      "total_searches": 2032,
+      "total_searches": 2033,
       "total_cart_adds": 3045,
       "total_smart_orders": 35768,
       "total_days_used": 41,
@@ -1243,22 +1243,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.29",
-          "last_seen_at": "2026-12-21 13:02:11",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-21 13:04:18",
+          "last_action": "Depo Sorgu: SANTADINE 6 MG 10 CAP.",
           "today_date": "2026-12-21",
-          "today_searches": 9,
+          "today_searches": 10,
           "today_cart_adds": 7,
           "today_smart_orders": 24,
-          "total_searches": 1162,
+          "total_searches": 1163,
           "total_cart_adds": 1494,
           "total_smart_orders": 1866,
           "total_days_used": 38,
           "recent_actions": [
-            {
-              "t": "2026-12-21 12:53:45",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-21 12:53:46",
               "type": "mf_resolve",
@@ -1328,6 +1323,11 @@
               "t": "2026-12-21 13:02:11",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-21 13:02:15",
+              "type": "search",
+              "detail": "Depo Sorgu: SANTADINE 6 MG 10 CAP."
             }
           ],
           "health": {}
