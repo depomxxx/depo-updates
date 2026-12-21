@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 14:03:37",
+  "updated_at": "2026-12-21 14:03:56",
   "count": 7,
   "items": [
     {
@@ -1127,17 +1127,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "D719-CEB2-1542",
+      "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.29",
-      "last_seen_at": "2026-12-21 14:03:37",
-      "last_action": "[DESKTOP-5PFFU5S] Depo Fiyat Sorgulama",
+      "last_seen_at": "2026-12-21 14:03:56",
+      "last_action": "[DESKTOP-M530BBB] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-21",
-      "today_searches": 19,
-      "today_cart_adds": 20,
+      "today_searches": 20,
+      "today_cart_adds": 22,
       "today_smart_orders": 42,
-      "total_searches": 2040,
-      "total_cart_adds": 3053,
+      "total_searches": 2041,
+      "total_cart_adds": 3055,
       "total_smart_orders": 35783,
       "total_days_used": 41,
       "pc_count": 10,
@@ -1433,32 +1433,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.29",
-          "last_seen_at": "2026-12-21 14:03:37",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-21 14:03:51",
+          "last_action": "Sepete Ekle (SELCUK): HYONAT %0.15 TEK DOZ 20 FLK. x5",
           "today_date": "2026-12-21",
-          "today_searches": 5,
-          "today_cart_adds": 0,
+          "today_searches": 6,
+          "today_cart_adds": 2,
           "today_smart_orders": 2,
-          "total_searches": 193,
-          "total_cart_adds": 779,
+          "total_searches": 194,
+          "total_cart_adds": 781,
           "total_smart_orders": 431,
           "total_days_used": 28,
           "recent_actions": [
-            {
-              "t": "2026-12-16 10:12:10",
-              "type": "search",
-              "detail": "Depo Sorgu: MATOFIN XR 500 MG 100 TB."
-            },
-            {
-              "t": "2026-12-16 17:47:44",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-16 17:47:44",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-16 17:47:46",
               "type": "search",
@@ -1518,6 +1503,21 @@
               "t": "2026-12-21 14:03:37",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-21 14:03:43",
+              "type": "search",
+              "detail": "Depo Sorgu: HYONAT %0.15 TEK DOZ 20 FLK."
+            },
+            {
+              "t": "2026-12-21 14:03:50",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-21 14:03:51",
+              "type": "cart",
+              "detail": "Sepete Ekle (SELCUK): HYONAT %0.15 TEK DOZ 20 FLK. x5"
             }
           ],
           "health": {}
@@ -1716,7 +1716,7 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.113",
           "app_version": "1.9.29",
-          "last_seen_at": "2026-12-21 14:02:25",
+          "last_seen_at": "2026-12-21 14:03:56",
           "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-21",
           "today_searches": 2,
