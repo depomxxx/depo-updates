@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 18:08:36",
+  "updated_at": "2026-12-21 18:08:57",
   "count": 7,
   "items": [
     {
@@ -1123,21 +1123,21 @@
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
       "gln_no": "8680001000000",
-      "otomasyon": "TRIA",
+      "otomasyon": "HAVAN",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.29",
-      "last_seen_at": "2026-12-21 18:08:36",
-      "last_action": "[DESKTOP-5PFFU5S] Canlı MF Sorgulama (35 Ürün)",
+      "last_seen_at": "2026-12-21 18:08:57",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-21",
       "today_searches": 30,
-      "today_cart_adds": 37,
+      "today_cart_adds": 40,
       "today_smart_orders": 75,
       "total_searches": 2051,
-      "total_cart_adds": 3070,
+      "total_cart_adds": 3073,
       "total_smart_orders": 35816,
       "total_days_used": 41,
       "pc_count": 10,
@@ -1243,32 +1243,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.29",
-          "last_seen_at": "2026-12-21 18:08:26",
+          "last_seen_at": "2026-12-21 18:08:57",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-21",
           "today_searches": 14,
-          "today_cart_adds": 23,
+          "today_cart_adds": 26,
           "today_smart_orders": 60,
           "total_searches": 1167,
-          "total_cart_adds": 1510,
+          "total_cart_adds": 1513,
           "total_smart_orders": 1902,
           "total_days_used": 38,
           "recent_actions": [
-            {
-              "t": "2026-12-21 17:25:26",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-21 17:25:47",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (30 Ürün)"
-            },
-            {
-              "t": "2026-12-21 17:25:48",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-21 17:26:04",
               "type": "mf_resolve",
@@ -1326,6 +1311,21 @@
             },
             {
               "t": "2026-12-21 18:08:08",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-21 18:08:32",
+              "type": "cart",
+              "detail": "Toplu Sepet (NEVZAT): 2 Kalem"
+            },
+            {
+              "t": "2026-12-21 18:08:37",
+              "type": "cart",
+              "detail": "Toplu Sepet (ISKOOP): 1 Kalem"
+            },
+            {
+              "t": "2026-12-21 18:08:57",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
