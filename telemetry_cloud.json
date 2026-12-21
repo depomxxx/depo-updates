@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 15:42:54",
+  "updated_at": "2026-12-21 15:43:14",
   "count": 7,
   "items": [
     {
@@ -2356,10 +2356,10 @@
       "hwid": "4F8E-903D-4844",
       "last_pc_name": "DESKTOP-T4EAUS3",
       "app_version": "1.9.29",
-      "last_seen_at": "2026-12-21 15:42:54",
-      "last_action": "[DESKTOP-T4EAUS3] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-21 15:43:14",
+      "last_action": "[DESKTOP-T4EAUS3] Depo Fiyat Sorgulama",
       "today_date": "2026-12-21",
-      "today_searches": 0,
+      "today_searches": 1,
       "today_cart_adds": 8,
       "today_smart_orders": 9,
       "total_searches": 307,
@@ -2448,10 +2448,10 @@
           "desk_name": "DESKTOP-T4EAUS3",
           "local_ip": "192.168.1.44",
           "app_version": "1.9.29",
-          "last_seen_at": "2026-12-21 15:42:54",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-21 15:43:14",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-21",
-          "today_searches": 0,
+          "today_searches": 1,
           "today_cart_adds": 8,
           "today_smart_orders": 9,
           "total_searches": 203,
@@ -2459,11 +2459,6 @@
           "total_smart_orders": 612,
           "total_days_used": 23,
           "recent_actions": [
-            {
-              "t": "2026-12-21 11:15:27",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-21 11:15:39",
               "type": "critical_stock",
@@ -2533,6 +2528,11 @@
               "t": "2026-12-21 11:29:13",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-21 15:43:14",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
