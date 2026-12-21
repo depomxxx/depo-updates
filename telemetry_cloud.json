@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 08:58:29",
+  "updated_at": "2026-12-21 08:58:44",
   "count": 7,
   "items": [
     {
@@ -1129,16 +1129,16 @@
       "status": "AKTIF",
       "hwid": "D719-CEB2-1542",
       "last_pc_name": "DESKTOP-M530BBB",
-      "app_version": "1.9.28",
-      "last_seen_at": "2026-12-21 08:58:29",
-      "last_action": "Program Açık (Canlı)",
+      "app_version": "1.9.29",
+      "last_seen_at": "2026-12-21 08:58:44",
+      "last_action": "[DESKTOP-M530BBB] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-21",
       "today_searches": 0,
       "today_cart_adds": 0,
-      "today_smart_orders": 0,
+      "today_smart_orders": 1,
       "total_searches": 2021,
       "total_cart_adds": 3033,
-      "total_smart_orders": 35741,
+      "total_smart_orders": 35742,
       "total_days_used": 41,
       "pc_count": 10,
       "devices": {
@@ -1715,23 +1715,18 @@
           "pc_name": "DESKTOP-M530BBB",
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.104",
-          "app_version": "1.9.28",
-          "last_seen_at": "2026-12-21 08:58:29",
-          "last_action": "Program Açık (Canlı)",
+          "app_version": "1.9.29",
+          "last_seen_at": "2026-12-21 08:58:44",
+          "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-21",
           "today_searches": 0,
           "today_cart_adds": 0,
-          "today_smart_orders": 0,
+          "today_smart_orders": 1,
           "total_searches": 318,
           "total_cart_adds": 322,
-          "total_smart_orders": 353,
+          "total_smart_orders": 354,
           "total_days_used": 41,
           "recent_actions": [
-            {
-              "t": "2026-12-18 09:12:09",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş (TRIA • 101 Kalem)"
-            },
             {
               "t": "2026-12-18 09:12:10",
               "type": "mf_resolve",
@@ -1801,6 +1796,11 @@
               "t": "2026-12-19 17:15:19",
               "type": "cart",
               "detail": "Eczatrend Katılım: IBURAMIN COLD 100/15/1 MG 100  x15"
+            },
+            {
+              "t": "2026-12-21 08:58:33",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ],
           "health": {}
