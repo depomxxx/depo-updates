@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 14:02:12",
+  "updated_at": "2026-12-21 14:02:25",
   "count": 7,
   "items": [
     {
@@ -1127,18 +1127,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "D719-CEB2-1542",
+      "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.29",
-      "last_seen_at": "2026-12-21 14:02:11",
-      "last_action": "[DESKTOP-5PFFU5S] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-21 14:02:25",
+      "last_action": "[DESKTOP-M530BBB] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-21",
       "today_searches": 14,
       "today_cart_adds": 20,
-      "today_smart_orders": 41,
+      "today_smart_orders": 42,
       "total_searches": 2035,
       "total_cart_adds": 3053,
-      "total_smart_orders": 35782,
+      "total_smart_orders": 35783,
       "total_days_used": 41,
       "pc_count": 10,
       "devices": {
@@ -1433,22 +1433,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.29",
-          "last_seen_at": "2026-12-21 14:02:11",
+          "last_seen_at": "2026-12-21 14:02:17",
           "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-21",
           "today_searches": 0,
           "today_cart_adds": 0,
-          "today_smart_orders": 1,
+          "today_smart_orders": 2,
           "total_searches": 188,
           "total_cart_adds": 779,
-          "total_smart_orders": 430,
+          "total_smart_orders": 431,
           "total_days_used": 28,
           "recent_actions": [
-            {
-              "t": "2026-12-16 09:24:43",
-              "type": "cart",
-              "detail": "Eczatrend Katılım: CORTAIR 0.25 MG FLK. x10"
-            },
             {
               "t": "2026-12-16 10:12:01",
               "type": "search",
@@ -1516,6 +1511,11 @@
             },
             {
               "t": "2026-12-21 14:01:57",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-21 14:02:16",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
             }
@@ -1716,7 +1716,7 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.113",
           "app_version": "1.9.29",
-          "last_seen_at": "2026-12-21 14:00:54",
+          "last_seen_at": "2026-12-21 14:02:25",
           "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-21",
           "today_searches": 2,
