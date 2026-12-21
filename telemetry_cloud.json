@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 17:25:30",
+  "updated_at": "2026-12-21 17:25:47",
   "count": 7,
   "items": [
     {
@@ -1123,22 +1123,22 @@
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
       "gln_no": "8680001000000",
-      "otomasyon": "TRIA",
+      "otomasyon": "HAVAN",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.29",
-      "last_seen_at": "2026-12-21 17:25:30",
-      "last_action": "[DESKTOP-M530BBB] Depo Sorgu: DUXET 30 MG 28 CAP.",
+      "last_seen_at": "2026-12-21 17:25:47",
+      "last_action": "[DESKTOP-OTHNDUE] Canlı MF Sorgulama (30 Ürün)",
       "today_date": "2026-12-21",
       "today_searches": 28,
       "today_cart_adds": 33,
-      "today_smart_orders": 64,
+      "today_smart_orders": 67,
       "total_searches": 2049,
       "total_cart_adds": 3066,
-      "total_smart_orders": 35805,
+      "total_smart_orders": 35808,
       "total_days_used": 41,
       "pc_count": 10,
       "devices": {
@@ -1243,32 +1243,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.29",
-          "last_seen_at": "2026-12-21 17:25:26",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-21 17:25:47",
+          "last_action": "Canlı MF Sorgulama (30 Ürün)",
           "today_date": "2026-12-21",
           "today_searches": 12,
           "today_cart_adds": 19,
-          "today_smart_orders": 49,
+          "today_smart_orders": 52,
           "total_searches": 1165,
           "total_cart_adds": 1506,
-          "total_smart_orders": 1891,
+          "total_smart_orders": 1894,
           "total_days_used": 38,
           "recent_actions": [
-            {
-              "t": "2026-12-21 16:48:29",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (HAVAN • 72 Kalem)"
-            },
-            {
-              "t": "2026-12-21 16:48:29",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-21 16:48:50",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (30 Ürün)"
-            },
             {
               "t": "2026-12-21 16:48:52",
               "type": "mf_resolve",
@@ -1328,6 +1313,21 @@
               "t": "2026-12-21 17:25:26",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-21 17:25:26",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (HAVAN • 76 Kalem)"
+            },
+            {
+              "t": "2026-12-21 17:25:26",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-21 17:25:47",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (30 Ürün)"
             }
           ],
           "health": {}
