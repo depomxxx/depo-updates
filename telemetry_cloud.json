@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 18:13:10",
+  "updated_at": "2026-12-21 18:13:47",
   "count": 7,
   "items": [
     {
@@ -1123,20 +1123,20 @@
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
       "gln_no": "8680001000000",
-      "otomasyon": "TRIA",
+      "otomasyon": "HAVAN",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.29",
-      "last_seen_at": "2026-12-21 18:13:10",
-      "last_action": "[DESKTOP-5PFFU5S] Canlı MF Sorgulama (35 Ürün)",
+      "last_seen_at": "2026-12-21 18:13:47",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Sorgu: SECITA 10 MG 28 FTB",
       "today_date": "2026-12-21",
-      "today_searches": 31,
+      "today_searches": 32,
       "today_cart_adds": 45,
       "today_smart_orders": 79,
-      "total_searches": 2052,
+      "total_searches": 2053,
       "total_cart_adds": 3078,
       "total_smart_orders": 35820,
       "total_days_used": 41,
@@ -1243,22 +1243,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.29",
-          "last_seen_at": "2026-12-21 18:12:23",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-21 18:13:47",
+          "last_action": "Depo Sorgu: SECITA 10 MG 28 FTB",
           "today_date": "2026-12-21",
-          "today_searches": 15,
+          "today_searches": 16,
           "today_cart_adds": 31,
           "today_smart_orders": 64,
-          "total_searches": 1168,
+          "total_searches": 1169,
           "total_cart_adds": 1518,
           "total_smart_orders": 1906,
           "total_days_used": 38,
           "recent_actions": [
-            {
-              "t": "2026-12-21 18:06:25",
-              "type": "search",
-              "detail": "Depo Sorgu: JELGO %1+5 50 GR JEL"
-            },
             {
               "t": "2026-12-21 18:06:42",
               "type": "mf_resolve",
@@ -1328,6 +1323,11 @@
               "t": "2026-12-21 18:12:23",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-21 18:12:25",
+              "type": "search",
+              "detail": "Depo Sorgu: SECITA 10 MG 28 FTB"
             }
           ],
           "health": {}
