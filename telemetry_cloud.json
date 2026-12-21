@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 15:43:24",
+  "updated_at": "2026-12-21 15:43:33",
   "count": 7,
   "items": [
     {
@@ -1123,22 +1123,22 @@
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
       "gln_no": "8680001000000",
-      "otomasyon": "HAVAN",
+      "otomasyon": "TRIA",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "5834-FAC9-B71F",
-      "last_pc_name": "DESKTOP-OTHNDUE",
+      "hwid": "D719-CEB2-1542",
+      "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.29",
-      "last_seen_at": "2026-12-21 15:43:24",
-      "last_action": "[DESKTOP-OTHNDUE] Canlı MF Sorgulama (24 Ürün)",
+      "last_seen_at": "2026-12-21 15:43:33",
+      "last_action": "[DESKTOP-M530BBB] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-21",
       "today_searches": 20,
       "today_cart_adds": 25,
-      "today_smart_orders": 50,
+      "today_smart_orders": 51,
       "total_searches": 2041,
       "total_cart_adds": 3058,
-      "total_smart_orders": 35791,
+      "total_smart_orders": 35792,
       "total_days_used": 41,
       "pc_count": 10,
       "devices": {
@@ -1433,7 +1433,7 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.29",
-          "last_seen_at": "2026-12-21 15:42:53",
+          "last_seen_at": "2026-12-21 15:43:11",
           "last_action": "Canlı MF Sorgulama (35 Ürün)",
           "today_date": "2026-12-21",
           "today_searches": 6,
@@ -1716,22 +1716,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.113",
           "app_version": "1.9.29",
-          "last_seen_at": "2026-12-21 15:42:27",
+          "last_seen_at": "2026-12-21 15:43:33",
           "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-21",
           "today_searches": 2,
           "today_cart_adds": 5,
-          "today_smart_orders": 4,
+          "today_smart_orders": 5,
           "total_searches": 320,
           "total_cart_adds": 327,
-          "total_smart_orders": 357,
+          "total_smart_orders": 358,
           "total_days_used": 41,
           "recent_actions": [
-            {
-              "t": "2026-12-19 17:11:44",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-19 17:12:04",
               "type": "mf_resolve",
@@ -1799,6 +1794,11 @@
             },
             {
               "t": "2026-12-21 13:37:20",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-21 15:43:33",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
             }
