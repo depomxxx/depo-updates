@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 15:46:57",
+  "updated_at": "2026-12-21 15:47:18",
   "count": 7,
   "items": [
     {
@@ -1123,20 +1123,20 @@
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
       "gln_no": "8680001000000",
-      "otomasyon": "HAVAN",
+      "otomasyon": "TRIA",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "5834-FAC9-B71F",
-      "last_pc_name": "DESKTOP-OTHNDUE",
+      "hwid": "D719-CEB2-1542",
+      "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.29",
-      "last_seen_at": "2026-12-21 15:46:25",
-      "last_action": "[DESKTOP-OTHNDUE] Canlı MF Sorgulama (24 Ürün)",
+      "last_seen_at": "2026-12-21 15:47:18",
+      "last_action": "[DESKTOP-M530BBB] Depo Sorgu: MERESA 50 MG 30 CAP.",
       "today_date": "2026-12-21",
-      "today_searches": 23,
+      "today_searches": 24,
       "today_cart_adds": 27,
       "today_smart_orders": 51,
-      "total_searches": 2044,
+      "total_searches": 2045,
       "total_cart_adds": 3060,
       "total_smart_orders": 35792,
       "total_days_used": 41,
@@ -1433,7 +1433,7 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.29",
-          "last_seen_at": "2026-12-21 15:45:55",
+          "last_seen_at": "2026-12-21 15:47:10",
           "last_action": "Canlı MF Sorgulama (35 Ürün)",
           "today_date": "2026-12-21",
           "today_searches": 6,
@@ -1716,22 +1716,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.113",
           "app_version": "1.9.29",
-          "last_seen_at": "2026-12-21 15:45:54",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-21 15:47:18",
+          "last_action": "Depo Sorgu: MERESA 50 MG 30 CAP.",
           "today_date": "2026-12-21",
-          "today_searches": 5,
+          "today_searches": 6,
           "today_cart_adds": 7,
           "today_smart_orders": 5,
-          "total_searches": 323,
+          "total_searches": 324,
           "total_cart_adds": 329,
           "total_smart_orders": 358,
           "total_days_used": 41,
           "recent_actions": [
-            {
-              "t": "2026-12-19 17:15:19",
-              "type": "cart",
-              "detail": "Eczatrend Katılım: IBURAMIN COLD 100/15/1 MG 100  x15"
-            },
             {
               "t": "2026-12-21 08:58:33",
               "type": "critical_stock",
@@ -1801,6 +1796,11 @@
               "t": "2026-12-21 15:45:54",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-21 15:46:01",
+              "type": "search",
+              "detail": "Depo Sorgu: MERESA 50 MG 30 CAP."
             }
           ],
           "health": {}
