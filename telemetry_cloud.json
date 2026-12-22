@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 16:09:14",
+  "updated_at": "2026-12-22 16:09:40",
   "count": 7,
   "items": [
     {
@@ -1130,13 +1130,13 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.29",
-      "last_seen_at": "2026-12-22 16:09:14",
+      "last_seen_at": "2026-12-22 16:09:40",
       "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-22",
-      "today_searches": 13,
+      "today_searches": 15,
       "today_cart_adds": 15,
       "today_smart_orders": 52,
-      "total_searches": 2066,
+      "total_searches": 2068,
       "total_cart_adds": 3093,
       "total_smart_orders": 35872,
       "total_days_used": 42,
@@ -1243,27 +1243,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.29",
-          "last_seen_at": "2026-12-22 16:09:14",
+          "last_seen_at": "2026-12-22 16:09:40",
           "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-22",
-          "today_searches": 1,
+          "today_searches": 3,
           "today_cart_adds": 3,
           "today_smart_orders": 49,
-          "total_searches": 1170,
+          "total_searches": 1172,
           "total_cart_adds": 1521,
           "total_smart_orders": 1955,
           "total_days_used": 39,
           "recent_actions": [
-            {
-              "t": "2026-12-22 12:52:33",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-22 12:52:34",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (4 Ürün)"
-            },
             {
               "t": "2026-12-22 16:01:38",
               "type": "critical_stock",
@@ -1326,6 +1316,16 @@
             },
             {
               "t": "2026-12-22 16:09:14",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-22 16:09:17",
+              "type": "search",
+              "detail": "Depo Sorgu: LITHURIL 300 MG 100 CAP"
+            },
+            {
+              "t": "2026-12-22 16:09:40",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
             }
