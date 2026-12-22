@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 17:56:29",
+  "updated_at": "2026-12-22 17:56:41",
   "count": 7,
   "items": [
     {
@@ -1130,14 +1130,14 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.31",
-      "last_seen_at": "2026-12-22 17:56:21",
-      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-22 17:56:41",
+      "last_action": "[DESKTOP-OTHNDUE] Toplu Sepet (SELCUK): 2 Kalem",
       "today_date": "2026-12-22",
       "today_searches": 52,
-      "today_cart_adds": 46,
+      "today_cart_adds": 49,
       "today_smart_orders": 91,
       "total_searches": 2105,
-      "total_cart_adds": 3124,
+      "total_cart_adds": 3127,
       "total_smart_orders": 35911,
       "total_days_used": 42,
       "pc_count": 10,
@@ -1243,32 +1243,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-22 17:56:21",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-22 17:56:41",
+          "last_action": "Toplu Sepet (SELCUK): 2 Kalem",
           "today_date": "2026-12-22",
           "today_searches": 40,
-          "today_cart_adds": 34,
+          "today_cart_adds": 37,
           "today_smart_orders": 83,
           "total_searches": 1209,
-          "total_cart_adds": 1552,
+          "total_cart_adds": 1555,
           "total_smart_orders": 1989,
           "total_days_used": 39,
           "recent_actions": [
-            {
-              "t": "2026-12-22 17:52:44",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-22 17:52:58",
-              "type": "cart",
-              "detail": "Toplu Sepet (ALLIANCE): 3 Kalem"
-            },
-            {
-              "t": "2026-12-22 17:53:00",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-22 17:54:02",
               "type": "cart",
@@ -1328,6 +1313,21 @@
               "t": "2026-12-22 17:56:21",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-22 17:56:22",
+              "type": "cart",
+              "detail": "Sepete Ekle (SELCUK): IBURAMIN ZERO 100/1 MG 100 M x40"
+            },
+            {
+              "t": "2026-12-22 17:56:39",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-22 17:56:41",
+              "type": "cart",
+              "detail": "Toplu Sepet (SELCUK): 2 Kalem"
             }
           ],
           "health": {}
