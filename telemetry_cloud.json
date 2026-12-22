@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 17:51:56",
+  "updated_at": "2026-12-22 17:52:16",
   "count": 7,
   "items": [
     {
@@ -1123,20 +1123,20 @@
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
       "gln_no": "8680001000000",
-      "otomasyon": "TRIA",
+      "otomasyon": "HAVAN",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.31",
-      "last_seen_at": "2026-12-22 17:51:29",
-      "last_action": "[DESKTOP-M530BBB] Canlı MF Sorgulama (10 Ürün)",
+      "last_seen_at": "2026-12-22 17:52:16",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-22",
-      "today_searches": 41,
+      "today_searches": 45,
       "today_cart_adds": 35,
       "today_smart_orders": 87,
-      "total_searches": 2094,
+      "total_searches": 2098,
       "total_cart_adds": 3113,
       "total_smart_orders": 35907,
       "total_days_used": 42,
@@ -1243,37 +1243,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-22 17:51:25",
+          "last_seen_at": "2026-12-22 17:52:16",
           "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-22",
-          "today_searches": 29,
+          "today_searches": 33,
           "today_cart_adds": 23,
           "today_smart_orders": 79,
-          "total_searches": 1198,
+          "total_searches": 1202,
           "total_cart_adds": 1541,
           "total_smart_orders": 1985,
           "total_days_used": 39,
           "recent_actions": [
-            {
-              "t": "2026-12-22 17:47:09",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-22 17:47:09",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (HAVAN • 87 Kalem)"
-            },
-            {
-              "t": "2026-12-22 17:47:09",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-22 17:47:18",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (9 Ürün)"
-            },
             {
               "t": "2026-12-22 17:47:22",
               "type": "search",
@@ -1326,6 +1306,26 @@
             },
             {
               "t": "2026-12-22 17:51:25",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-22 17:51:28",
+              "type": "search",
+              "detail": "Depo Sorgu: FAMODIN 40 MG 30 TB."
+            },
+            {
+              "t": "2026-12-22 17:51:33",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-22 17:51:38",
+              "type": "search",
+              "detail": "Depo Sorgu: VIVACHEK ECO  KAL ŞEKERİ  ÖLÇÜM CİHAZI"
+            },
+            {
+              "t": "2026-12-22 17:52:16",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
             }
