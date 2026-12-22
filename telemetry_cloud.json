@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 14:59:47",
+  "updated_at": "2026-12-22 14:57:36",
   "count": 7,
   "items": [
     {
@@ -1130,15 +1130,15 @@
       "hwid": "D719-CEB2-1542",
       "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.29",
-      "last_seen_at": "2026-12-22 14:57:05",
-      "last_action": "[DESKTOP-M530BBB] Depo Sorgu: SULPIR 50 MG 30 CAP.",
+      "last_seen_at": "2026-12-22 14:57:36",
+      "last_action": "[DESKTOP-M530BBB] Depo Fiyat Sorgulama",
       "today_date": "2026-12-22",
-      "today_searches": 4,
+      "today_searches": 5,
       "today_cart_adds": 5,
-      "today_smart_orders": 41,
-      "total_searches": 2057,
+      "today_smart_orders": 42,
+      "total_searches": 2058,
       "total_cart_adds": 3083,
-      "total_smart_orders": 35861,
+      "total_smart_orders": 35862,
       "total_days_used": 42,
       "pc_count": 10,
       "devices": {
@@ -1716,27 +1716,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.113",
           "app_version": "1.9.29",
-          "last_seen_at": "2026-12-22 14:57:05",
-          "last_action": "Depo Sorgu: SULPIR 50 MG 30 CAP.",
+          "last_seen_at": "2026-12-22 14:57:36",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-22",
-          "today_searches": 4,
+          "today_searches": 5,
           "today_cart_adds": 4,
-          "today_smart_orders": 2,
-          "total_searches": 332,
+          "today_smart_orders": 3,
+          "total_searches": 333,
           "total_cart_adds": 335,
-          "total_smart_orders": 360,
+          "total_smart_orders": 361,
           "total_days_used": 42,
           "recent_actions": [
-            {
-              "t": "2026-12-21 15:48:36",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-21 15:48:42",
-              "type": "search",
-              "detail": "Depo Sorgu: DOENZA 5 MG 28 FTB"
-            },
             {
               "t": "2026-12-21 15:49:02",
               "type": "cart",
@@ -1801,6 +1791,16 @@
               "t": "2026-12-22 09:42:21",
               "type": "search",
               "detail": "Depo Sorgu: SULPIR 50 MG 30 CAP."
+            },
+            {
+              "t": "2026-12-22 14:57:12",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-22 14:57:36",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
