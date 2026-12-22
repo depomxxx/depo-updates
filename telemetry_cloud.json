@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 16:10:41",
+  "updated_at": "2026-12-22 16:10:45",
   "count": 7,
   "items": [
     {
@@ -1123,21 +1123,21 @@
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
       "gln_no": "8680001000000",
-      "otomasyon": "TRIA",
+      "otomasyon": "HAVAN",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.29",
-      "last_seen_at": "2026-12-22 16:10:41",
-      "last_action": "[DESKTOP-M530BBB] Depo Sorgu: FLIXOTIDE 0.5 MG 2 ML 10 FLK.",
+      "last_seen_at": "2026-12-22 16:10:45",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-22",
-      "today_searches": 17,
-      "today_cart_adds": 15,
+      "today_searches": 18,
+      "today_cart_adds": 18,
       "today_smart_orders": 52,
-      "total_searches": 2070,
-      "total_cart_adds": 3093,
+      "total_searches": 2071,
+      "total_cart_adds": 3096,
       "total_smart_orders": 35872,
       "total_days_used": 42,
       "pc_count": 10,
@@ -1243,27 +1243,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.29",
-          "last_seen_at": "2026-12-22 16:10:05",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-22 16:10:45",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-22",
-          "today_searches": 5,
-          "today_cart_adds": 3,
+          "today_searches": 6,
+          "today_cart_adds": 6,
           "today_smart_orders": 49,
-          "total_searches": 1174,
-          "total_cart_adds": 1521,
+          "total_searches": 1175,
+          "total_cart_adds": 1524,
           "total_smart_orders": 1955,
           "total_days_used": 39,
           "recent_actions": [
-            {
-              "t": "2026-12-22 16:01:38",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-22 16:01:58",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (30 Ürün)"
-            },
             {
               "t": "2026-12-22 16:01:58",
               "type": "mf_resolve",
@@ -1328,6 +1318,16 @@
               "t": "2026-12-22 16:10:05",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-22 16:10:08",
+              "type": "search",
+              "detail": "Depo Sorgu: NBL PROBIOTIC DROP 7.5 ML"
+            },
+            {
+              "t": "2026-12-22 16:10:17",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
