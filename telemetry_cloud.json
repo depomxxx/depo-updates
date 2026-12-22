@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 09:41:26",
+  "updated_at": "2026-12-22 09:41:51",
   "count": 7,
   "items": [
     {
@@ -1130,13 +1130,13 @@
       "hwid": "D719-CEB2-1542",
       "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.29",
-      "last_seen_at": "2026-12-22 09:41:26",
-      "last_action": "[DESKTOP-M530BBB] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-22 09:41:51",
+      "last_action": "[DESKTOP-M530BBB] Depo Sorgu: MERESA 50 MG 30 CAP.",
       "today_date": "2026-12-22",
-      "today_searches": 0,
+      "today_searches": 2,
       "today_cart_adds": 4,
       "today_smart_orders": 2,
-      "total_searches": 2053,
+      "total_searches": 2055,
       "total_cart_adds": 3082,
       "total_smart_orders": 35822,
       "total_days_used": 42,
@@ -1716,27 +1716,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.113",
           "app_version": "1.9.29",
-          "last_seen_at": "2026-12-22 09:41:26",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-22 09:41:51",
+          "last_action": "Depo Sorgu: MERESA 50 MG 30 CAP.",
           "today_date": "2026-12-22",
-          "today_searches": 0,
+          "today_searches": 2,
           "today_cart_adds": 4,
           "today_smart_orders": 2,
-          "total_searches": 328,
+          "total_searches": 330,
           "total_cart_adds": 335,
           "total_smart_orders": 360,
           "total_days_used": 42,
           "recent_actions": [
-            {
-              "t": "2026-12-21 15:45:14",
-              "type": "search",
-              "detail": "Depo Sorgu: CARDOPAN 160 MG 28 FTB."
-            },
-            {
-              "t": "2026-12-21 15:45:27",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-21 15:45:54",
               "type": "search",
@@ -1801,6 +1791,16 @@
               "t": "2026-12-22 09:41:26",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-22 09:41:37",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-22 09:41:51",
+              "type": "search",
+              "detail": "Depo Sorgu: MERESA 50 MG 30 CAP."
             }
           ],
           "health": {}
