@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 17:54:31",
+  "updated_at": "2026-12-22 17:54:51",
   "count": 7,
   "items": [
     {
@@ -1123,22 +1123,22 @@
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
       "gln_no": "8680001000000",
-      "otomasyon": "TRIA",
+      "otomasyon": "HAVAN",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.31",
-      "last_seen_at": "2026-12-22 17:54:31",
-      "last_action": "[DESKTOP-M530BBB] Canlı MF Sorgulama (10 Ürün)",
+      "last_seen_at": "2026-12-22 17:54:51",
+      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-22",
       "today_searches": 46,
-      "today_cart_adds": 44,
-      "today_smart_orders": 87,
+      "today_cart_adds": 45,
+      "today_smart_orders": 88,
       "total_searches": 2099,
-      "total_cart_adds": 3122,
-      "total_smart_orders": 35907,
+      "total_cart_adds": 3123,
+      "total_smart_orders": 35908,
       "total_days_used": 42,
       "pc_count": 10,
       "devices": {
@@ -1243,22 +1243,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-22 17:54:02",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-22 17:54:51",
+          "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-22",
           "today_searches": 34,
-          "today_cart_adds": 32,
-          "today_smart_orders": 79,
+          "today_cart_adds": 33,
+          "today_smart_orders": 80,
           "total_searches": 1203,
-          "total_cart_adds": 1550,
-          "total_smart_orders": 1985,
+          "total_cart_adds": 1551,
+          "total_smart_orders": 1986,
           "total_days_used": 39,
           "recent_actions": [
-            {
-              "t": "2026-12-22 17:49:20",
-              "type": "search",
-              "detail": "Depo Sorgu: MIXOVUL 750/200/100 MG 7 VAG."
-            },
             {
               "t": "2026-12-22 17:50:35",
               "type": "cart",
@@ -1328,6 +1323,11 @@
               "t": "2026-12-22 17:54:02",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-22 17:54:51",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ],
           "health": {}
