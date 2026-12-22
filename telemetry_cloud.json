@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 15:24:24",
+  "updated_at": "2026-12-22 15:24:32",
   "count": 7,
   "items": [
     {
@@ -1130,14 +1130,14 @@
       "hwid": "D719-CEB2-1542",
       "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.29",
-      "last_seen_at": "2026-12-22 15:23:58",
-      "last_action": "[DESKTOP-M530BBB] Depo Fiyat Sorgulama",
+      "last_seen_at": "2026-12-22 15:24:32",
+      "last_action": "[DESKTOP-M530BBB] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-22",
-      "today_searches": 7,
-      "today_cart_adds": 7,
+      "today_searches": 8,
+      "today_cart_adds": 8,
       "today_smart_orders": 42,
-      "total_searches": 2060,
-      "total_cart_adds": 3085,
+      "total_searches": 2061,
+      "total_cart_adds": 3086,
       "total_smart_orders": 35862,
       "total_days_used": 42,
       "pc_count": 10,
@@ -1716,27 +1716,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.113",
           "app_version": "1.9.29",
-          "last_seen_at": "2026-12-22 15:23:58",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-22 15:24:32",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-22",
-          "today_searches": 7,
-          "today_cart_adds": 6,
+          "today_searches": 8,
+          "today_cart_adds": 7,
           "today_smart_orders": 3,
-          "total_searches": 335,
-          "total_cart_adds": 337,
+          "total_searches": 336,
+          "total_cart_adds": 338,
           "total_smart_orders": 361,
           "total_days_used": 42,
           "recent_actions": [
-            {
-              "t": "2026-12-22 09:07:38",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-22 09:13:59",
-              "type": "cart",
-              "detail": "Eczatrend Katılım: PANTO ENTERİK KAPLI TABLET 40  x15"
-            },
             {
               "t": "2026-12-22 09:15:19",
               "type": "cart",
@@ -1801,6 +1791,16 @@
               "t": "2026-12-22 15:23:58",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-22 15:24:05",
+              "type": "search",
+              "detail": "Depo Sorgu: TRIPLIXAM 10/2.5/5 MG 30 FTB."
+            },
+            {
+              "t": "2026-12-22 15:24:32",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
