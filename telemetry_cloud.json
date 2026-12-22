@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 16:11:39",
+  "updated_at": "2026-12-22 16:12:02",
   "count": 7,
   "items": [
     {
@@ -1130,14 +1130,14 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.29",
-      "last_seen_at": "2026-12-22 16:11:39",
+      "last_seen_at": "2026-12-22 16:12:02",
       "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-22",
-      "today_searches": 19,
-      "today_cart_adds": 18,
+      "today_searches": 21,
+      "today_cart_adds": 20,
       "today_smart_orders": 52,
-      "total_searches": 2072,
-      "total_cart_adds": 3096,
+      "total_searches": 2074,
+      "total_cart_adds": 3098,
       "total_smart_orders": 35872,
       "total_days_used": 42,
       "pc_count": 10,
@@ -1243,37 +1243,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.29",
-          "last_seen_at": "2026-12-22 16:11:39",
+          "last_seen_at": "2026-12-22 16:12:02",
           "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-22",
-          "today_searches": 7,
-          "today_cart_adds": 6,
+          "today_searches": 9,
+          "today_cart_adds": 8,
           "today_smart_orders": 49,
-          "total_searches": 1176,
-          "total_cart_adds": 1524,
+          "total_searches": 1178,
+          "total_cart_adds": 1526,
           "total_smart_orders": 1955,
           "total_days_used": 39,
           "recent_actions": [
-            {
-              "t": "2026-12-22 16:02:03",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-22 16:02:04",
-              "type": "cart",
-              "detail": "Sepete Ekle (SELCUK): ELIQUIS 2,5 MG FILM KAPLI 56 x5"
-            },
-            {
-              "t": "2026-12-22 16:02:16",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (27 Ürün)"
-            },
-            {
-              "t": "2026-12-22 16:08:46",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-12-22 16:08:46",
               "type": "critical_stock",
@@ -1326,6 +1306,26 @@
             },
             {
               "t": "2026-12-22 16:11:39",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-22 16:11:42",
+              "type": "search",
+              "detail": "Depo Sorgu: CEDRINA 50 MG 30 FTB."
+            },
+            {
+              "t": "2026-12-22 16:11:50",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-22 16:11:50",
+              "type": "cart",
+              "detail": "Sepete Ekle (SELCUK): CEDRINA 50 MG 30 FTB. x7"
+            },
+            {
+              "t": "2026-12-22 16:12:02",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
             }
