@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 16:16:46",
+  "updated_at": "2026-12-22 16:17:01",
   "count": 7,
   "items": [
     {
@@ -1123,22 +1123,22 @@
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
       "gln_no": "8680001000000",
-      "otomasyon": "TRIA",
+      "otomasyon": "HAVAN",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.29",
-      "last_seen_at": "2026-12-22 16:16:46",
-      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-22 16:17:01",
+      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-22",
       "today_searches": 22,
-      "today_cart_adds": 25,
-      "today_smart_orders": 52,
+      "today_cart_adds": 26,
+      "today_smart_orders": 53,
       "total_searches": 2075,
-      "total_cart_adds": 3103,
-      "total_smart_orders": 35872,
+      "total_cart_adds": 3104,
+      "total_smart_orders": 35873,
       "total_days_used": 42,
       "pc_count": 10,
       "devices": {
@@ -1243,27 +1243,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.29",
-          "last_seen_at": "2026-12-22 16:16:40",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-22 16:17:01",
+          "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-22",
           "today_searches": 10,
-          "today_cart_adds": 13,
-          "today_smart_orders": 49,
+          "today_cart_adds": 14,
+          "today_smart_orders": 50,
           "total_searches": 1179,
-          "total_cart_adds": 1531,
-          "total_smart_orders": 1955,
+          "total_cart_adds": 1532,
+          "total_smart_orders": 1956,
           "total_days_used": 39,
           "recent_actions": [
-            {
-              "t": "2026-12-22 16:09:41",
-              "type": "search",
-              "detail": "Depo Sorgu: DIDOGERON 10 MG 20 FTB."
-            },
-            {
-              "t": "2026-12-22 16:10:05",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-22 16:10:08",
               "type": "search",
@@ -1328,6 +1318,16 @@
               "t": "2026-12-22 16:16:40",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-22 16:16:47",
+              "type": "cart",
+              "detail": "Toplu Sepet (ALLIANCE): 2 Kalem"
+            },
+            {
+              "t": "2026-12-22 16:17:01",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ],
           "health": {}
