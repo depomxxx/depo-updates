@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 09:13:33",
+  "updated_at": "2026-12-22 09:13:59",
   "count": 7,
   "items": [
     {
@@ -1130,14 +1130,14 @@
       "hwid": "D719-CEB2-1542",
       "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.29",
-      "last_seen_at": "2026-12-22 09:13:33",
-      "last_action": "[DESKTOP-M530BBB] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-22 09:13:59",
+      "last_action": "[DESKTOP-M530BBB] Eczatrend Katılım: PANTO ENTERİK KAPLI TABLET 40  x15",
       "today_date": "2026-12-22",
       "today_searches": 0,
-      "today_cart_adds": 0,
+      "today_cart_adds": 1,
       "today_smart_orders": 1,
       "total_searches": 2053,
-      "total_cart_adds": 3078,
+      "total_cart_adds": 3079,
       "total_smart_orders": 35821,
       "total_days_used": 42,
       "pc_count": 10,
@@ -1716,22 +1716,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.113",
           "app_version": "1.9.29",
-          "last_seen_at": "2026-12-22 09:13:33",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-22 09:13:59",
+          "last_action": "Eczatrend Katılım: PANTO ENTERİK KAPLI TABLET 40  x15",
           "today_date": "2026-12-22",
           "today_searches": 0,
-          "today_cart_adds": 0,
+          "today_cart_adds": 1,
           "today_smart_orders": 1,
           "total_searches": 328,
-          "total_cart_adds": 331,
+          "total_cart_adds": 332,
           "total_smart_orders": 359,
           "total_days_used": 42,
           "recent_actions": [
-            {
-              "t": "2026-12-21 11:28:46",
-              "type": "search",
-              "detail": "Depo Sorgu: DUXET 30 MG 28 CAP."
-            },
             {
               "t": "2026-12-21 11:33:19",
               "type": "cart",
@@ -1801,6 +1796,11 @@
               "t": "2026-12-22 09:07:38",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-22 09:13:59",
+              "type": "cart",
+              "detail": "Eczatrend Katılım: PANTO ENTERİK KAPLI TABLET 40  x15"
             }
           ],
           "health": {}
