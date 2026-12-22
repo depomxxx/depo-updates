@@ -1123,20 +1123,20 @@
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
       "gln_no": "8680001000000",
-      "otomasyon": "TRIA",
+      "otomasyon": "HAVAN",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.31",
-      "last_seen_at": "2026-12-22 17:48:27",
-      "last_action": "[DESKTOP-M530BBB] Canlı MF Sorgulama (10 Ürün)",
+      "last_seen_at": "2026-12-22 17:49:17",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-22",
-      "today_searches": 37,
+      "today_searches": 39,
       "today_cart_adds": 33,
       "today_smart_orders": 87,
-      "total_searches": 2090,
+      "total_searches": 2092,
       "total_cart_adds": 3111,
       "total_smart_orders": 35907,
       "total_days_used": 42,
@@ -1243,27 +1243,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-22 17:48:18",
+          "last_seen_at": "2026-12-22 17:49:17",
           "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-22",
-          "today_searches": 25,
+          "today_searches": 27,
           "today_cart_adds": 21,
           "today_smart_orders": 79,
-          "total_searches": 1194,
+          "total_searches": 1196,
           "total_cart_adds": 1539,
           "total_smart_orders": 1985,
           "total_days_used": 39,
           "recent_actions": [
-            {
-              "t": "2026-12-22 17:45:50",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-22 17:45:53",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-22 17:45:54",
               "type": "search",
@@ -1326,6 +1316,16 @@
             },
             {
               "t": "2026-12-22 17:48:18",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-22 17:48:22",
+              "type": "search",
+              "detail": "Depo Sorgu: MONUROL 3 GR 1 SASE"
+            },
+            {
+              "t": "2026-12-22 17:49:17",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
             }
