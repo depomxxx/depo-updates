@@ -1,11 +1,11 @@
 {
-  "version": "1.9.30",
+  "version": "1.9.31",
   "app_name": "Farma Radar",
-  "release_date": "2026-12-22 16:22:49",
+  "release_date": "2026-12-22 16:52:20",
   "mandatory": true,
-  "download_url": "https://raw.githubusercontent.com/depomxxx/depo-updates/main/update_v1.9.30.zip?t=1797945770",
+  "download_url": "https://raw.githubusercontent.com/depomxxx/depo-updates/main/update_v1.9.31.zip?t=1797947542",
   "sha256": "",
-  "package_sha256": "d94198fe953f9352d55b7db9e6efadbc1cc985e3ae5548688f47226c5a9b8681",
-  "size_kb": 1064.7,
-  "changelog": "v1.9.30: Selçuk Ecza ve Nevzat Ecza (WebDepo) depolarına 1.000 ₺ ve üzeri ürün gönderirken oluşan 'Giriş dizesi doğru biçimde değildi' (System.FormatException) hatası kesin olarak çözüldü. Binlik noktalı etiket fiyatlarının (örn. 81.269,44 -> 81,269,44 çift virgül bozulması) temiz Türk ondalık biçimine (81269,44) çevrilmesi, toplu sipariş tutar hesabının düzeltilmesi, ürün kodu/miktar/şube parametre doğrulaması ve biçim uyarısında otomatik onerilenFiyat yedek denemesi eklendi."
+  "package_sha256": "f5a2987eaaaa16d61f02221da739bffec3ffe347d9420b6467404f2e53e0fd0f",
+  "size_kb": 1072.5,
+  "changelog": "- Kurulum Sihirbazı: Havan EOS (MS SQL, Port 6588 / EOS12) tam kurulum desteği, yerel klasör algılama, tek tıkla ağda otomatik keşif (eczane adı & GLN otomatik doldurma) ve canlı bağlantı testi eklendi\n- TEBEOS Eşitlemesi (Tam Standart): Gerçek KDV dahil fatura net birim maliyeti (MF & KKİ düşülmüş, iade faturaları hariç), Depo Sorgu son alış özeti, Kritik Stok & Akıllı Sipariş gerçek maliyet, Atıl Stok gerçek kategori (İlaç/OTC/Medikal) + fatura maliyeti ve stok.stok_karekod_raf üzerinden canlı Yakın Miad (SKT) Radarı eklendi\n- Havan EOS, Botanik ve TRIA Uyumluluk İyileştirmeleri: Havan EOS Atıl Stok & SKT Radarında kategori filtresi (drug/ilac) düzeltildi ve ping(host=...) uyumu eklendi; Botanik ve TRIA için GLN ile otomatik eczane kimliği okuma, TEBEOS & Havan için Ayarlar'dan tek tıkla katalog senkronizasyonu eklendi"
 }
