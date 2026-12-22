@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 17:50:25",
+  "updated_at": "2026-12-22 17:50:35",
   "count": 7,
   "items": [
     {
@@ -1123,21 +1123,21 @@
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
       "gln_no": "8680001000000",
-      "otomasyon": "TRIA",
+      "otomasyon": "HAVAN",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.31",
-      "last_seen_at": "2026-12-22 17:49:58",
-      "last_action": "[DESKTOP-M530BBB] Canlı MF Sorgulama (10 Ürün)",
+      "last_seen_at": "2026-12-22 17:50:35",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-22",
-      "today_searches": 39,
-      "today_cart_adds": 33,
+      "today_searches": 40,
+      "today_cart_adds": 34,
       "today_smart_orders": 87,
-      "total_searches": 2092,
-      "total_cart_adds": 3111,
+      "total_searches": 2093,
+      "total_cart_adds": 3112,
       "total_smart_orders": 35907,
       "total_days_used": 42,
       "pc_count": 10,
@@ -1243,27 +1243,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-22 17:49:17",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-22 17:50:35",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-22",
-          "today_searches": 27,
-          "today_cart_adds": 21,
+          "today_searches": 28,
+          "today_cart_adds": 22,
           "today_smart_orders": 79,
-          "total_searches": 1196,
-          "total_cart_adds": 1539,
+          "total_searches": 1197,
+          "total_cart_adds": 1540,
           "total_smart_orders": 1985,
           "total_days_used": 39,
           "recent_actions": [
-            {
-              "t": "2026-12-22 17:45:54",
-              "type": "search",
-              "detail": "Depo Sorgu: IBURAMIN ZERO 100/1 MG 100 ML"
-            },
-            {
-              "t": "2026-12-22 17:46:08",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (24 Ürün)"
-            },
             {
               "t": "2026-12-22 17:46:11",
               "type": "search",
@@ -1328,6 +1318,16 @@
               "t": "2026-12-22 17:49:17",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-22 17:49:20",
+              "type": "search",
+              "detail": "Depo Sorgu: MIXOVUL 750/200/100 MG 7 VAG."
+            },
+            {
+              "t": "2026-12-22 17:50:35",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
