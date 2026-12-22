@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 11:08:14",
+  "updated_at": "2026-12-22 11:10:49",
   "count": 7,
   "items": [
     {
@@ -2356,12 +2356,12 @@
       "hwid": "4F8E-903D-4844",
       "last_pc_name": "DESKTOP-T4EAUS3",
       "app_version": "1.9.29",
-      "last_seen_at": "2026-12-22 11:10:19",
-      "last_action": "Program Açık (Canlı)",
+      "last_seen_at": "2026-12-22 11:10:49",
+      "last_action": "[DESKTOP-T4EAUS3] Depo Sorgu: IME-DC 50 STRIP",
       "today_date": "2026-12-22",
-      "today_searches": 0,
+      "today_searches": 2,
       "today_cart_adds": 0,
-      "today_smart_orders": 0,
+      "today_smart_orders": 2,
       "total_searches": 307,
       "total_cart_adds": 998,
       "total_days_used": 23,
@@ -2448,37 +2448,17 @@
           "desk_name": "DESKTOP-T4EAUS3",
           "local_ip": "192.168.1.44",
           "app_version": "1.9.29",
-          "last_seen_at": "2026-12-22 11:10:19",
-          "last_action": "Program Açık (Canlı)",
+          "last_seen_at": "2026-12-22 11:10:49",
+          "last_action": "Depo Sorgu: IME-DC 50 STRIP",
           "today_date": "2026-12-22",
-          "today_searches": 0,
+          "today_searches": 2,
           "today_cart_adds": 0,
-          "today_smart_orders": 0,
+          "today_smart_orders": 2,
           "total_searches": 203,
           "total_cart_adds": 684,
           "total_smart_orders": 612,
           "total_days_used": 23,
           "recent_actions": [
-            {
-              "t": "2026-12-21 17:14:59",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-21 17:15:05",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (7 Ürün)"
-            },
-            {
-              "t": "2026-12-21 17:16:49",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-21 17:17:06",
-              "type": "cart",
-              "detail": "Toplu Sepet (ISKOOP): 8 Kalem"
-            },
             {
               "t": "2026-12-21 17:17:06",
               "type": "cart",
@@ -2533,6 +2513,26 @@
               "t": "2026-12-21 17:21:33",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-22 11:10:27",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-22 11:10:27",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-22 11:10:31",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-22 11:10:49",
+              "type": "search",
+              "detail": "Depo Sorgu: IME-DC 50 STRIP"
             }
           ],
           "health": {}
