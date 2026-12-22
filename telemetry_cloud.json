@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 17:01:26",
+  "updated_at": "2026-12-22 17:01:33",
   "count": 7,
   "items": [
     {
@@ -16,13 +16,13 @@
       "hwid": "E4F7-229A-BABD",
       "last_pc_name": "ChagriBeg",
       "app_version": "1.9.31",
-      "last_seen_at": "2026-12-22 17:01:09",
-      "last_action": "[ChagriBeg] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-22 17:01:33",
+      "last_action": "[ChagriBeg] Depo Fiyat Sorgulama",
       "today_date": "2026-12-22",
-      "today_searches": 4,
+      "today_searches": 7,
       "today_cart_adds": 5,
       "today_smart_orders": 26,
-      "total_searches": 1326,
+      "total_searches": 1329,
       "total_cart_adds": 1813,
       "total_smart_orders": 2624,
       "total_days_used": 36,
@@ -223,32 +223,17 @@
           "desk_name": "ChagriBeg",
           "local_ip": "192.168.1.11",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-22 17:01:09",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-22 17:01:33",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-22",
-          "today_searches": 4,
+          "today_searches": 7,
           "today_cart_adds": 5,
           "today_smart_orders": 26,
-          "total_searches": 129,
+          "total_searches": 132,
           "total_cart_adds": 186,
           "total_smart_orders": 555,
           "total_days_used": 29,
           "recent_actions": [
-            {
-              "t": "2026-12-22 16:23:08",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-22 16:23:13",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (7 Ürün)"
-            },
-            {
-              "t": "2026-12-22 16:25:20",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-22 16:25:23",
               "type": "search",
@@ -308,6 +293,21 @@
               "t": "2026-12-22 17:01:09",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-22 17:01:14",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-22 17:01:18",
+              "type": "search",
+              "detail": "Depo Sorgu: NICORETTE F.MINT 2 MG 105 SKZ"
+            },
+            {
+              "t": "2026-12-22 17:01:33",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
