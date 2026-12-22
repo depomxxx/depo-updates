@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 16:15:15",
+  "updated_at": "2026-12-22 16:15:24",
   "count": 7,
   "items": [
     {
@@ -1123,21 +1123,21 @@
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
       "gln_no": "8680001000000",
-      "otomasyon": "TRIA",
+      "otomasyon": "HAVAN",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.29",
-      "last_seen_at": "2026-12-22 16:15:15",
-      "last_action": "[DESKTOP-M530BBB] Depo Sorgu: FLIXOTIDE 0.5 MG 2 ML 10 FLK.",
+      "last_seen_at": "2026-12-22 16:15:24",
+      "last_action": "[DESKTOP-OTHNDUE] Toplu Sepet (SELCUK): 11 Kalem",
       "today_date": "2026-12-22",
       "today_searches": 22,
-      "today_cart_adds": 22,
+      "today_cart_adds": 24,
       "today_smart_orders": 52,
       "total_searches": 2075,
-      "total_cart_adds": 3100,
+      "total_cart_adds": 3102,
       "total_smart_orders": 35872,
       "total_days_used": 42,
       "pc_count": 10,
@@ -1243,27 +1243,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.29",
-          "last_seen_at": "2026-12-22 16:13:54",
-          "last_action": "Sepete Ekle (SELCUK): SECITA 10 MG 28 FTB x30",
+          "last_seen_at": "2026-12-22 16:15:24",
+          "last_action": "Toplu Sepet (SELCUK): 11 Kalem",
           "today_date": "2026-12-22",
           "today_searches": 10,
-          "today_cart_adds": 10,
+          "today_cart_adds": 12,
           "today_smart_orders": 49,
           "total_searches": 1179,
-          "total_cart_adds": 1528,
+          "total_cart_adds": 1530,
           "total_smart_orders": 1955,
           "total_days_used": 39,
           "recent_actions": [
-            {
-              "t": "2026-12-22 16:09:14",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-22 16:09:17",
-              "type": "search",
-              "detail": "Depo Sorgu: LITHURIL 300 MG 100 CAP"
-            },
             {
               "t": "2026-12-22 16:09:40",
               "type": "search",
@@ -1328,6 +1318,16 @@
               "t": "2026-12-22 16:12:30",
               "type": "cart",
               "detail": "Sepete Ekle (SELCUK): SECITA 10 MG 28 FTB x30"
+            },
+            {
+              "t": "2026-12-22 16:14:02",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-22 16:14:11",
+              "type": "cart",
+              "detail": "Toplu Sepet (SELCUK): 11 Kalem"
             }
           ],
           "health": {}
