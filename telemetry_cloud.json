@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 16:23:31",
+  "updated_at": "2026-12-22 16:23:38",
   "count": 7,
   "items": [
     {
@@ -1123,22 +1123,22 @@
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
       "gln_no": "8680001000000",
-      "otomasyon": "HAVAN",
+      "otomasyon": "TRIA",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "5834-FAC9-B71F",
-      "last_pc_name": "DESKTOP-OTHNDUE",
+      "hwid": "D719-CEB2-1542",
+      "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.30",
-      "last_seen_at": "2026-12-22 16:23:31",
-      "last_action": "[DESKTOP-OTHNDUE] Canlı MF Taraması",
+      "last_seen_at": "2026-12-22 16:23:38",
+      "last_action": "[DESKTOP-M530BBB] Canlı MF Taraması",
       "today_date": "2026-12-22",
       "today_searches": 22,
       "today_cart_adds": 31,
-      "today_smart_orders": 58,
+      "today_smart_orders": 60,
       "total_searches": 2075,
       "total_cart_adds": 3109,
-      "total_smart_orders": 35878,
+      "total_smart_orders": 35880,
       "total_days_used": 42,
       "pc_count": 10,
       "devices": {
@@ -1715,28 +1715,18 @@
           "pc_name": "DESKTOP-M530BBB",
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.113",
-          "app_version": "1.9.29",
-          "last_seen_at": "2026-12-22 16:23:28",
-          "last_action": "Depo Sorgu: FLIXOTIDE 0.5 MG 2 ML 10 FLK.",
+          "app_version": "1.9.30",
+          "last_seen_at": "2026-12-22 16:23:38",
+          "last_action": "Canlı MF Taraması",
           "today_date": "2026-12-22",
           "today_searches": 12,
           "today_cart_adds": 12,
-          "today_smart_orders": 3,
+          "today_smart_orders": 5,
           "total_searches": 340,
           "total_cart_adds": 343,
-          "total_smart_orders": 361,
+          "total_smart_orders": 363,
           "total_days_used": 42,
           "recent_actions": [
-            {
-              "t": "2026-12-22 09:42:20",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-22 09:42:21",
-              "type": "search",
-              "detail": "Depo Sorgu: SULPIR 50 MG 30 CAP."
-            },
             {
               "t": "2026-12-22 14:57:12",
               "type": "critical_stock",
@@ -1801,6 +1791,16 @@
               "t": "2026-12-22 15:51:49",
               "type": "search",
               "detail": "Depo Sorgu: FLIXOTIDE 0.5 MG 2 ML 10 FLK."
+            },
+            {
+              "t": "2026-12-22 16:23:32",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-22 16:23:32",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
             }
           ],
           "health": {}
