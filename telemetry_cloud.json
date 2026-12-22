@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 17:52:18",
+  "updated_at": "2026-12-22 17:52:39",
   "count": 7,
   "items": [
     {
@@ -1130,14 +1130,14 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.31",
-      "last_seen_at": "2026-12-22 17:52:16",
-      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
+      "last_seen_at": "2026-12-22 17:52:39",
+      "last_action": "[DESKTOP-OTHNDUE] Toplu Sepet (SELCUK): 9 Kalem",
       "today_date": "2026-12-22",
-      "today_searches": 45,
-      "today_cart_adds": 35,
+      "today_searches": 46,
+      "today_cart_adds": 37,
       "today_smart_orders": 87,
-      "total_searches": 2098,
-      "total_cart_adds": 3113,
+      "total_searches": 2099,
+      "total_cart_adds": 3115,
       "total_smart_orders": 35907,
       "total_days_used": 42,
       "pc_count": 10,
@@ -1243,32 +1243,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-22 17:52:16",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-22 17:52:39",
+          "last_action": "Toplu Sepet (SELCUK): 9 Kalem",
           "today_date": "2026-12-22",
-          "today_searches": 33,
-          "today_cart_adds": 23,
+          "today_searches": 34,
+          "today_cart_adds": 25,
           "today_smart_orders": 79,
-          "total_searches": 1202,
-          "total_cart_adds": 1541,
+          "total_searches": 1203,
+          "total_cart_adds": 1543,
           "total_smart_orders": 1985,
           "total_days_used": 39,
           "recent_actions": [
-            {
-              "t": "2026-12-22 17:47:22",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-22 17:47:25",
-              "type": "search",
-              "detail": "Depo Sorgu: NASOVINE DUO 0.5+0.6 MG 10 ML"
-            },
-            {
-              "t": "2026-12-22 17:47:52",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-22 17:47:53",
               "type": "search",
@@ -1328,6 +1313,21 @@
               "t": "2026-12-22 17:52:16",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-22 17:52:18",
+              "type": "search",
+              "detail": "Depo Sorgu: IBURAMIN ZERO 100/1 MG 100 ML"
+            },
+            {
+              "t": "2026-12-22 17:52:32",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-22 17:52:39",
+              "type": "cart",
+              "detail": "Toplu Sepet (SELCUK): 9 Kalem"
             }
           ],
           "health": {}
