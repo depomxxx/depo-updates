@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 16:16:33",
+  "updated_at": "2026-12-22 16:16:40",
   "count": 7,
   "items": [
     {
@@ -1123,21 +1123,21 @@
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
       "gln_no": "8680001000000",
-      "otomasyon": "TRIA",
+      "otomasyon": "HAVAN",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.29",
-      "last_seen_at": "2026-12-22 16:15:53",
-      "last_action": "[DESKTOP-M530BBB] Depo Sorgu: FLIXOTIDE 0.5 MG 2 ML 10 FLK.",
+      "last_seen_at": "2026-12-22 16:16:40",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-22",
       "today_searches": 22,
-      "today_cart_adds": 24,
+      "today_cart_adds": 25,
       "today_smart_orders": 52,
       "total_searches": 2075,
-      "total_cart_adds": 3102,
+      "total_cart_adds": 3103,
       "total_smart_orders": 35872,
       "total_days_used": 42,
       "pc_count": 10,
@@ -1243,22 +1243,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.29",
-          "last_seen_at": "2026-12-22 16:15:24",
-          "last_action": "Toplu Sepet (SELCUK): 11 Kalem",
+          "last_seen_at": "2026-12-22 16:16:40",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-22",
           "today_searches": 10,
-          "today_cart_adds": 12,
+          "today_cart_adds": 13,
           "today_smart_orders": 49,
           "total_searches": 1179,
-          "total_cart_adds": 1530,
+          "total_cart_adds": 1531,
           "total_smart_orders": 1955,
           "total_days_used": 39,
           "recent_actions": [
-            {
-              "t": "2026-12-22 16:09:40",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-22 16:09:41",
               "type": "search",
@@ -1328,6 +1323,11 @@
               "t": "2026-12-22 16:14:11",
               "type": "cart",
               "detail": "Toplu Sepet (SELCUK): 11 Kalem"
+            },
+            {
+              "t": "2026-12-22 16:16:40",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
