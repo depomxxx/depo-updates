@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 12:49:56",
+  "updated_at": "2026-12-22 12:50:10",
   "count": 7,
   "items": [
     {
@@ -1123,22 +1123,22 @@
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
       "gln_no": "8680001000000",
-      "otomasyon": "TRIA",
+      "otomasyon": "HAVAN",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.29",
-      "last_seen_at": "2026-12-22 12:49:47",
-      "last_action": "[DESKTOP-M530BBB] Depo Sorgu: SULPIR 50 MG 30 CAP.",
+      "last_seen_at": "2026-12-22 12:50:10",
+      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-22",
       "today_searches": 4,
       "today_cart_adds": 5,
-      "today_smart_orders": 22,
+      "today_smart_orders": 26,
       "total_searches": 2057,
       "total_cart_adds": 3083,
-      "total_smart_orders": 35842,
+      "total_smart_orders": 35846,
       "total_days_used": 42,
       "pc_count": 10,
       "devices": {
@@ -1243,37 +1243,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.29",
-          "last_seen_at": "2026-12-22 12:48:50",
+          "last_seen_at": "2026-12-22 12:50:10",
           "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-22",
           "today_searches": 0,
           "today_cart_adds": 1,
-          "today_smart_orders": 20,
+          "today_smart_orders": 24,
           "total_searches": 1169,
           "total_cart_adds": 1519,
-          "total_smart_orders": 1926,
+          "total_smart_orders": 1930,
           "total_days_used": 39,
           "recent_actions": [
-            {
-              "t": "2026-12-22 12:05:36",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (1 Ürün)"
-            },
-            {
-              "t": "2026-12-22 12:05:40",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-22 12:05:41",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (HAVAN • 30 Kalem)"
-            },
-            {
-              "t": "2026-12-22 12:05:41",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-22 12:05:42",
               "type": "mf_resolve",
@@ -1326,6 +1306,26 @@
             },
             {
               "t": "2026-12-22 12:48:50",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-22 12:48:50",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (HAVAN • 34 Kalem)"
+            },
+            {
+              "t": "2026-12-22 12:48:50",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-22 12:48:53",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (5 Ürün)"
+            },
+            {
+              "t": "2026-12-22 12:50:10",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
             }
