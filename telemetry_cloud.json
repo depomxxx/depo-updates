@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 17:55:20",
+  "updated_at": "2026-12-22 17:55:30",
   "count": 7,
   "items": [
     {
@@ -1130,15 +1130,15 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.31",
-      "last_seen_at": "2026-12-22 17:54:51",
-      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-22 17:55:30",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-22",
-      "today_searches": 46,
+      "today_searches": 49,
       "today_cart_adds": 45,
-      "today_smart_orders": 88,
-      "total_searches": 2099,
+      "today_smart_orders": 91,
+      "total_searches": 2102,
       "total_cart_adds": 3123,
-      "total_smart_orders": 35908,
+      "total_smart_orders": 35911,
       "total_days_used": 42,
       "pc_count": 10,
       "devices": {
@@ -1243,47 +1243,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-22 17:54:51",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-22 17:55:30",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-22",
-          "today_searches": 34,
+          "today_searches": 37,
           "today_cart_adds": 33,
-          "today_smart_orders": 80,
-          "total_searches": 1203,
+          "today_smart_orders": 83,
+          "total_searches": 1206,
           "total_cart_adds": 1551,
-          "total_smart_orders": 1986,
+          "total_smart_orders": 1989,
           "total_days_used": 39,
           "recent_actions": [
-            {
-              "t": "2026-12-22 17:50:35",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-22 17:50:36",
-              "type": "cart",
-              "detail": "Sepete Ekle (SELCUK): MIXOVUL 750/200/100 MG 7 VAG x4"
-            },
-            {
-              "t": "2026-12-22 17:51:25",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-22 17:51:28",
-              "type": "search",
-              "detail": "Depo Sorgu: FAMODIN 40 MG 30 TB."
-            },
-            {
-              "t": "2026-12-22 17:51:33",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-22 17:51:38",
-              "type": "search",
-              "detail": "Depo Sorgu: VIVACHEK ECO  KAL ŞEKERİ  ÖLÇÜM CİHAZI"
-            },
             {
               "t": "2026-12-22 17:52:16",
               "type": "search",
@@ -1328,6 +1298,36 @@
               "t": "2026-12-22 17:54:51",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-22 17:54:52",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (HAVAN • 90 Kalem)"
+            },
+            {
+              "t": "2026-12-22 17:54:52",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-22 17:54:56",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (9 Ürün)"
+            },
+            {
+              "t": "2026-12-22 17:55:00",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-22 17:55:03",
+              "type": "search",
+              "detail": "Depo Sorgu: CEMPES 600 MG 14 FTB."
+            },
+            {
+              "t": "2026-12-22 17:55:30",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
