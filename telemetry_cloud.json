@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 15:25:21",
+  "updated_at": "2026-12-22 15:25:45",
   "count": 7,
   "items": [
     {
@@ -1123,21 +1123,21 @@
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
       "gln_no": "8680001000000",
-      "otomasyon": "HAVAN",
+      "otomasyon": "TRIA",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "5834-FAC9-B71F",
-      "last_pc_name": "DESKTOP-OTHNDUE",
+      "hwid": "D719-CEB2-1542",
+      "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.29",
-      "last_seen_at": "2026-12-22 15:25:21",
-      "last_action": "[DESKTOP-OTHNDUE] Canlı MF Sorgulama (4 Ürün)",
+      "last_seen_at": "2026-12-22 15:25:45",
+      "last_action": "[DESKTOP-M530BBB] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-22",
       "today_searches": 8,
-      "today_cart_adds": 9,
+      "today_cart_adds": 10,
       "today_smart_orders": 42,
       "total_searches": 2061,
-      "total_cart_adds": 3087,
+      "total_cart_adds": 3088,
       "total_smart_orders": 35862,
       "total_days_used": 42,
       "pc_count": 10,
@@ -1716,22 +1716,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.113",
           "app_version": "1.9.29",
-          "last_seen_at": "2026-12-22 15:25:07",
+          "last_seen_at": "2026-12-22 15:25:45",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-22",
           "today_searches": 8,
-          "today_cart_adds": 8,
+          "today_cart_adds": 9,
           "today_smart_orders": 3,
           "total_searches": 336,
-          "total_cart_adds": 339,
+          "total_cart_adds": 340,
           "total_smart_orders": 361,
           "total_days_used": 42,
           "recent_actions": [
-            {
-              "t": "2026-12-22 09:15:19",
-              "type": "cart",
-              "detail": "Eczatrend Katılım: ERDOSTIN 300 MG 20 CAP. x10"
-            },
             {
               "t": "2026-12-22 09:18:49",
               "type": "cart",
@@ -1799,6 +1794,11 @@
             },
             {
               "t": "2026-12-22 15:24:32",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-22 15:25:45",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
