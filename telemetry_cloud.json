@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 16:09:10",
+  "updated_at": "2026-12-22 16:09:14",
   "count": 7,
   "items": [
     {
@@ -1123,22 +1123,22 @@
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
       "gln_no": "8680001000000",
-      "otomasyon": "TRIA",
+      "otomasyon": "HAVAN",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.29",
-      "last_seen_at": "2026-12-22 16:09:10",
-      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-22 16:09:14",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-22",
-      "today_searches": 12,
+      "today_searches": 13,
       "today_cart_adds": 15,
-      "today_smart_orders": 49,
-      "total_searches": 2065,
+      "today_smart_orders": 52,
+      "total_searches": 2066,
       "total_cart_adds": 3093,
-      "total_smart_orders": 35869,
+      "total_smart_orders": 35872,
       "total_days_used": 42,
       "pc_count": 10,
       "devices": {
@@ -1243,37 +1243,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.29",
-          "last_seen_at": "2026-12-22 16:08:46",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-22 16:09:14",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-22",
-          "today_searches": 0,
+          "today_searches": 1,
           "today_cart_adds": 3,
-          "today_smart_orders": 46,
-          "total_searches": 1169,
+          "today_smart_orders": 49,
+          "total_searches": 1170,
           "total_cart_adds": 1521,
-          "total_smart_orders": 1952,
+          "total_smart_orders": 1955,
           "total_days_used": 39,
           "recent_actions": [
-            {
-              "t": "2026-12-22 12:51:54",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-22 12:51:55",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (4 Ürün)"
-            },
-            {
-              "t": "2026-12-22 12:52:33",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-22 12:52:33",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (HAVAN • 34 Kalem)"
-            },
             {
               "t": "2026-12-22 12:52:33",
               "type": "mf_resolve",
@@ -1328,6 +1308,26 @@
               "t": "2026-12-22 16:08:46",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-22 16:08:46",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (HAVAN • 70 Kalem)"
+            },
+            {
+              "t": "2026-12-22 16:08:46",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-22 16:08:55",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (19 Ürün)"
+            },
+            {
+              "t": "2026-12-22 16:09:14",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
