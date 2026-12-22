@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 17:45:52",
+  "updated_at": "2026-12-22 17:46:08",
   "count": 7,
   "items": [
     {
@@ -1130,15 +1130,15 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.31",
-      "last_seen_at": "2026-12-22 17:45:41",
-      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
+      "last_seen_at": "2026-12-22 17:46:08",
+      "last_action": "[DESKTOP-OTHNDUE] Canlı MF Sorgulama (24 Ürün)",
       "today_date": "2026-12-22",
-      "today_searches": 27,
-      "today_cart_adds": 31,
-      "today_smart_orders": 80,
-      "total_searches": 2080,
-      "total_cart_adds": 3109,
-      "total_smart_orders": 35900,
+      "today_searches": 30,
+      "today_cart_adds": 33,
+      "today_smart_orders": 83,
+      "total_searches": 2083,
+      "total_cart_adds": 3111,
+      "total_smart_orders": 35903,
       "total_days_used": 42,
       "pc_count": 10,
       "devices": {
@@ -1243,57 +1243,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-22 17:45:41",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-22 17:46:08",
+          "last_action": "Canlı MF Sorgulama (24 Ürün)",
           "today_date": "2026-12-22",
-          "today_searches": 15,
-          "today_cart_adds": 19,
-          "today_smart_orders": 72,
-          "total_searches": 1184,
-          "total_cart_adds": 1537,
-          "total_smart_orders": 1978,
+          "today_searches": 18,
+          "today_cart_adds": 21,
+          "today_smart_orders": 75,
+          "total_searches": 1187,
+          "total_cart_adds": 1539,
+          "total_smart_orders": 1981,
           "total_days_used": 39,
           "recent_actions": [
-            {
-              "t": "2026-12-22 16:25:56",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-22 16:25:56",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (HAVAN • 79 Kalem)"
-            },
-            {
-              "t": "2026-12-22 16:25:56",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-22 16:25:58",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (5 Ürün)"
-            },
-            {
-              "t": "2026-12-22 16:53:19",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-22 16:53:31",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-22 16:53:56",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (30 Ürün)"
-            },
-            {
-              "t": "2026-12-22 16:53:57",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-22 16:54:07",
               "type": "mf_resolve",
@@ -1328,6 +1288,46 @@
               "t": "2026-12-22 17:45:41",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-22 17:45:42",
+              "type": "search",
+              "detail": "Depo Sorgu: MOMETIX AQ 50 MCG 18 GR NAS SP"
+            },
+            {
+              "t": "2026-12-22 17:45:48",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-22 17:45:48",
+              "type": "cart",
+              "detail": "Sepete Ekle (SELCUK): MOMETIX AQ 50 MCG 18 GR NAS  x10"
+            },
+            {
+              "t": "2026-12-22 17:45:49",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (30 Ürün)"
+            },
+            {
+              "t": "2026-12-22 17:45:50",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-22 17:45:53",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-22 17:45:54",
+              "type": "search",
+              "detail": "Depo Sorgu: IBURAMIN ZERO 100/1 MG 100 ML"
+            },
+            {
+              "t": "2026-12-22 17:46:08",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (24 Ürün)"
             }
           ],
           "health": {}
