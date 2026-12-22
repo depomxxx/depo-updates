@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 17:03:24",
+  "updated_at": "2026-12-22 17:03:48",
   "count": 7,
   "items": [
     {
@@ -16,13 +16,13 @@
       "hwid": "E4F7-229A-BABD",
       "last_pc_name": "ChagriBeg",
       "app_version": "1.9.31",
-      "last_seen_at": "2026-12-22 17:01:33",
-      "last_action": "[ChagriBeg] Depo Fiyat Sorgulama",
+      "last_seen_at": "2026-12-22 17:03:48",
+      "last_action": "[ChagriBeg] Depo Sorgu: FAMODIN 40 MG 30 TB.",
       "today_date": "2026-12-22",
-      "today_searches": 7,
+      "today_searches": 8,
       "today_cart_adds": 5,
       "today_smart_orders": 26,
-      "total_searches": 1329,
+      "total_searches": 1330,
       "total_cart_adds": 1813,
       "total_smart_orders": 2624,
       "total_days_used": 36,
@@ -223,22 +223,17 @@
           "desk_name": "ChagriBeg",
           "local_ip": "192.168.1.11",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-22 17:01:33",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-22 17:03:48",
+          "last_action": "Depo Sorgu: FAMODIN 40 MG 30 TB.",
           "today_date": "2026-12-22",
-          "today_searches": 7,
+          "today_searches": 8,
           "today_cart_adds": 5,
           "today_smart_orders": 26,
-          "total_searches": 132,
+          "total_searches": 133,
           "total_cart_adds": 186,
           "total_smart_orders": 555,
           "total_days_used": 29,
           "recent_actions": [
-            {
-              "t": "2026-12-22 16:25:23",
-              "type": "search",
-              "detail": "Depo Sorgu: LITHURIL 300 MG 100 CAP"
-            },
             {
               "t": "2026-12-22 16:25:27",
               "type": "cart",
@@ -308,6 +303,11 @@
               "t": "2026-12-22 17:01:33",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-22 17:01:35",
+              "type": "search",
+              "detail": "Depo Sorgu: FAMODIN 40 MG 30 TB."
             }
           ],
           "health": {}
