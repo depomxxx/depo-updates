@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 17:58:22",
+  "updated_at": "2026-12-22 17:58:24",
   "count": 7,
   "items": [
     {
@@ -1123,21 +1123,21 @@
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
       "gln_no": "8680001000000",
-      "otomasyon": "TRIA",
+      "otomasyon": "HAVAN",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.31",
-      "last_seen_at": "2026-12-22 17:57:33",
-      "last_action": "[DESKTOP-M530BBB] Canlı MF Sorgulama (10 Ürün)",
+      "last_seen_at": "2026-12-22 17:58:24",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-22",
       "today_searches": 52,
-      "today_cart_adds": 49,
+      "today_cart_adds": 51,
       "today_smart_orders": 91,
       "total_searches": 2105,
-      "total_cart_adds": 3127,
+      "total_cart_adds": 3129,
       "total_smart_orders": 35911,
       "total_days_used": 42,
       "pc_count": 10,
@@ -1243,22 +1243,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-22 17:56:41",
-          "last_action": "Toplu Sepet (SELCUK): 2 Kalem",
+          "last_seen_at": "2026-12-22 17:58:24",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-22",
           "today_searches": 40,
-          "today_cart_adds": 37,
+          "today_cart_adds": 39,
           "today_smart_orders": 83,
           "total_searches": 1209,
-          "total_cart_adds": 1555,
+          "total_cart_adds": 1557,
           "total_smart_orders": 1989,
           "total_days_used": 39,
           "recent_actions": [
-            {
-              "t": "2026-12-22 17:54:02",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-22 17:54:51",
               "type": "critical_stock",
@@ -1328,6 +1323,11 @@
               "t": "2026-12-22 17:56:41",
               "type": "cart",
               "detail": "Toplu Sepet (SELCUK): 2 Kalem"
+            },
+            {
+              "t": "2026-12-22 17:56:42",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
