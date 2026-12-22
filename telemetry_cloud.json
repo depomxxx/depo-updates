@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 16:14:04",
+  "updated_at": "2026-12-22 16:11:39",
   "count": 7,
   "items": [
     {
@@ -1123,20 +1123,20 @@
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
       "gln_no": "8680001000000",
-      "otomasyon": "TRIA",
+      "otomasyon": "HAVAN",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.29",
-      "last_seen_at": "2026-12-22 16:11:20",
-      "last_action": "[DESKTOP-M530BBB] Depo Sorgu: FLIXOTIDE 0.5 MG 2 ML 10 FLK.",
+      "last_seen_at": "2026-12-22 16:11:39",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-22",
-      "today_searches": 18,
+      "today_searches": 19,
       "today_cart_adds": 18,
       "today_smart_orders": 52,
-      "total_searches": 2071,
+      "total_searches": 2072,
       "total_cart_adds": 3096,
       "total_smart_orders": 35872,
       "total_days_used": 42,
@@ -1243,22 +1243,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.29",
-          "last_seen_at": "2026-12-22 16:10:45",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-22 16:11:39",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-22",
-          "today_searches": 6,
+          "today_searches": 7,
           "today_cart_adds": 6,
           "today_smart_orders": 49,
-          "total_searches": 1175,
+          "total_searches": 1176,
           "total_cart_adds": 1524,
           "total_smart_orders": 1955,
           "total_days_used": 39,
           "recent_actions": [
-            {
-              "t": "2026-12-22 16:01:58",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-22 16:02:03",
               "type": "cart",
@@ -1328,6 +1323,11 @@
               "t": "2026-12-22 16:10:17",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-22 16:11:39",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
