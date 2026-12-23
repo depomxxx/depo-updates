@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 10:43:10",
+  "updated_at": "2026-12-23 10:42:07",
   "count": 7,
   "items": [
     {
@@ -1123,21 +1123,21 @@
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
       "gln_no": "8680001000000",
-      "otomasyon": "HAVAN",
+      "otomasyon": "TRIA",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "5834-FAC9-B71F",
-      "last_pc_name": "DESKTOP-OTHNDUE",
+      "hwid": "D719-CEB2-1542",
+      "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.31",
-      "last_seen_at": "2026-12-23 10:41:50",
-      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-23 10:42:07",
+      "last_action": "[DESKTOP-M530BBB] Eczatrend Katılım: ZINCO 15 MG 100 ML SRP. x10",
       "today_date": "2026-12-23",
       "today_searches": 2,
-      "today_cart_adds": 25,
+      "today_cart_adds": 27,
       "today_smart_orders": 51,
       "total_searches": 2107,
-      "total_cart_adds": 3158,
+      "total_cart_adds": 3160,
       "total_smart_orders": 35968,
       "total_days_used": 43,
       "pc_count": 10,
@@ -1716,27 +1716,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.113",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-23 10:41:32",
-          "last_action": "Eczatrend Katılım: FERAMAT KAPSÜL 100 mg 30 kapsü x15",
+          "last_seen_at": "2026-12-23 10:42:07",
+          "last_action": "Eczatrend Katılım: ZINCO 15 MG 100 ML SRP. x10",
           "today_date": "2026-12-23",
           "today_searches": 0,
-          "today_cart_adds": 2,
+          "today_cart_adds": 4,
           "today_smart_orders": 1,
           "total_searches": 340,
-          "total_cart_adds": 345,
+          "total_cart_adds": 347,
           "total_smart_orders": 367,
           "total_days_used": 43,
           "recent_actions": [
-            {
-              "t": "2026-12-22 15:24:32",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-22 15:25:45",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-22 15:27:25",
               "type": "search",
@@ -1801,6 +1791,16 @@
               "t": "2026-12-23 10:41:32",
               "type": "cart",
               "detail": "Eczatrend Katılım: FERAMAT KAPSÜL 100 mg 30 kapsü x15"
+            },
+            {
+              "t": "2026-12-23 10:41:46",
+              "type": "cart",
+              "detail": "Eczatrend Katılım: PAROL PLS 250/50/150 MG 30 TB. x10"
+            },
+            {
+              "t": "2026-12-23 10:42:07",
+              "type": "cart",
+              "detail": "Eczatrend Katılım: ZINCO 15 MG 100 ML SRP. x10"
             }
           ],
           "health": {}
