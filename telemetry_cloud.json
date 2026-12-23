@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 09:53:10",
+  "updated_at": "2026-12-23 09:53:31",
   "count": 7,
   "items": [
     {
@@ -16,14 +16,14 @@
       "hwid": "E6B1-5698-273E",
       "last_pc_name": "DESKTOP-6KFO8IF",
       "app_version": "1.9.31",
-      "last_seen_at": "2026-12-23 09:53:10",
+      "last_seen_at": "2026-12-23 09:53:31",
       "last_action": "[DESKTOP-6KFO8IF] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-23",
       "today_searches": 0,
-      "today_cart_adds": 7,
+      "today_cart_adds": 11,
       "today_smart_orders": 9,
       "total_searches": 1330,
-      "total_cart_adds": 1820,
+      "total_cart_adds": 1824,
       "total_smart_orders": 2633,
       "total_days_used": 36,
       "pc_count": 3,
@@ -34,27 +34,17 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-23 09:53:10",
+          "last_seen_at": "2026-12-23 09:53:31",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-23",
           "today_searches": 0,
-          "today_cart_adds": 7,
+          "today_cart_adds": 11,
           "today_smart_orders": 9,
           "total_searches": 44,
-          "total_cart_adds": 147,
+          "total_cart_adds": 151,
           "total_smart_orders": 258,
           "total_days_used": 21,
           "recent_actions": [
-            {
-              "t": "2026-12-19 18:42:24",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-23 09:47:18",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-12-23 09:47:19",
               "type": "mf_resolve",
@@ -117,6 +107,16 @@
             },
             {
               "t": "2026-12-23 09:53:10",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-23 09:53:18",
+              "type": "cart",
+              "detail": "Toplu Sepet (NEVZAT): 1 Kalem"
+            },
+            {
+              "t": "2026-12-23 09:53:26",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
