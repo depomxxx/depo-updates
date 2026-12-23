@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 10:58:30",
+  "updated_at": "2026-12-23 10:58:29",
   "count": 7,
   "items": [
     {
@@ -1123,7 +1123,7 @@
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
       "gln_no": "8680001000000",
-      "otomasyon": "HAVAN",
+      "otomasyon": "TRIA",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
@@ -1135,10 +1135,10 @@
       "today_date": "2026-12-23",
       "today_searches": 6,
       "today_cart_adds": 27,
-      "today_smart_orders": 79,
+      "today_smart_orders": 80,
       "total_searches": 2111,
       "total_cart_adds": 3160,
-      "total_smart_orders": 35996,
+      "total_smart_orders": 35997,
       "total_days_used": 43,
       "pc_count": 10,
       "devices": {
@@ -1433,22 +1433,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-23 10:58:11",
-          "last_action": "Toplu Sipariş (TRIA • 20 Kalem)",
+          "last_seen_at": "2026-12-23 10:58:29",
+          "last_action": "Canlı MF Sorgulama (35 Ürün)",
           "today_date": "2026-12-23",
           "today_searches": 4,
           "today_cart_adds": 0,
-          "today_smart_orders": 28,
+          "today_smart_orders": 29,
           "total_searches": 198,
           "total_cart_adds": 784,
-          "total_smart_orders": 467,
+          "total_smart_orders": 468,
           "total_days_used": 30,
           "recent_actions": [
-            {
-              "t": "2026-12-23 10:56:11",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-23 10:56:33",
               "type": "mf_resolve",
@@ -1518,6 +1513,11 @@
               "t": "2026-12-23 10:58:11",
               "type": "smart_order",
               "detail": "Toplu Sipariş (TRIA • 20 Kalem)"
+            },
+            {
+              "t": "2026-12-23 10:58:29",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (35 Ürün)"
             }
           ],
           "health": {}
