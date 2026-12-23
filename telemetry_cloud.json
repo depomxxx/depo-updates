@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 13:44:09",
+  "updated_at": "2026-12-23 13:44:19",
   "count": 7,
   "items": [
     {
@@ -1130,13 +1130,13 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.31",
-      "last_seen_at": "2026-12-23 13:43:57",
+      "last_seen_at": "2026-12-23 13:44:19",
       "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-23",
-      "today_searches": 13,
+      "today_searches": 15,
       "today_cart_adds": 27,
       "today_smart_orders": 133,
-      "total_searches": 2118,
+      "total_searches": 2120,
       "total_cart_adds": 3160,
       "total_smart_orders": 36050,
       "total_days_used": 43,
@@ -1243,27 +1243,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-23 13:43:57",
+          "last_seen_at": "2026-12-23 13:44:19",
           "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-23",
-          "today_searches": 7,
+          "today_searches": 9,
           "today_cart_adds": 4,
           "today_smart_orders": 23,
-          "total_searches": 1216,
+          "total_searches": 1218,
           "total_cart_adds": 1561,
           "total_smart_orders": 2012,
           "total_days_used": 40,
           "recent_actions": [
-            {
-              "t": "2026-12-23 11:24:33",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-23 11:24:34",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (HAVAN • 25 Kalem)"
-            },
             {
               "t": "2026-12-23 11:24:34",
               "type": "mf_resolve",
@@ -1326,6 +1316,16 @@
             },
             {
               "t": "2026-12-23 13:43:57",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-23 13:44:00",
+              "type": "search",
+              "detail": "Depo Sorgu: EFEMOLINE %0.1+0.025 5 ML GOZ"
+            },
+            {
+              "t": "2026-12-23 13:44:19",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
             }
@@ -1528,7 +1528,7 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-23 13:43:09",
+          "last_seen_at": "2026-12-23 13:44:14",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-23",
           "today_searches": 0,
