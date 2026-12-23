@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 10:40:28",
+  "updated_at": "2026-12-23 10:40:30",
   "count": 7,
   "items": [
     {
@@ -1123,21 +1123,21 @@
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
       "gln_no": "8680001000000",
-      "otomasyon": "HAVAN",
+      "otomasyon": "TRIA",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "5834-FAC9-B71F",
-      "last_pc_name": "DESKTOP-OTHNDUE",
+      "hwid": "D719-CEB2-1542",
+      "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.31",
-      "last_seen_at": "2026-12-23 10:40:18",
-      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-23 10:40:30",
+      "last_action": "[DESKTOP-M530BBB] Eczatrend Katılım: EFEXOR XR MİKROPELLET KAPSÜL 3 x5",
       "today_date": "2026-12-23",
       "today_searches": 2,
-      "today_cart_adds": 19,
+      "today_cart_adds": 20,
       "today_smart_orders": 51,
       "total_searches": 2107,
-      "total_cart_adds": 3152,
+      "total_cart_adds": 3153,
       "total_smart_orders": 35968,
       "total_days_used": 43,
       "pc_count": 10,
@@ -1716,22 +1716,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.113",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-23 10:39:41",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-23 10:40:30",
+          "last_action": "Eczatrend Katılım: EFEXOR XR MİKROPELLET KAPSÜL 3 x5",
           "today_date": "2026-12-23",
           "today_searches": 0,
-          "today_cart_adds": 0,
+          "today_cart_adds": 1,
           "today_smart_orders": 1,
           "total_searches": 340,
-          "total_cart_adds": 343,
+          "total_cart_adds": 344,
           "total_smart_orders": 367,
           "total_days_used": 43,
           "recent_actions": [
-            {
-              "t": "2026-12-22 15:23:58",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-22 15:24:05",
               "type": "search",
@@ -1801,6 +1796,11 @@
               "t": "2026-12-23 10:36:46",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-23 10:40:30",
+              "type": "cart",
+              "detail": "Eczatrend Katılım: EFEXOR XR MİKROPELLET KAPSÜL 3 x5"
             }
           ],
           "health": {}
