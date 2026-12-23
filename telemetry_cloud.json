@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 15:31:17",
+  "updated_at": "2026-12-23 15:31:41",
   "count": 7,
   "items": [
     {
@@ -1130,15 +1130,15 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.31",
-      "last_seen_at": "2026-12-23 15:31:17",
-      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-23 15:31:41",
+      "last_action": "[DESKTOP-OTHNDUE] Canlı MF Sorgulama (30 Ürün)",
       "today_date": "2026-12-23",
       "today_searches": 28,
       "today_cart_adds": 48,
-      "today_smart_orders": 136,
+      "today_smart_orders": 140,
       "total_searches": 2133,
       "total_cart_adds": 3181,
-      "total_smart_orders": 36053,
+      "total_smart_orders": 36057,
       "total_days_used": 43,
       "pc_count": 10,
       "devices": {
@@ -1243,37 +1243,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-23 15:31:17",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-23 15:31:41",
+          "last_action": "Canlı MF Sorgulama (30 Ürün)",
           "today_date": "2026-12-23",
           "today_searches": 18,
           "today_cart_adds": 8,
-          "today_smart_orders": 23,
+          "today_smart_orders": 27,
           "total_searches": 1227,
           "total_cart_adds": 1565,
-          "total_smart_orders": 2012,
+          "total_smart_orders": 2016,
           "total_days_used": 40,
           "recent_actions": [
-            {
-              "t": "2026-12-23 13:43:57",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-23 13:44:00",
-              "type": "search",
-              "detail": "Depo Sorgu: EFEMOLINE %0.1+0.025 5 ML GOZ"
-            },
-            {
-              "t": "2026-12-23 13:44:19",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-23 13:44:21",
-              "type": "search",
-              "detail": "Depo Sorgu: MOXIDEXA %0.5+0.1 5 ML GOZ GT"
-            },
             {
               "t": "2026-12-23 13:44:49",
               "type": "search",
@@ -1328,6 +1308,26 @@
               "t": "2026-12-23 13:47:12",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-23 15:31:21",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-23 15:31:21",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (HAVAN • 66 Kalem)"
+            },
+            {
+              "t": "2026-12-23 15:31:21",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-23 15:31:41",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (30 Ürün)"
             }
           ],
           "health": {}
