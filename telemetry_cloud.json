@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 15:36:52",
+  "updated_at": "2026-12-23 15:37:03",
   "count": 7,
   "items": [
     {
@@ -1127,16 +1127,16 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "D719-CEB2-1542",
+      "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.31",
-      "last_seen_at": "2026-12-23 15:36:52",
-      "last_action": "[DESKTOP-5PFFU5S] Sepete Ekle (ALLIANCE): BI-PROFENID 100 MG U. SALIML x3",
+      "last_seen_at": "2026-12-23 15:37:03",
+      "last_action": "[DESKTOP-M530BBB] Depo Fiyat Sorgulama",
       "today_date": "2026-12-23",
-      "today_searches": 28,
+      "today_searches": 29,
       "today_cart_adds": 48,
       "today_smart_orders": 146,
-      "total_searches": 2133,
+      "total_searches": 2134,
       "total_cart_adds": 3181,
       "total_smart_orders": 36063,
       "total_days_used": 43,
@@ -1716,22 +1716,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.113",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-23 15:36:46",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-23 15:37:03",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-23",
-          "today_searches": 4,
+          "today_searches": 5,
           "today_cart_adds": 6,
           "today_smart_orders": 4,
-          "total_searches": 344,
+          "total_searches": 345,
           "total_cart_adds": 349,
           "total_smart_orders": 370,
           "total_days_used": 43,
           "recent_actions": [
-            {
-              "t": "2026-12-22 16:23:32",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-22 16:23:44",
               "type": "critical_stock",
@@ -1801,6 +1796,11 @@
               "t": "2026-12-23 14:16:52",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-23 15:37:03",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
