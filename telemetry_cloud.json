@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 15:37:50",
+  "updated_at": "2026-12-23 15:38:12",
   "count": 7,
   "items": [
     {
@@ -1123,21 +1123,21 @@
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
       "gln_no": "8680001000000",
-      "otomasyon": "HAVAN",
+      "otomasyon": "TRIA",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "5834-FAC9-B71F",
-      "last_pc_name": "DESKTOP-OTHNDUE",
+      "hwid": "B446-9737-94C4",
+      "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.31",
-      "last_seen_at": "2026-12-23 15:37:18",
-      "last_action": "[DESKTOP-OTHNDUE] Canlı MF Sorgulama (3 Ürün)",
+      "last_seen_at": "2026-12-23 15:38:12",
+      "last_action": "[DESKTOP-5PFFU5S] Sepete Ekle (ALLIANCE): BI-PROFENID 100 MG U. SALIML x3",
       "today_date": "2026-12-23",
-      "today_searches": 29,
-      "today_cart_adds": 48,
+      "today_searches": 30,
+      "today_cart_adds": 50,
       "today_smart_orders": 146,
-      "total_searches": 2134,
-      "total_cart_adds": 3181,
+      "total_searches": 2135,
+      "total_cart_adds": 3183,
       "total_smart_orders": 36063,
       "total_days_used": 43,
       "pc_count": 10,
@@ -1433,7 +1433,7 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-23 15:36:52",
+          "last_seen_at": "2026-12-23 15:38:12",
           "last_action": "Sepete Ekle (ALLIANCE): BI-PROFENID 100 MG U. SALIML x3",
           "today_date": "2026-12-23",
           "today_searches": 6,
@@ -1716,27 +1716,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.113",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-23 15:37:03",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-23 15:38:08",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-23",
-          "today_searches": 5,
-          "today_cart_adds": 6,
+          "today_searches": 6,
+          "today_cart_adds": 8,
           "today_smart_orders": 4,
-          "total_searches": 345,
-          "total_cart_adds": 349,
+          "total_searches": 346,
+          "total_cart_adds": 351,
           "total_smart_orders": 370,
           "total_days_used": 43,
           "recent_actions": [
-            {
-              "t": "2026-12-22 16:23:44",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-22 16:23:44",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-22 16:23:53",
               "type": "mf_resolve",
@@ -1801,6 +1791,16 @@
               "t": "2026-12-23 15:37:03",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-23 15:37:10",
+              "type": "search",
+              "detail": "Depo Sorgu: FRENAG PLUS %1+5 50 GR JEL"
+            },
+            {
+              "t": "2026-12-23 15:37:18",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
