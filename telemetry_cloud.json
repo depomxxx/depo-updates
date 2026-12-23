@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 16:14:15",
+  "updated_at": "2026-12-23 16:11:47",
   "count": 7,
   "items": [
     {
@@ -1127,16 +1127,16 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "B446-9737-94C4",
+      "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.31",
-      "last_seen_at": "2026-12-23 16:11:04",
-      "last_action": "[DESKTOP-M530BBB] Depo Fiyat Sorgulama",
+      "last_seen_at": "2026-12-23 16:11:47",
+      "last_action": "[DESKTOP-5PFFU5S] Sepete Ekle (ALLIANCE): BI-PROFENID 100 MG U. SALIML x3",
       "today_date": "2026-12-23",
-      "today_searches": 31,
+      "today_searches": 32,
       "today_cart_adds": 50,
       "today_smart_orders": 146,
-      "total_searches": 2136,
+      "total_searches": 2137,
       "total_cart_adds": 3183,
       "total_smart_orders": 36063,
       "total_days_used": 43,
@@ -1433,7 +1433,7 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-23 16:10:16",
+          "last_seen_at": "2026-12-23 16:11:47",
           "last_action": "Sepete Ekle (ALLIANCE): BI-PROFENID 100 MG U. SALIML x3",
           "today_date": "2026-12-23",
           "today_searches": 6,
@@ -1716,22 +1716,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.113",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-23 16:11:04",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-23 16:11:36",
+          "last_action": "Depo Sorgu: ZINCO 220 50 MG 40 CAP.",
           "today_date": "2026-12-23",
-          "today_searches": 7,
+          "today_searches": 8,
           "today_cart_adds": 8,
           "today_smart_orders": 4,
-          "total_searches": 347,
+          "total_searches": 348,
           "total_cart_adds": 351,
           "total_smart_orders": 370,
           "total_days_used": 43,
           "recent_actions": [
-            {
-              "t": "2026-12-23 10:36:46",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-12-23 10:40:30",
               "type": "cart",
@@ -1801,6 +1796,11 @@
               "t": "2026-12-23 16:11:04",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-23 16:11:11",
+              "type": "search",
+              "detail": "Depo Sorgu: ZINCO 220 50 MG 40 CAP."
             }
           ],
           "health": {}
