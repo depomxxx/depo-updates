@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 17:45:37",
+  "updated_at": "2026-12-23 17:45:55",
   "count": 7,
   "items": [
     {
@@ -1127,17 +1127,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "B446-9737-94C4",
+      "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.31",
-      "last_seen_at": "2026-12-23 17:44:45",
-      "last_action": "[DESKTOP-M530BBB] Eczatrend Katılım: IBURAMIN COLD 200/30/2 MG 24 F x15",
+      "last_seen_at": "2026-12-23 17:45:55",
+      "last_action": "[DESKTOP-5PFFU5S] Sepete Ekle (ALLIANCE): BI-PROFENID 100 MG U. SALIML x3",
       "today_date": "2026-12-23",
       "today_searches": 38,
-      "today_cart_adds": 61,
+      "today_cart_adds": 62,
       "today_smart_orders": 174,
       "total_searches": 2143,
-      "total_cart_adds": 3194,
+      "total_cart_adds": 3195,
       "total_smart_orders": 36091,
       "total_days_used": 43,
       "pc_count": 10,
@@ -1433,7 +1433,7 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-23 17:44:24",
+          "last_seen_at": "2026-12-23 17:45:55",
           "last_action": "Sepete Ekle (ALLIANCE): BI-PROFENID 100 MG U. SALIML x3",
           "today_date": "2026-12-23",
           "today_searches": 6,
@@ -1716,22 +1716,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.113",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-23 17:44:45",
-          "last_action": "Eczatrend Katılım: IBURAMIN COLD 200/30/2 MG 24 F x15",
+          "last_seen_at": "2026-12-23 17:45:37",
+          "last_action": "Eczatrend Katılım: TRIGAST 10/800/165 MG 12 FTB x10",
           "today_date": "2026-12-23",
           "today_searches": 8,
-          "today_cart_adds": 11,
+          "today_cart_adds": 12,
           "today_smart_orders": 4,
           "total_searches": 348,
-          "total_cart_adds": 354,
+          "total_cart_adds": 355,
           "total_smart_orders": 370,
           "total_days_used": 43,
           "recent_actions": [
-            {
-              "t": "2026-12-23 10:41:46",
-              "type": "cart",
-              "detail": "Eczatrend Katılım: PAROL PLS 250/50/150 MG 30 TB. x10"
-            },
             {
               "t": "2026-12-23 10:42:07",
               "type": "cart",
@@ -1801,6 +1796,11 @@
               "t": "2026-12-23 17:44:45",
               "type": "cart",
               "detail": "Eczatrend Katılım: IBURAMIN COLD 200/30/2 MG 24 F x15"
+            },
+            {
+              "t": "2026-12-23 17:44:58",
+              "type": "cart",
+              "detail": "Eczatrend Katılım: TRIGAST 10/800/165 MG 12 FTB x10"
             }
           ],
           "health": {}
