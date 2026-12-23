@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 15:35:19",
+  "updated_at": "2026-12-23 15:35:18",
   "count": 7,
   "items": [
     {
@@ -1123,22 +1123,22 @@
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
       "gln_no": "8680001000000",
-      "otomasyon": "TRIA",
+      "otomasyon": "HAVAN",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.31",
-      "last_seen_at": "2026-12-23 15:35:13",
-      "last_action": "[DESKTOP-M530BBB] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-23 15:35:18",
+      "last_action": "[DESKTOP-OTHNDUE] Canlı MF Sorgulama (3 Ürün)",
       "today_date": "2026-12-23",
       "today_searches": 28,
       "today_cart_adds": 48,
-      "today_smart_orders": 143,
+      "today_smart_orders": 146,
       "total_searches": 2133,
       "total_cart_adds": 3181,
-      "total_smart_orders": 36060,
+      "total_smart_orders": 36063,
       "total_days_used": 43,
       "pc_count": 10,
       "devices": {
@@ -1243,32 +1243,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-23 15:32:59",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-23 15:35:18",
+          "last_action": "Canlı MF Sorgulama (3 Ürün)",
           "today_date": "2026-12-23",
           "today_searches": 18,
           "today_cart_adds": 8,
-          "today_smart_orders": 30,
+          "today_smart_orders": 33,
           "total_searches": 1227,
           "total_cart_adds": 1565,
-          "total_smart_orders": 2019,
+          "total_smart_orders": 2022,
           "total_days_used": 40,
           "recent_actions": [
-            {
-              "t": "2026-12-23 13:45:16",
-              "type": "search",
-              "detail": "Depo Sorgu: EFEMOLINE %0.1+0.025 5 ML GOZ"
-            },
-            {
-              "t": "2026-12-23 13:45:33",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-23 13:45:35",
-              "type": "search",
-              "detail": "Depo Sorgu: KONAZOL %2 100 ML SAMP."
-            },
             {
               "t": "2026-12-23 13:46:27",
               "type": "search",
@@ -1328,6 +1313,21 @@
               "t": "2026-12-23 15:32:59",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-23 15:32:59",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (HAVAN • 66 Kalem)"
+            },
+            {
+              "t": "2026-12-23 15:32:59",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-23 15:33:00",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (3 Ürün)"
             }
           ],
           "health": {}
@@ -1528,7 +1528,7 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-23 15:32:09",
+          "last_seen_at": "2026-12-23 15:35:09",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-23",
           "today_searches": 0,
