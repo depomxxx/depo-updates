@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 10:56:59",
+  "updated_at": "2026-12-23 10:56:57",
   "count": 7,
   "items": [
     {
@@ -1123,7 +1123,7 @@
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
       "gln_no": "8680001000000",
-      "otomasyon": "HAVAN",
+      "otomasyon": "TRIA",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
@@ -1135,10 +1135,10 @@
       "today_date": "2026-12-23",
       "today_searches": 6,
       "today_cart_adds": 27,
-      "today_smart_orders": 67,
+      "today_smart_orders": 68,
       "total_searches": 2111,
       "total_cart_adds": 3160,
-      "total_smart_orders": 35984,
+      "total_smart_orders": 35985,
       "total_days_used": 43,
       "pc_count": 10,
       "devices": {
@@ -1433,22 +1433,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-23 10:56:33",
-          "last_action": "Canlı MF Taraması",
+          "last_seen_at": "2026-12-23 10:56:57",
+          "last_action": "Canlı MF Sorgulama (35 Ürün)",
           "today_date": "2026-12-23",
           "today_searches": 4,
           "today_cart_adds": 0,
-          "today_smart_orders": 16,
+          "today_smart_orders": 17,
           "total_searches": 198,
           "total_cart_adds": 784,
-          "total_smart_orders": 455,
+          "total_smart_orders": 456,
           "total_days_used": 30,
           "recent_actions": [
-            {
-              "t": "2026-12-23 10:51:23",
-              "type": "search",
-              "detail": "Depo Sorgu: JANUMET 50/1000 MG 56 FTB."
-            },
             {
               "t": "2026-12-23 10:51:34",
               "type": "mf_resolve",
@@ -1518,6 +1513,11 @@
               "t": "2026-12-23 10:56:33",
               "type": "mf_resolve",
               "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-23 10:56:57",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (35 Ürün)"
             }
           ],
           "health": {}
