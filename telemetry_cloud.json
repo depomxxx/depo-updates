@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 16:34:19",
+  "updated_at": "2026-12-23 16:34:22",
   "count": 7,
   "items": [
     {
@@ -1123,22 +1123,22 @@
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
       "gln_no": "8680001000000",
-      "otomasyon": "TRIA",
+      "otomasyon": "HAVAN",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.31",
-      "last_seen_at": "2026-12-23 16:34:19",
-      "last_action": "[DESKTOP-M530BBB] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-23 16:34:22",
+      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-23",
       "today_searches": 34,
       "today_cart_adds": 60,
-      "today_smart_orders": 152,
+      "today_smart_orders": 153,
       "total_searches": 2139,
       "total_cart_adds": 3193,
-      "total_smart_orders": 36069,
+      "total_smart_orders": 36070,
       "total_days_used": 43,
       "pc_count": 10,
       "devices": {
@@ -1243,22 +1243,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-23 16:33:18",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-23 16:34:22",
+          "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-23",
           "today_searches": 20,
           "today_cart_adds": 16,
-          "today_smart_orders": 39,
+          "today_smart_orders": 40,
           "total_searches": 1229,
           "total_cart_adds": 1573,
-          "total_smart_orders": 2028,
+          "total_smart_orders": 2029,
           "total_days_used": 40,
           "recent_actions": [
-            {
-              "t": "2026-12-23 15:32:59",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-23 15:33:00",
               "type": "mf_resolve",
@@ -1328,6 +1323,11 @@
               "t": "2026-12-23 16:27:18",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-23 16:34:22",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ],
           "health": {}
@@ -1528,7 +1528,7 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-23 16:33:09",
+          "last_seen_at": "2026-12-23 16:34:09",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-23",
           "today_searches": 0,
