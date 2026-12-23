@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 10:32:19",
+  "updated_at": "2026-12-23 10:32:28",
   "count": 7,
   "items": [
     {
@@ -1123,20 +1123,20 @@
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
       "gln_no": "8680001000000",
-      "otomasyon": "TRIA",
+      "otomasyon": "HAVAN",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.31",
-      "last_seen_at": "2026-12-23 10:31:44",
-      "last_action": "[DESKTOP-OTHNDUE] Canlı MF Sorgulama (16 Ürün)",
+      "last_seen_at": "2026-12-23 10:32:28",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-23",
-      "today_searches": 0,
+      "today_searches": 1,
       "today_cart_adds": 11,
       "today_smart_orders": 26,
-      "total_searches": 2105,
+      "total_searches": 2106,
       "total_cart_adds": 3144,
       "total_smart_orders": 35943,
       "total_days_used": 42,
@@ -1243,22 +1243,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-23 10:31:13",
-          "last_action": "Canlı MF Sorgulama (16 Ürün)",
+          "last_seen_at": "2026-12-23 10:32:28",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-23",
-          "today_searches": 0,
+          "today_searches": 1,
           "today_cart_adds": 0,
           "today_smart_orders": 13,
-          "total_searches": 1209,
+          "total_searches": 1210,
           "total_cart_adds": 1557,
           "total_smart_orders": 2002,
           "total_days_used": 40,
           "recent_actions": [
-            {
-              "t": "2026-12-22 17:55:32",
-              "type": "search",
-              "detail": "Depo Sorgu: REXAPIN 2.5 MG 28 TB"
-            },
             {
               "t": "2026-12-22 17:55:54",
               "type": "search",
@@ -1328,6 +1323,11 @@
               "t": "2026-12-23 10:28:11",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (16 Ürün)"
+            },
+            {
+              "t": "2026-12-23 10:32:28",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
@@ -1528,7 +1528,7 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-23 10:31:09",
+          "last_seen_at": "2026-12-23 10:32:09",
           "last_action": "Canlı MF Sorgulama (2 Ürün)",
           "today_date": "2026-12-23",
           "today_searches": 0,
