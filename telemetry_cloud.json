@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 16:27:11",
+  "updated_at": "2026-12-23 16:27:29",
   "count": 7,
   "items": [
     {
@@ -1130,14 +1130,14 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.31",
-      "last_seen_at": "2026-12-23 16:27:11",
+      "last_seen_at": "2026-12-23 16:27:29",
       "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-23",
       "today_searches": 34,
-      "today_cart_adds": 55,
+      "today_cart_adds": 60,
       "today_smart_orders": 152,
       "total_searches": 2139,
-      "total_cart_adds": 3188,
+      "total_cart_adds": 3193,
       "total_smart_orders": 36069,
       "total_days_used": 43,
       "pc_count": 10,
@@ -1243,27 +1243,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-23 16:27:11",
+          "last_seen_at": "2026-12-23 16:27:29",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-23",
           "today_searches": 20,
-          "today_cart_adds": 11,
+          "today_cart_adds": 16,
           "today_smart_orders": 39,
           "total_searches": 1229,
-          "total_cart_adds": 1568,
+          "total_cart_adds": 1573,
           "total_smart_orders": 2028,
           "total_days_used": 40,
           "recent_actions": [
-            {
-              "t": "2026-12-23 15:32:59",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-23 15:32:59",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (HAVAN • 66 Kalem)"
-            },
             {
               "t": "2026-12-23 15:32:59",
               "type": "mf_resolve",
@@ -1326,6 +1316,16 @@
             },
             {
               "t": "2026-12-23 16:27:11",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-23 16:27:15",
+              "type": "cart",
+              "detail": "Toplu Sepet (ALLIANCE): 1 Kalem"
+            },
+            {
+              "t": "2026-12-23 16:27:18",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
