@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 16:58:08",
+  "updated_at": "2026-12-23 16:58:11",
   "count": 7,
   "items": [
     {
@@ -1130,15 +1130,15 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.31",
-      "last_seen_at": "2026-12-23 16:57:39",
-      "last_action": "[DESKTOP-OTHNDUE] Depo Sorgu: MINION GUNLUK ILAC KUTUSU",
+      "last_seen_at": "2026-12-23 16:58:11",
+      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-23",
       "today_searches": 36,
       "today_cart_adds": 60,
-      "today_smart_orders": 168,
+      "today_smart_orders": 169,
       "total_searches": 2141,
       "total_cart_adds": 3193,
-      "total_smart_orders": 36085,
+      "total_smart_orders": 36086,
       "total_days_used": 43,
       "pc_count": 10,
       "devices": {
@@ -1243,22 +1243,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-23 16:57:39",
-          "last_action": "Depo Sorgu: MINION GUNLUK ILAC KUTUSU",
+          "last_seen_at": "2026-12-23 16:58:11",
+          "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-23",
           "today_searches": 22,
           "today_cart_adds": 16,
-          "today_smart_orders": 55,
+          "today_smart_orders": 56,
           "total_searches": 1231,
           "total_cart_adds": 1573,
-          "total_smart_orders": 2044,
+          "total_smart_orders": 2045,
           "total_days_used": 40,
           "recent_actions": [
-            {
-              "t": "2026-12-23 16:34:23",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (3 Ürün)"
-            },
             {
               "t": "2026-12-23 16:36:20",
               "type": "critical_stock",
@@ -1328,6 +1323,11 @@
               "t": "2026-12-23 16:41:43",
               "type": "search",
               "detail": "Depo Sorgu: MINION GUNLUK ILAC KUTUSU"
+            },
+            {
+              "t": "2026-12-23 16:58:11",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ],
           "health": {}
@@ -1528,7 +1528,7 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-23 16:57:09",
+          "last_seen_at": "2026-12-23 16:58:09",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-23",
           "today_searches": 0,
