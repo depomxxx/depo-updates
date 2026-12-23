@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 14:14:31",
+  "updated_at": "2026-12-23 14:14:32",
   "count": 7,
   "items": [
     {
@@ -1130,14 +1130,14 @@
       "hwid": "B446-9737-94C4",
       "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.31",
-      "last_seen_at": "2026-12-23 14:14:02",
+      "last_seen_at": "2026-12-23 14:14:32",
       "last_action": "[DESKTOP-5PFFU5S] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-23",
       "today_searches": 24,
-      "today_cart_adds": 42,
+      "today_cart_adds": 45,
       "today_smart_orders": 133,
       "total_searches": 2129,
-      "total_cart_adds": 3175,
+      "total_cart_adds": 3178,
       "total_smart_orders": 36050,
       "total_days_used": 43,
       "pc_count": 10,
@@ -1433,27 +1433,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-23 14:14:02",
+          "last_seen_at": "2026-12-23 14:14:32",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-23",
           "today_searches": 6,
-          "today_cart_adds": 11,
+          "today_cart_adds": 14,
           "today_smart_orders": 72,
           "total_searches": 200,
-          "total_cart_adds": 795,
+          "total_cart_adds": 798,
           "total_smart_orders": 511,
           "total_days_used": 30,
           "recent_actions": [
-            {
-              "t": "2026-12-23 11:32:04",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-23 11:32:05",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (1 Ürün)"
-            },
             {
               "t": "2026-12-23 11:32:46",
               "type": "smart_order",
@@ -1516,6 +1506,16 @@
             },
             {
               "t": "2026-12-23 14:14:02",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-23 14:14:08",
+              "type": "cart",
+              "detail": "Sepete Ekle (SELCUK): CADUET 5 MG/10 MG 30 FILM KA x3"
+            },
+            {
+              "t": "2026-12-23 14:14:32",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
