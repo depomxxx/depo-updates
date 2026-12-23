@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 10:41:32",
+  "updated_at": "2026-12-23 10:41:50",
   "count": 7,
   "items": [
     {
@@ -1123,21 +1123,21 @@
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
       "gln_no": "8680001000000",
-      "otomasyon": "TRIA",
+      "otomasyon": "HAVAN",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.31",
-      "last_seen_at": "2026-12-23 10:41:32",
-      "last_action": "[DESKTOP-M530BBB] Eczatrend Katılım: FERAMAT KAPSÜL 100 mg 30 kapsü x15",
+      "last_seen_at": "2026-12-23 10:41:50",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-23",
       "today_searches": 2,
-      "today_cart_adds": 21,
+      "today_cart_adds": 25,
       "today_smart_orders": 51,
       "total_searches": 2107,
-      "total_cart_adds": 3154,
+      "total_cart_adds": 3158,
       "total_smart_orders": 35968,
       "total_days_used": 43,
       "pc_count": 10,
@@ -1243,7 +1243,7 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-23 10:40:18",
+          "last_seen_at": "2026-12-23 10:41:50",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-23",
           "today_searches": 2,
@@ -1528,27 +1528,17 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-23 10:40:13",
+          "last_seen_at": "2026-12-23 10:41:39",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-23",
           "today_searches": 0,
-          "today_cart_adds": 15,
+          "today_cart_adds": 19,
           "today_smart_orders": 37,
           "total_searches": 44,
-          "total_cart_adds": 155,
+          "total_cart_adds": 159,
           "total_smart_orders": 286,
           "total_days_used": 21,
           "recent_actions": [
-            {
-              "t": "2026-12-23 10:39:12",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-23 10:39:12",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (HAVAN • 19 Kalem)"
-            },
             {
               "t": "2026-12-23 10:39:12",
               "type": "mf_resolve",
@@ -1611,6 +1601,16 @@
             },
             {
               "t": "2026-12-23 10:40:08",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-23 10:40:32",
+              "type": "cart",
+              "detail": "Toplu Sepet (ISKOOP): 1 Kalem"
+            },
+            {
+              "t": "2026-12-23 10:40:40",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
