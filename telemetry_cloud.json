@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 15:31:41",
+  "updated_at": "2026-12-23 15:31:47",
   "count": 7,
   "items": [
     {
@@ -8,23 +8,23 @@
       "pharmacist_name": "GAMZE ASLAN",
       "phone": "05344064108",
       "city": "SAMSUN/ATAKUM",
-      "gln_no": "8680001134861",
-      "otomasyon": "TRIA",
+      "gln_no": "8680001000000",
+      "otomasyon": "HAVAN",
       "plan": "PRO_YILLIK",
       "expires_at": "2027-10-24",
       "status": "AKTIF",
-      "hwid": "E4F7-229A-BABD",
-      "last_pc_name": "ChagriBeg",
+      "hwid": "E6B1-5698-273E",
+      "last_pc_name": "DESKTOP-6KFO8IF",
       "app_version": "1.9.31",
-      "last_seen_at": "2026-12-23 15:30:46",
+      "last_seen_at": "2026-12-23 15:31:47",
       "last_action": "[DESKTOP-6KFO8IF] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-23",
       "today_searches": 18,
       "today_cart_adds": 27,
-      "today_smart_orders": 60,
+      "today_smart_orders": 65,
       "total_searches": 1404,
       "total_cart_adds": 1910,
-      "total_smart_orders": 2853,
+      "total_smart_orders": 2858,
       "total_days_used": 40,
       "pc_count": 3,
       "devices": {
@@ -34,7 +34,7 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-23 15:30:16",
+          "last_seen_at": "2026-12-23 15:31:47",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-23",
           "today_searches": 0,
@@ -129,42 +129,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-23 15:29:46",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-23 15:31:42",
+          "last_action": "Canlı MF Taraması",
           "today_date": "2026-12-23",
           "today_searches": 18,
           "today_cart_adds": 8,
-          "today_smart_orders": 23,
+          "today_smart_orders": 28,
           "total_searches": 1227,
           "total_cart_adds": 1565,
-          "total_smart_orders": 2012,
+          "total_smart_orders": 2017,
           "total_days_used": 40,
           "recent_actions": [
-            {
-              "t": "2026-12-23 13:43:57",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-23 13:44:00",
-              "type": "search",
-              "detail": "Depo Sorgu: EFEMOLINE %0.1+0.025 5 ML GOZ"
-            },
-            {
-              "t": "2026-12-23 13:44:19",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-23 13:44:21",
-              "type": "search",
-              "detail": "Depo Sorgu: MOXIDEXA %0.5+0.1 5 ML GOZ GT"
-            },
-            {
-              "t": "2026-12-23 13:44:49",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-23 13:44:53",
               "type": "search",
@@ -214,6 +189,31 @@
               "t": "2026-12-23 13:47:12",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-23 15:31:21",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-23 15:31:21",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (HAVAN • 66 Kalem)"
+            },
+            {
+              "t": "2026-12-23 15:31:21",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-23 15:31:41",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (30 Ürün)"
+            },
+            {
+              "t": "2026-12-23 15:31:42",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
             }
           ]
         },
