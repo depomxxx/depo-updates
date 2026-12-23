@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 13:43:13",
+  "updated_at": "2026-12-23 13:43:15",
   "count": 7,
   "items": [
     {
@@ -1123,22 +1123,22 @@
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
       "gln_no": "8680001000000",
-      "otomasyon": "TRIA",
+      "otomasyon": "HAVAN",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.31",
-      "last_seen_at": "2026-12-23 13:42:59",
-      "last_action": "[DESKTOP-5PFFU5S] Depo Sorgu: HYONAT %0.15 TEK DOZ 20 FLK.",
+      "last_seen_at": "2026-12-23 13:43:15",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-23",
-      "today_searches": 8,
+      "today_searches": 11,
       "today_cart_adds": 27,
-      "today_smart_orders": 128,
-      "total_searches": 2113,
+      "today_smart_orders": 130,
+      "total_searches": 2116,
       "total_cart_adds": 3160,
-      "total_smart_orders": 36045,
+      "total_smart_orders": 36047,
       "total_days_used": 43,
       "pc_count": 10,
       "devices": {
@@ -1243,42 +1243,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-23 13:42:55",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-23 13:43:15",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-23",
-          "today_searches": 2,
+          "today_searches": 5,
           "today_cart_adds": 4,
-          "today_smart_orders": 18,
-          "total_searches": 1211,
+          "today_smart_orders": 20,
+          "total_searches": 1214,
           "total_cart_adds": 1561,
-          "total_smart_orders": 2007,
+          "total_smart_orders": 2009,
           "total_days_used": 40,
           "recent_actions": [
-            {
-              "t": "2026-12-23 10:27:59",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (HAVAN • 16 Kalem)"
-            },
-            {
-              "t": "2026-12-23 10:27:59",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-23 10:28:00",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (HAVAN • 16 Kalem)"
-            },
-            {
-              "t": "2026-12-23 10:28:00",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-23 10:28:11",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (16 Ürün)"
-            },
             {
               "t": "2026-12-23 10:32:28",
               "type": "search",
@@ -1328,6 +1303,31 @@
               "t": "2026-12-23 13:42:55",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-23 13:42:55",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (HAVAN • 42 Kalem)"
+            },
+            {
+              "t": "2026-12-23 13:42:55",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-23 13:43:01",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-23 13:43:06",
+              "type": "search",
+              "detail": "Depo Sorgu: TEGRETOL 400 MG 20 TB."
+            },
+            {
+              "t": "2026-12-23 13:43:15",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
@@ -1528,7 +1528,7 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-23 13:42:43",
+          "last_seen_at": "2026-12-23 13:43:09",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-23",
           "today_searches": 0,
