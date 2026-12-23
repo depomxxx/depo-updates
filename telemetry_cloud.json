@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 17:02:42",
+  "updated_at": "2026-12-23 17:00:18",
   "count": 7,
   "items": [
     {
@@ -1123,22 +1123,22 @@
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
       "gln_no": "8680001000000",
-      "otomasyon": "TRIA",
+      "otomasyon": "HAVAN",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.31",
-      "last_seen_at": "2026-12-23 17:00:12",
-      "last_action": "[DESKTOP-5PFFU5S] Sepete Ekle (ALLIANCE): BI-PROFENID 100 MG U. SALIML x3",
+      "last_seen_at": "2026-12-23 17:00:18",
+      "last_action": "[DESKTOP-OTHNDUE] Canlı MF Sorgulama (17 Ürün)",
       "today_date": "2026-12-23",
       "today_searches": 38,
       "today_cart_adds": 60,
-      "today_smart_orders": 172,
+      "today_smart_orders": 174,
       "total_searches": 2143,
       "total_cart_adds": 3193,
-      "total_smart_orders": 36089,
+      "total_smart_orders": 36091,
       "total_days_used": 43,
       "pc_count": 10,
       "devices": {
@@ -1243,27 +1243,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-23 16:58:50",
-          "last_action": "Canlı MF Sorgulama (30 Ürün)",
+          "last_seen_at": "2026-12-23 17:00:18",
+          "last_action": "Canlı MF Sorgulama (17 Ürün)",
           "today_date": "2026-12-23",
           "today_searches": 24,
           "today_cart_adds": 16,
-          "today_smart_orders": 59,
+          "today_smart_orders": 61,
           "total_searches": 1233,
           "total_cart_adds": 1573,
-          "total_smart_orders": 2048,
+          "total_smart_orders": 2050,
           "total_days_used": 40,
           "recent_actions": [
-            {
-              "t": "2026-12-23 16:40:48",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (HAVAN • 69 Kalem)"
-            },
-            {
-              "t": "2026-12-23 16:40:48",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-23 16:40:56",
               "type": "mf_resolve",
@@ -1328,6 +1318,16 @@
               "t": "2026-12-23 16:58:50",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (30 Ürün)"
+            },
+            {
+              "t": "2026-12-23 16:58:50",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-23 16:59:06",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (17 Ürün)"
             }
           ],
           "health": {}
@@ -1528,7 +1528,7 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-23 16:58:09",
+          "last_seen_at": "2026-12-23 17:00:09",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-23",
           "today_searches": 0,
