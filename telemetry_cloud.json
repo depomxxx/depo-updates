@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 16:26:58",
+  "updated_at": "2026-12-23 16:27:11",
   "count": 7,
   "items": [
     {
@@ -1123,21 +1123,21 @@
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
       "gln_no": "8680001000000",
-      "otomasyon": "TRIA",
+      "otomasyon": "HAVAN",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.31",
-      "last_seen_at": "2026-12-23 16:26:58",
-      "last_action": "[DESKTOP-5PFFU5S] Sepete Ekle (ALLIANCE): BI-PROFENID 100 MG U. SALIML x3",
+      "last_seen_at": "2026-12-23 16:27:11",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-23",
       "today_searches": 34,
-      "today_cart_adds": 53,
+      "today_cart_adds": 55,
       "today_smart_orders": 152,
       "total_searches": 2139,
-      "total_cart_adds": 3186,
+      "total_cart_adds": 3188,
       "total_smart_orders": 36069,
       "total_days_used": 43,
       "pc_count": 10,
@@ -1243,27 +1243,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-23 16:26:51",
+          "last_seen_at": "2026-12-23 16:27:11",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-23",
           "today_searches": 20,
-          "today_cart_adds": 9,
+          "today_cart_adds": 11,
           "today_smart_orders": 39,
           "total_searches": 1229,
-          "total_cart_adds": 1566,
+          "total_cart_adds": 1568,
           "total_smart_orders": 2028,
           "total_days_used": 40,
           "recent_actions": [
-            {
-              "t": "2026-12-23 15:31:42",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-23 15:32:04",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (30 Ürün)"
-            },
             {
               "t": "2026-12-23 15:32:59",
               "type": "critical_stock",
@@ -1326,6 +1316,16 @@
             },
             {
               "t": "2026-12-23 16:26:51",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-23 16:26:55",
+              "type": "cart",
+              "detail": "Toplu Sepet (SELCUK): 8 Kalem"
+            },
+            {
+              "t": "2026-12-23 16:27:11",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
@@ -1528,7 +1528,7 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-23 16:26:19",
+          "last_seen_at": "2026-12-23 16:27:09",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-23",
           "today_searches": 0,
