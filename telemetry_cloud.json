@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 11:35:16",
+  "updated_at": "2026-12-23 11:32:46",
   "count": 7,
   "items": [
     {
@@ -1130,15 +1130,15 @@
       "hwid": "B446-9737-94C4",
       "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.31",
-      "last_seen_at": "2026-12-23 11:31:52",
+      "last_seen_at": "2026-12-23 11:32:46",
       "last_action": "[DESKTOP-5PFFU5S] Toplu Sipariş Planlama",
       "today_date": "2026-12-23",
       "today_searches": 6,
       "today_cart_adds": 27,
-      "today_smart_orders": 110,
+      "today_smart_orders": 122,
       "total_searches": 2111,
       "total_cart_adds": 3160,
-      "total_smart_orders": 36027,
+      "total_smart_orders": 36039,
       "total_days_used": 43,
       "pc_count": 10,
       "devices": {
@@ -1433,77 +1433,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-23 11:31:52",
+          "last_seen_at": "2026-12-23 11:32:46",
           "last_action": "Toplu Sipariş Planlama",
           "today_date": "2026-12-23",
           "today_searches": 4,
           "today_cart_adds": 0,
-          "today_smart_orders": 55,
+          "today_smart_orders": 67,
           "total_searches": 198,
           "total_cart_adds": 784,
-          "total_smart_orders": 494,
+          "total_smart_orders": 506,
           "total_days_used": 30,
           "recent_actions": [
-            {
-              "t": "2026-12-23 11:28:49",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş Planlama"
-            },
-            {
-              "t": "2026-12-23 11:28:49",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş (TRIA • 20 Kalem)"
-            },
-            {
-              "t": "2026-12-23 11:28:50",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-23 11:28:52",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş Planlama"
-            },
-            {
-              "t": "2026-12-23 11:28:53",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş (TRIA • 160 Kalem)"
-            },
-            {
-              "t": "2026-12-23 11:28:54",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (5 Ürün)"
-            },
-            {
-              "t": "2026-12-23 11:28:54",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-23 11:29:19",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (35 Ürün)"
-            },
-            {
-              "t": "2026-12-23 11:31:02",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş Planlama"
-            },
-            {
-              "t": "2026-12-23 11:31:02",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş (TRIA • 160 Kalem)"
-            },
-            {
-              "t": "2026-12-23 11:31:03",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-23 11:31:28",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (35 Ürün)"
-            },
             {
               "t": "2026-12-23 11:31:28",
               "type": "mf_resolve",
@@ -1516,6 +1456,66 @@
             },
             {
               "t": "2026-12-23 11:31:52",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş Planlama"
+            },
+            {
+              "t": "2026-12-23 11:31:52",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş (TRIA • 160 Kalem)"
+            },
+            {
+              "t": "2026-12-23 11:31:52",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-23 11:31:53",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş Planlama"
+            },
+            {
+              "t": "2026-12-23 11:31:53",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş (TRIA • 160 Kalem)"
+            },
+            {
+              "t": "2026-12-23 11:31:54",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş Planlama"
+            },
+            {
+              "t": "2026-12-23 11:31:54",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş (TRIA • 160 Kalem)"
+            },
+            {
+              "t": "2026-12-23 11:31:58",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (4 Ürün)"
+            },
+            {
+              "t": "2026-12-23 11:32:00",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş Planlama"
+            },
+            {
+              "t": "2026-12-23 11:32:03",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş (TRIA • 1000 Kalem)"
+            },
+            {
+              "t": "2026-12-23 11:32:04",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-23 11:32:05",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (1 Ürün)"
+            },
+            {
+              "t": "2026-12-23 11:32:46",
               "type": "smart_order",
               "detail": "Toplu Sipariş Planlama"
             }
@@ -1716,7 +1716,7 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.113",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-23 11:31:43",
+          "last_seen_at": "2026-12-23 11:32:07",
           "last_action": "Eczatrend Katılım: ZINCO 15 MG 100 ML SRP. x10",
           "today_date": "2026-12-23",
           "today_searches": 0,
