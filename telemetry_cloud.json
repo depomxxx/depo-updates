@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 16:58:11",
+  "updated_at": "2026-12-23 16:58:30",
   "count": 7,
   "items": [
     {
@@ -1130,15 +1130,15 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.31",
-      "last_seen_at": "2026-12-23 16:58:11",
-      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-23 16:58:30",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-23",
-      "today_searches": 36,
+      "today_searches": 37,
       "today_cart_adds": 60,
-      "today_smart_orders": 169,
-      "total_searches": 2141,
+      "today_smart_orders": 171,
+      "total_searches": 2142,
       "total_cart_adds": 3193,
-      "total_smart_orders": 36086,
+      "total_smart_orders": 36088,
       "total_days_used": 43,
       "pc_count": 10,
       "devices": {
@@ -1243,32 +1243,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-23 16:58:11",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-23 16:58:30",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-23",
-          "today_searches": 22,
+          "today_searches": 23,
           "today_cart_adds": 16,
-          "today_smart_orders": 56,
-          "total_searches": 1231,
+          "today_smart_orders": 58,
+          "total_searches": 1232,
           "total_cart_adds": 1573,
-          "total_smart_orders": 2045,
+          "total_smart_orders": 2047,
           "total_days_used": 40,
           "recent_actions": [
-            {
-              "t": "2026-12-23 16:36:20",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-23 16:36:20",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (HAVAN • 68 Kalem)"
-            },
-            {
-              "t": "2026-12-23 16:36:20",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-23 16:36:22",
               "type": "mf_resolve",
@@ -1328,6 +1313,21 @@
               "t": "2026-12-23 16:58:11",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-23 16:58:11",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (HAVAN • 72 Kalem)"
+            },
+            {
+              "t": "2026-12-23 16:58:11",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-23 16:58:30",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
