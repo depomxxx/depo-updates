@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 13:45:13",
+  "updated_at": "2026-12-23 13:45:33",
   "count": 7,
   "items": [
     {
@@ -1130,13 +1130,13 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.31",
-      "last_seen_at": "2026-12-23 13:45:13",
+      "last_seen_at": "2026-12-23 13:45:33",
       "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-23",
-      "today_searches": 19,
+      "today_searches": 21,
       "today_cart_adds": 27,
       "today_smart_orders": 133,
-      "total_searches": 2124,
+      "total_searches": 2126,
       "total_cart_adds": 3160,
       "total_smart_orders": 36050,
       "total_days_used": 43,
@@ -1243,27 +1243,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-23 13:45:13",
+          "last_seen_at": "2026-12-23 13:45:33",
           "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-23",
-          "today_searches": 13,
+          "today_searches": 15,
           "today_cart_adds": 4,
           "today_smart_orders": 23,
-          "total_searches": 1222,
+          "total_searches": 1224,
           "total_cart_adds": 1561,
           "total_smart_orders": 2012,
           "total_days_used": 40,
           "recent_actions": [
-            {
-              "t": "2026-12-23 13:42:55",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-23 13:43:01",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-23 13:43:06",
               "type": "search",
@@ -1326,6 +1316,16 @@
             },
             {
               "t": "2026-12-23 13:45:13",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-23 13:45:16",
+              "type": "search",
+              "detail": "Depo Sorgu: EFEMOLINE %0.1+0.025 5 ML GOZ"
+            },
+            {
+              "t": "2026-12-23 13:45:33",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
             }
