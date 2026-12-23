@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 17:44:37",
+  "updated_at": "2026-12-23 17:44:45",
   "count": 7,
   "items": [
     {
@@ -1123,21 +1123,21 @@
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
       "gln_no": "8680001000000",
-      "otomasyon": "HAVAN",
+      "otomasyon": "TRIA",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "5834-FAC9-B71F",
-      "last_pc_name": "DESKTOP-OTHNDUE",
+      "hwid": "D719-CEB2-1542",
+      "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.31",
-      "last_seen_at": "2026-12-23 17:44:37",
-      "last_action": "[DESKTOP-OTHNDUE] Canlı MF Sorgulama (17 Ürün)",
+      "last_seen_at": "2026-12-23 17:44:45",
+      "last_action": "[DESKTOP-M530BBB] Eczatrend Katılım: IBURAMIN COLD 200/30/2 MG 24 F x15",
       "today_date": "2026-12-23",
       "today_searches": 38,
-      "today_cart_adds": 60,
+      "today_cart_adds": 61,
       "today_smart_orders": 174,
       "total_searches": 2143,
-      "total_cart_adds": 3193,
+      "total_cart_adds": 3194,
       "total_smart_orders": 36091,
       "total_days_used": 43,
       "pc_count": 10,
@@ -1716,22 +1716,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.113",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-23 17:44:22",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-23 17:44:45",
+          "last_action": "Eczatrend Katılım: IBURAMIN COLD 200/30/2 MG 24 F x15",
           "today_date": "2026-12-23",
           "today_searches": 8,
-          "today_cart_adds": 10,
+          "today_cart_adds": 11,
           "today_smart_orders": 4,
           "total_searches": 348,
-          "total_cart_adds": 353,
+          "total_cart_adds": 354,
           "total_smart_orders": 370,
           "total_days_used": 43,
           "recent_actions": [
-            {
-              "t": "2026-12-23 10:41:32",
-              "type": "cart",
-              "detail": "Eczatrend Katılım: FERAMAT KAPSÜL 100 mg 30 kapsü x15"
-            },
             {
               "t": "2026-12-23 10:41:46",
               "type": "cart",
@@ -1801,6 +1796,11 @@
               "t": "2026-12-23 16:11:49",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-23 17:44:45",
+              "type": "cart",
+              "detail": "Eczatrend Katılım: IBURAMIN COLD 200/30/2 MG 24 F x15"
             }
           ],
           "health": {}
