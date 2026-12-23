@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 13:45:33",
+  "updated_at": "2026-12-23 13:45:45",
   "count": 7,
   "items": [
     {
@@ -8,21 +8,21 @@
       "pharmacist_name": "GAMZE ASLAN",
       "phone": "05344064108",
       "city": "SAMSUN/ATAKUM",
-      "gln_no": "8680001134861",
-      "otomasyon": "TRIA",
+      "gln_no": "8680001000000",
+      "otomasyon": "HAVAN",
       "plan": "PRO_YILLIK",
       "expires_at": "2027-10-24",
       "status": "AKTIF",
-      "hwid": "E4F7-229A-BABD",
-      "last_pc_name": "ChagriBeg",
+      "hwid": "E6B1-5698-273E",
+      "last_pc_name": "DESKTOP-6KFO8IF",
       "app_version": "1.9.31",
-      "last_seen_at": "2026-12-23 13:44:44",
+      "last_seen_at": "2026-12-23 13:45:45",
       "last_action": "[DESKTOP-6KFO8IF] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-23",
-      "today_searches": 8,
+      "today_searches": 16,
       "today_cart_adds": 23,
       "today_smart_orders": 60,
-      "total_searches": 1394,
+      "total_searches": 1402,
       "total_cart_adds": 1906,
       "total_smart_orders": 2853,
       "total_days_used": 40,
@@ -34,7 +34,7 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-23 13:44:14",
+          "last_seen_at": "2026-12-23 13:45:45",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-23",
           "today_searches": 0,
@@ -129,57 +129,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-23 13:44:05",
-          "last_action": "Depo Sorgu: EFEMOLINE %0.1+0.025 5 ML GOZ",
+          "last_seen_at": "2026-12-23 13:45:41",
+          "last_action": "Depo Sorgu: KONAZOL %2 100 ML SAMP.",
           "today_date": "2026-12-23",
-          "today_searches": 8,
+          "today_searches": 16,
           "today_cart_adds": 4,
           "today_smart_orders": 23,
-          "total_searches": 1217,
+          "total_searches": 1225,
           "total_cart_adds": 1561,
           "total_smart_orders": 2012,
           "total_days_used": 40,
           "recent_actions": [
-            {
-              "t": "2026-12-23 11:24:34",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (HAVAN • 25 Kalem)"
-            },
-            {
-              "t": "2026-12-23 11:24:34",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-23 11:24:48",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (20 Ürün)"
-            },
-            {
-              "t": "2026-12-23 13:42:55",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-23 13:42:55",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (HAVAN • 42 Kalem)"
-            },
-            {
-              "t": "2026-12-23 13:42:55",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-23 13:43:01",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-23 13:43:06",
-              "type": "search",
-              "detail": "Depo Sorgu: TEGRETOL 400 MG 20 TB."
-            },
             {
               "t": "2026-12-23 13:43:15",
               "type": "search",
@@ -214,6 +174,46 @@
               "t": "2026-12-23 13:44:00",
               "type": "search",
               "detail": "Depo Sorgu: EFEMOLINE %0.1+0.025 5 ML GOZ"
+            },
+            {
+              "t": "2026-12-23 13:44:19",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-23 13:44:21",
+              "type": "search",
+              "detail": "Depo Sorgu: MOXIDEXA %0.5+0.1 5 ML GOZ GT"
+            },
+            {
+              "t": "2026-12-23 13:44:49",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-23 13:44:53",
+              "type": "search",
+              "detail": "Depo Sorgu: FLAGYL 500 MG 20 FTB."
+            },
+            {
+              "t": "2026-12-23 13:45:13",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-23 13:45:16",
+              "type": "search",
+              "detail": "Depo Sorgu: EFEMOLINE %0.1+0.025 5 ML GOZ"
+            },
+            {
+              "t": "2026-12-23 13:45:33",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-23 13:45:35",
+              "type": "search",
+              "detail": "Depo Sorgu: KONAZOL %2 100 ML SAMP."
             }
           ]
         },
