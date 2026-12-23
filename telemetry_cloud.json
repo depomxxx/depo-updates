@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 16:42:59",
+  "updated_at": "2026-12-23 16:43:11",
   "count": 7,
   "items": [
     {
@@ -1123,22 +1123,22 @@
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
       "gln_no": "8680001000000",
-      "otomasyon": "TRIA",
+      "otomasyon": "HAVAN",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.31",
-      "last_seen_at": "2026-12-23 16:42:09",
-      "last_action": "[DESKTOP-5PFFU5S] Sepete Ekle (ALLIANCE): BI-PROFENID 100 MG U. SALIML x3",
+      "last_seen_at": "2026-12-23 16:43:11",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Sorgu: MINION GUNLUK ILAC KUTUSU",
       "today_date": "2026-12-23",
-      "today_searches": 34,
+      "today_searches": 36,
       "today_cart_adds": 60,
-      "today_smart_orders": 165,
-      "total_searches": 2139,
+      "today_smart_orders": 168,
+      "total_searches": 2141,
       "total_cart_adds": 3193,
-      "total_smart_orders": 36082,
+      "total_smart_orders": 36085,
       "total_days_used": 43,
       "pc_count": 10,
       "devices": {
@@ -1243,42 +1243,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-23 16:41:31",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-23 16:43:11",
+          "last_action": "Depo Sorgu: MINION GUNLUK ILAC KUTUSU",
           "today_date": "2026-12-23",
-          "today_searches": 20,
+          "today_searches": 22,
           "today_cart_adds": 16,
-          "today_smart_orders": 52,
-          "total_searches": 1229,
+          "today_smart_orders": 55,
+          "total_searches": 1231,
           "total_cart_adds": 1573,
-          "total_smart_orders": 2041,
+          "total_smart_orders": 2044,
           "total_days_used": 40,
           "recent_actions": [
-            {
-              "t": "2026-12-23 16:27:15",
-              "type": "cart",
-              "detail": "Toplu Sepet (ALLIANCE): 1 Kalem"
-            },
-            {
-              "t": "2026-12-23 16:27:18",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-23 16:34:22",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-23 16:34:22",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (HAVAN • 68 Kalem)"
-            },
-            {
-              "t": "2026-12-23 16:34:22",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-23 16:34:23",
               "type": "mf_resolve",
@@ -1328,6 +1303,31 @@
               "t": "2026-12-23 16:41:31",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-23 16:41:31",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (HAVAN • 69 Kalem)"
+            },
+            {
+              "t": "2026-12-23 16:41:31",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-23 16:41:32",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (3 Ürün)"
+            },
+            {
+              "t": "2026-12-23 16:41:35",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-23 16:41:43",
+              "type": "search",
+              "detail": "Depo Sorgu: MINION GUNLUK ILAC KUTUSU"
             }
           ],
           "health": {}
@@ -1528,7 +1528,7 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-23 16:41:28",
+          "last_seen_at": "2026-12-23 16:43:09",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-23",
           "today_searches": 0,
