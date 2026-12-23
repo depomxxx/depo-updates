@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 16:25:14",
+  "updated_at": "2026-12-23 16:25:17",
   "count": 7,
   "items": [
     {
@@ -1123,22 +1123,22 @@
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
       "gln_no": "8680001000000",
-      "otomasyon": "TRIA",
+      "otomasyon": "HAVAN",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.31",
-      "last_seen_at": "2026-12-23 16:25:14",
-      "last_action": "[DESKTOP-M530BBB] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-23 16:25:17",
+      "last_action": "[DESKTOP-OTHNDUE] Canlı MF Sorgulama (16 Ürün)",
       "today_date": "2026-12-23",
       "today_searches": 32,
       "today_cart_adds": 52,
-      "today_smart_orders": 150,
+      "today_smart_orders": 152,
       "total_searches": 2137,
       "total_cart_adds": 3185,
-      "total_smart_orders": 36067,
+      "total_smart_orders": 36069,
       "total_days_used": 43,
       "pc_count": 10,
       "devices": {
@@ -1243,27 +1243,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-23 16:23:33",
-          "last_action": "Canlı MF Sorgulama (30 Ürün)",
+          "last_seen_at": "2026-12-23 16:25:17",
+          "last_action": "Canlı MF Sorgulama (16 Ürün)",
           "today_date": "2026-12-23",
           "today_searches": 18,
           "today_cart_adds": 8,
-          "today_smart_orders": 37,
+          "today_smart_orders": 39,
           "total_searches": 1227,
           "total_cart_adds": 1565,
-          "total_smart_orders": 2026,
+          "total_smart_orders": 2028,
           "total_days_used": 40,
           "recent_actions": [
-            {
-              "t": "2026-12-23 13:47:12",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-23 15:31:21",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-12-23 15:31:21",
               "type": "critical_stock",
@@ -1328,6 +1318,16 @@
               "t": "2026-12-23 16:23:33",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (30 Ürün)"
+            },
+            {
+              "t": "2026-12-23 16:23:34",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-23 16:23:47",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (16 Ürün)"
             }
           ],
           "health": {}
@@ -1528,7 +1528,7 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-23 16:23:17",
+          "last_seen_at": "2026-12-23 16:25:09",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-23",
           "today_searches": 0,
