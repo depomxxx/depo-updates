@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 13:47:05",
+  "updated_at": "2026-12-23 13:47:09",
   "count": 7,
   "items": [
     {
@@ -8,22 +8,22 @@
       "pharmacist_name": "GAMZE ASLAN",
       "phone": "05344064108",
       "city": "SAMSUN/ATAKUM",
-      "gln_no": "8680001134861",
-      "otomasyon": "TRIA",
+      "gln_no": "8680001000000",
+      "otomasyon": "HAVAN",
       "plan": "PRO_YILLIK",
       "expires_at": "2027-10-24",
       "status": "AKTIF",
-      "hwid": "E4F7-229A-BABD",
-      "last_pc_name": "ChagriBeg",
+      "hwid": "E6B1-5698-273E",
+      "last_pc_name": "DESKTOP-6KFO8IF",
       "app_version": "1.9.31",
-      "last_seen_at": "2026-12-23 13:46:15",
+      "last_seen_at": "2026-12-23 13:47:09",
       "last_action": "[DESKTOP-6KFO8IF] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-23",
-      "today_searches": 16,
-      "today_cart_adds": 23,
+      "today_searches": 18,
+      "today_cart_adds": 24,
       "today_smart_orders": 60,
-      "total_searches": 1402,
-      "total_cart_adds": 1906,
+      "total_searches": 1404,
+      "total_cart_adds": 1907,
       "total_smart_orders": 2853,
       "total_days_used": 40,
       "pc_count": 3,
@@ -34,7 +34,7 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-23 13:46:09",
+          "last_seen_at": "2026-12-23 13:47:09",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-23",
           "today_searches": 0,
@@ -129,32 +129,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-23 13:45:41",
-          "last_action": "Depo Sorgu: KONAZOL %2 100 ML SAMP.",
+          "last_seen_at": "2026-12-23 13:47:05",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-23",
-          "today_searches": 16,
-          "today_cart_adds": 4,
+          "today_searches": 18,
+          "today_cart_adds": 5,
           "today_smart_orders": 23,
-          "total_searches": 1225,
-          "total_cart_adds": 1561,
+          "total_searches": 1227,
+          "total_cart_adds": 1562,
           "total_smart_orders": 2012,
           "total_days_used": 40,
           "recent_actions": [
-            {
-              "t": "2026-12-23 13:43:15",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-23 13:43:16",
-              "type": "search",
-              "detail": "Depo Sorgu: TRIGAST 10/800/165 MG 12 TB."
-            },
-            {
-              "t": "2026-12-23 13:43:23",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (30 Ürün)"
-            },
             {
               "t": "2026-12-23 13:43:23",
               "type": "mf_resolve",
@@ -214,6 +199,21 @@
               "t": "2026-12-23 13:45:35",
               "type": "search",
               "detail": "Depo Sorgu: KONAZOL %2 100 ML SAMP."
+            },
+            {
+              "t": "2026-12-23 13:46:27",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-23 13:46:30",
+              "type": "search",
+              "detail": "Depo Sorgu: FLESSI 10 MG 30 FTB"
+            },
+            {
+              "t": "2026-12-23 13:47:05",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ]
         },
