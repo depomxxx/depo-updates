@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 09:52:16",
+  "updated_at": "2026-12-23 09:52:22",
   "count": 7,
   "items": [
     {
@@ -8,23 +8,23 @@
       "pharmacist_name": "GAMZE ASLAN",
       "phone": "05344064108",
       "city": "SAMSUN/ATAKUM",
-      "gln_no": "8680001134861",
-      "otomasyon": "TRIA",
+      "gln_no": "8680001000000",
+      "otomasyon": "HAVAN",
       "plan": "PRO_YILLIK",
       "expires_at": "2027-10-24",
       "status": "AKTIF",
-      "hwid": "E4F7-229A-BABD",
-      "last_pc_name": "ChagriBeg",
+      "hwid": "E6B1-5698-273E",
+      "last_pc_name": "DESKTOP-6KFO8IF",
       "app_version": "1.9.31",
-      "last_seen_at": "2026-12-23 09:51:25",
-      "last_action": "[DESKTOP-6KFO8IF] Canlı MF Taraması",
+      "last_seen_at": "2026-12-23 09:52:22",
+      "last_action": "[DESKTOP-6KFO8IF] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-23",
       "today_searches": 0,
-      "today_cart_adds": 4,
-      "today_smart_orders": 8,
+      "today_cart_adds": 5,
+      "today_smart_orders": 9,
       "total_searches": 1330,
-      "total_cart_adds": 1817,
-      "total_smart_orders": 2632,
+      "total_cart_adds": 1818,
+      "total_smart_orders": 2633,
       "total_days_used": 36,
       "pc_count": 3,
       "devices": {
@@ -34,27 +34,17 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-23 09:51:25",
-          "last_action": "Canlı MF Taraması",
+          "last_seen_at": "2026-12-23 09:52:22",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-23",
           "today_searches": 0,
-          "today_cart_adds": 4,
-          "today_smart_orders": 8,
+          "today_cart_adds": 5,
+          "today_smart_orders": 9,
           "total_searches": 44,
-          "total_cart_adds": 144,
-          "total_smart_orders": 257,
+          "total_cart_adds": 145,
+          "total_smart_orders": 258,
           "total_days_used": 21,
           "recent_actions": [
-            {
-              "t": "2026-12-19 18:41:54",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (26 Ürün)"
-            },
-            {
-              "t": "2026-12-19 18:42:20",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-19 18:42:23",
               "type": "cart",
@@ -119,6 +109,16 @@
               "t": "2026-12-23 09:51:25",
               "type": "mf_resolve",
               "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-23 09:51:26",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (2 Ürün)"
+            },
+            {
+              "t": "2026-12-23 09:52:22",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
