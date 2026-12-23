@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 14:12:00",
+  "updated_at": "2026-12-23 14:12:17",
   "count": 7,
   "items": [
     {
@@ -1130,14 +1130,14 @@
       "hwid": "B446-9737-94C4",
       "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.31",
-      "last_seen_at": "2026-12-23 14:11:44",
-      "last_action": "[DESKTOP-5PFFU5S] Depo Sorgu: HYONAT %0.15 TEK DOZ 20 FLK.",
+      "last_seen_at": "2026-12-23 14:12:17",
+      "last_action": "[DESKTOP-5PFFU5S] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-23",
       "today_searches": 24,
-      "today_cart_adds": 31,
+      "today_cart_adds": 32,
       "today_smart_orders": 133,
       "total_searches": 2129,
-      "total_cart_adds": 3164,
+      "total_cart_adds": 3165,
       "total_smart_orders": 36050,
       "total_days_used": 43,
       "pc_count": 10,
@@ -1433,22 +1433,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-23 14:11:44",
-          "last_action": "Depo Sorgu: HYONAT %0.15 TEK DOZ 20 FLK.",
+          "last_seen_at": "2026-12-23 14:12:17",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-23",
           "today_searches": 6,
-          "today_cart_adds": 0,
+          "today_cart_adds": 1,
           "today_smart_orders": 72,
           "total_searches": 200,
-          "total_cart_adds": 784,
+          "total_cart_adds": 785,
           "total_smart_orders": 511,
           "total_days_used": 30,
           "recent_actions": [
-            {
-              "t": "2026-12-23 11:31:54",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş Planlama"
-            },
             {
               "t": "2026-12-23 11:31:54",
               "type": "smart_order",
@@ -1518,6 +1513,11 @@
               "t": "2026-12-23 11:35:29",
               "type": "search",
               "detail": "Depo Sorgu: HYONAT %0.15 TEK DOZ 20 FLK."
+            },
+            {
+              "t": "2026-12-23 14:12:17",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
