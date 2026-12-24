@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 14:36:36",
+  "updated_at": "2026-12-24 14:36:45",
   "count": 7,
   "items": [
     {
@@ -577,13 +577,13 @@
       "hwid": "F602-A07E-E462",
       "last_pc_name": "elçin",
       "app_version": "1.9.33",
-      "last_seen_at": "2026-12-24 14:34:32",
-      "last_action": "[elçin] Depo Fiyat Sorgulama",
+      "last_seen_at": "2026-12-24 14:36:45",
+      "last_action": "[elçin] Depo Sorgu: HUPPEX FLY 30 KAPSÜL",
       "today_date": "2026-12-24",
-      "today_searches": 17,
+      "today_searches": 20,
       "today_cart_adds": 6,
       "today_smart_orders": 10,
-      "total_searches": 508,
+      "total_searches": 511,
       "total_cart_adds": 889,
       "total_days_used": 17,
       "total_smart_orders": 4279,
@@ -613,27 +613,17 @@
           "desk_name": "elçin",
           "local_ip": "192.168.1.50",
           "app_version": "1.9.33",
-          "last_seen_at": "2026-12-24 14:34:32",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-24 14:36:45",
+          "last_action": "Depo Sorgu: HUPPEX FLY 30 KAPSÜL",
           "today_date": "2026-12-24",
-          "today_searches": 17,
+          "today_searches": 20,
           "today_cart_adds": 6,
           "today_smart_orders": 10,
-          "total_searches": 152,
+          "total_searches": 155,
           "total_cart_adds": 90,
           "total_smart_orders": 2051,
           "total_days_used": 16,
           "recent_actions": [
-            {
-              "t": "2026-12-24 13:45:51",
-              "type": "search",
-              "detail": "Depo Sorgu: XEPLION 100 MG 1 ML 1 ENJ."
-            },
-            {
-              "t": "2026-12-24 13:46:03",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-24 13:54:46",
               "type": "critical_stock",
@@ -698,6 +688,16 @@
               "t": "2026-12-24 14:34:32",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-24 14:34:36",
+              "type": "search",
+              "detail": "Depo Sorgu: BETASERC 16 MG 30 TB."
+            },
+            {
+              "t": "2026-12-24 14:34:37",
+              "type": "search",
+              "detail": "Depo Sorgu: HUPPEX FLY 30 KAPSÜL"
             }
           ],
           "health": {}
