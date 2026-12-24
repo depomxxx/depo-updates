@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 13:58:45",
+  "updated_at": "2026-12-24 13:58:58",
   "count": 7,
   "items": [
     {
@@ -1123,20 +1123,20 @@
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
       "gln_no": "8680001000000",
-      "otomasyon": "HAVAN",
+      "otomasyon": "TRIA",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "5834-FAC9-B71F",
-      "last_pc_name": "DESKTOP-OTHNDUE",
+      "hwid": "B446-9737-94C4",
+      "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.32",
-      "last_seen_at": "2026-12-24 13:58:11",
-      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-24 13:58:58",
+      "last_action": "[DESKTOP-5PFFU5S] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-24",
-      "today_searches": 21,
+      "today_searches": 22,
       "today_cart_adds": 16,
       "today_smart_orders": 28,
-      "total_searches": 2164,
+      "total_searches": 2165,
       "total_cart_adds": 3211,
       "total_smart_orders": 36119,
       "total_days_used": 44,
@@ -1433,7 +1433,7 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.32",
-          "last_seen_at": "2026-12-24 13:57:27",
+          "last_seen_at": "2026-12-24 13:58:58",
           "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-24",
           "today_searches": 2,
@@ -1716,22 +1716,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.113",
           "app_version": "1.9.32",
-          "last_seen_at": "2026-12-24 13:57:33",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-24 13:58:25",
+          "last_action": "Depo Sorgu: DETRUSITOL SR 4 MG 28 CAP.",
           "today_date": "2026-12-24",
-          "today_searches": 11,
+          "today_searches": 12,
           "today_cart_adds": 9,
           "today_smart_orders": 3,
-          "total_searches": 359,
+          "total_searches": 360,
           "total_cart_adds": 364,
           "total_smart_orders": 373,
           "total_days_used": 44,
           "recent_actions": [
-            {
-              "t": "2026-12-24 10:44:21",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-24 10:44:28",
               "type": "search",
@@ -1801,6 +1796,11 @@
               "t": "2026-12-24 13:57:33",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-24 13:57:40",
+              "type": "search",
+              "detail": "Depo Sorgu: DETRUSITOL SR 4 MG 28 CAP."
             }
           ],
           "health": {}
