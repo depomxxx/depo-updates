@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 11:45:53",
+  "updated_at": "2026-12-24 11:46:07",
   "count": 7,
   "items": [
     {
@@ -1130,13 +1130,13 @@
       "hwid": "D719-CEB2-1542",
       "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.31",
-      "last_seen_at": "2026-12-24 11:45:09",
-      "last_action": "[DESKTOP-M530BBB] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-24 11:46:07",
+      "last_action": "[DESKTOP-M530BBB] Depo Fiyat Sorgulama",
       "today_date": "2026-12-24",
-      "today_searches": 6,
+      "today_searches": 7,
       "today_cart_adds": 3,
       "today_smart_orders": 1,
-      "total_searches": 2149,
+      "total_searches": 2150,
       "total_cart_adds": 3198,
       "total_smart_orders": 36092,
       "total_days_used": 44,
@@ -1433,7 +1433,7 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-24 11:45:07",
+          "last_seen_at": "2026-12-24 11:45:12",
           "last_action": "Depo Sorgu: CITRAFLEET %0.01+3.5+10.97",
           "today_date": "2026-12-24",
           "today_searches": 2,
@@ -1716,22 +1716,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.113",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-24 11:45:09",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-24 11:46:07",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-24",
-          "today_searches": 4,
+          "today_searches": 5,
           "today_cart_adds": 3,
           "today_smart_orders": 1,
-          "total_searches": 352,
+          "total_searches": 353,
           "total_cart_adds": 358,
           "total_smart_orders": 371,
           "total_days_used": 44,
           "recent_actions": [
-            {
-              "t": "2026-12-23 15:37:03",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-23 15:37:10",
               "type": "search",
@@ -1801,6 +1796,11 @@
               "t": "2026-12-24 10:44:35",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-24 11:46:07",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
