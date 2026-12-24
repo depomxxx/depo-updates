@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 13:03:09",
+  "updated_at": "2026-12-24 13:03:25",
   "count": 7,
   "items": [
     {
@@ -577,16 +577,16 @@
       "hwid": "F602-A07E-E462",
       "last_pc_name": "elçin",
       "app_version": "1.9.31",
-      "last_seen_at": "2026-12-24 13:03:06",
-      "last_action": "[elçin] Canlı MF Taraması",
+      "last_seen_at": "2026-12-24 13:03:25",
+      "last_action": "[elçin] Depo Sorgu: SERUMEX 10ML KULAK DAMLASI BUŞON YUMUŞ",
       "today_date": "2026-12-24",
-      "today_searches": 0,
+      "today_searches": 4,
       "today_cart_adds": 0,
-      "today_smart_orders": 2,
-      "total_searches": 491,
+      "today_smart_orders": 5,
+      "total_searches": 495,
       "total_cart_adds": 883,
       "total_days_used": 17,
-      "total_smart_orders": 4271,
+      "total_smart_orders": 4274,
       "pc_count": 6,
       "devices": {
         "2781-74E7-11C9": {
@@ -613,52 +613,17 @@
           "desk_name": "elçin",
           "local_ip": "192.168.1.50",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-24 13:03:06",
-          "last_action": "Canlı MF Taraması",
+          "last_seen_at": "2026-12-24 13:03:25",
+          "last_action": "Depo Sorgu: SERUMEX 10ML KULAK DAMLASI BUŞON YUMUŞ",
           "today_date": "2026-12-24",
-          "today_searches": 0,
+          "today_searches": 4,
           "today_cart_adds": 0,
-          "today_smart_orders": 2,
-          "total_searches": 135,
+          "today_smart_orders": 5,
+          "total_searches": 139,
           "total_cart_adds": 84,
-          "total_smart_orders": 2043,
+          "total_smart_orders": 2046,
           "total_days_used": 16,
           "recent_actions": [
-            {
-              "t": "2026-12-17 14:59:34",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-17 14:59:38",
-              "type": "search",
-              "detail": "Depo Sorgu: PRAVACHOL 20 MG 20 TB."
-            },
-            {
-              "t": "2026-12-17 14:59:52",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-17 15:05:49",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-17 15:05:53",
-              "type": "search",
-              "detail": "Depo Sorgu: NILFOLAX 30 SOFT JEL CAP."
-            },
-            {
-              "t": "2026-12-18 14:03:19",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-18 14:03:19",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-18 14:04:18",
               "type": "mf_resolve",
@@ -698,6 +663,41 @@
               "t": "2026-12-24 13:02:51",
               "type": "mf_resolve",
               "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-24 13:03:08",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-24 13:03:09",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-24 13:03:09",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-24 13:03:17",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-24 13:03:23",
+              "type": "search",
+              "detail": "Depo Sorgu: SERUMEX 10ML KULAK DAMLASI BUŞON YUMUŞ"
+            },
+            {
+              "t": "2026-12-24 13:03:23",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-24 13:03:25",
+              "type": "search",
+              "detail": "Depo Sorgu: SERUMEX 10ML KULAK DAMLASI BUŞON YUMUŞ"
             }
           ],
           "health": {}
