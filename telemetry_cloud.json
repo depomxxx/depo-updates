@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 16:19:53",
+  "updated_at": "2026-12-24 16:17:30",
   "count": 7,
   "items": [
     {
@@ -1130,15 +1130,15 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.33",
-      "last_seen_at": "2026-12-24 16:16:47",
-      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-24 16:17:30",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-24",
-      "today_searches": 36,
+      "today_searches": 39,
       "today_cart_adds": 32,
-      "today_smart_orders": 80,
-      "total_searches": 2179,
+      "today_smart_orders": 83,
+      "total_searches": 2182,
       "total_cart_adds": 3227,
-      "total_smart_orders": 36171,
+      "total_smart_orders": 36174,
       "total_days_used": 44,
       "pc_count": 10,
       "devices": {
@@ -1243,47 +1243,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.33",
-          "last_seen_at": "2026-12-24 16:16:47",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-24 16:17:30",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-24",
-          "today_searches": 12,
+          "today_searches": 15,
           "today_cart_adds": 15,
-          "today_smart_orders": 74,
-          "total_searches": 1245,
+          "today_smart_orders": 77,
+          "total_searches": 1248,
           "total_cart_adds": 1588,
-          "total_smart_orders": 2124,
+          "total_smart_orders": 2127,
           "total_days_used": 41,
           "recent_actions": [
-            {
-              "t": "2026-12-24 15:47:55",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-24 15:48:05",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (14 Ürün)"
-            },
-            {
-              "t": "2026-12-24 15:49:10",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-24 15:49:12",
-              "type": "search",
-              "detail": "Depo Sorgu: IPRALEV 20/50 MCG 200 DOZ INH."
-            },
-            {
-              "t": "2026-12-24 15:49:38",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-24 15:49:47",
-              "type": "cart",
-              "detail": "Toplu Sepet (SELCUK): 16 Kalem"
-            },
             {
               "t": "2026-12-24 15:49:50",
               "type": "cart",
@@ -1328,6 +1298,36 @@
               "t": "2026-12-24 16:16:47",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-24 16:16:47",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (HAVAN • 69 Kalem)"
+            },
+            {
+              "t": "2026-12-24 16:16:47",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-24 16:16:51",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (7 Ürün)"
+            },
+            {
+              "t": "2026-12-24 16:16:53",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-24 16:16:56",
+              "type": "search",
+              "detail": "Depo Sorgu: ZESPIRA 5 MG 28 TB."
+            },
+            {
+              "t": "2026-12-24 16:17:30",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
