@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 17:25:47",
+  "updated_at": "2026-12-24 17:26:02",
   "count": 7,
   "items": [
     {
@@ -1123,20 +1123,20 @@
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
       "gln_no": "8680001000000",
-      "otomasyon": "HAVAN",
+      "otomasyon": "TRIA",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "5834-FAC9-B71F",
-      "last_pc_name": "DESKTOP-OTHNDUE",
+      "hwid": "B446-9737-94C4",
+      "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.33",
-      "last_seen_at": "2026-12-24 17:25:47",
-      "last_action": "[DESKTOP-OTHNDUE] Canlı MF Sorgulama (3 Ürün)",
+      "last_seen_at": "2026-12-24 17:26:02",
+      "last_action": "[DESKTOP-5PFFU5S] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-24",
-      "today_searches": 41,
+      "today_searches": 42,
       "today_cart_adds": 35,
       "today_smart_orders": 101,
-      "total_searches": 2184,
+      "total_searches": 2185,
       "total_cart_adds": 3230,
       "total_smart_orders": 36192,
       "total_days_used": 44,
@@ -1433,7 +1433,7 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.33",
-          "last_seen_at": "2026-12-24 17:25:12",
+          "last_seen_at": "2026-12-24 17:26:02",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-24",
           "today_searches": 12,
@@ -1716,22 +1716,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.113",
           "app_version": "1.9.33",
-          "last_seen_at": "2026-12-24 17:25:28",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-24 17:25:44",
+          "last_action": "Depo Sorgu: INOFOLIC COMBİ HP MİYO-İNOSİTOL, D-KİR",
           "today_date": "2026-12-24",
-          "today_searches": 13,
+          "today_searches": 14,
           "today_cart_adds": 9,
           "today_smart_orders": 4,
-          "total_searches": 361,
+          "total_searches": 362,
           "total_cart_adds": 364,
           "total_smart_orders": 374,
           "total_days_used": 44,
           "recent_actions": [
-            {
-              "t": "2026-12-24 11:46:07",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-24 11:46:14",
               "type": "search",
@@ -1801,6 +1796,11 @@
               "t": "2026-12-24 17:25:28",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-24 17:25:41",
+              "type": "search",
+              "detail": "Depo Sorgu: INOFOLIC COMBİ HP MİYO-İNOSİTOL, D-KİR"
             }
           ],
           "health": {}
