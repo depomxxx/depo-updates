@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 14:33:02",
+  "updated_at": "2026-12-24 14:33:34",
   "count": 7,
   "items": [
     {
@@ -1123,20 +1123,20 @@
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
       "gln_no": "8680001000000",
-      "otomasyon": "HAVAN",
+      "otomasyon": "TRIA",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "5834-FAC9-B71F",
-      "last_pc_name": "DESKTOP-OTHNDUE",
+      "hwid": "D719-CEB2-1542",
+      "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.33",
-      "last_seen_at": "2026-12-24 14:33:02",
-      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-24 14:33:34",
+      "last_action": "[DESKTOP-M530BBB] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-24",
-      "today_searches": 23,
+      "today_searches": 24,
       "today_cart_adds": 16,
       "today_smart_orders": 31,
-      "total_searches": 2166,
+      "total_searches": 2167,
       "total_cart_adds": 3211,
       "total_smart_orders": 36122,
       "total_days_used": 44,
@@ -1433,22 +1433,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.33",
-          "last_seen_at": "2026-12-24 14:32:36",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-24 14:33:18",
+          "last_action": "Depo Sorgu: GENOBAZ 10MG 50 TABLET",
           "today_date": "2026-12-24",
-          "today_searches": 3,
+          "today_searches": 4,
           "today_cart_adds": 0,
           "today_smart_orders": 2,
-          "total_searches": 203,
+          "total_searches": 204,
           "total_cart_adds": 799,
           "total_smart_orders": 513,
           "total_days_used": 31,
           "recent_actions": [
-            {
-              "t": "2026-12-23 11:35:22",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-23 11:35:29",
               "type": "search",
@@ -1518,6 +1513,11 @@
               "t": "2026-12-24 14:32:36",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-24 14:32:47",
+              "type": "search",
+              "detail": "Depo Sorgu: GENOBAZ 10MG 50 TABLET"
             }
           ],
           "health": {}
@@ -1716,7 +1716,7 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.113",
           "app_version": "1.9.33",
-          "last_seen_at": "2026-12-24 14:32:03",
+          "last_seen_at": "2026-12-24 14:33:34",
           "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-24",
           "today_searches": 12,
