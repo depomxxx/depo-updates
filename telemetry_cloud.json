@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 16:16:38",
+  "updated_at": "2026-12-24 16:16:47",
   "count": 7,
   "items": [
     {
@@ -1123,22 +1123,22 @@
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
       "gln_no": "8680001000000",
-      "otomasyon": "TRIA",
+      "otomasyon": "HAVAN",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.33",
-      "last_seen_at": "2026-12-24 16:16:38",
-      "last_action": "[DESKTOP-M530BBB] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-24 16:16:47",
+      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-24",
       "today_searches": 36,
       "today_cart_adds": 32,
-      "today_smart_orders": 79,
+      "today_smart_orders": 80,
       "total_searches": 2179,
       "total_cart_adds": 3227,
-      "total_smart_orders": 36170,
+      "total_smart_orders": 36171,
       "total_days_used": 44,
       "pc_count": 10,
       "devices": {
@@ -1243,22 +1243,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.33",
-          "last_seen_at": "2026-12-24 16:16:05",
-          "last_action": "Canlı MF Sorgulama (2 Ürün)",
+          "last_seen_at": "2026-12-24 16:16:47",
+          "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-24",
           "today_searches": 12,
           "today_cart_adds": 15,
-          "today_smart_orders": 73,
+          "today_smart_orders": 74,
           "total_searches": 1245,
           "total_cart_adds": 1588,
-          "total_smart_orders": 2123,
+          "total_smart_orders": 2124,
           "total_days_used": 41,
           "recent_actions": [
-            {
-              "t": "2026-12-24 15:47:54",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (30 Ürün)"
-            },
             {
               "t": "2026-12-24 15:47:55",
               "type": "mf_resolve",
@@ -1328,6 +1323,11 @@
               "t": "2026-12-24 15:52:37",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (2 Ürün)"
+            },
+            {
+              "t": "2026-12-24 16:16:47",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ],
           "health": {}
