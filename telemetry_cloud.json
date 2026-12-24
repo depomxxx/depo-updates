@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 14:49:42",
+  "updated_at": "2026-12-24 14:49:59",
   "count": 7,
   "items": [
     {
@@ -1123,21 +1123,21 @@
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
       "gln_no": "8680001000000",
-      "otomasyon": "HAVAN",
+      "otomasyon": "TRIA",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "5834-FAC9-B71F",
-      "last_pc_name": "DESKTOP-OTHNDUE",
+      "hwid": "B446-9737-94C4",
+      "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.33",
-      "last_seen_at": "2026-12-24 14:49:42",
-      "last_action": "[DESKTOP-OTHNDUE] Canlı MF Sorgulama (1 Ürün)",
+      "last_seen_at": "2026-12-24 14:49:59",
+      "last_action": "[DESKTOP-5PFFU5S] Depo Fiyat Sorgulama",
       "today_date": "2026-12-24",
-      "today_searches": 30,
-      "today_cart_adds": 19,
+      "today_searches": 31,
+      "today_cart_adds": 20,
       "today_smart_orders": 37,
-      "total_searches": 2173,
-      "total_cart_adds": 3214,
+      "total_searches": 2174,
+      "total_cart_adds": 3215,
       "total_smart_orders": 36128,
       "total_days_used": 44,
       "pc_count": 10,
@@ -1433,27 +1433,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.33",
-          "last_seen_at": "2026-12-24 14:49:33",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-24 14:49:59",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-24",
-          "today_searches": 10,
-          "today_cart_adds": 3,
+          "today_searches": 11,
+          "today_cart_adds": 4,
           "today_smart_orders": 2,
-          "total_searches": 210,
-          "total_cart_adds": 802,
+          "total_searches": 211,
+          "total_cart_adds": 803,
           "total_smart_orders": 513,
           "total_days_used": 31,
           "recent_actions": [
-            {
-              "t": "2026-12-24 09:59:02",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-24 09:59:09",
-              "type": "search",
-              "detail": "Depo Sorgu: CITRAFLEET %0.01+3.5+10.97"
-            },
             {
               "t": "2026-12-24 13:55:32",
               "type": "critical_stock",
@@ -1518,6 +1508,16 @@
               "t": "2026-12-24 14:49:33",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-24 14:49:35",
+              "type": "cart",
+              "detail": "Sepete Ekle (NEVZAT): FLEXO 1 GR 1 AMP. x3"
+            },
+            {
+              "t": "2026-12-24 14:49:59",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
@@ -1716,7 +1716,7 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.113",
           "app_version": "1.9.33",
-          "last_seen_at": "2026-12-24 14:48:45",
+          "last_seen_at": "2026-12-24 14:49:55",
           "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-24",
           "today_searches": 12,
