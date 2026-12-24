@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 14:11:15",
+  "updated_at": "2026-12-24 14:11:17",
   "count": 7,
   "items": [
     {
@@ -1123,22 +1123,22 @@
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
       "gln_no": "8680001000000",
-      "otomasyon": "TRIA",
+      "otomasyon": "HAVAN",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.33",
-      "last_seen_at": "2026-12-24 14:11:15",
-      "last_action": "[DESKTOP-5PFFU5S] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-24 14:11:17",
+      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-24",
       "today_searches": 22,
       "today_cart_adds": 16,
-      "today_smart_orders": 29,
+      "today_smart_orders": 30,
       "total_searches": 2165,
       "total_cart_adds": 3211,
-      "total_smart_orders": 36120,
+      "total_smart_orders": 36121,
       "total_days_used": 44,
       "pc_count": 10,
       "devices": {
@@ -1242,23 +1242,18 @@
           "pc_name": "DESKTOP-OTHNDUE",
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
-          "app_version": "1.9.32",
-          "last_seen_at": "2026-12-24 14:10:58",
+          "app_version": "1.9.33",
+          "last_seen_at": "2026-12-24 14:11:17",
           "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-24",
           "today_searches": 8,
           "today_cart_adds": 7,
-          "today_smart_orders": 24,
+          "today_smart_orders": 25,
           "total_searches": 1241,
           "total_cart_adds": 1580,
-          "total_smart_orders": 2074,
+          "total_smart_orders": 2075,
           "total_days_used": 41,
           "recent_actions": [
-            {
-              "t": "2026-12-24 12:37:45",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (HAVAN • 33 Kalem)"
-            },
             {
               "t": "2026-12-24 12:37:45",
               "type": "mf_resolve",
@@ -1326,6 +1321,11 @@
             },
             {
               "t": "2026-12-24 13:55:14",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-24 14:11:14",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
             }
