@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 09:43:42",
+  "updated_at": "2026-12-24 09:43:58",
   "count": 7,
   "items": [
     {
@@ -1130,13 +1130,13 @@
       "hwid": "D719-CEB2-1542",
       "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.31",
-      "last_seen_at": "2026-12-24 09:43:42",
-      "last_action": "[DESKTOP-M530BBB] Eczatrend Katılım: NOTUSS FORT 22.5 MG 100 ML SRP x15",
+      "last_seen_at": "2026-12-24 09:43:58",
+      "last_action": "[DESKTOP-M530BBB] Depo Fiyat Sorgulama",
       "today_date": "2026-12-24",
-      "today_searches": 0,
+      "today_searches": 1,
       "today_cart_adds": 1,
       "today_smart_orders": 1,
-      "total_searches": 2143,
+      "total_searches": 2144,
       "total_cart_adds": 3196,
       "total_smart_orders": 36092,
       "total_days_used": 44,
@@ -1716,22 +1716,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.113",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-24 09:43:42",
-          "last_action": "Eczatrend Katılım: NOTUSS FORT 22.5 MG 100 ML SRP x15",
+          "last_seen_at": "2026-12-24 09:43:58",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-24",
-          "today_searches": 0,
+          "today_searches": 1,
           "today_cart_adds": 1,
           "today_smart_orders": 1,
-          "total_searches": 348,
+          "total_searches": 349,
           "total_cart_adds": 356,
           "total_smart_orders": 371,
           "total_days_used": 44,
           "recent_actions": [
-            {
-              "t": "2026-12-23 14:16:02",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-23 14:16:05",
               "type": "search",
@@ -1801,6 +1796,11 @@
               "t": "2026-12-24 09:43:04",
               "type": "cart",
               "detail": "Eczatrend Katılım: NOTUSS FORT 22.5 MG 100 ML SRP x15"
+            },
+            {
+              "t": "2026-12-24 09:43:58",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
