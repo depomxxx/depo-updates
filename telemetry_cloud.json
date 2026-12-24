@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 14:48:43",
+  "updated_at": "2026-12-24 14:49:01",
   "count": 7,
   "items": [
     {
@@ -1127,16 +1127,16 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "B446-9737-94C4",
+      "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.33",
-      "last_seen_at": "2026-12-24 14:48:43",
-      "last_action": "[DESKTOP-M530BBB] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-24 14:49:01",
+      "last_action": "[DESKTOP-5PFFU5S] Depo Fiyat Sorgulama",
       "today_date": "2026-12-24",
-      "today_searches": 26,
+      "today_searches": 27,
       "today_cart_adds": 18,
       "today_smart_orders": 37,
-      "total_searches": 2169,
+      "total_searches": 2170,
       "total_cart_adds": 3213,
       "total_smart_orders": 36128,
       "total_days_used": 44,
@@ -1433,22 +1433,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.33",
-          "last_seen_at": "2026-12-24 14:48:43",
-          "last_action": "Sepete Ekle (NEVZAT): TANTUM VERD.DUO FORTE GARGAR x2",
+          "last_seen_at": "2026-12-24 14:49:01",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-24",
-          "today_searches": 6,
+          "today_searches": 7,
           "today_cart_adds": 2,
           "today_smart_orders": 2,
-          "total_searches": 206,
+          "total_searches": 207,
           "total_cart_adds": 801,
           "total_smart_orders": 513,
           "total_days_used": 31,
           "recent_actions": [
-            {
-              "t": "2026-12-23 14:13:16",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-23 14:14:02",
               "type": "cart",
@@ -1518,6 +1513,11 @@
               "t": "2026-12-24 14:48:36",
               "type": "cart",
               "detail": "Sepete Ekle (NEVZAT): TANTUM VERD.DUO FORTE GARGAR x2"
+            },
+            {
+              "t": "2026-12-24 14:49:01",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
@@ -1716,7 +1716,7 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.113",
           "app_version": "1.9.33",
-          "last_seen_at": "2026-12-24 14:48:43",
+          "last_seen_at": "2026-12-24 14:48:45",
           "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-24",
           "today_searches": 12,
