@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 13:55:25",
+  "updated_at": "2026-12-24 13:55:49",
   "count": 7,
   "items": [
     {
@@ -1130,15 +1130,15 @@
       "hwid": "D719-CEB2-1542",
       "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.32",
-      "last_seen_at": "2026-12-24 13:55:25",
-      "last_action": "[DESKTOP-M530BBB] Depo Fiyat Sorgulama",
+      "last_seen_at": "2026-12-24 13:55:49",
+      "last_action": "[DESKTOP-M530BBB] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-24",
-      "today_searches": 19,
-      "today_cart_adds": 14,
-      "today_smart_orders": 27,
-      "total_searches": 2162,
-      "total_cart_adds": 3209,
-      "total_smart_orders": 36118,
+      "today_searches": 20,
+      "today_cart_adds": 16,
+      "today_smart_orders": 28,
+      "total_searches": 2163,
+      "total_cart_adds": 3211,
+      "total_smart_orders": 36119,
       "total_days_used": 44,
       "pc_count": 10,
       "devices": {
@@ -1433,22 +1433,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.32",
-          "last_seen_at": "2026-12-24 13:55:24",
-          "last_action": "Depo Sorgu: CITRAFLEET %0.01+3.5+10.97",
+          "last_seen_at": "2026-12-24 13:55:33",
+          "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-24",
           "today_searches": 2,
           "today_cart_adds": 0,
-          "today_smart_orders": 0,
+          "today_smart_orders": 1,
           "total_searches": 202,
           "total_cart_adds": 799,
-          "total_smart_orders": 511,
+          "total_smart_orders": 512,
           "total_days_used": 31,
           "recent_actions": [
-            {
-              "t": "2026-12-23 11:33:25",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (35 Ürün)"
-            },
             {
               "t": "2026-12-23 11:33:25",
               "type": "mf_resolve",
@@ -1518,6 +1513,11 @@
               "t": "2026-12-24 09:59:09",
               "type": "search",
               "detail": "Depo Sorgu: CITRAFLEET %0.01+3.5+10.97"
+            },
+            {
+              "t": "2026-12-24 13:55:32",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ],
           "health": {}
@@ -1716,27 +1716,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.113",
           "app_version": "1.9.32",
-          "last_seen_at": "2026-12-24 13:55:25",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-24 13:55:49",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-24",
-          "today_searches": 9,
-          "today_cart_adds": 7,
+          "today_searches": 10,
+          "today_cart_adds": 9,
           "today_smart_orders": 3,
-          "total_searches": 357,
-          "total_cart_adds": 362,
+          "total_searches": 358,
+          "total_cart_adds": 364,
           "total_smart_orders": 373,
           "total_days_used": 44,
           "recent_actions": [
-            {
-              "t": "2026-12-24 09:43:04",
-              "type": "cart",
-              "detail": "Eczatrend Katılım: NOTUSS FORT 22.5 MG 100 ML SRP x15"
-            },
-            {
-              "t": "2026-12-24 09:43:58",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-24 09:44:06",
               "type": "search",
@@ -1801,6 +1791,16 @@
               "t": "2026-12-24 13:55:25",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-24 13:55:34",
+              "type": "search",
+              "detail": "Depo Sorgu: DICETEL 100 MG 40 FTB"
+            },
+            {
+              "t": "2026-12-24 13:55:43",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
