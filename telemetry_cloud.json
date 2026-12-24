@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 12:34:22",
+  "updated_at": "2026-12-24 12:34:48",
   "count": 7,
   "items": [
     {
@@ -1130,14 +1130,14 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.31",
-      "last_seen_at": "2026-12-24 12:33:42",
-      "last_action": "[DESKTOP-OTHNDUE] Depo Sorgu: DICETEL 50 MG 80 FTB.",
+      "last_seen_at": "2026-12-24 12:34:48",
+      "last_action": "[DESKTOP-OTHNDUE] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-24",
       "today_searches": 14,
-      "today_cart_adds": 7,
+      "today_cart_adds": 8,
       "today_smart_orders": 10,
       "total_searches": 2157,
-      "total_cart_adds": 3202,
+      "total_cart_adds": 3203,
       "total_smart_orders": 36101,
       "total_days_used": 44,
       "pc_count": 10,
@@ -1243,22 +1243,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-24 12:33:42",
-          "last_action": "Depo Sorgu: DICETEL 50 MG 80 FTB.",
+          "last_seen_at": "2026-12-24 12:34:48",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-24",
           "today_searches": 6,
-          "today_cart_adds": 2,
+          "today_cart_adds": 3,
           "today_smart_orders": 9,
           "total_searches": 1239,
-          "total_cart_adds": 1575,
+          "total_cart_adds": 1576,
           "total_smart_orders": 2059,
           "total_days_used": 41,
           "recent_actions": [
-            {
-              "t": "2026-12-24 12:28:21",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-12-24 12:28:31",
               "type": "critical_stock",
@@ -1328,6 +1323,11 @@
               "t": "2026-12-24 12:30:41",
               "type": "search",
               "detail": "Depo Sorgu: DICETEL 50 MG 80 FTB."
+            },
+            {
+              "t": "2026-12-24 12:34:48",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
