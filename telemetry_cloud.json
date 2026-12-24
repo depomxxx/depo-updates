@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 12:37:24",
+  "updated_at": "2026-12-24 12:37:45",
   "count": 7,
   "items": [
     {
@@ -1123,22 +1123,22 @@
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
       "gln_no": "8680001000000",
-      "otomasyon": "TRIA",
+      "otomasyon": "HAVAN",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.31",
-      "last_seen_at": "2026-12-24 12:36:43",
-      "last_action": "[DESKTOP-5PFFU5S] Depo Sorgu: CITRAFLEET %0.01+3.5+10.97",
+      "last_seen_at": "2026-12-24 12:37:45",
+      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-24",
       "today_searches": 16,
-      "today_cart_adds": 10,
-      "today_smart_orders": 10,
+      "today_cart_adds": 11,
+      "today_smart_orders": 11,
       "total_searches": 2159,
-      "total_cart_adds": 3205,
-      "total_smart_orders": 36101,
+      "total_cart_adds": 3206,
+      "total_smart_orders": 36102,
       "total_days_used": 44,
       "pc_count": 10,
       "devices": {
@@ -1243,27 +1243,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-24 12:36:15",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-24 12:37:45",
+          "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-24",
           "today_searches": 8,
-          "today_cart_adds": 5,
-          "today_smart_orders": 9,
+          "today_cart_adds": 6,
+          "today_smart_orders": 10,
           "total_searches": 1241,
-          "total_cart_adds": 1578,
-          "total_smart_orders": 2059,
+          "total_cart_adds": 1579,
+          "total_smart_orders": 2060,
           "total_days_used": 41,
           "recent_actions": [
-            {
-              "t": "2026-12-24 12:28:48",
-              "type": "search",
-              "detail": "Depo Sorgu: PANTACTIVE 40 MG 28 TB."
-            },
-            {
-              "t": "2026-12-24 12:29:08",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-24 12:29:08",
               "type": "cart",
@@ -1328,6 +1318,16 @@
               "t": "2026-12-24 12:36:15",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-24 12:36:16",
+              "type": "cart",
+              "detail": "Toplu Sepet (SELCUK): 1 Kalem"
+            },
+            {
+              "t": "2026-12-24 12:37:45",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ],
           "health": {}
