@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 16:35:03",
+  "updated_at": "2026-12-24 16:32:45",
   "count": 7,
   "items": [
     {
@@ -1123,22 +1123,22 @@
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
       "gln_no": "8680001000000",
-      "otomasyon": "TRIA",
+      "otomasyon": "HAVAN",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.33",
-      "last_seen_at": "2026-12-24 16:31:46",
-      "last_action": "[DESKTOP-M530BBB] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-24 16:32:45",
+      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-24",
       "today_searches": 40,
       "today_cart_adds": 35,
-      "today_smart_orders": 94,
+      "today_smart_orders": 98,
       "total_searches": 2183,
       "total_cart_adds": 3230,
-      "total_smart_orders": 36185,
+      "total_smart_orders": 36189,
       "total_days_used": 44,
       "pc_count": 10,
       "devices": {
@@ -1243,37 +1243,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.33",
-          "last_seen_at": "2026-12-24 16:31:03",
+          "last_seen_at": "2026-12-24 16:32:45",
           "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-24",
           "today_searches": 16,
           "today_cart_adds": 18,
-          "today_smart_orders": 88,
+          "today_smart_orders": 92,
           "total_searches": 1249,
           "total_cart_adds": 1591,
-          "total_smart_orders": 2138,
+          "total_smart_orders": 2142,
           "total_days_used": 41,
           "recent_actions": [
-            {
-              "t": "2026-12-24 16:17:32",
-              "type": "search",
-              "detail": "Depo Sorgu: FERAMAT 100 MG 30 CAP."
-            },
-            {
-              "t": "2026-12-24 16:19:15",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-24 16:19:16",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (HAVAN • 70 Kalem)"
-            },
-            {
-              "t": "2026-12-24 16:19:16",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-24 16:19:36",
               "type": "mf_resolve",
@@ -1326,6 +1306,26 @@
             },
             {
               "t": "2026-12-24 16:31:03",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-24 16:31:03",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (HAVAN • 66 Kalem)"
+            },
+            {
+              "t": "2026-12-24 16:31:03",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-24 16:31:09",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (4 Ürün)"
+            },
+            {
+              "t": "2026-12-24 16:32:45",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
             }
