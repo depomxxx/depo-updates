@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 14:51:13",
+  "updated_at": "2026-12-24 14:51:45",
   "count": 7,
   "items": [
     {
@@ -1123,21 +1123,21 @@
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
       "gln_no": "8680001000000",
-      "otomasyon": "HAVAN",
+      "otomasyon": "TRIA",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "5834-FAC9-B71F",
-      "last_pc_name": "DESKTOP-OTHNDUE",
+      "hwid": "D719-CEB2-1542",
+      "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.33",
-      "last_seen_at": "2026-12-24 14:51:13",
-      "last_action": "[DESKTOP-OTHNDUE] Canlı MF Sorgulama (1 Ürün)",
+      "last_seen_at": "2026-12-24 14:51:45",
+      "last_action": "[DESKTOP-M530BBB] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-24",
       "today_searches": 32,
-      "today_cart_adds": 21,
+      "today_cart_adds": 24,
       "today_smart_orders": 37,
       "total_searches": 2175,
-      "total_cart_adds": 3216,
+      "total_cart_adds": 3219,
       "total_smart_orders": 36128,
       "total_days_used": 44,
       "pc_count": 10,
@@ -1433,27 +1433,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.33",
-          "last_seen_at": "2026-12-24 14:50:21",
+          "last_seen_at": "2026-12-24 14:51:38",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-24",
           "today_searches": 12,
-          "today_cart_adds": 5,
+          "today_cart_adds": 8,
           "today_smart_orders": 2,
           "total_searches": 212,
-          "total_cart_adds": 804,
+          "total_cart_adds": 807,
           "total_smart_orders": 513,
           "total_days_used": 31,
           "recent_actions": [
-            {
-              "t": "2026-12-24 14:32:36",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-24 14:32:47",
-              "type": "search",
-              "detail": "Depo Sorgu: GENOBAZ 10MG 50 TABLET"
-            },
             {
               "t": "2026-12-24 14:48:19",
               "type": "search",
@@ -1516,6 +1506,16 @@
             },
             {
               "t": "2026-12-24 14:50:21",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-24 14:50:23",
+              "type": "cart",
+              "detail": "Sepete Ekle (NEVZAT): THERMO SULIDIN x3"
+            },
+            {
+              "t": "2026-12-24 14:50:29",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
@@ -1716,7 +1716,7 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.113",
           "app_version": "1.9.33",
-          "last_seen_at": "2026-12-24 14:50:18",
+          "last_seen_at": "2026-12-24 14:51:45",
           "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-24",
           "today_searches": 12,
