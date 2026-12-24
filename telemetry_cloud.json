@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 17:30:15",
+  "updated_at": "2026-12-24 17:30:18",
   "count": 7,
   "items": [
     {
@@ -1123,21 +1123,21 @@
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
       "gln_no": "8680001000000",
-      "otomasyon": "HAVAN",
+      "otomasyon": "TRIA",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "5834-FAC9-B71F",
-      "last_pc_name": "DESKTOP-OTHNDUE",
+      "hwid": "D719-CEB2-1542",
+      "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.33",
-      "last_seen_at": "2026-12-24 17:30:15",
-      "last_action": "[DESKTOP-OTHNDUE] Canlı MF Sorgulama (3 Ürün)",
+      "last_seen_at": "2026-12-24 17:30:18",
+      "last_action": "[DESKTOP-M530BBB] Eczatrend Katılım: ATOR FİLM TABLET 10 mg 30 tabl x5",
       "today_date": "2026-12-24",
       "today_searches": 42,
-      "today_cart_adds": 35,
+      "today_cart_adds": 36,
       "today_smart_orders": 102,
       "total_searches": 2185,
-      "total_cart_adds": 3230,
+      "total_cart_adds": 3231,
       "total_smart_orders": 36193,
       "total_days_used": 44,
       "pc_count": 10,
@@ -1433,7 +1433,7 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.33",
-          "last_seen_at": "2026-12-24 17:29:12",
+          "last_seen_at": "2026-12-24 17:30:12",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-24",
           "today_searches": 12,
@@ -1716,22 +1716,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.113",
           "app_version": "1.9.33",
-          "last_seen_at": "2026-12-24 17:29:34",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-24 17:30:18",
+          "last_action": "Eczatrend Katılım: ATOR FİLM TABLET 10 mg 30 tabl x5",
           "today_date": "2026-12-24",
           "today_searches": 14,
-          "today_cart_adds": 9,
+          "today_cart_adds": 10,
           "today_smart_orders": 5,
           "total_searches": 362,
-          "total_cart_adds": 364,
+          "total_cart_adds": 365,
           "total_smart_orders": 375,
           "total_days_used": 44,
           "recent_actions": [
-            {
-              "t": "2026-12-24 11:47:22",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-24 13:51:26",
               "type": "critical_stock",
@@ -1801,6 +1796,11 @@
               "t": "2026-12-24 17:29:34",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-24 17:30:18",
+              "type": "cart",
+              "detail": "Eczatrend Katılım: ATOR FİLM TABLET 10 mg 30 tabl x5"
             }
           ],
           "health": {}
