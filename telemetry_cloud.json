@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 14:02:00",
+  "updated_at": "2026-12-24 14:02:32",
   "count": 7,
   "items": [
     {
@@ -2356,16 +2356,16 @@
       "hwid": "4F8E-903D-4844",
       "last_pc_name": "DESKTOP-T4EAUS3",
       "app_version": "1.9.32",
-      "last_seen_at": "2026-12-24 14:03:38",
+      "last_seen_at": "2026-12-24 14:04:21",
       "last_action": "[DESKTOP-T4EAUS3] Canlı MF Sorgulama (29 Ürün)",
       "today_date": "2026-12-24",
       "today_searches": 0,
       "today_cart_adds": 8,
-      "today_smart_orders": 9,
+      "today_smart_orders": 11,
       "total_searches": 307,
       "total_cart_adds": 998,
       "total_days_used": 23,
-      "total_smart_orders": 822,
+      "total_smart_orders": 824,
       "pc_count": 3,
       "devices": {
         "9985-0025-3852": {
@@ -2448,7 +2448,7 @@
           "desk_name": "DESKTOP-T4EAUS3",
           "local_ip": "192.168.1.44",
           "app_version": "1.9.32",
-          "last_seen_at": "2026-12-24 14:03:38",
+          "last_seen_at": "2026-12-24 14:04:21",
           "last_action": "Canlı MF Sorgulama (29 Ürün)",
           "today_date": "2026-12-24",
           "today_searches": 0,
@@ -2543,27 +2543,17 @@
           "desk_name": "Cicobey",
           "local_ip": "192.168.1.49",
           "app_version": "1.5.9",
-          "last_seen_at": "2026-12-24 14:01:10",
-          "last_action": "Canlı MF Sorgulama (30 Ürün)",
+          "last_seen_at": "2026-12-24 14:02:32",
+          "last_action": "Canlı MF Sorgulama (7 Ürün)",
           "today_date": "2026-12-24",
           "today_searches": 0,
           "today_cart_adds": 0,
-          "today_smart_orders": 3,
+          "today_smart_orders": 5,
           "total_searches": 70,
           "total_cart_adds": 118,
-          "total_smart_orders": 198,
+          "total_smart_orders": 200,
           "total_days_used": 23,
           "recent_actions": [
-            {
-              "t": "2026-11-26 16:17:54",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (29 Ürün)"
-            },
-            {
-              "t": "2026-11-26 16:18:03",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-11-26 16:18:08",
               "type": "search",
@@ -2628,6 +2618,16 @@
               "t": "2026-12-24 14:01:10",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (30 Ürün)"
+            },
+            {
+              "t": "2026-12-24 14:01:11",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-24 14:01:11",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (7 Ürün)"
             }
           ],
           "health": {
