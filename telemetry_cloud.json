@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 12:31:44",
+  "updated_at": "2026-12-24 12:29:29",
   "count": 7,
   "items": [
     {
@@ -1127,18 +1127,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.31",
-      "last_seen_at": "2026-12-24 12:29:08",
-      "last_action": "[DESKTOP-5PFFU5S] Depo Sorgu: CITRAFLEET %0.01+3.5+10.97",
+      "last_seen_at": "2026-12-24 12:29:29",
+      "last_action": "[DESKTOP-OTHNDUE] Canlı MF Sorgulama (2 Ürün)",
       "today_date": "2026-12-24",
       "today_searches": 10,
-      "today_cart_adds": 6,
-      "today_smart_orders": 7,
+      "today_cart_adds": 7,
+      "today_smart_orders": 10,
       "total_searches": 2153,
-      "total_cart_adds": 3201,
-      "total_smart_orders": 36098,
+      "total_cart_adds": 3202,
+      "total_smart_orders": 36101,
       "total_days_used": 44,
       "pc_count": 10,
       "devices": {
@@ -1243,37 +1243,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-24 12:29:08",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-24 12:29:29",
+          "last_action": "Canlı MF Sorgulama (2 Ürün)",
           "today_date": "2026-12-24",
           "today_searches": 2,
-          "today_cart_adds": 1,
-          "today_smart_orders": 6,
+          "today_cart_adds": 2,
+          "today_smart_orders": 9,
           "total_searches": 1235,
-          "total_cart_adds": 1574,
-          "total_smart_orders": 2056,
+          "total_cart_adds": 1575,
+          "total_smart_orders": 2059,
           "total_days_used": 41,
           "recent_actions": [
-            {
-              "t": "2026-12-23 16:58:11",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-23 16:58:11",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (HAVAN • 72 Kalem)"
-            },
-            {
-              "t": "2026-12-23 16:58:11",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-23 16:58:30",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-23 16:58:44",
               "type": "search",
@@ -1328,6 +1308,26 @@
               "t": "2026-12-24 12:29:08",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-24 12:29:08",
+              "type": "cart",
+              "detail": "Sepete Ekle (SELCUK): PANTACTIVE 40 MG 28 TB. x5"
+            },
+            {
+              "t": "2026-12-24 12:29:23",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (30 Ürün)"
+            },
+            {
+              "t": "2026-12-24 12:29:24",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-24 12:29:29",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (2 Ürün)"
             }
           ],
           "health": {}
