@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 17:25:21",
+  "updated_at": "2026-12-24 17:25:28",
   "count": 7,
   "items": [
     {
@@ -1130,13 +1130,13 @@
       "hwid": "D719-CEB2-1542",
       "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.33",
-      "last_seen_at": "2026-12-24 17:24:46",
-      "last_action": "[DESKTOP-M530BBB] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-24 17:25:28",
+      "last_action": "[DESKTOP-M530BBB] Depo Fiyat Sorgulama",
       "today_date": "2026-12-24",
-      "today_searches": 40,
+      "today_searches": 41,
       "today_cart_adds": 35,
       "today_smart_orders": 101,
-      "total_searches": 2183,
+      "total_searches": 2184,
       "total_cart_adds": 3230,
       "total_smart_orders": 36192,
       "total_days_used": 44,
@@ -1433,7 +1433,7 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.33",
-          "last_seen_at": "2026-12-24 17:24:31",
+          "last_seen_at": "2026-12-24 17:25:12",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-24",
           "today_searches": 12,
@@ -1716,22 +1716,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.113",
           "app_version": "1.9.33",
-          "last_seen_at": "2026-12-24 17:24:46",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-24 17:25:28",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-24",
-          "today_searches": 12,
+          "today_searches": 13,
           "today_cart_adds": 9,
           "today_smart_orders": 4,
-          "total_searches": 360,
+          "total_searches": 361,
           "total_cart_adds": 364,
           "total_smart_orders": 374,
           "total_days_used": 44,
           "recent_actions": [
-            {
-              "t": "2026-12-24 10:44:35",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-24 11:46:07",
               "type": "search",
@@ -1801,6 +1796,11 @@
               "t": "2026-12-24 14:11:57",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-24 17:25:28",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
