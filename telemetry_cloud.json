@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 13:55:08",
+  "updated_at": "2026-12-24 13:52:37",
   "count": 7,
   "items": [
     {
@@ -1123,20 +1123,20 @@
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
       "gln_no": "8680001000000",
-      "otomasyon": "HAVAN",
+      "otomasyon": "TRIA",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "5834-FAC9-B71F",
-      "last_pc_name": "DESKTOP-OTHNDUE",
+      "hwid": "B446-9737-94C4",
+      "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.31",
-      "last_seen_at": "2026-12-24 13:52:04",
-      "last_action": "[DESKTOP-OTHNDUE] Canlı MF Sorgulama (3 Ürün)",
+      "last_seen_at": "2026-12-24 13:52:37",
+      "last_action": "[DESKTOP-5PFFU5S] Depo Sorgu: CITRAFLEET %0.01+3.5+10.97",
       "today_date": "2026-12-24",
-      "today_searches": 17,
+      "today_searches": 18,
       "today_cart_adds": 12,
       "today_smart_orders": 25,
-      "total_searches": 2160,
+      "total_searches": 2161,
       "total_cart_adds": 3207,
       "total_smart_orders": 36116,
       "total_days_used": 44,
@@ -1433,7 +1433,7 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-24 13:51:12",
+          "last_seen_at": "2026-12-24 13:52:37",
           "last_action": "Depo Sorgu: CITRAFLEET %0.01+3.5+10.97",
           "today_date": "2026-12-24",
           "today_searches": 2,
@@ -1716,22 +1716,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.113",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-24 13:52:01",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-24 13:52:27",
+          "last_action": "Depo Sorgu: REGAPEN 150 MG 56 CAP. **",
           "today_date": "2026-12-24",
-          "today_searches": 7,
+          "today_searches": 8,
           "today_cart_adds": 5,
           "today_smart_orders": 2,
-          "total_searches": 355,
+          "total_searches": 356,
           "total_cart_adds": 360,
           "total_smart_orders": 372,
           "total_days_used": 44,
           "recent_actions": [
-            {
-              "t": "2026-12-23 16:11:49",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-23 17:44:45",
               "type": "cart",
@@ -1801,6 +1796,11 @@
               "t": "2026-12-24 13:52:01",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-24 13:52:08",
+              "type": "search",
+              "detail": "Depo Sorgu: REGAPEN 150 MG 56 CAP. **"
             }
           ],
           "health": {}
