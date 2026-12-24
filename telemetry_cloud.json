@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 18:04:49",
+  "updated_at": "2026-12-24 18:05:11",
   "count": 7,
   "items": [
     {
@@ -1123,22 +1123,22 @@
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
       "gln_no": "8680001000000",
-      "otomasyon": "TRIA",
+      "otomasyon": "HAVAN",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.33",
-      "last_seen_at": "2026-12-24 18:04:13",
-      "last_action": "[DESKTOP-M530BBB] Eczatrend Katılım: APRANAX FORT 550 MG 20 FTB. x10",
+      "last_seen_at": "2026-12-24 18:05:11",
+      "last_action": "[DESKTOP-OTHNDUE] Canlı MF Sorgulama (4 Ürün)",
       "today_date": "2026-12-24",
       "today_searches": 44,
       "today_cart_adds": 48,
-      "today_smart_orders": 109,
+      "today_smart_orders": 112,
       "total_searches": 2187,
       "total_cart_adds": 3243,
-      "total_smart_orders": 36200,
+      "total_smart_orders": 36203,
       "total_days_used": 44,
       "pc_count": 10,
       "devices": {
@@ -1243,32 +1243,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.33",
-          "last_seen_at": "2026-12-24 18:03:45",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-24 18:05:11",
+          "last_action": "Canlı MF Sorgulama (4 Ürün)",
           "today_date": "2026-12-24",
           "today_searches": 18,
           "today_cart_adds": 27,
-          "today_smart_orders": 102,
+          "today_smart_orders": 105,
           "total_searches": 1251,
           "total_cart_adds": 1600,
-          "total_smart_orders": 2152,
+          "total_smart_orders": 2155,
           "total_days_used": 41,
           "recent_actions": [
-            {
-              "t": "2026-12-24 16:32:47",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (3 Ürün)"
-            },
-            {
-              "t": "2026-12-24 18:02:25",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-24 18:02:26",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (HAVAN • 72 Kalem)"
-            },
             {
               "t": "2026-12-24 18:02:26",
               "type": "mf_resolve",
@@ -1328,6 +1313,21 @@
               "t": "2026-12-24 18:03:45",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-24 18:03:46",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (HAVAN • 72 Kalem)"
+            },
+            {
+              "t": "2026-12-24 18:03:46",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-24 18:03:51",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (4 Ürün)"
             }
           ],
           "health": {}
