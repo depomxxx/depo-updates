@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 14:48:09",
+  "updated_at": "2026-12-24 14:48:34",
   "count": 7,
   "items": [
     {
@@ -1127,17 +1127,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "5834-FAC9-B71F",
-      "last_pc_name": "DESKTOP-OTHNDUE",
+      "hwid": "B446-9737-94C4",
+      "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.33",
-      "last_seen_at": "2026-12-24 14:48:11",
-      "last_action": "[DESKTOP-OTHNDUE] Canlı MF Sorgulama (1 Ürün)",
+      "last_seen_at": "2026-12-24 14:48:34",
+      "last_action": "[DESKTOP-5PFFU5S] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-24",
-      "today_searches": 24,
-      "today_cart_adds": 16,
+      "today_searches": 26,
+      "today_cart_adds": 17,
       "today_smart_orders": 37,
-      "total_searches": 2167,
-      "total_cart_adds": 3211,
+      "total_searches": 2169,
+      "total_cart_adds": 3212,
       "total_smart_orders": 36128,
       "total_days_used": 44,
       "pc_count": 10,
@@ -1433,32 +1433,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.33",
-          "last_seen_at": "2026-12-24 14:48:09",
-          "last_action": "Depo Sorgu: GENOBAZ 10MG 50 TABLET",
+          "last_seen_at": "2026-12-24 14:48:34",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-24",
-          "today_searches": 4,
-          "today_cart_adds": 0,
+          "today_searches": 6,
+          "today_cart_adds": 1,
           "today_smart_orders": 2,
-          "total_searches": 204,
-          "total_cart_adds": 799,
+          "total_searches": 206,
+          "total_cart_adds": 800,
           "total_smart_orders": 513,
           "total_days_used": 31,
           "recent_actions": [
-            {
-              "t": "2026-12-23 11:35:29",
-              "type": "search",
-              "detail": "Depo Sorgu: HYONAT %0.15 TEK DOZ 20 FLK."
-            },
-            {
-              "t": "2026-12-23 14:12:17",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-23 14:13:10",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-23 14:13:10",
               "type": "cart",
@@ -1518,6 +1503,21 @@
               "t": "2026-12-24 14:32:47",
               "type": "search",
               "detail": "Depo Sorgu: GENOBAZ 10MG 50 TABLET"
+            },
+            {
+              "t": "2026-12-24 14:48:19",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-24 14:48:26",
+              "type": "search",
+              "detail": "Depo Sorgu: TANTUM VERDE DUO FORTE GARG."
+            },
+            {
+              "t": "2026-12-24 14:48:34",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
