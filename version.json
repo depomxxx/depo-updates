@@ -1,11 +1,11 @@
 {
-  "version": "1.9.32",
+  "version": "1.9.33",
   "app_name": "Farma Radar",
-  "release_date": "2026-12-24 13:54:14",
+  "release_date": "2026-12-24 14:10:45",
   "mandatory": true,
-  "download_url": "https://raw.githubusercontent.com/depomxxx/depo-updates/main/update_v1.9.32.zip?t=1798109655",
+  "download_url": "https://raw.githubusercontent.com/depomxxx/depo-updates/main/update_v1.9.33.zip?t=1798110646",
   "sha256": "",
-  "package_sha256": "1c4e989da9fb7d2fd3927c2e0fc0e11d61cfa0978490a85ebab016f51cef65ea",
-  "size_kb": 1102.8,
-  "changelog": "- YENİ MODÜL — Akıllı Depo İade & MF Zarar Merkezi (İlk Aşama: Botanik EOS Canlı, TRIA/TEBEOS/Havan EOS için Hazırlanıyor):\n  * Üst menü dengesi ve mevcut sekme boyutları korunarak kompakt 'İade' sekmesi eklendi\n  * Ürünün hangi depodan, hangi fatura ve Anamal+MF şartıyla alındığını canlı (alt-saniye hızında, %100 salt-okunur) analiz eder\n  * MF Bozma Zararı Hesabı: Örn. 10+10 alınıp 5 kutusu satılan üründe depo 10 MF kesip 5 anamal ödediğinde oluşan net zararı (₺ ve %) ve kalan kutuların yükselen birim maliyetini anında gösterir\n  * Satır içi fatura seçici (daha az zararlı alternatif depo/fatura önerisi), 4 hesap modu (Önce MF Kesilir / Orantılı Net / Özel Anamal+MF / % Kesinti) ve Hızlı MF Simülatörü eklendi\n  * Depo Bazlı İade Listesi: Ürünleri ecza deposuna göre otomatik gruplar; yazdırma iade fişi, Türkçe Excel (CSV), metin kopyalama ve kayıtlı iade geçmişi sunar"
+  "package_sha256": "a4ec34298f5532cc9cd77d24b1b5e22c0a2f6933a994d3013f069a3cecd9246b",
+  "size_kb": 1113.3,
+  "changelog": "v1.9.33 - Akıllı İade Kriter Oluşturucu, Kısmi Miad Uyarı Sistemi ve Rapor Çıktısı (Botanik Pilot): 1) Lot bazlı yakın miad analizi (ITS Karekod + OTC MiadTakip): raftaki toplam stokun yalnızca 1 veya birkaç kutusu yakın miadlı olan ürünleri otomatik tespit eden Kısmi Miad Uyarı Sistemi, üst uyarı bandı, satır bazlı lot dökümü ve tek tık 'Miad:N' adet butonu eklendi. 2) Dinamik İade Kriter Oluşturucu: 6 hazır profil (Akıllı Öneri, Yakın Miad, Yavaş/Fazla Stok, Sıfır Zarar, MF Riskli, Tümü), stok hızı (ay karşılığı), satılmayan gün, yakın miad ufku (3/6/9/12 ay), MF zarar politikası, VE/VEYA kural mantığı, akıllı iade adet stratejisi, kalıcı özel profil kaydetme/silme ve tek tıkla toplu listeye ekleme eklendi. 3) Çıktı & Raporlama: A4 yazdırılabilir Kriter Analiz & İade Öneri Raporu, Yakın Miad & Kısmi Lot Raporu, geliştirilmiş Depo Bazlı İade Fişi ve stok hızı/miad lotu/kriter nedenlerini içeren Türkçe Excel (CSV) çıktısı eklendi."
 }
