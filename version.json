@@ -1,11 +1,11 @@
 {
-  "version": "1.9.31",
+  "version": "1.9.32",
   "app_name": "Farma Radar",
-  "release_date": "2026-12-22 16:52:20",
+  "release_date": "2026-12-24 13:54:14",
   "mandatory": true,
-  "download_url": "https://raw.githubusercontent.com/depomxxx/depo-updates/main/update_v1.9.31.zip?t=1797947542",
+  "download_url": "https://raw.githubusercontent.com/depomxxx/depo-updates/main/update_v1.9.32.zip?t=1798109655",
   "sha256": "",
-  "package_sha256": "f5a2987eaaaa16d61f02221da739bffec3ffe347d9420b6467404f2e53e0fd0f",
-  "size_kb": 1072.5,
-  "changelog": "- Kurulum Sihirbazı: Havan EOS (MS SQL, Port 6588 / EOS12) tam kurulum desteği, yerel klasör algılama, tek tıkla ağda otomatik keşif (eczane adı & GLN otomatik doldurma) ve canlı bağlantı testi eklendi\n- TEBEOS Eşitlemesi (Tam Standart): Gerçek KDV dahil fatura net birim maliyeti (MF & KKİ düşülmüş, iade faturaları hariç), Depo Sorgu son alış özeti, Kritik Stok & Akıllı Sipariş gerçek maliyet, Atıl Stok gerçek kategori (İlaç/OTC/Medikal) + fatura maliyeti ve stok.stok_karekod_raf üzerinden canlı Yakın Miad (SKT) Radarı eklendi\n- Havan EOS, Botanik ve TRIA Uyumluluk İyileştirmeleri: Havan EOS Atıl Stok & SKT Radarında kategori filtresi (drug/ilac) düzeltildi ve ping(host=...) uyumu eklendi; Botanik ve TRIA için GLN ile otomatik eczane kimliği okuma, TEBEOS & Havan için Ayarlar'dan tek tıkla katalog senkronizasyonu eklendi"
+  "package_sha256": "1c4e989da9fb7d2fd3927c2e0fc0e11d61cfa0978490a85ebab016f51cef65ea",
+  "size_kb": 1102.8,
+  "changelog": "- YENİ MODÜL — Akıllı Depo İade & MF Zarar Merkezi (İlk Aşama: Botanik EOS Canlı, TRIA/TEBEOS/Havan EOS için Hazırlanıyor):\n  * Üst menü dengesi ve mevcut sekme boyutları korunarak kompakt 'İade' sekmesi eklendi\n  * Ürünün hangi depodan, hangi fatura ve Anamal+MF şartıyla alındığını canlı (alt-saniye hızında, %100 salt-okunur) analiz eder\n  * MF Bozma Zararı Hesabı: Örn. 10+10 alınıp 5 kutusu satılan üründe depo 10 MF kesip 5 anamal ödediğinde oluşan net zararı (₺ ve %) ve kalan kutuların yükselen birim maliyetini anında gösterir\n  * Satır içi fatura seçici (daha az zararlı alternatif depo/fatura önerisi), 4 hesap modu (Önce MF Kesilir / Orantılı Net / Özel Anamal+MF / % Kesinti) ve Hızlı MF Simülatörü eklendi\n  * Depo Bazlı İade Listesi: Ürünleri ecza deposuna göre otomatik gruplar; yazdırma iade fişi, Türkçe Excel (CSV), metin kopyalama ve kayıtlı iade geçmişi sunar"
 }
