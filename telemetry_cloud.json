@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 18:03:26",
+  "updated_at": "2026-12-24 18:03:45",
   "count": 7,
   "items": [
     {
@@ -1130,15 +1130,15 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.33",
-      "last_seen_at": "2026-12-24 18:03:26",
-      "last_action": "[DESKTOP-OTHNDUE] Toplu Sepet (ISKOOP): 1 Kalem",
+      "last_seen_at": "2026-12-24 18:03:45",
+      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-24",
       "today_searches": 44,
-      "today_cart_adds": 44,
-      "today_smart_orders": 108,
+      "today_cart_adds": 48,
+      "today_smart_orders": 109,
       "total_searches": 2187,
-      "total_cart_adds": 3239,
-      "total_smart_orders": 36199,
+      "total_cart_adds": 3243,
+      "total_smart_orders": 36200,
       "total_days_used": 44,
       "pc_count": 10,
       "devices": {
@@ -1243,27 +1243,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.33",
-          "last_seen_at": "2026-12-24 18:03:26",
-          "last_action": "Toplu Sepet (ISKOOP): 1 Kalem",
+          "last_seen_at": "2026-12-24 18:03:45",
+          "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-24",
           "today_searches": 18,
-          "today_cart_adds": 23,
-          "today_smart_orders": 101,
+          "today_cart_adds": 27,
+          "today_smart_orders": 102,
           "total_searches": 1251,
-          "total_cart_adds": 1596,
-          "total_smart_orders": 2151,
+          "total_cart_adds": 1600,
+          "total_smart_orders": 2152,
           "total_days_used": 41,
           "recent_actions": [
-            {
-              "t": "2026-12-24 16:32:45",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (HAVAN • 66 Kalem)"
-            },
-            {
-              "t": "2026-12-24 16:32:45",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-24 16:32:47",
               "type": "mf_resolve",
@@ -1328,6 +1318,16 @@
               "t": "2026-12-24 18:03:26",
               "type": "cart",
               "detail": "Toplu Sepet (ISKOOP): 1 Kalem"
+            },
+            {
+              "t": "2026-12-24 18:03:28",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-24 18:03:45",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ],
           "health": {}
