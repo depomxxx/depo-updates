@@ -1123,7 +1123,7 @@
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
       "gln_no": "8680001000000",
-      "otomasyon": "TRIA",
+      "otomasyon": "HAVAN",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
@@ -1133,12 +1133,12 @@
       "last_seen_at": "2026-12-24 12:29:08",
       "last_action": "[DESKTOP-5PFFU5S] Depo Sorgu: CITRAFLEET %0.01+3.5+10.97",
       "today_date": "2026-12-24",
-      "today_searches": 8,
-      "today_cart_adds": 5,
-      "today_smart_orders": 4,
-      "total_searches": 2151,
-      "total_cart_adds": 3200,
-      "total_smart_orders": 36095,
+      "today_searches": 10,
+      "today_cart_adds": 6,
+      "today_smart_orders": 7,
+      "total_searches": 2153,
+      "total_cart_adds": 3201,
+      "total_smart_orders": 36098,
       "total_days_used": 44,
       "pc_count": 10,
       "devices": {
@@ -1243,42 +1243,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-24 12:28:31",
-          "last_action": "Günün Çıkışları Yenileme (HAVAN • 32 Kalem)",
+          "last_seen_at": "2026-12-24 12:29:08",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-24",
-          "today_searches": 0,
-          "today_cart_adds": 0,
-          "today_smart_orders": 3,
-          "total_searches": 1233,
-          "total_cart_adds": 1573,
-          "total_smart_orders": 2053,
+          "today_searches": 2,
+          "today_cart_adds": 1,
+          "today_smart_orders": 6,
+          "total_searches": 1235,
+          "total_cart_adds": 1574,
+          "total_smart_orders": 2056,
           "total_days_used": 41,
           "recent_actions": [
-            {
-              "t": "2026-12-23 16:41:31",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (HAVAN • 69 Kalem)"
-            },
-            {
-              "t": "2026-12-23 16:41:31",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-23 16:41:32",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (3 Ürün)"
-            },
-            {
-              "t": "2026-12-23 16:41:35",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-23 16:41:43",
-              "type": "search",
-              "detail": "Depo Sorgu: MINION GUNLUK ILAC KUTUSU"
-            },
             {
               "t": "2026-12-23 16:58:11",
               "type": "critical_stock",
@@ -1328,6 +1303,31 @@
               "t": "2026-12-24 12:28:31",
               "type": "critical_stock",
               "detail": "Günün Çıkışları Yenileme (HAVAN • 32 Kalem)"
+            },
+            {
+              "t": "2026-12-24 12:28:31",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-24 12:28:31",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-24 12:28:35",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-24 12:28:48",
+              "type": "search",
+              "detail": "Depo Sorgu: PANTACTIVE 40 MG 28 TB."
+            },
+            {
+              "t": "2026-12-24 12:29:08",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
