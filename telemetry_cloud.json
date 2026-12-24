@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 12:40:26",
+  "updated_at": "2026-12-24 12:40:49",
   "count": 7,
   "items": [
     {
@@ -1123,22 +1123,22 @@
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
       "gln_no": "8680001000000",
-      "otomasyon": "TRIA",
+      "otomasyon": "HAVAN",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.31",
-      "last_seen_at": "2026-12-24 12:39:45",
-      "last_action": "[DESKTOP-M530BBB] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-24 12:40:49",
+      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları Yenileme (HAVAN • 33 Kalem)",
       "today_date": "2026-12-24",
       "today_searches": 16,
       "today_cart_adds": 12,
-      "today_smart_orders": 14,
+      "today_smart_orders": 16,
       "total_searches": 2159,
       "total_cart_adds": 3207,
-      "total_smart_orders": 36105,
+      "total_smart_orders": 36107,
       "total_days_used": 44,
       "pc_count": 10,
       "devices": {
@@ -1243,27 +1243,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-24 12:39:09",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-24 12:40:49",
+          "last_action": "Günün Çıkışları Yenileme (HAVAN • 33 Kalem)",
           "today_date": "2026-12-24",
           "today_searches": 8,
           "today_cart_adds": 7,
-          "today_smart_orders": 13,
+          "today_smart_orders": 15,
           "total_searches": 1241,
           "total_cart_adds": 1580,
-          "total_smart_orders": 2063,
+          "total_smart_orders": 2065,
           "total_days_used": 41,
           "recent_actions": [
-            {
-              "t": "2026-12-24 12:30:10",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-24 12:30:19",
-              "type": "search",
-              "detail": "Depo Sorgu: CORDARONE BT 200 MG 30 TB."
-            },
             {
               "t": "2026-12-24 12:30:38",
               "type": "search",
@@ -1328,6 +1318,16 @@
               "t": "2026-12-24 12:37:57",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-24 12:39:20",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-24 12:39:20",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (HAVAN • 33 Kalem)"
             }
           ],
           "health": {}
