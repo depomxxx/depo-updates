@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 14:31:30",
+  "updated_at": "2026-12-24 14:31:37",
   "count": 7,
   "items": [
     {
@@ -577,13 +577,13 @@
       "hwid": "F602-A07E-E462",
       "last_pc_name": "elçin",
       "app_version": "1.9.33",
-      "last_seen_at": "2026-12-24 14:31:15",
-      "last_action": "[elçin] Depo Sorgu: METOART CON 15 MG 0.37 ML 1 EN",
+      "last_seen_at": "2026-12-24 14:31:37",
+      "last_action": "[elçin] Depo Fiyat Sorgulama",
       "today_date": "2026-12-24",
-      "today_searches": 14,
+      "today_searches": 15,
       "today_cart_adds": 4,
       "today_smart_orders": 10,
-      "total_searches": 505,
+      "total_searches": 506,
       "total_cart_adds": 887,
       "total_days_used": 17,
       "total_smart_orders": 4279,
@@ -613,22 +613,17 @@
           "desk_name": "elçin",
           "local_ip": "192.168.1.50",
           "app_version": "1.9.33",
-          "last_seen_at": "2026-12-24 14:31:15",
-          "last_action": "Depo Sorgu: METOART CON 15 MG 0.37 ML 1 EN",
+          "last_seen_at": "2026-12-24 14:31:37",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-24",
-          "today_searches": 14,
+          "today_searches": 15,
           "today_cart_adds": 4,
           "today_smart_orders": 10,
-          "total_searches": 149,
+          "total_searches": 150,
           "total_cart_adds": 88,
           "total_smart_orders": 2051,
           "total_days_used": 16,
           "recent_actions": [
-            {
-              "t": "2026-12-24 13:29:07",
-              "type": "search",
-              "detail": "Depo Sorgu: EBAFIT 20 MG 20 FTB."
-            },
             {
               "t": "2026-12-24 13:37:58",
               "type": "search",
@@ -698,6 +693,11 @@
               "t": "2026-12-24 14:18:50",
               "type": "search",
               "detail": "Depo Sorgu: METOART CON 15 MG 0.37 ML 1 EN"
+            },
+            {
+              "t": "2026-12-24 14:31:37",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
