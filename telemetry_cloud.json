@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 15:48:43",
+  "updated_at": "2026-12-24 15:49:10",
   "count": 7,
   "items": [
     {
@@ -1123,22 +1123,22 @@
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
       "gln_no": "8680001000000",
-      "otomasyon": "TRIA",
+      "otomasyon": "HAVAN",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.33",
-      "last_seen_at": "2026-12-24 15:48:43",
-      "last_action": "[DESKTOP-5PFFU5S] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-24 15:49:10",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-24",
-      "today_searches": 34,
+      "today_searches": 35,
       "today_cart_adds": 24,
-      "today_smart_orders": 73,
-      "total_searches": 2177,
+      "today_smart_orders": 75,
+      "total_searches": 2178,
       "total_cart_adds": 3219,
-      "total_smart_orders": 36164,
+      "total_smart_orders": 36166,
       "total_days_used": 44,
       "pc_count": 10,
       "devices": {
@@ -1243,32 +1243,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.33",
-          "last_seen_at": "2026-12-24 15:47:54",
-          "last_action": "Canlı MF Sorgulama (30 Ürün)",
+          "last_seen_at": "2026-12-24 15:49:10",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-24",
-          "today_searches": 10,
+          "today_searches": 11,
           "today_cart_adds": 7,
-          "today_smart_orders": 67,
-          "total_searches": 1243,
+          "today_smart_orders": 69,
+          "total_searches": 1244,
           "total_cart_adds": 1580,
-          "total_smart_orders": 2117,
+          "total_smart_orders": 2119,
           "total_days_used": 41,
           "recent_actions": [
-            {
-              "t": "2026-12-24 15:12:17",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-24 15:12:17",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (HAVAN • 58 Kalem)"
-            },
-            {
-              "t": "2026-12-24 15:12:17",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (3 Ürün)"
-            },
             {
               "t": "2026-12-24 15:14:09",
               "type": "critical_stock",
@@ -1328,6 +1313,21 @@
               "t": "2026-12-24 15:47:54",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (30 Ürün)"
+            },
+            {
+              "t": "2026-12-24 15:47:55",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-24 15:48:05",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (14 Ürün)"
+            },
+            {
+              "t": "2026-12-24 15:49:10",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
