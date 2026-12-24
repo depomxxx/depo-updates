@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 14:49:59",
+  "updated_at": "2026-12-24 14:50:14",
   "count": 7,
   "items": [
     {
@@ -1127,16 +1127,16 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "D719-CEB2-1542",
+      "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.33",
-      "last_seen_at": "2026-12-24 14:49:59",
-      "last_action": "[DESKTOP-5PFFU5S] Depo Fiyat Sorgulama",
+      "last_seen_at": "2026-12-24 14:50:14",
+      "last_action": "[DESKTOP-M530BBB] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-24",
-      "today_searches": 31,
+      "today_searches": 32,
       "today_cart_adds": 20,
       "today_smart_orders": 37,
-      "total_searches": 2174,
+      "total_searches": 2175,
       "total_cart_adds": 3215,
       "total_smart_orders": 36128,
       "total_days_used": 44,
@@ -1433,22 +1433,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.33",
-          "last_seen_at": "2026-12-24 14:49:59",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-24 14:50:05",
+          "last_action": "Depo Sorgu: THERMO SULIDIN %1+0.025 50 GR",
           "today_date": "2026-12-24",
-          "today_searches": 11,
+          "today_searches": 12,
           "today_cart_adds": 4,
           "today_smart_orders": 2,
-          "total_searches": 211,
+          "total_searches": 212,
           "total_cart_adds": 803,
           "total_smart_orders": 513,
           "total_days_used": 31,
           "recent_actions": [
-            {
-              "t": "2026-12-24 13:55:32",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-12-24 14:11:11",
               "type": "critical_stock",
@@ -1518,6 +1513,11 @@
               "t": "2026-12-24 14:49:59",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-24 14:50:05",
+              "type": "search",
+              "detail": "Depo Sorgu: THERMO SULIDIN %1+0.025 50 GR"
             }
           ],
           "health": {}
@@ -1716,7 +1716,7 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.113",
           "app_version": "1.9.33",
-          "last_seen_at": "2026-12-24 14:49:55",
+          "last_seen_at": "2026-12-24 14:50:14",
           "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-24",
           "today_searches": 12,
