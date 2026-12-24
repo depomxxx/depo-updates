@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 12:31:21",
+  "updated_at": "2026-12-24 12:32:04",
   "count": 7,
   "items": [
     {
@@ -1123,20 +1123,20 @@
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
       "gln_no": "8680001000000",
-      "otomasyon": "TRIA",
+      "otomasyon": "HAVAN",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.31",
-      "last_seen_at": "2026-12-24 12:30:39",
-      "last_action": "[DESKTOP-5PFFU5S] Depo Sorgu: CITRAFLEET %0.01+3.5+10.97",
+      "last_seen_at": "2026-12-24 12:32:04",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Sorgu: DICETEL 50 MG 80 FTB.",
       "today_date": "2026-12-24",
-      "today_searches": 11,
+      "today_searches": 14,
       "today_cart_adds": 7,
       "today_smart_orders": 10,
-      "total_searches": 2154,
+      "total_searches": 2157,
       "total_cart_adds": 3202,
       "total_smart_orders": 36101,
       "total_days_used": 44,
@@ -1243,32 +1243,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-24 12:30:10",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-24 12:32:04",
+          "last_action": "Depo Sorgu: DICETEL 50 MG 80 FTB.",
           "today_date": "2026-12-24",
-          "today_searches": 3,
+          "today_searches": 6,
           "today_cart_adds": 2,
           "today_smart_orders": 9,
-          "total_searches": 1236,
+          "total_searches": 1239,
           "total_cart_adds": 1575,
           "total_smart_orders": 2059,
           "total_days_used": 41,
           "recent_actions": [
-            {
-              "t": "2026-12-23 16:58:50",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (30 Ürün)"
-            },
-            {
-              "t": "2026-12-23 16:58:50",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-23 16:59:06",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (17 Ürün)"
-            },
             {
               "t": "2026-12-24 12:28:21",
               "type": "critical_stock",
@@ -1328,6 +1313,21 @@
               "t": "2026-12-24 12:30:10",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-24 12:30:19",
+              "type": "search",
+              "detail": "Depo Sorgu: CORDARONE BT 200 MG 30 TB."
+            },
+            {
+              "t": "2026-12-24 12:30:38",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-24 12:30:41",
+              "type": "search",
+              "detail": "Depo Sorgu: DICETEL 50 MG 80 FTB."
             }
           ],
           "health": {}
