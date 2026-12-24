@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 10:43:47",
+  "updated_at": "2026-12-24 10:44:21",
   "count": 7,
   "items": [
     {
@@ -1130,13 +1130,13 @@
       "hwid": "D719-CEB2-1542",
       "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.31",
-      "last_seen_at": "2026-12-24 10:43:01",
-      "last_action": "[DESKTOP-M530BBB] Depo Sorgu: ILIADIN %0.05 10 ML SPR.",
+      "last_seen_at": "2026-12-24 10:44:21",
+      "last_action": "[DESKTOP-M530BBB] Depo Fiyat Sorgulama",
       "today_date": "2026-12-24",
-      "today_searches": 4,
+      "today_searches": 5,
       "today_cart_adds": 1,
       "today_smart_orders": 1,
-      "total_searches": 2147,
+      "total_searches": 2148,
       "total_cart_adds": 3196,
       "total_smart_orders": 36092,
       "total_days_used": 44,
@@ -1433,7 +1433,7 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-24 10:42:54",
+          "last_seen_at": "2026-12-24 10:44:12",
           "last_action": "Depo Sorgu: CITRAFLEET %0.01+3.5+10.97",
           "today_date": "2026-12-24",
           "today_searches": 2,
@@ -1716,22 +1716,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.113",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-24 10:43:01",
-          "last_action": "Depo Sorgu: ILIADIN %0.05 10 ML SPR.",
+          "last_seen_at": "2026-12-24 10:44:21",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-24",
-          "today_searches": 2,
+          "today_searches": 3,
           "today_cart_adds": 1,
           "today_smart_orders": 1,
-          "total_searches": 350,
+          "total_searches": 351,
           "total_cart_adds": 356,
           "total_smart_orders": 371,
           "total_days_used": 44,
           "recent_actions": [
-            {
-              "t": "2026-12-23 14:16:10",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (1 Ürün)"
-            },
             {
               "t": "2026-12-23 14:16:23",
               "type": "search",
@@ -1801,6 +1796,11 @@
               "t": "2026-12-24 09:44:06",
               "type": "search",
               "detail": "Depo Sorgu: ILIADIN %0.05 10 ML SPR."
+            },
+            {
+              "t": "2026-12-24 10:44:21",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
