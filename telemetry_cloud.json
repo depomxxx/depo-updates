@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 11:22:07",
+  "updated_at": "2026-12-25 11:22:09",
   "count": 7,
   "items": [
     {
@@ -1123,22 +1123,22 @@
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
       "gln_no": "8680001000000",
-      "otomasyon": "HAVAN",
+      "otomasyon": "TRIA",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "5834-FAC9-B71F",
-      "last_pc_name": "DESKTOP-OTHNDUE",
+      "hwid": "B446-9737-94C4",
+      "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.35",
-      "last_seen_at": "2026-12-25 11:22:07",
-      "last_action": "[DESKTOP-OTHNDUE] Canlı MF Taraması",
+      "last_seen_at": "2026-12-25 11:22:09",
+      "last_action": "[DESKTOP-5PFFU5S] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-25",
       "today_searches": 18,
       "today_cart_adds": 17,
-      "today_smart_orders": 85,
+      "today_smart_orders": 88,
       "total_searches": 2203,
       "total_cart_adds": 3260,
-      "total_smart_orders": 36236,
+      "total_smart_orders": 36237,
       "total_days_used": 45,
       "pc_count": 10,
       "devices": {
@@ -1338,27 +1338,17 @@
           "desk_name": "Eda-Bilgin",
           "local_ip": "192.168.1.122",
           "app_version": "1.9.35",
-          "last_seen_at": "2026-12-25 11:21:31",
-          "last_action": "Günün Çıkışları Yenileme (HAVAN • 20 Kalem)",
+          "last_seen_at": "2026-12-25 11:22:04",
+          "last_action": "Toplu Sipariş (HAVAN • 40 Kalem)",
           "today_date": "2026-12-25",
           "today_searches": 2,
           "today_cart_adds": 0,
-          "today_smart_orders": 52,
+          "today_smart_orders": 54,
           "total_searches": 90,
           "total_cart_adds": 64,
           "total_smart_orders": 135,
           "total_days_used": 20,
           "recent_actions": [
-            {
-              "t": "2026-12-25 11:20:10",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş Planlama"
-            },
-            {
-              "t": "2026-12-25 11:20:13",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş Planlama"
-            },
             {
               "t": "2026-12-25 11:20:13",
               "type": "smart_order",
@@ -1423,6 +1413,16 @@
               "t": "2026-12-25 11:21:31",
               "type": "critical_stock",
               "detail": "Günün Çıkışları Yenileme (HAVAN • 20 Kalem)"
+            },
+            {
+              "t": "2026-12-25 11:21:35",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş Planlama"
+            },
+            {
+              "t": "2026-12-25 11:21:35",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş (HAVAN • 40 Kalem)"
             }
           ],
           "health": {}
@@ -1433,22 +1433,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.35",
-          "last_seen_at": "2026-12-25 11:21:08",
+          "last_seen_at": "2026-12-25 11:22:09",
           "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-25",
           "today_searches": 10,
           "today_cart_adds": 10,
-          "today_smart_orders": 2,
+          "today_smart_orders": 3,
           "total_searches": 222,
           "total_cart_adds": 817,
-          "total_smart_orders": 515,
+          "total_smart_orders": 516,
           "total_days_used": 32,
           "recent_actions": [
-            {
-              "t": "2026-12-25 10:55:56",
-              "type": "search",
-              "detail": "Depo Sorgu: ARVELES 50 MG 2 ML 6 AMP"
-            },
             {
               "t": "2026-12-25 10:56:05",
               "type": "cart",
@@ -1516,6 +1511,11 @@
             },
             {
               "t": "2026-12-25 11:16:09",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-25 11:22:09",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
             }
@@ -1716,7 +1716,7 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.113",
           "app_version": "1.9.35",
-          "last_seen_at": "2026-12-25 11:21:33",
+          "last_seen_at": "2026-12-25 11:22:01",
           "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-25",
           "today_searches": 2,
