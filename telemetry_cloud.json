@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 11:32:13",
+  "updated_at": "2026-12-25 11:32:49",
   "count": 7,
   "items": [
     {
@@ -16,15 +16,15 @@
       "hwid": "E6B1-5698-273E",
       "last_pc_name": "DESKTOP-6KFO8IF",
       "app_version": "1.9.36",
-      "last_seen_at": "2026-12-25 11:31:41",
+      "last_seen_at": "2026-12-25 11:32:49",
       "last_action": "[DESKTOP-6KFO8IF] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-25",
       "today_searches": 4,
       "today_cart_adds": 7,
-      "today_smart_orders": 31,
+      "today_smart_orders": 32,
       "total_searches": 1432,
       "total_cart_adds": 1952,
-      "total_smart_orders": 3027,
+      "total_smart_orders": 3028,
       "total_days_used": 42,
       "pc_count": 3,
       "devices": {
@@ -34,22 +34,17 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.36",
-          "last_seen_at": "2026-12-25 11:31:41",
+          "last_seen_at": "2026-12-25 11:32:49",
           "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-25",
           "today_searches": 0,
           "today_cart_adds": 0,
-          "today_smart_orders": 11,
+          "today_smart_orders": 12,
           "total_searches": 44,
           "total_cart_adds": 159,
-          "total_smart_orders": 297,
+          "total_smart_orders": 298,
           "total_days_used": 22,
           "recent_actions": [
-            {
-              "t": "2026-12-23 10:40:03",
-              "type": "cart",
-              "detail": "Toplu Sepet (SELCUK): 1 Kalem"
-            },
             {
               "t": "2026-12-23 10:40:08",
               "type": "cart",
@@ -119,6 +114,11 @@
               "t": "2026-12-25 11:26:42",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-25 11:32:49",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ],
           "health": {}
@@ -129,7 +129,7 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.36",
-          "last_seen_at": "2026-12-25 11:31:13",
+          "last_seen_at": "2026-12-25 11:32:18",
           "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-25",
           "today_searches": 4,
