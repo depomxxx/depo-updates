@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 11:15:43",
+  "updated_at": "2026-12-25 11:16:00",
   "count": 7,
   "items": [
     {
@@ -8,24 +8,24 @@
       "pharmacist_name": "GAMZE ASLAN",
       "phone": "05344064108",
       "city": "SAMSUN/ATAKUM",
-      "gln_no": "8680001134861",
-      "otomasyon": "TRIA",
+      "gln_no": "8680001000000",
+      "otomasyon": "HAVAN",
       "plan": "PRO_YILLIK",
       "expires_at": "2027-10-24",
       "status": "AKTIF",
-      "hwid": "E4F7-229A-BABD",
-      "last_pc_name": "ChagriBeg",
-      "app_version": "1.9.33",
-      "last_seen_at": "2026-12-24 17:17:59",
-      "last_action": "Program Açık (Canlı)",
-      "today_date": "2026-12-24",
-      "today_searches": 0,
-      "today_cart_adds": 0,
-      "today_smart_orders": 0,
-      "total_searches": 1410,
-      "total_cart_adds": 1918,
-      "total_smart_orders": 2891,
-      "total_days_used": 40,
+      "hwid": "E6B1-5698-273E",
+      "last_pc_name": "DESKTOP-6KFO8IF",
+      "app_version": "1.9.31",
+      "last_seen_at": "2026-12-25 11:16:00",
+      "last_action": "[DESKTOP-OTHNDUE] Canlı MF Sorgulama (1 Ürün)",
+      "today_date": "2026-12-25",
+      "today_searches": 4,
+      "today_cart_adds": 7,
+      "today_smart_orders": 13,
+      "total_searches": 1432,
+      "total_cart_adds": 1952,
+      "total_smart_orders": 3009,
+      "total_days_used": 42,
       "pc_count": 3,
       "devices": {
         "E6B1-5698-273E": {
@@ -34,16 +34,16 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.31",
-          "last_seen_at": "2026-12-23 18:25:53",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
-          "today_date": "2026-12-23",
+          "last_seen_at": "2026-12-25 11:16:00",
+          "last_action": "Program Açık (Canlı)",
+          "today_date": "2026-12-25",
           "today_searches": 0,
-          "today_cart_adds": 19,
-          "today_smart_orders": 37,
+          "today_cart_adds": 0,
+          "today_smart_orders": 0,
           "total_searches": 44,
           "total_cart_adds": 159,
           "total_smart_orders": 286,
-          "total_days_used": 21,
+          "total_days_used": 22,
           "recent_actions": [
             {
               "t": "2026-12-23 10:39:12",
@@ -128,92 +128,92 @@
           "pc_name": "DESKTOP-OTHNDUE",
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
-          "app_version": "1.9.31",
-          "last_seen_at": "2026-12-23 18:25:32",
-          "last_action": "Canlı MF Sorgulama (17 Ürün)",
-          "today_date": "2026-12-23",
-          "today_searches": 24,
-          "today_cart_adds": 16,
-          "today_smart_orders": 61,
-          "total_searches": 1233,
-          "total_cart_adds": 1573,
-          "total_smart_orders": 2050,
-          "total_days_used": 40,
+          "app_version": "1.9.33",
+          "last_seen_at": "2026-12-25 11:15:13",
+          "last_action": "Canlı MF Sorgulama (1 Ürün)",
+          "today_date": "2026-12-25",
+          "today_searches": 4,
+          "today_cart_adds": 7,
+          "today_smart_orders": 13,
+          "total_searches": 1255,
+          "total_cart_adds": 1607,
+          "total_smart_orders": 2168,
+          "total_days_used": 42,
           "recent_actions": [
             {
-              "t": "2026-12-23 16:40:56",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (4 Ürün)"
-            },
-            {
-              "t": "2026-12-23 16:41:31",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-23 16:41:31",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (HAVAN • 69 Kalem)"
-            },
-            {
-              "t": "2026-12-23 16:41:31",
+              "t": "2026-12-25 09:46:33",
               "type": "mf_resolve",
               "detail": "Canlı MF Taraması"
             },
             {
-              "t": "2026-12-23 16:41:32",
+              "t": "2026-12-25 09:46:41",
               "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (3 Ürün)"
+              "detail": "Canlı MF Sorgulama (9 Ürün)"
             },
             {
-              "t": "2026-12-23 16:41:35",
+              "t": "2026-12-25 09:47:14",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
             },
             {
-              "t": "2026-12-23 16:41:43",
+              "t": "2026-12-25 09:47:17",
               "type": "search",
-              "detail": "Depo Sorgu: MINION GUNLUK ILAC KUTUSU"
+              "detail": "Depo Sorgu: FERAMAT 100 MG 30 CAP."
             },
             {
-              "t": "2026-12-23 16:58:11",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-23 16:58:11",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (HAVAN • 72 Kalem)"
-            },
-            {
-              "t": "2026-12-23 16:58:11",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-23 16:58:30",
+              "t": "2026-12-25 09:47:41",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
             },
             {
-              "t": "2026-12-23 16:58:44",
+              "t": "2026-12-25 09:47:48",
               "type": "search",
-              "detail": "Depo Sorgu: KLAMOKS BID 400 MG 100 ML SUSP"
+              "detail": "Depo Sorgu: PAROL 120 MG 150 ML SUSP."
             },
             {
-              "t": "2026-12-23 16:58:50",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (30 Ürün)"
+              "t": "2026-12-25 09:51:11",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             },
             {
-              "t": "2026-12-23 16:58:50",
+              "t": "2026-12-25 09:51:13",
+              "type": "cart",
+              "detail": "Toplu Sepet (SELCUK): 2 Kalem"
+            },
+            {
+              "t": "2026-12-25 09:51:15",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-25 09:54:03",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-25 09:54:03",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (HAVAN • 9 Kalem)"
+            },
+            {
+              "t": "2026-12-25 09:56:53",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-25 09:56:53",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (HAVAN • 10 Kalem)"
+            },
+            {
+              "t": "2026-12-25 09:56:53",
               "type": "mf_resolve",
               "detail": "Canlı MF Taraması"
             },
             {
-              "t": "2026-12-23 16:59:06",
+              "t": "2026-12-25 09:56:54",
               "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (17 Ürün)"
+              "detail": "Canlı MF Sorgulama (1 Ürün)"
             }
           ]
         },
