@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 16:46:46",
+  "updated_at": "2026-12-25 16:46:51",
   "count": 7,
   "items": [
     {
@@ -1130,15 +1130,15 @@
       "hwid": "3E26-ADC2-F167",
       "last_pc_name": "DESKTOP-EFDHAI4",
       "app_version": "1.9.36",
-      "last_seen_at": "2026-12-25 16:46:37",
+      "last_seen_at": "2026-12-25 16:46:54",
       "last_action": "[DESKTOP-EFDHAI4] Canlı MF Sorgulama (30 Ürün)",
       "today_date": "2026-12-25",
       "today_searches": 56,
       "today_cart_adds": 112,
-      "today_smart_orders": 75577,
+      "today_smart_orders": 75698,
       "total_searches": 2241,
       "total_cart_adds": 3355,
-      "total_smart_orders": 111724,
+      "total_smart_orders": 111845,
       "total_days_used": 45,
       "pc_count": 10,
       "devices": {
@@ -1338,7 +1338,7 @@
           "desk_name": "Eda-Bilgin",
           "local_ip": "192.168.1.122",
           "app_version": "1.9.36",
-          "last_seen_at": "2026-12-25 16:46:19",
+          "last_seen_at": "2026-12-25 16:46:51",
           "last_action": "Canlı MF Sorgulama (26 Ürün)",
           "today_date": "2026-12-25",
           "today_searches": 2,
@@ -1811,7 +1811,7 @@
           "desk_name": "DESKTOP-1N3LQF0",
           "local_ip": "192.168.1.123",
           "app_version": "1.9.36",
-          "last_seen_at": "2026-12-25 16:45:39",
+          "last_seen_at": "2026-12-25 16:46:38",
           "last_action": "Depo Sorgu: SANTADINE 6 MG 10 CAP.",
           "today_date": "2026-12-25",
           "today_searches": 4,
@@ -1975,73 +1975,18 @@
           "desk_name": "DESKTOP-EFDHAI4",
           "local_ip": "192.168.1.127",
           "app_version": "1.9.36",
-          "last_seen_at": "2026-12-25 16:46:37",
+          "last_seen_at": "2026-12-25 16:46:54",
           "last_action": "Canlı MF Sorgulama (30 Ürün)",
           "today_date": "2026-12-25",
           "today_searches": 0,
           "today_cart_adds": 0,
-          "today_smart_orders": 75361,
+          "today_smart_orders": 75482,
           "total_searches": 0,
           "total_cart_adds": 0,
-          "total_smart_orders": 107747,
+          "total_smart_orders": 107868,
           "total_days_used": 2,
           "recent_actions": [
             {
-              "t": "2026-12-25 16:46:30",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (30 Ürün)"
-            },
-            {
-              "t": "2026-12-25 16:46:31",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-25 16:46:31",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (30 Ürün)"
-            },
-            {
-              "t": "2026-12-25 16:46:32",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-25 16:46:32",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (30 Ürün)"
-            },
-            {
-              "t": "2026-12-25 16:46:33",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-25 16:46:33",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (30 Ürün)"
-            },
-            {
-              "t": "2026-12-25 16:46:34",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-25 16:46:34",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (30 Ürün)"
-            },
-            {
-              "t": "2026-12-25 16:46:35",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-25 16:46:35",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (30 Ürün)"
-            },
-            {
               "t": "2026-12-25 16:46:36",
               "type": "mf_resolve",
               "detail": "Canlı MF Taraması"
@@ -2058,6 +2003,61 @@
             },
             {
               "t": "2026-12-25 16:46:37",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (30 Ürün)"
+            },
+            {
+              "t": "2026-12-25 16:46:51",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (30 Ürün)"
+            },
+            {
+              "t": "2026-12-25 16:46:51",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-25 16:46:51",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş (HAVAN • 999 Kalem)"
+            },
+            {
+              "t": "2026-12-25 16:46:52",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-25 16:46:52",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (30 Ürün)"
+            },
+            {
+              "t": "2026-12-25 16:46:52",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (35 Ürün)"
+            },
+            {
+              "t": "2026-12-25 16:46:53",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-25 16:46:53",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (35 Ürün)"
+            },
+            {
+              "t": "2026-12-25 16:46:53",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (30 Ürün)"
+            },
+            {
+              "t": "2026-12-25 16:46:54",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-25 16:46:54",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (30 Ürün)"
             }
