@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 12:34:33",
+  "updated_at": "2026-12-25 12:34:38",
   "count": 7,
   "items": [
     {
@@ -16,14 +16,14 @@
       "hwid": "E6B1-5698-273E",
       "last_pc_name": "DESKTOP-6KFO8IF",
       "app_version": "1.9.36",
-      "last_seen_at": "2026-12-25 12:32:59",
+      "last_seen_at": "2026-12-25 12:34:38",
       "last_action": "[DESKTOP-6KFO8IF] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-25",
       "today_searches": 4,
-      "today_cart_adds": 16,
+      "today_cart_adds": 19,
       "today_smart_orders": 43,
       "total_searches": 1432,
-      "total_cart_adds": 1961,
+      "total_cart_adds": 1964,
       "total_smart_orders": 3039,
       "total_days_used": 42,
       "pc_count": 3,
@@ -34,32 +34,17 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.36",
-          "last_seen_at": "2026-12-25 12:32:59",
+          "last_seen_at": "2026-12-25 12:34:38",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-25",
           "today_searches": 0,
-          "today_cart_adds": 9,
+          "today_cart_adds": 12,
           "today_smart_orders": 23,
           "total_searches": 44,
-          "total_cart_adds": 168,
+          "total_cart_adds": 171,
           "total_smart_orders": 309,
           "total_days_used": 22,
           "recent_actions": [
-            {
-              "t": "2026-12-25 11:34:37",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-25 11:34:41",
-              "type": "cart",
-              "detail": "Toplu Sepet (SELCUK): 5 Kalem"
-            },
-            {
-              "t": "2026-12-25 11:34:57",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-25 11:35:01",
               "type": "cart",
@@ -119,6 +104,21 @@
               "t": "2026-12-25 12:32:59",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-25 12:33:08",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-25 12:33:11",
+              "type": "cart",
+              "detail": "Toplu Sepet (ALLIANCE): 1 Kalem"
+            },
+            {
+              "t": "2026-12-25 12:33:11",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
@@ -129,7 +129,7 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.36",
-          "last_seen_at": "2026-12-25 12:32:55",
+          "last_seen_at": "2026-12-25 12:34:26",
           "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-25",
           "today_searches": 4,
