@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 11:21:57",
+  "updated_at": "2026-12-25 11:22:02",
   "count": 7,
   "items": [
     {
@@ -13,18 +13,18 @@
       "plan": "PRO_YILLIK",
       "expires_at": "2027-10-24",
       "status": "AKTIF",
-      "hwid": "5834-FAC9-B71F",
-      "last_pc_name": "DESKTOP-OTHNDUE",
-      "app_version": "1.9.34",
-      "last_seen_at": "2026-12-25 11:21:39",
-      "last_action": "[DESKTOP-OTHNDUE] Canlı MF Sorgulama (14 Ürün)",
+      "hwid": "E6B1-5698-273E",
+      "last_pc_name": "DESKTOP-6KFO8IF",
+      "app_version": "1.9.35",
+      "last_seen_at": "2026-12-25 11:22:02",
+      "last_action": "[DESKTOP-6KFO8IF] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-25",
       "today_searches": 4,
       "today_cart_adds": 7,
-      "today_smart_orders": 23,
+      "today_smart_orders": 25,
       "total_searches": 1432,
       "total_cart_adds": 1952,
-      "total_smart_orders": 3019,
+      "total_smart_orders": 3021,
       "total_days_used": 42,
       "pc_count": 3,
       "devices": {
@@ -34,22 +34,17 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.35",
-          "last_seen_at": "2026-12-25 11:21:38",
-          "last_action": "Canlı MF Sorgulama (13 Ürün)",
+          "last_seen_at": "2026-12-25 11:22:02",
+          "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-25",
           "today_searches": 0,
           "today_cart_adds": 0,
-          "today_smart_orders": 7,
+          "today_smart_orders": 8,
           "total_searches": 44,
           "total_cart_adds": 159,
-          "total_smart_orders": 293,
+          "total_smart_orders": 294,
           "total_days_used": 22,
           "recent_actions": [
-            {
-              "t": "2026-12-23 10:39:31",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (HAVAN • 19 Kalem)"
-            },
             {
               "t": "2026-12-23 10:39:31",
               "type": "mf_resolve",
@@ -119,6 +114,11 @@
               "t": "2026-12-25 11:16:28",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (13 Ürün)"
+            },
+            {
+              "t": "2026-12-25 11:22:02",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ],
           "health": {}
@@ -128,23 +128,18 @@
           "pc_name": "DESKTOP-OTHNDUE",
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
-          "app_version": "1.9.34",
-          "last_seen_at": "2026-12-25 11:21:39",
-          "last_action": "Canlı MF Sorgulama (14 Ürün)",
+          "app_version": "1.9.35",
+          "last_seen_at": "2026-12-25 11:21:57",
+          "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-25",
           "today_searches": 4,
           "today_cart_adds": 7,
-          "today_smart_orders": 16,
+          "today_smart_orders": 17,
           "total_searches": 1255,
           "total_cart_adds": 1607,
-          "total_smart_orders": 2171,
+          "total_smart_orders": 2172,
           "total_days_used": 42,
           "recent_actions": [
-            {
-              "t": "2026-12-25 09:47:17",
-              "type": "search",
-              "detail": "Depo Sorgu: FERAMAT 100 MG 30 CAP."
-            },
             {
               "t": "2026-12-25 09:47:41",
               "type": "search",
@@ -214,6 +209,11 @@
               "t": "2026-12-25 11:17:32",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (14 Ürün)"
+            },
+            {
+              "t": "2026-12-25 11:21:57",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ]
         },
