@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 15:09:59",
+  "updated_at": "2026-12-25 15:10:11",
   "count": 7,
   "items": [
     {
@@ -1122,22 +1122,22 @@
       "pharmacist_name": "EDA BİLGİN",
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
-      "gln_no": "8680001112258",
+      "gln_no": "8680001000000",
       "otomasyon": "HAVAN",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "3E26-ADC2-F167",
-      "last_pc_name": "DESKTOP-EFDHAI4",
+      "hwid": "B446-9737-94C4",
+      "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.36",
-      "last_seen_at": "2026-12-25 15:09:59",
-      "last_action": "[DESKTOP-EFDHAI4] Canlı MF Sorgulama (30 Ürün)",
+      "last_seen_at": "2026-12-25 15:10:11",
+      "last_action": "[DESKTOP-5PFFU5S] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-25",
       "today_searches": 56,
-      "today_cart_adds": 83,
+      "today_cart_adds": 84,
       "today_smart_orders": 51685,
       "total_searches": 2241,
-      "total_cart_adds": 3326,
+      "total_cart_adds": 3327,
       "total_smart_orders": 87833,
       "total_days_used": 45,
       "pc_count": 10,
@@ -1433,22 +1433,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.36",
-          "last_seen_at": "2026-12-25 15:09:56",
+          "last_seen_at": "2026-12-25 15:10:11",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-25",
           "today_searches": 40,
-          "today_cart_adds": 62,
+          "today_cart_adds": 63,
           "today_smart_orders": 32,
           "total_searches": 252,
-          "total_cart_adds": 869,
+          "total_cart_adds": 870,
           "total_smart_orders": 545,
           "total_days_used": 32,
           "recent_actions": [
-            {
-              "t": "2026-12-25 15:04:31",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-25 15:04:32",
               "type": "cart",
@@ -1516,6 +1511,11 @@
             },
             {
               "t": "2026-12-25 15:09:56",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-25 15:10:11",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
