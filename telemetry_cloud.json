@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 17:16:19",
+  "updated_at": "2026-12-25 17:19:09",
   "count": 7,
   "items": [
     {
@@ -2358,12 +2358,12 @@
       "hwid": "4F8E-903D-4844",
       "last_pc_name": "DESKTOP-T4EAUS3",
       "app_version": "1.9.36",
-      "last_seen_at": "2026-12-25 17:18:48",
-      "last_action": "[DESKTOP-T4EAUS3] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-25 17:19:09",
+      "last_action": "[DESKTOP-T4EAUS3] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-25",
-      "today_searches": 6,
-      "today_cart_adds": 32,
-      "today_smart_orders": 23,
+      "today_searches": 8,
+      "today_cart_adds": 33,
+      "today_smart_orders": 29,
       "total_searches": 307,
       "total_cart_adds": 998,
       "total_days_used": 23,
@@ -2450,62 +2450,17 @@
           "desk_name": "DESKTOP-T4EAUS3",
           "local_ip": "192.168.1.44",
           "app_version": "1.9.36",
-          "last_seen_at": "2026-12-25 17:18:48",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-25 17:19:09",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-25",
-          "today_searches": 6,
-          "today_cart_adds": 32,
-          "today_smart_orders": 23,
+          "today_searches": 8,
+          "today_cart_adds": 33,
+          "today_smart_orders": 29,
           "total_searches": 203,
           "total_cart_adds": 684,
           "total_smart_orders": 612,
           "total_days_used": 23,
           "recent_actions": [
-            {
-              "t": "2026-12-25 17:01:59",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-25 17:02:09",
-              "type": "cart",
-              "detail": "Toplu Sepet (ISKOOP): 5 Kalem"
-            },
-            {
-              "t": "2026-12-25 17:02:10",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-25 17:02:19",
-              "type": "cart",
-              "detail": "Toplu Sepet (ALLIANCE): 4 Kalem"
-            },
-            {
-              "t": "2026-12-25 17:05:14",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-25 17:05:54",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-25 17:05:55",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (BOTANIK • 44 Kalem)"
-            },
-            {
-              "t": "2026-12-25 17:05:55",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-25 17:05:57",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (1 Ürün)"
-            },
             {
               "t": "2026-12-25 17:09:48",
               "type": "cart",
@@ -2535,6 +2490,51 @@
               "t": "2026-12-25 17:18:48",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-25 17:18:48",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-25 17:18:50",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (1 Ürün)"
+            },
+            {
+              "t": "2026-12-25 17:18:50",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-25 17:18:51",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (BOTANIK • 46 Kalem)"
+            },
+            {
+              "t": "2026-12-25 17:18:51",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-25 17:18:53",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (1 Ürün)"
+            },
+            {
+              "t": "2026-12-25 17:18:57",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-25 17:18:59",
+              "type": "search",
+              "detail": "Depo Sorgu: AVMIGRAN 325 MG 20 TB."
+            },
+            {
+              "t": "2026-12-25 17:19:09",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
