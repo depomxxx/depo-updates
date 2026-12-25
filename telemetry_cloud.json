@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 11:34:24",
+  "updated_at": "2026-12-25 11:34:37",
   "count": 7,
   "items": [
     {
@@ -16,14 +16,14 @@
       "hwid": "E6B1-5698-273E",
       "last_pc_name": "DESKTOP-6KFO8IF",
       "app_version": "1.9.36",
-      "last_seen_at": "2026-12-25 11:33:11",
+      "last_seen_at": "2026-12-25 11:34:37",
       "last_action": "[DESKTOP-6KFO8IF] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-25",
       "today_searches": 4,
-      "today_cart_adds": 8,
+      "today_cart_adds": 10,
       "today_smart_orders": 35,
       "total_searches": 1432,
-      "total_cart_adds": 1953,
+      "total_cart_adds": 1955,
       "total_smart_orders": 3031,
       "total_days_used": 42,
       "pc_count": 3,
@@ -34,27 +34,17 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.36",
-          "last_seen_at": "2026-12-25 11:33:11",
+          "last_seen_at": "2026-12-25 11:34:37",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-25",
           "today_searches": 0,
-          "today_cart_adds": 1,
+          "today_cart_adds": 3,
           "today_smart_orders": 15,
           "total_searches": 44,
-          "total_cart_adds": 160,
+          "total_cart_adds": 162,
           "total_smart_orders": 301,
           "total_days_used": 22,
           "recent_actions": [
-            {
-              "t": "2026-12-25 11:16:04",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-25 11:16:08",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-12-25 11:16:08",
               "type": "critical_stock",
@@ -119,6 +109,16 @@
               "t": "2026-12-25 11:33:11",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-25 11:33:13",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): ESMAX 10 MG 28 FILM TABLET ( x3"
+            },
+            {
+              "t": "2026-12-25 11:34:37",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
@@ -129,7 +129,7 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.36",
-          "last_seen_at": "2026-12-25 11:32:18",
+          "last_seen_at": "2026-12-25 11:34:13",
           "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-25",
           "today_searches": 4,
