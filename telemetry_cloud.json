@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 16:19:41",
+  "updated_at": "2026-12-25 16:19:40",
   "count": 7,
   "items": [
     {
@@ -1122,7 +1122,7 @@
       "pharmacist_name": "EDA BİLGİN",
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
-      "gln_no": "8680001112258",
+      "gln_no": "8680001000000",
       "otomasyon": "HAVAN",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
@@ -1131,14 +1131,14 @@
       "last_pc_name": "DESKTOP-EFDHAI4",
       "app_version": "1.9.36",
       "last_seen_at": "2026-12-25 16:19:41",
-      "last_action": "[DESKTOP-EFDHAI4] Canlı MF Taraması",
+      "last_action": "[DESKTOP-EFDHAI4] Canlı MF Sorgulama (30 Ürün)",
       "today_date": "2026-12-25",
       "today_searches": 56,
       "today_cart_adds": 106,
-      "today_smart_orders": 67962,
+      "today_smart_orders": 67964,
       "total_searches": 2241,
       "total_cart_adds": 3349,
-      "total_smart_orders": 104109,
+      "total_smart_orders": 104111,
       "total_days_used": 45,
       "pc_count": 10,
       "devices": {
@@ -1976,21 +1976,16 @@
           "local_ip": "192.168.1.127",
           "app_version": "1.9.36",
           "last_seen_at": "2026-12-25 16:19:41",
-          "last_action": "Canlı MF Taraması",
+          "last_action": "Canlı MF Sorgulama (30 Ürün)",
           "today_date": "2026-12-25",
           "today_searches": 0,
           "today_cart_adds": 0,
-          "today_smart_orders": 67758,
+          "today_smart_orders": 67760,
           "total_searches": 0,
           "total_cart_adds": 0,
-          "total_smart_orders": 100144,
+          "total_smart_orders": 100146,
           "total_days_used": 2,
           "recent_actions": [
-            {
-              "t": "2026-12-25 16:19:34",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-25 16:19:34",
               "type": "mf_resolve",
@@ -2060,6 +2055,11 @@
               "t": "2026-12-25 16:19:41",
               "type": "mf_resolve",
               "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-25 16:19:41",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (30 Ürün)"
             }
           ],
           "health": {
