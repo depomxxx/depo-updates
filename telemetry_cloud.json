@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 11:18:55",
+  "updated_at": "2026-12-25 11:19:10",
   "count": 7,
   "items": [
     {
@@ -1123,19 +1123,19 @@
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
       "gln_no": "8680001000000",
-      "otomasyon": "HAVAN",
+      "otomasyon": "TRIA",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "5834-FAC9-B71F",
-      "last_pc_name": "DESKTOP-OTHNDUE",
+      "hwid": "B446-9737-94C4",
+      "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.34",
-      "last_seen_at": "2026-12-25 11:18:54",
-      "last_action": "[DESKTOP-OTHNDUE] Canlı MF Sorgulama (14 Ürün)",
+      "last_seen_at": "2026-12-25 11:19:10",
+      "last_action": "[DESKTOP-5PFFU5S] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-25",
       "today_searches": 18,
       "today_cart_adds": 17,
-      "today_smart_orders": 40,
+      "today_smart_orders": 43,
       "total_searches": 2203,
       "total_cart_adds": 3260,
       "total_smart_orders": 36230,
@@ -1338,32 +1338,17 @@
           "desk_name": "Eda-Bilgin",
           "local_ip": "192.168.1.122",
           "app_version": "1.9.34",
-          "last_seen_at": "2026-12-25 11:18:44",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-25 11:19:00",
+          "last_action": "Toplu Sipariş (HAVAN • 40 Kalem)",
           "today_date": "2026-12-25",
           "today_searches": 2,
           "today_cart_adds": 0,
-          "today_smart_orders": 13,
+          "today_smart_orders": 16,
           "total_searches": 90,
           "total_cart_adds": 64,
           "total_smart_orders": 135,
           "total_days_used": 20,
           "recent_actions": [
-            {
-              "t": "2026-12-25 11:00:45",
-              "type": "activation",
-              "detail": "Lisans Anahtarı Etkinleştirildi"
-            },
-            {
-              "t": "2026-12-25 11:01:13",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-25 11:01:13",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-25 11:01:29",
               "type": "critical_stock",
@@ -1423,6 +1408,21 @@
               "t": "2026-12-25 11:18:44",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-25 11:18:47",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş Planlama"
+            },
+            {
+              "t": "2026-12-25 11:18:58",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (HAVAN • 20 Kalem)"
+            },
+            {
+              "t": "2026-12-25 11:19:00",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş (HAVAN • 40 Kalem)"
             }
           ],
           "health": {}
@@ -1433,7 +1433,7 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.34",
-          "last_seen_at": "2026-12-25 11:18:42",
+          "last_seen_at": "2026-12-25 11:19:10",
           "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-25",
           "today_searches": 10,
