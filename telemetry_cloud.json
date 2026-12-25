@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 09:46:23",
+  "updated_at": "2026-12-25 09:46:41",
   "count": 7,
   "items": [
     {
@@ -1123,22 +1123,22 @@
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
       "gln_no": "8680001000000",
-      "otomasyon": "TRIA",
+      "otomasyon": "HAVAN",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.33",
-      "last_seen_at": "2026-12-25 09:46:23",
-      "last_action": "[DESKTOP-M530BBB] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-25 09:46:41",
+      "last_action": "[DESKTOP-OTHNDUE] Canlı MF Sorgulama (9 Ürün)",
       "today_date": "2026-12-25",
       "today_searches": 0,
       "today_cart_adds": 0,
-      "today_smart_orders": 1,
+      "today_smart_orders": 8,
       "total_searches": 2187,
       "total_cart_adds": 3243,
-      "total_smart_orders": 36204,
+      "total_smart_orders": 36211,
       "total_days_used": 45,
       "pc_count": 10,
       "devices": {
@@ -1243,42 +1243,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.33",
-          "last_seen_at": "2026-12-25 09:46:15",
-          "last_action": "Program Açık (Canlı)",
+          "last_seen_at": "2026-12-25 09:46:41",
+          "last_action": "Canlı MF Sorgulama (9 Ürün)",
           "today_date": "2026-12-25",
           "today_searches": 0,
           "today_cart_adds": 0,
-          "today_smart_orders": 0,
+          "today_smart_orders": 7,
           "total_searches": 1251,
           "total_cart_adds": 1600,
-          "total_smart_orders": 2155,
+          "total_smart_orders": 2162,
           "total_days_used": 42,
           "recent_actions": [
-            {
-              "t": "2026-12-24 18:02:26",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-24 18:02:44",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (30 Ürün)"
-            },
-            {
-              "t": "2026-12-24 18:02:45",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-24 18:02:55",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-24 18:02:59",
-              "type": "search",
-              "detail": "Depo Sorgu: NAC 900 MG 20 EFF TB."
-            },
             {
               "t": "2026-12-24 18:03:05",
               "type": "mf_resolve",
@@ -1328,6 +1303,31 @@
               "t": "2026-12-24 18:03:51",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (4 Ürün)"
+            },
+            {
+              "t": "2026-12-25 09:46:22",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-25 09:46:33",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (HAVAN • 9 Kalem)"
+            },
+            {
+              "t": "2026-12-25 09:46:33",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-25 09:46:33",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-25 09:46:41",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (9 Ürün)"
             }
           ],
           "health": {}
