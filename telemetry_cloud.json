@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 11:20:29",
+  "updated_at": "2026-12-25 11:20:35",
   "count": 7,
   "items": [
     {
@@ -1122,20 +1122,20 @@
       "pharmacist_name": "EDA BİLGİN",
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
-      "gln_no": "8680001112258",
-      "otomasyon": "HAVAN",
+      "gln_no": "8680001000000",
+      "otomasyon": "TRIA",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "8FD3-5823-91F4",
-      "last_pc_name": "Eda-Bilgin",
+      "hwid": "D719-CEB2-1542",
+      "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.34",
-      "last_seen_at": "2026-12-25 11:20:29",
-      "last_action": "[Eda-Bilgin] Canlı MF Sorgulama (20 Ürün)",
+      "last_seen_at": "2026-12-25 11:20:35",
+      "last_action": "[DESKTOP-M530BBB] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-25",
       "today_searches": 18,
       "today_cart_adds": 17,
-      "today_smart_orders": 73,
+      "today_smart_orders": 75,
       "total_searches": 2203,
       "total_cart_adds": 3260,
       "total_smart_orders": 36230,
@@ -1338,27 +1338,17 @@
           "desk_name": "Eda-Bilgin",
           "local_ip": "192.168.1.122",
           "app_version": "1.9.34",
-          "last_seen_at": "2026-12-25 11:20:29",
-          "last_action": "Canlı MF Sorgulama (20 Ürün)",
+          "last_seen_at": "2026-12-25 11:20:32",
+          "last_action": "Toplu Sipariş (HAVAN • 40 Kalem)",
           "today_date": "2026-12-25",
           "today_searches": 2,
           "today_cart_adds": 0,
-          "today_smart_orders": 46,
+          "today_smart_orders": 48,
           "total_searches": 90,
           "total_cart_adds": 64,
           "total_smart_orders": 135,
           "total_days_used": 20,
           "recent_actions": [
-            {
-              "t": "2026-12-25 11:19:46",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (HAVAN • 20 Kalem)"
-            },
-            {
-              "t": "2026-12-25 11:19:53",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş Planlama"
-            },
             {
               "t": "2026-12-25 11:19:56",
               "type": "smart_order",
@@ -1423,6 +1413,16 @@
               "t": "2026-12-25 11:20:29",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (20 Ürün)"
+            },
+            {
+              "t": "2026-12-25 11:20:31",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş Planlama"
+            },
+            {
+              "t": "2026-12-25 11:20:31",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş (HAVAN • 40 Kalem)"
             }
           ],
           "health": {}
@@ -1716,7 +1716,7 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.113",
           "app_version": "1.9.34",
-          "last_seen_at": "2026-12-25 11:19:35",
+          "last_seen_at": "2026-12-25 11:20:35",
           "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-25",
           "today_searches": 2,
