@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 11:17:12",
+  "updated_at": "2026-12-25 11:17:32",
   "count": 7,
   "items": [
     {
@@ -1130,15 +1130,15 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.34",
-      "last_seen_at": "2026-12-25 11:17:12",
-      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-25 11:17:32",
+      "last_action": "[DESKTOP-OTHNDUE] Canlı MF Sorgulama (14 Ürün)",
       "today_date": "2026-12-25",
       "today_searches": 18,
       "today_cart_adds": 17,
-      "today_smart_orders": 37,
+      "today_smart_orders": 39,
       "total_searches": 2203,
       "total_cart_adds": 3260,
-      "total_smart_orders": 36228,
+      "total_smart_orders": 36230,
       "total_days_used": 45,
       "pc_count": 10,
       "devices": {
@@ -1243,27 +1243,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.34",
-          "last_seen_at": "2026-12-25 11:17:12",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-25 11:17:32",
+          "last_action": "Canlı MF Sorgulama (14 Ürün)",
           "today_date": "2026-12-25",
           "today_searches": 4,
           "today_cart_adds": 7,
-          "today_smart_orders": 14,
+          "today_smart_orders": 16,
           "total_searches": 1255,
           "total_cart_adds": 1607,
-          "total_smart_orders": 2169,
+          "total_smart_orders": 2171,
           "total_days_used": 42,
           "recent_actions": [
-            {
-              "t": "2026-12-25 09:46:41",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (9 Ürün)"
-            },
-            {
-              "t": "2026-12-25 09:47:14",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-25 09:47:17",
               "type": "search",
@@ -1328,6 +1318,16 @@
               "t": "2026-12-25 11:17:12",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-25 11:17:22",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-25 11:17:32",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (14 Ürün)"
             }
           ],
           "health": {}
