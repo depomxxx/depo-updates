@@ -1,11 +1,11 @@
 {
-  "version": "1.9.34",
+  "version": "1.9.35",
   "app_name": "Farma Radar",
-  "release_date": "2026-12-25 11:15:16",
+  "release_date": "2026-12-25 11:20:45",
   "mandatory": true,
-  "download_url": "https://raw.githubusercontent.com/depomxxx/depo-updates/main/update_v1.9.34.zip?t=1798186519",
+  "download_url": "https://raw.githubusercontent.com/depomxxx/depo-updates/main/update_v1.9.35.zip?t=1798186847",
   "sha256": "",
-  "package_sha256": "f91b9ea49ec9a395e7fbcbaa529cc9b6748ae435b4937b4b9160e90a986c4bab",
-  "size_kb": 1143.9,
-  "changelog": "v1.9.34 - TRIA -> Havan EOS Geçmiş Çıkış Köprüsü (24 Ay Arşiv & Çift Sayım Koruması): 1) Eski TRIA Oracle veritabanından son 24 ayın günlük reçeteli + nakit çıkışlarını, barkod varyantlarını, son alış birim maliyetlerini ve MF geçmişini tek tıkla salt-okunur yerel SQLite arşivine alan kalıcı köprü motoru eklendi (eski TRIA kapatılsa bile çalışır, ağdaki diğer PC'lere tek tıkla dağıtılabilir). 2) Her eczanenin geçiş tarihine uyum sağlayan akıllı Çift Kesim Tarihi (Reçete ve Nakit geçiş günleri ayrı otomatik algılama + elle düzenleme): Medula'dan ay başından çekilen reçetelerle geçiş günü başlayan nakit satışlar sıfır çift sayımla birleşir. 3) Havan EOS Depo Sorgu (TRIA / T+H / HVN aylık kaynak rozetleri ve düzeltilmiş 6 aylık kartlar), Toplu Sipariş, Kritik Stok, Atıl Stok, Yakın Miad ve Pazaryeri hız rozetleri TRIA geçmişiyle otomatik birleşir. 4) 24 Aylık TRIA Geçmiş Çıkışları inceleme, A4 rapor yazdırma ve Türkçe Excel (CSV) dışa aktarım modalı eklendi."
+  "package_sha256": "467c1f7763738c906313e5231302330c2c54aa39522af79608ce6b7141c62b41",
+  "size_kb": 1143.7,
+  "changelog": "v1.9.35 - TRIA Oracle 11g Büyük/Küçük Harf Şifre Düzeltmesi (ORA-01017): TRIA -> Havan Geçmiş Çıkış Köprüsü ve TRIA bağlantısında küçük harfle şifre girildiğinde veya şifre boş bırakıldığında Oracle 11g'de oluşan ORA-01017 hatası giderildi; küçük harf şifrede büyük harf varyantı (eda -> EDA) otomatik tek denemeyle doğrulanır."
 }
