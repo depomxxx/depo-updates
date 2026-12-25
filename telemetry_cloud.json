@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 10:35:13",
+  "updated_at": "2026-12-25 10:35:27",
   "count": 7,
   "items": [
     {
@@ -453,15 +453,15 @@
       "hwid": "3C0F-6FF9-862F",
       "last_pc_name": "Berkay",
       "app_version": "1.9.33",
-      "last_seen_at": "2026-12-25 10:35:05",
-      "last_action": "Canlı MF Taraması",
+      "last_seen_at": "2026-12-25 10:35:27",
+      "last_action": "Toplu Sipariş Planlama",
       "today_date": "2026-12-25",
       "today_searches": 0,
       "today_cart_adds": 0,
-      "today_smart_orders": 2,
+      "today_smart_orders": 7,
       "total_searches": 60,
       "total_cart_adds": 141,
-      "total_smart_orders": 599,
+      "total_smart_orders": 604,
       "total_days_used": 15,
       "pc_count": 1,
       "devices": {
@@ -471,42 +471,17 @@
           "desk_name": "Berkay",
           "local_ip": "192.168.1.103",
           "app_version": "1.9.33",
-          "last_seen_at": "2026-12-25 10:35:05",
-          "last_action": "Canlı MF Taraması",
+          "last_seen_at": "2026-12-25 10:35:27",
+          "last_action": "Toplu Sipariş Planlama",
           "today_date": "2026-12-25",
           "today_searches": 0,
           "today_cart_adds": 0,
-          "today_smart_orders": 2,
+          "today_smart_orders": 7,
           "total_searches": 60,
           "total_cart_adds": 141,
-          "total_smart_orders": 599,
+          "total_smart_orders": 604,
           "total_days_used": 15,
           "recent_actions": [
-            {
-              "t": "2026-12-22 11:49:02",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (BOTANIK • 22 Kalem)"
-            },
-            {
-              "t": "2026-12-22 11:49:02",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-22 11:49:06",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (3 Ürün)"
-            },
-            {
-              "t": "2026-12-22 13:33:06",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-22 13:33:07",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (BOTANIK • 27 Kalem)"
-            },
             {
               "t": "2026-12-22 13:33:07",
               "type": "mf_resolve",
@@ -556,6 +531,31 @@
               "t": "2026-12-25 10:34:54",
               "type": "mf_resolve",
               "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-25 10:35:07",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-25 10:35:08",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-25 10:35:08",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-25 10:35:22",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (9 Ürün)"
+            },
+            {
+              "t": "2026-12-25 10:35:27",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş Planlama"
             }
           ],
           "health": {}
