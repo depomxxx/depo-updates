@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 12:18:21",
+  "updated_at": "2026-12-25 12:18:22",
   "count": 7,
   "items": [
     {
@@ -1122,21 +1122,21 @@
       "pharmacist_name": "EDA BİLGİN",
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
-      "gln_no": "8680001112258",
+      "gln_no": "8680001000000",
       "otomasyon": "HAVAN",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "3E26-ADC2-F167",
-      "last_pc_name": "DESKTOP-EFDHAI4",
+      "hwid": "B446-9737-94C4",
+      "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.36",
-      "last_seen_at": "2026-12-25 12:18:12",
-      "last_action": "[DESKTOP-EFDHAI4] Canlı MF Taraması",
+      "last_seen_at": "2026-12-25 12:18:22",
+      "last_action": "[DESKTOP-5PFFU5S] Depo Sorgu: FERAMAT 100 MG 30 CAP.",
       "today_date": "2026-12-25",
-      "today_searches": 47,
+      "today_searches": 48,
       "today_cart_adds": 52,
       "today_smart_orders": 6686,
-      "total_searches": 2232,
+      "total_searches": 2233,
       "total_cart_adds": 3295,
       "total_smart_orders": 42834,
       "total_days_used": 45,
@@ -1433,22 +1433,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.36",
-          "last_seen_at": "2026-12-25 12:18:04",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-25 12:18:22",
+          "last_action": "Depo Sorgu: FERAMAT 100 MG 30 CAP.",
           "today_date": "2026-12-25",
-          "today_searches": 35,
+          "today_searches": 36,
           "today_cart_adds": 37,
           "today_smart_orders": 20,
-          "total_searches": 247,
+          "total_searches": 248,
           "total_cart_adds": 844,
           "total_smart_orders": 533,
           "total_days_used": 32,
           "recent_actions": [
-            {
-              "t": "2026-12-25 12:08:37",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-25 12:08:50",
               "type": "search",
@@ -1518,6 +1513,11 @@
               "t": "2026-12-25 12:18:04",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-25 12:18:22",
+              "type": "search",
+              "detail": "Depo Sorgu: FERAMAT 100 MG 30 CAP."
             }
           ],
           "health": {}
