@@ -1,11 +1,11 @@
 {
-  "version": "1.9.33",
+  "version": "1.9.34",
   "app_name": "Farma Radar",
-  "release_date": "2026-12-24 14:10:45",
+  "release_date": "2026-12-25 11:15:16",
   "mandatory": true,
-  "download_url": "https://raw.githubusercontent.com/depomxxx/depo-updates/main/update_v1.9.33.zip?t=1798110646",
+  "download_url": "https://raw.githubusercontent.com/depomxxx/depo-updates/main/update_v1.9.34.zip?t=1798186519",
   "sha256": "",
-  "package_sha256": "a4ec34298f5532cc9cd77d24b1b5e22c0a2f6933a994d3013f069a3cecd9246b",
-  "size_kb": 1113.3,
-  "changelog": "v1.9.33 - Akıllı İade Kriter Oluşturucu, Kısmi Miad Uyarı Sistemi ve Rapor Çıktısı (Botanik Pilot): 1) Lot bazlı yakın miad analizi (ITS Karekod + OTC MiadTakip): raftaki toplam stokun yalnızca 1 veya birkaç kutusu yakın miadlı olan ürünleri otomatik tespit eden Kısmi Miad Uyarı Sistemi, üst uyarı bandı, satır bazlı lot dökümü ve tek tık 'Miad:N' adet butonu eklendi. 2) Dinamik İade Kriter Oluşturucu: 6 hazır profil (Akıllı Öneri, Yakın Miad, Yavaş/Fazla Stok, Sıfır Zarar, MF Riskli, Tümü), stok hızı (ay karşılığı), satılmayan gün, yakın miad ufku (3/6/9/12 ay), MF zarar politikası, VE/VEYA kural mantığı, akıllı iade adet stratejisi, kalıcı özel profil kaydetme/silme ve tek tıkla toplu listeye ekleme eklendi. 3) Çıktı & Raporlama: A4 yazdırılabilir Kriter Analiz & İade Öneri Raporu, Yakın Miad & Kısmi Lot Raporu, geliştirilmiş Depo Bazlı İade Fişi ve stok hızı/miad lotu/kriter nedenlerini içeren Türkçe Excel (CSV) çıktısı eklendi."
+  "package_sha256": "f91b9ea49ec9a395e7fbcbaa529cc9b6748ae435b4937b4b9160e90a986c4bab",
+  "size_kb": 1143.9,
+  "changelog": "v1.9.34 - TRIA -> Havan EOS Geçmiş Çıkış Köprüsü (24 Ay Arşiv & Çift Sayım Koruması): 1) Eski TRIA Oracle veritabanından son 24 ayın günlük reçeteli + nakit çıkışlarını, barkod varyantlarını, son alış birim maliyetlerini ve MF geçmişini tek tıkla salt-okunur yerel SQLite arşivine alan kalıcı köprü motoru eklendi (eski TRIA kapatılsa bile çalışır, ağdaki diğer PC'lere tek tıkla dağıtılabilir). 2) Her eczanenin geçiş tarihine uyum sağlayan akıllı Çift Kesim Tarihi (Reçete ve Nakit geçiş günleri ayrı otomatik algılama + elle düzenleme): Medula'dan ay başından çekilen reçetelerle geçiş günü başlayan nakit satışlar sıfır çift sayımla birleşir. 3) Havan EOS Depo Sorgu (TRIA / T+H / HVN aylık kaynak rozetleri ve düzeltilmiş 6 aylık kartlar), Toplu Sipariş, Kritik Stok, Atıl Stok, Yakın Miad ve Pazaryeri hız rozetleri TRIA geçmişiyle otomatik birleşir. 4) 24 Aylık TRIA Geçmiş Çıkışları inceleme, A4 rapor yazdırma ve Türkçe Excel (CSV) dışa aktarım modalı eklendi."
 }
