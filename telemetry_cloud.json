@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 12:11:19",
+  "updated_at": "2026-12-25 12:08:51",
   "count": 7,
   "items": [
     {
@@ -1122,23 +1122,23 @@
       "pharmacist_name": "EDA BİLGİN",
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
-      "gln_no": "8680001000000",
+      "gln_no": "8680001112258",
       "otomasyon": "HAVAN",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "5834-FAC9-B71F",
-      "last_pc_name": "DESKTOP-OTHNDUE",
+      "hwid": "3E26-ADC2-F167",
+      "last_pc_name": "DESKTOP-EFDHAI4",
       "app_version": "1.9.36",
-      "last_seen_at": "2026-12-25 12:08:40",
-      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-25 12:08:51",
+      "last_action": "[DESKTOP-EFDHAI4] Canlı MF Taraması",
       "today_date": "2026-12-25",
-      "today_searches": 41,
+      "today_searches": 42,
       "today_cart_adds": 44,
-      "today_smart_orders": 2329,
-      "total_searches": 2226,
+      "today_smart_orders": 2511,
+      "total_searches": 2227,
       "total_cart_adds": 3287,
-      "total_smart_orders": 38480,
+      "total_smart_orders": 38662,
       "total_days_used": 45,
       "pc_count": 10,
       "devices": {
@@ -1433,22 +1433,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.36",
-          "last_seen_at": "2026-12-25 12:08:37",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-25 12:08:50",
+          "last_action": "Depo Sorgu: TEBOKAN SPECIAL 80 MG 30 FTB.",
           "today_date": "2026-12-25",
-          "today_searches": 29,
+          "today_searches": 30,
           "today_cart_adds": 29,
           "today_smart_orders": 20,
-          "total_searches": 241,
+          "total_searches": 242,
           "total_cart_adds": 836,
           "total_smart_orders": 533,
           "total_days_used": 32,
           "recent_actions": [
-            {
-              "t": "2026-12-25 12:04:52",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-25 12:05:13",
               "type": "search",
@@ -1518,6 +1513,11 @@
               "t": "2026-12-25 12:08:37",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-25 12:08:50",
+              "type": "search",
+              "detail": "Depo Sorgu: TEBOKAN SPECIAL 80 MG 30 FTB."
             }
           ],
           "health": {}
@@ -1975,48 +1975,18 @@
           "desk_name": "DESKTOP-EFDHAI4",
           "local_ip": "192.168.1.127",
           "app_version": "1.9.36",
-          "last_seen_at": "2026-12-25 12:08:33",
+          "last_seen_at": "2026-12-25 12:08:51",
           "last_action": "Canlı MF Taraması",
           "today_date": "2026-12-25",
           "today_searches": 0,
           "today_cart_adds": 0,
-          "today_smart_orders": 2145,
+          "today_smart_orders": 2327,
           "total_searches": 0,
           "total_cart_adds": 0,
-          "total_smart_orders": 34531,
+          "total_smart_orders": 34713,
           "total_days_used": 2,
           "recent_actions": [
             {
-              "t": "2026-12-25 12:08:07",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (30 Ürün)"
-            },
-            {
-              "t": "2026-12-25 12:08:08",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-25 12:08:08",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (30 Ürün)"
-            },
-            {
-              "t": "2026-12-25 12:08:09",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-25 12:08:09",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (30 Ürün)"
-            },
-            {
-              "t": "2026-12-25 12:08:13",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
               "t": "2026-12-25 12:08:13",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (30 Ürün)"
@@ -2058,6 +2028,36 @@
             },
             {
               "t": "2026-12-25 12:08:33",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (30 Ürün)"
+            },
+            {
+              "t": "2026-12-25 12:08:49",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-25 12:08:49",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (30 Ürün)"
+            },
+            {
+              "t": "2026-12-25 12:08:50",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-25 12:08:50",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (30 Ürün)"
+            },
+            {
+              "t": "2026-12-25 12:08:51",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-25 12:08:51",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (30 Ürün)"
             }
