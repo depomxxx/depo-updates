@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 12:18:00",
+  "updated_at": "2026-12-25 12:18:04",
   "count": 7,
   "items": [
     {
@@ -1122,21 +1122,21 @@
       "pharmacist_name": "EDA BİLGİN",
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
-      "gln_no": "8680001112258",
+      "gln_no": "8680001000000",
       "otomasyon": "HAVAN",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "3E26-ADC2-F167",
-      "last_pc_name": "DESKTOP-EFDHAI4",
+      "hwid": "B446-9737-94C4",
+      "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.36",
-      "last_seen_at": "2026-12-25 12:18:02",
-      "last_action": "[DESKTOP-EFDHAI4] Canlı MF Sorgulama (30 Ürün)",
+      "last_seen_at": "2026-12-25 12:18:04",
+      "last_action": "[DESKTOP-5PFFU5S] Depo Fiyat Sorgulama",
       "today_date": "2026-12-25",
-      "today_searches": 46,
+      "today_searches": 47,
       "today_cart_adds": 52,
-      "today_smart_orders": 6611,
-      "total_searches": 2231,
+      "today_smart_orders": 6613,
+      "total_searches": 2232,
       "total_cart_adds": 3295,
       "total_smart_orders": 42761,
       "total_days_used": 45,
@@ -1338,27 +1338,17 @@
           "desk_name": "Eda-Bilgin",
           "local_ip": "192.168.1.122",
           "app_version": "1.9.36",
-          "last_seen_at": "2026-12-25 12:18:00",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-25 12:18:01",
+          "last_action": "Canlı MF Taraması",
           "today_date": "2026-12-25",
           "today_searches": 2,
           "today_cart_adds": 0,
-          "today_smart_orders": 74,
+          "today_smart_orders": 76,
           "total_searches": 90,
           "total_cart_adds": 64,
           "total_smart_orders": 135,
           "total_days_used": 20,
           "recent_actions": [
-            {
-              "t": "2026-12-25 11:26:58",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş Planlama"
-            },
-            {
-              "t": "2026-12-25 11:26:59",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş (HAVAN • 44 Kalem)"
-            },
             {
               "t": "2026-12-25 11:27:16",
               "type": "smart_order",
@@ -1423,6 +1413,16 @@
               "t": "2026-12-25 12:18:00",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-25 12:18:01",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (HAVAN • 37 Kalem)"
+            },
+            {
+              "t": "2026-12-25 12:18:01",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
             }
           ],
           "health": {}
@@ -1433,22 +1433,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.36",
-          "last_seen_at": "2026-12-25 12:17:57",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-25 12:18:04",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-25",
-          "today_searches": 34,
+          "today_searches": 35,
           "today_cart_adds": 37,
           "today_smart_orders": 20,
-          "total_searches": 246,
+          "total_searches": 247,
           "total_cart_adds": 844,
           "total_smart_orders": 533,
           "total_days_used": 32,
           "recent_actions": [
-            {
-              "t": "2026-12-25 12:07:11",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-25 12:08:37",
               "type": "search",
@@ -1518,6 +1513,11 @@
               "t": "2026-12-25 12:17:26",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-25 12:18:04",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
