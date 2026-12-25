@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 11:01:21",
+  "updated_at": "2026-12-25 11:01:29",
   "count": 7,
   "items": [
     {
@@ -1122,20 +1122,20 @@
       "pharmacist_name": "EDA BİLGİN",
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
-      "gln_no": "8680001000000",
-      "otomasyon": "TRIA",
+      "gln_no": "8680001112258",
+      "otomasyon": "HAVAN",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "8FD3-5823-91F4",
+      "last_pc_name": "Eda-Bilgin",
       "app_version": "1.9.33",
-      "last_seen_at": "2026-12-25 11:01:10",
-      "last_action": "[DESKTOP-5PFFU5S] Depo Sorgu: FERAMAT 100 MG 30 CAP.",
+      "last_seen_at": "2026-12-25 11:01:29",
+      "last_action": "[Eda-Bilgin] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-25",
       "today_searches": 16,
       "today_cart_adds": 17,
-      "today_smart_orders": 15,
+      "today_smart_orders": 18,
       "total_searches": 2203,
       "total_cart_adds": 3260,
       "total_smart_orders": 36218,
@@ -1338,32 +1338,17 @@
           "desk_name": "Eda-Bilgin",
           "local_ip": "192.168.1.122",
           "app_version": "1.9.33",
-          "last_seen_at": "2026-12-25 11:01:05",
-          "last_action": "Lisans Anahtarı Etkinleştirildi",
+          "last_seen_at": "2026-12-25 11:01:29",
+          "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-25",
           "today_searches": 0,
           "today_cart_adds": 0,
-          "today_smart_orders": 0,
+          "today_smart_orders": 3,
           "total_searches": 90,
           "total_cart_adds": 64,
           "total_smart_orders": 135,
           "total_days_used": 20,
           "recent_actions": [
-            {
-              "t": "2026-12-02 18:16:35",
-              "type": "cart",
-              "detail": "Eczatrend Katılım: MİNOSET PLUS TABLET 30 tablet/ x10"
-            },
-            {
-              "t": "2026-12-02 18:16:50",
-              "type": "cart",
-              "detail": "Eczatrend Katılım: APIKOBAL 250/250/1 MG 30 TB. x20"
-            },
-            {
-              "t": "2026-12-02 18:17:45",
-              "type": "cart",
-              "detail": "Eczatrend Katılım: VENTOLIN NEB. 2.5 MG 2.5 ML 20 x30"
-            },
             {
               "t": "2026-12-09 16:20:32",
               "type": "critical_stock",
@@ -1423,6 +1408,21 @@
               "t": "2026-12-25 11:00:45",
               "type": "activation",
               "detail": "Lisans Anahtarı Etkinleştirildi"
+            },
+            {
+              "t": "2026-12-25 11:01:13",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-25 11:01:13",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-25 11:01:29",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ],
           "health": {}
@@ -1433,7 +1433,7 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.33",
-          "last_seen_at": "2026-12-25 11:01:10",
+          "last_seen_at": "2026-12-25 11:01:18",
           "last_action": "Depo Sorgu: FERAMAT 100 MG 30 CAP.",
           "today_date": "2026-12-25",
           "today_searches": 10,
