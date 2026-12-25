@@ -1122,8 +1122,8 @@
       "pharmacist_name": "EDA BİLGİN",
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
-      "gln_no": "8680001000000",
-      "otomasyon": "TRIA",
+      "gln_no": "8680001112258",
+      "otomasyon": "HAVAN",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
@@ -1135,10 +1135,10 @@
       "today_date": "2026-12-25",
       "today_searches": 18,
       "today_cart_adds": 17,
-      "today_smart_orders": 91,
+      "today_smart_orders": 92,
       "total_searches": 2203,
       "total_cart_adds": 3260,
-      "total_smart_orders": 36238,
+      "total_smart_orders": 36239,
       "total_days_used": 45,
       "pc_count": 10,
       "devices": {
@@ -1432,23 +1432,18 @@
           "pc_name": "DESKTOP-5PFFU5S",
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
-          "app_version": "1.9.35",
-          "last_seen_at": "2026-12-25 11:26:12",
+          "app_version": "1.9.36",
+          "last_seen_at": "2026-12-25 11:26:41",
           "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-25",
           "today_searches": 10,
           "today_cart_adds": 10,
-          "today_smart_orders": 3,
+          "today_smart_orders": 4,
           "total_searches": 222,
           "total_cart_adds": 817,
-          "total_smart_orders": 516,
+          "total_smart_orders": 517,
           "total_days_used": 32,
           "recent_actions": [
-            {
-              "t": "2026-12-25 10:56:05",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-25 10:56:07",
               "type": "cart",
@@ -1516,6 +1511,11 @@
             },
             {
               "t": "2026-12-25 11:22:09",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-25 11:26:40",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
             }
