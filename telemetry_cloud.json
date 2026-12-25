@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 17:37:32",
+  "updated_at": "2026-12-25 17:37:41",
   "count": 7,
   "items": [
     {
@@ -16,15 +16,15 @@
       "hwid": "E6B1-5698-273E",
       "last_pc_name": "DESKTOP-6KFO8IF",
       "app_version": "1.9.36",
-      "last_seen_at": "2026-12-25 17:36:45",
-      "last_action": "[DESKTOP-6KFO8IF] Canlı MF Sorgulama (1 Ürün)",
+      "last_seen_at": "2026-12-25 17:37:41",
+      "last_action": "[DESKTOP-6KFO8IF] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-25",
       "today_searches": 4,
       "today_cart_adds": 25,
-      "today_smart_orders": 55,
+      "today_smart_orders": 56,
       "total_searches": 1432,
       "total_cart_adds": 1970,
-      "total_smart_orders": 3051,
+      "total_smart_orders": 3052,
       "total_days_used": 42,
       "pc_count": 3,
       "devices": {
@@ -34,22 +34,17 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.36",
-          "last_seen_at": "2026-12-25 17:36:45",
-          "last_action": "Canlı MF Sorgulama (1 Ürün)",
+          "last_seen_at": "2026-12-25 17:37:41",
+          "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-25",
           "today_searches": 0,
           "today_cart_adds": 18,
-          "today_smart_orders": 35,
+          "today_smart_orders": 36,
           "total_searches": 44,
           "total_cart_adds": 177,
-          "total_smart_orders": 321,
+          "total_smart_orders": 322,
           "total_days_used": 22,
           "recent_actions": [
-            {
-              "t": "2026-12-25 16:28:24",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (HAVAN • 74 Kalem)"
-            },
             {
               "t": "2026-12-25 16:28:24",
               "type": "mf_resolve",
@@ -119,6 +114,11 @@
               "t": "2026-12-25 16:31:13",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (1 Ürün)"
+            },
+            {
+              "t": "2026-12-25 17:37:41",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ],
           "health": {}
@@ -129,7 +129,7 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.36",
-          "last_seen_at": "2026-12-25 17:36:11",
+          "last_seen_at": "2026-12-25 17:37:26",
           "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-25",
           "today_searches": 4,
