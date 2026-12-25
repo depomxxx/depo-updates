@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 11:33:37",
+  "updated_at": "2026-12-25 11:33:49",
   "count": 7,
   "items": [
     {
@@ -1122,23 +1122,23 @@
       "pharmacist_name": "EDA BİLGİN",
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
-      "gln_no": "8680001112258",
+      "gln_no": "8680001000000",
       "otomasyon": "HAVAN",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "8FD3-5823-91F4",
-      "last_pc_name": "Eda-Bilgin",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.36",
-      "last_seen_at": "2026-12-25 11:33:37",
-      "last_action": "[Eda-Bilgin] Canlı MF Sorgulama (13 Ürün)",
+      "last_seen_at": "2026-12-25 11:33:49",
+      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-25",
       "today_searches": 22,
-      "today_cart_adds": 19,
-      "today_smart_orders": 120,
+      "today_cart_adds": 21,
+      "today_smart_orders": 124,
       "total_searches": 2207,
-      "total_cart_adds": 3262,
-      "total_smart_orders": 36250,
+      "total_cart_adds": 3264,
+      "total_smart_orders": 36254,
       "total_days_used": 45,
       "pc_count": 10,
       "devices": {
@@ -1243,7 +1243,7 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.36",
-          "last_seen_at": "2026-12-25 11:32:13",
+          "last_seen_at": "2026-12-25 11:33:49",
           "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-25",
           "today_searches": 4,
@@ -1528,47 +1528,17 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.36",
-          "last_seen_at": "2026-12-25 11:32:03",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-25 11:33:23",
+          "last_action": "Sepete Ekle (ALLIANCE): ESMAX 10 MG 28 FILM TABLET ( x3",
           "today_date": "2026-12-25",
           "today_searches": 0,
-          "today_cart_adds": 0,
-          "today_smart_orders": 11,
+          "today_cart_adds": 2,
+          "today_smart_orders": 15,
           "total_searches": 44,
-          "total_cart_adds": 159,
-          "total_smart_orders": 297,
+          "total_cart_adds": 161,
+          "total_smart_orders": 301,
           "total_days_used": 22,
           "recent_actions": [
-            {
-              "t": "2026-12-23 10:40:03",
-              "type": "cart",
-              "detail": "Toplu Sepet (SELCUK): 1 Kalem"
-            },
-            {
-              "t": "2026-12-23 10:40:08",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-23 10:40:32",
-              "type": "cart",
-              "detail": "Toplu Sepet (ISKOOP): 1 Kalem"
-            },
-            {
-              "t": "2026-12-23 10:40:40",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-25 11:16:04",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-25 11:16:04",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-25 11:16:08",
               "type": "critical_stock",
@@ -1613,6 +1583,36 @@
               "t": "2026-12-25 11:26:42",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-25 11:32:49",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-25 11:32:49",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (HAVAN • 21 Kalem)"
+            },
+            {
+              "t": "2026-12-25 11:32:49",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-25 11:32:52",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (3 Ürün)"
+            },
+            {
+              "t": "2026-12-25 11:33:11",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-25 11:33:13",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): ESMAX 10 MG 28 FILM TABLET ( x3"
             }
           ]
         },
