@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 12:06:32",
+  "updated_at": "2026-12-25 12:06:31",
   "count": 7,
   "items": [
     {
@@ -1122,21 +1122,21 @@
       "pharmacist_name": "EDA BİLGİN",
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
-      "gln_no": "8680001112258",
+      "gln_no": "8680001000000",
       "otomasyon": "HAVAN",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "3E26-ADC2-F167",
-      "last_pc_name": "DESKTOP-EFDHAI4",
+      "hwid": "B446-9737-94C4",
+      "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.36",
-      "last_seen_at": "2026-12-25 12:06:26",
-      "last_action": "[DESKTOP-EFDHAI4] Canlı MF Taraması",
+      "last_seen_at": "2026-12-25 12:06:31",
+      "last_action": "[DESKTOP-5PFFU5S] Depo Fiyat Sorgulama",
       "today_date": "2026-12-25",
-      "today_searches": 38,
+      "today_searches": 39,
       "today_cart_adds": 36,
       "today_smart_orders": 1451,
-      "total_searches": 2223,
+      "total_searches": 2224,
       "total_cart_adds": 3279,
       "total_smart_orders": 37602,
       "total_days_used": 45,
@@ -1433,22 +1433,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.36",
-          "last_seen_at": "2026-12-25 12:06:24",
-          "last_action": "Sepete Ekle (NEVZAT): CONCOR 10 MG 30 TB. x15",
+          "last_seen_at": "2026-12-25 12:06:31",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-25",
-          "today_searches": 26,
+          "today_searches": 27,
           "today_cart_adds": 21,
           "today_smart_orders": 20,
-          "total_searches": 238,
+          "total_searches": 239,
           "total_cart_adds": 828,
           "total_smart_orders": 533,
           "total_days_used": 32,
           "recent_actions": [
-            {
-              "t": "2026-12-25 12:04:04",
-              "type": "search",
-              "detail": "Depo Sorgu: DUXET 30 MG 28 CAP."
-            },
             {
               "t": "2026-12-25 12:04:07",
               "type": "mf_resolve",
@@ -1518,6 +1513,11 @@
               "t": "2026-12-25 12:06:24",
               "type": "cart",
               "detail": "Sepete Ekle (NEVZAT): CONCOR 10 MG 30 TB. x15"
+            },
+            {
+              "t": "2026-12-25 12:06:31",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
