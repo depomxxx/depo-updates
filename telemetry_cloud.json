@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 09:47:54",
+  "updated_at": "2026-12-25 09:49:17",
   "count": 7,
   "items": [
     {
@@ -1123,20 +1123,20 @@
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
       "gln_no": "8680001000000",
-      "otomasyon": "TRIA",
+      "otomasyon": "HAVAN",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.33",
-      "last_seen_at": "2026-12-25 09:47:54",
-      "last_action": "[DESKTOP-M530BBB] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-25 09:49:17",
+      "last_action": "[DESKTOP-OTHNDUE] Depo Sorgu: PAROL 120 MG 150 ML SUSP.",
       "today_date": "2026-12-25",
-      "today_searches": 3,
+      "today_searches": 4,
       "today_cart_adds": 0,
       "today_smart_orders": 8,
-      "total_searches": 2190,
+      "total_searches": 2191,
       "total_cart_adds": 3243,
       "total_smart_orders": 36211,
       "total_days_used": 45,
@@ -1243,22 +1243,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.33",
-          "last_seen_at": "2026-12-25 09:47:41",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-25 09:49:17",
+          "last_action": "Depo Sorgu: PAROL 120 MG 150 ML SUSP.",
           "today_date": "2026-12-25",
-          "today_searches": 3,
+          "today_searches": 4,
           "today_cart_adds": 0,
           "today_smart_orders": 7,
-          "total_searches": 1254,
+          "total_searches": 1255,
           "total_cart_adds": 1600,
           "total_smart_orders": 2162,
           "total_days_used": 42,
           "recent_actions": [
-            {
-              "t": "2026-12-24 18:03:19",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-24 18:03:26",
               "type": "cart",
@@ -1328,6 +1323,11 @@
               "t": "2026-12-25 09:47:41",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-25 09:47:48",
+              "type": "search",
+              "detail": "Depo Sorgu: PAROL 120 MG 150 ML SUSP."
             }
           ],
           "health": {}
