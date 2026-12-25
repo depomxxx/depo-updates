@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 12:06:44",
+  "updated_at": "2026-12-25 12:06:51",
   "count": 7,
   "items": [
     {
@@ -1122,22 +1122,22 @@
       "pharmacist_name": "EDA BİLGİN",
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
-      "gln_no": "8680001112258",
+      "gln_no": "8680001000000",
       "otomasyon": "HAVAN",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "3E26-ADC2-F167",
-      "last_pc_name": "DESKTOP-EFDHAI4",
+      "hwid": "B446-9737-94C4",
+      "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.36",
-      "last_seen_at": "2026-12-25 12:06:44",
-      "last_action": "[DESKTOP-EFDHAI4] Canlı MF Taraması",
+      "last_seen_at": "2026-12-25 12:06:51",
+      "last_action": "[DESKTOP-5PFFU5S] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-25",
-      "today_searches": 39,
-      "today_cart_adds": 36,
+      "today_searches": 40,
+      "today_cart_adds": 37,
       "today_smart_orders": 1585,
-      "total_searches": 2224,
-      "total_cart_adds": 3279,
+      "total_searches": 2225,
+      "total_cart_adds": 3280,
       "total_smart_orders": 37736,
       "total_days_used": 45,
       "pc_count": 10,
@@ -1433,27 +1433,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.36",
-          "last_seen_at": "2026-12-25 12:06:42",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-25 12:06:51",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-25",
-          "today_searches": 27,
-          "today_cart_adds": 21,
+          "today_searches": 28,
+          "today_cart_adds": 22,
           "today_smart_orders": 20,
-          "total_searches": 239,
-          "total_cart_adds": 828,
+          "total_searches": 240,
+          "total_cart_adds": 829,
           "total_smart_orders": 533,
           "total_days_used": 32,
           "recent_actions": [
-            {
-              "t": "2026-12-25 12:04:07",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (35 Ürün)"
-            },
-            {
-              "t": "2026-12-25 12:04:15",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-25 12:04:15",
               "type": "cart",
@@ -1518,6 +1508,16 @@
               "t": "2026-12-25 12:06:31",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-25 12:06:43",
+              "type": "search",
+              "detail": "Depo Sorgu: CONCOR 5 MG 30 TB."
+            },
+            {
+              "t": "2026-12-25 12:06:51",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
@@ -1811,7 +1811,7 @@
           "desk_name": "DESKTOP-1N3LQF0",
           "local_ip": "192.168.1.123",
           "app_version": "1.9.36",
-          "last_seen_at": "2026-12-25 12:06:22",
+          "last_seen_at": "2026-12-25 12:06:47",
           "last_action": "Canlı MF Sorgulama (3 Ürün)",
           "today_date": "2026-12-25",
           "today_searches": 0,
