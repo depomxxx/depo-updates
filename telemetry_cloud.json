@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 13:04:17",
+  "updated_at": "2026-12-25 13:04:21",
   "count": 7,
   "items": [
     {
@@ -1122,7 +1122,7 @@
       "pharmacist_name": "EDA BİLGİN",
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
-      "gln_no": "8680001112258",
+      "gln_no": "8680001000000",
       "otomasyon": "HAVAN",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
@@ -1130,15 +1130,15 @@
       "hwid": "3E26-ADC2-F167",
       "last_pc_name": "DESKTOP-EFDHAI4",
       "app_version": "1.9.36",
-      "last_seen_at": "2026-12-25 13:04:17",
+      "last_seen_at": "2026-12-25 13:04:23",
       "last_action": "[DESKTOP-EFDHAI4] Canlı MF Sorgulama (30 Ürün)",
       "today_date": "2026-12-25",
       "today_searches": 54,
-      "today_cart_adds": 68,
-      "today_smart_orders": 22498,
+      "today_cart_adds": 69,
+      "today_smart_orders": 22518,
       "total_searches": 2239,
-      "total_cart_adds": 3311,
-      "total_smart_orders": 58645,
+      "total_cart_adds": 3312,
+      "total_smart_orders": 58665,
       "total_days_used": 45,
       "pc_count": 10,
       "devices": {
@@ -1338,7 +1338,7 @@
           "desk_name": "Eda-Bilgin",
           "local_ip": "192.168.1.122",
           "app_version": "1.9.36",
-          "last_seen_at": "2026-12-25 13:04:10",
+          "last_seen_at": "2026-12-25 13:04:19",
           "last_action": "Canlı MF Sorgulama (26 Ürün)",
           "today_date": "2026-12-25",
           "today_searches": 2,
@@ -1433,22 +1433,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.36",
-          "last_seen_at": "2026-12-25 13:04:12",
+          "last_seen_at": "2026-12-25 13:04:21",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-25",
           "today_searches": 38,
-          "today_cart_adds": 47,
+          "today_cart_adds": 48,
           "today_smart_orders": 20,
           "total_searches": 250,
-          "total_cart_adds": 854,
+          "total_cart_adds": 855,
           "total_smart_orders": 533,
           "total_days_used": 32,
           "recent_actions": [
-            {
-              "t": "2026-12-25 12:11:42",
-              "type": "search",
-              "detail": "Depo Sorgu: NEXIUM 40 MG 28 TB."
-            },
             {
               "t": "2026-12-25 12:15:07",
               "type": "cart",
@@ -1516,6 +1511,11 @@
             },
             {
               "t": "2026-12-25 13:03:11",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-25 13:04:21",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
@@ -1811,7 +1811,7 @@
           "desk_name": "DESKTOP-1N3LQF0",
           "local_ip": "192.168.1.123",
           "app_version": "1.9.36",
-          "last_seen_at": "2026-12-25 13:03:58",
+          "last_seen_at": "2026-12-25 13:04:18",
           "last_action": "Depo Sorgu: SANTADINE 6 MG 10 CAP.",
           "today_date": "2026-12-25",
           "today_searches": 4,
@@ -1975,78 +1975,18 @@
           "desk_name": "DESKTOP-EFDHAI4",
           "local_ip": "192.168.1.127",
           "app_version": "1.9.36",
-          "last_seen_at": "2026-12-25 13:04:17",
+          "last_seen_at": "2026-12-25 13:04:23",
           "last_action": "Canlı MF Sorgulama (30 Ürün)",
           "today_date": "2026-12-25",
           "today_searches": 0,
           "today_cart_adds": 0,
-          "today_smart_orders": 22306,
+          "today_smart_orders": 22326,
           "total_searches": 0,
           "total_cart_adds": 0,
-          "total_smart_orders": 54692,
+          "total_smart_orders": 54712,
           "total_days_used": 2,
           "recent_actions": [
             {
-              "t": "2026-12-25 13:04:10",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (30 Ürün)"
-            },
-            {
-              "t": "2026-12-25 13:04:11",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-25 13:04:11",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (30 Ürün)"
-            },
-            {
-              "t": "2026-12-25 13:04:12",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-25 13:04:12",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (30 Ürün)"
-            },
-            {
-              "t": "2026-12-25 13:04:13",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-25 13:04:13",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (30 Ürün)"
-            },
-            {
-              "t": "2026-12-25 13:04:14",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-25 13:04:14",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (30 Ürün)"
-            },
-            {
-              "t": "2026-12-25 13:04:15",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-25 13:04:15",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (30 Ürün)"
-            },
-            {
-              "t": "2026-12-25 13:04:16",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
               "t": "2026-12-25 13:04:16",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (30 Ürün)"
@@ -2058,6 +1998,66 @@
             },
             {
               "t": "2026-12-25 13:04:17",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (30 Ürün)"
+            },
+            {
+              "t": "2026-12-25 13:04:18",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-25 13:04:18",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (30 Ürün)"
+            },
+            {
+              "t": "2026-12-25 13:04:19",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-25 13:04:19",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (30 Ürün)"
+            },
+            {
+              "t": "2026-12-25 13:04:20",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-25 13:04:20",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (30 Ürün)"
+            },
+            {
+              "t": "2026-12-25 13:04:21",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-25 13:04:21",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (30 Ürün)"
+            },
+            {
+              "t": "2026-12-25 13:04:22",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-25 13:04:22",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (30 Ürün)"
+            },
+            {
+              "t": "2026-12-25 13:04:23",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-25 13:04:23",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (30 Ürün)"
             }
