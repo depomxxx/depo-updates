@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 11:23:13",
+  "updated_at": "2026-12-25 11:23:36",
   "count": 7,
   "items": [
     {
@@ -1122,23 +1122,23 @@
       "pharmacist_name": "EDA BİLGİN",
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
-      "gln_no": "8680001112258",
+      "gln_no": "8680001000000",
       "otomasyon": "HAVAN",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "8FD3-5823-91F4",
-      "last_pc_name": "Eda-Bilgin",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.35",
-      "last_seen_at": "2026-12-25 11:23:13",
-      "last_action": "[Eda-Bilgin] Toplu Sipariş Planlama",
+      "last_seen_at": "2026-12-25 11:23:36",
+      "last_action": "[DESKTOP-OTHNDUE] Canlı MF Sorgulama (2 Ürün)",
       "today_date": "2026-12-25",
       "today_searches": 18,
       "today_cart_adds": 17,
-      "today_smart_orders": 89,
+      "today_smart_orders": 90,
       "total_searches": 2203,
       "total_cart_adds": 3260,
-      "total_smart_orders": 36237,
+      "total_smart_orders": 36238,
       "total_days_used": 45,
       "pc_count": 10,
       "devices": {
@@ -1243,22 +1243,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.35",
-          "last_seen_at": "2026-12-25 11:22:07",
-          "last_action": "Canlı MF Taraması",
+          "last_seen_at": "2026-12-25 11:23:36",
+          "last_action": "Canlı MF Sorgulama (2 Ürün)",
           "today_date": "2026-12-25",
           "today_searches": 4,
           "today_cart_adds": 7,
-          "today_smart_orders": 18,
+          "today_smart_orders": 19,
           "total_searches": 1255,
           "total_cart_adds": 1607,
-          "total_smart_orders": 2173,
+          "total_smart_orders": 2174,
           "total_days_used": 42,
           "recent_actions": [
-            {
-              "t": "2026-12-25 09:47:48",
-              "type": "search",
-              "detail": "Depo Sorgu: PAROL 120 MG 150 ML SUSP."
-            },
             {
               "t": "2026-12-25 09:51:11",
               "type": "cart",
@@ -1328,6 +1323,11 @@
               "t": "2026-12-25 11:22:07",
               "type": "mf_resolve",
               "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-25 11:22:10",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (2 Ürün)"
             }
           ],
           "health": {}
@@ -1528,7 +1528,7 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.35",
-          "last_seen_at": "2026-12-25 11:22:04",
+          "last_seen_at": "2026-12-25 11:23:19",
           "last_action": "Canlı MF Sorgulama (2 Ürün)",
           "today_date": "2026-12-25",
           "today_searches": 0,
