@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 12:07:09",
+  "updated_at": "2026-12-25 12:07:11",
   "count": 7,
   "items": [
     {
@@ -1127,17 +1127,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "5834-FAC9-B71F",
-      "last_pc_name": "DESKTOP-OTHNDUE",
+      "hwid": "D2E4-AA57-C021",
+      "last_pc_name": "DESKTOP-1N3LQF0",
       "app_version": "1.9.36",
-      "last_seen_at": "2026-12-25 12:07:09",
-      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-25 12:07:12",
+      "last_action": "[DESKTOP-1N3LQF0] Canlı MF Sorgulama (3 Ürün)",
       "today_date": "2026-12-25",
       "today_searches": 40,
-      "today_cart_adds": 38,
+      "today_cart_adds": 39,
       "today_smart_orders": 1719,
       "total_searches": 2225,
-      "total_cart_adds": 3281,
+      "total_cart_adds": 3282,
       "total_smart_orders": 37870,
       "total_days_used": 45,
       "pc_count": 10,
@@ -1433,22 +1433,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.36",
-          "last_seen_at": "2026-12-25 12:06:53",
-          "last_action": "Sepete Ekle (NEVZAT): CONCOR 5 MG 30 TB. x50",
+          "last_seen_at": "2026-12-25 12:07:11",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-25",
           "today_searches": 28,
-          "today_cart_adds": 23,
+          "today_cart_adds": 24,
           "today_smart_orders": 20,
           "total_searches": 240,
-          "total_cart_adds": 830,
+          "total_cart_adds": 831,
           "total_smart_orders": 533,
           "total_days_used": 32,
           "recent_actions": [
-            {
-              "t": "2026-12-25 12:04:23",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-25 12:04:41",
               "type": "search",
@@ -1518,6 +1513,11 @@
               "t": "2026-12-25 12:06:53",
               "type": "cart",
               "detail": "Sepete Ekle (NEVZAT): CONCOR 5 MG 30 TB. x50"
+            },
+            {
+              "t": "2026-12-25 12:07:11",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
@@ -1811,7 +1811,7 @@
           "desk_name": "DESKTOP-1N3LQF0",
           "local_ip": "192.168.1.123",
           "app_version": "1.9.36",
-          "last_seen_at": "2026-12-25 12:06:47",
+          "last_seen_at": "2026-12-25 12:07:12",
           "last_action": "Canlı MF Sorgulama (3 Ürün)",
           "today_date": "2026-12-25",
           "today_searches": 0,
