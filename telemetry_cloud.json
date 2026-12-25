@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 10:55:43",
+  "updated_at": "2026-12-25 10:56:05",
   "count": 7,
   "items": [
     {
@@ -1127,17 +1127,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "D719-CEB2-1542",
+      "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.33",
-      "last_seen_at": "2026-12-25 10:55:43",
-      "last_action": "[DESKTOP-5PFFU5S] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-25 10:56:05",
+      "last_action": "[DESKTOP-M530BBB] Depo Sorgu: MATOFIN XR 500 MG 100 TB.",
       "today_date": "2026-12-25",
-      "today_searches": 8,
-      "today_cart_adds": 8,
+      "today_searches": 10,
+      "today_cart_adds": 9,
       "today_smart_orders": 15,
-      "total_searches": 2195,
-      "total_cart_adds": 3251,
+      "total_searches": 2197,
+      "total_cart_adds": 3252,
       "total_smart_orders": 36218,
       "total_days_used": 45,
       "pc_count": 10,
@@ -1433,32 +1433,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.33",
-          "last_seen_at": "2026-12-25 10:55:43",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-25 10:55:56",
+          "last_action": "Depo Sorgu: ARVELES 50 MG 2 ML 6 AMP",
           "today_date": "2026-12-25",
-          "today_searches": 2,
-          "today_cart_adds": 1,
+          "today_searches": 4,
+          "today_cart_adds": 2,
           "today_smart_orders": 1,
-          "total_searches": 214,
-          "total_cart_adds": 808,
+          "total_searches": 216,
+          "total_cart_adds": 809,
           "total_smart_orders": 514,
           "total_days_used": 32,
           "recent_actions": [
-            {
-              "t": "2026-12-24 14:49:01",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-24 14:49:08",
-              "type": "search",
-              "detail": "Depo Sorgu: FLEXO 1 GR 2 ML 1 AMP."
-            },
-            {
-              "t": "2026-12-24 14:49:08",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-24 14:49:09",
               "type": "search",
@@ -1518,6 +1503,21 @@
               "t": "2026-12-25 10:55:43",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-25 10:55:45",
+              "type": "cart",
+              "detail": "Sepete Ekle (NEVZAT): NIMES 100 MG 15 TB. x15"
+            },
+            {
+              "t": "2026-12-25 10:55:49",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-25 10:55:56",
+              "type": "search",
+              "detail": "Depo Sorgu: ARVELES 50 MG 2 ML 6 AMP"
             }
           ],
           "health": {}
@@ -1716,7 +1716,7 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.113",
           "app_version": "1.9.33",
-          "last_seen_at": "2026-12-25 10:55:35",
+          "last_seen_at": "2026-12-25 10:56:05",
           "last_action": "Depo Sorgu: MATOFIN XR 500 MG 100 TB.",
           "today_date": "2026-12-25",
           "today_searches": 2,
