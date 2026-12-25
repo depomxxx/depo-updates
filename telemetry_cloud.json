@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 17:37:50",
+  "updated_at": "2026-12-25 17:38:01",
   "count": 7,
   "items": [
     {
@@ -16,15 +16,15 @@
       "hwid": "E6B1-5698-273E",
       "last_pc_name": "DESKTOP-6KFO8IF",
       "app_version": "1.9.36",
-      "last_seen_at": "2026-12-25 17:37:41",
-      "last_action": "[DESKTOP-6KFO8IF] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-25 17:38:01",
+      "last_action": "[DESKTOP-6KFO8IF] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-25",
       "today_searches": 4,
-      "today_cart_adds": 25,
-      "today_smart_orders": 56,
+      "today_cart_adds": 26,
+      "today_smart_orders": 58,
       "total_searches": 1432,
-      "total_cart_adds": 1970,
-      "total_smart_orders": 3052,
+      "total_cart_adds": 1971,
+      "total_smart_orders": 3054,
       "total_days_used": 42,
       "pc_count": 3,
       "devices": {
@@ -34,32 +34,17 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.36",
-          "last_seen_at": "2026-12-25 17:37:41",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-25 17:38:01",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-25",
           "today_searches": 0,
-          "today_cart_adds": 18,
-          "today_smart_orders": 36,
+          "today_cart_adds": 19,
+          "today_smart_orders": 38,
           "total_searches": 44,
-          "total_cart_adds": 177,
-          "total_smart_orders": 322,
+          "total_cart_adds": 178,
+          "total_smart_orders": 324,
           "total_days_used": 22,
           "recent_actions": [
-            {
-              "t": "2026-12-25 16:28:24",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-25 16:28:45",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (30 Ürün)"
-            },
-            {
-              "t": "2026-12-25 16:28:45",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-25 16:29:06",
               "type": "mf_resolve",
@@ -119,6 +104,21 @@
               "t": "2026-12-25 17:37:41",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-25 17:37:41",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (HAVAN • 86 Kalem)"
+            },
+            {
+              "t": "2026-12-25 17:37:41",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-25 17:38:01",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
