@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 10:58:19",
+  "updated_at": "2026-12-25 10:58:55",
   "count": 7,
   "items": [
     {
@@ -1127,17 +1127,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "D719-CEB2-1542",
+      "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.33",
-      "last_seen_at": "2026-12-25 10:58:07",
-      "last_action": "[DESKTOP-5PFFU5S] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-25 10:58:55",
+      "last_action": "[DESKTOP-M530BBB] Depo Sorgu: MATOFIN XR 500 MG 100 TB.",
       "today_date": "2026-12-25",
-      "today_searches": 14,
-      "today_cart_adds": 16,
+      "today_searches": 16,
+      "today_cart_adds": 17,
       "today_smart_orders": 15,
-      "total_searches": 2201,
-      "total_cart_adds": 3259,
+      "total_searches": 2203,
+      "total_cart_adds": 3260,
       "total_smart_orders": 36218,
       "total_days_used": 45,
       "pc_count": 10,
@@ -1433,32 +1433,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.33",
-          "last_seen_at": "2026-12-25 10:58:07",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-25 10:58:34",
+          "last_action": "Depo Sorgu: FERAMAT 100 MG 30 CAP.",
           "today_date": "2026-12-25",
-          "today_searches": 8,
-          "today_cart_adds": 9,
+          "today_searches": 10,
+          "today_cart_adds": 10,
           "today_smart_orders": 1,
-          "total_searches": 220,
-          "total_cart_adds": 816,
+          "total_searches": 222,
+          "total_cart_adds": 817,
           "total_smart_orders": 514,
           "total_days_used": 32,
           "recent_actions": [
-            {
-              "t": "2026-12-25 10:33:56",
-              "type": "search",
-              "detail": "Depo Sorgu: NIMES 100 MG 15 TB."
-            },
-            {
-              "t": "2026-12-25 10:55:43",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-25 10:55:45",
-              "type": "cart",
-              "detail": "Sepete Ekle (NEVZAT): NIMES 100 MG 15 TB. x15"
-            },
             {
               "t": "2026-12-25 10:55:49",
               "type": "search",
@@ -1518,6 +1503,21 @@
               "t": "2026-12-25 10:58:07",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-25 10:58:09",
+              "type": "cart",
+              "detail": "Sepete Ekle (NEVZAT): NEXIUM 40 MG 28 TB. x50"
+            },
+            {
+              "t": "2026-12-25 10:58:16",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-25 10:58:23",
+              "type": "search",
+              "detail": "Depo Sorgu: FERAMAT 100 MG 30 CAP."
             }
           ],
           "health": {}
@@ -1716,7 +1716,7 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.113",
           "app_version": "1.9.33",
-          "last_seen_at": "2026-12-25 10:57:36",
+          "last_seen_at": "2026-12-25 10:58:55",
           "last_action": "Depo Sorgu: MATOFIN XR 500 MG 100 TB.",
           "today_date": "2026-12-25",
           "today_searches": 2,
