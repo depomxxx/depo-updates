@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 09:47:14",
+  "updated_at": "2026-12-25 09:47:41",
   "count": 7,
   "items": [
     {
@@ -1130,13 +1130,13 @@
       "hwid": "5834-FAC9-B71F",
       "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.33",
-      "last_seen_at": "2026-12-25 09:47:14",
+      "last_seen_at": "2026-12-25 09:47:41",
       "last_action": "[DESKTOP-OTHNDUE] Depo Fiyat Sorgulama",
       "today_date": "2026-12-25",
-      "today_searches": 1,
+      "today_searches": 3,
       "today_cart_adds": 0,
       "today_smart_orders": 8,
-      "total_searches": 2188,
+      "total_searches": 2190,
       "total_cart_adds": 3243,
       "total_smart_orders": 36211,
       "total_days_used": 45,
@@ -1243,27 +1243,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.33",
-          "last_seen_at": "2026-12-25 09:47:14",
+          "last_seen_at": "2026-12-25 09:47:41",
           "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-25",
-          "today_searches": 1,
+          "today_searches": 3,
           "today_cart_adds": 0,
           "today_smart_orders": 7,
-          "total_searches": 1252,
+          "total_searches": 1254,
           "total_cart_adds": 1600,
           "total_smart_orders": 2162,
           "total_days_used": 42,
           "recent_actions": [
-            {
-              "t": "2026-12-24 18:03:14",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-24 18:03:17",
-              "type": "cart",
-              "detail": "Toplu Sepet (SELCUK): 3 Kalem"
-            },
             {
               "t": "2026-12-24 18:03:19",
               "type": "cart",
@@ -1326,6 +1316,16 @@
             },
             {
               "t": "2026-12-25 09:47:14",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-25 09:47:17",
+              "type": "search",
+              "detail": "Depo Sorgu: FERAMAT 100 MG 30 CAP."
+            },
+            {
+              "t": "2026-12-25 09:47:41",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
             }
