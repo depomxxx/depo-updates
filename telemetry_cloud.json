@@ -1127,18 +1127,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "5834-FAC9-B71F",
-      "last_pc_name": "DESKTOP-OTHNDUE",
+      "hwid": "3E26-ADC2-F167",
+      "last_pc_name": "DESKTOP-EFDHAI4",
       "app_version": "1.9.36",
-      "last_seen_at": "2026-12-25 13:03:11",
-      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-25 13:03:14",
+      "last_action": "[DESKTOP-EFDHAI4] Canlı MF Sorgulama (30 Ürün)",
       "today_date": "2026-12-25",
       "today_searches": 54,
-      "today_cart_adds": 66,
-      "today_smart_orders": 22216,
+      "today_cart_adds": 67,
+      "today_smart_orders": 22254,
       "total_searches": 2239,
-      "total_cart_adds": 3309,
-      "total_smart_orders": 58363,
+      "total_cart_adds": 3310,
+      "total_smart_orders": 58401,
       "total_days_used": 45,
       "pc_count": 10,
       "devices": {
@@ -1433,22 +1433,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.36",
-          "last_seen_at": "2026-12-25 13:02:47",
+          "last_seen_at": "2026-12-25 13:03:11",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-25",
           "today_searches": 38,
-          "today_cart_adds": 45,
+          "today_cart_adds": 46,
           "today_smart_orders": 20,
           "total_searches": 250,
-          "total_cart_adds": 852,
+          "total_cart_adds": 853,
           "total_smart_orders": 533,
           "total_days_used": 32,
           "recent_actions": [
-            {
-              "t": "2026-12-25 12:11:30",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-25 12:11:42",
               "type": "search",
@@ -1516,6 +1511,11 @@
             },
             {
               "t": "2026-12-25 12:19:29",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-25 13:03:11",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
@@ -1975,91 +1975,91 @@
           "desk_name": "DESKTOP-EFDHAI4",
           "local_ip": "192.168.1.127",
           "app_version": "1.9.36",
-          "last_seen_at": "2026-12-25 13:03:05",
-          "last_action": "Canlı MF Taraması",
+          "last_seen_at": "2026-12-25 13:03:14",
+          "last_action": "Canlı MF Sorgulama (30 Ürün)",
           "today_date": "2026-12-25",
           "today_searches": 0,
           "today_cart_adds": 0,
-          "today_smart_orders": 22024,
+          "today_smart_orders": 22062,
           "total_searches": 0,
           "total_cart_adds": 0,
-          "total_smart_orders": 54410,
+          "total_smart_orders": 54448,
           "total_days_used": 2,
           "recent_actions": [
             {
-              "t": "2026-12-25 13:02:58",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-25 13:02:58",
+              "t": "2026-12-25 13:03:07",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (30 Ürün)"
             },
             {
-              "t": "2026-12-25 13:02:59",
+              "t": "2026-12-25 13:03:08",
               "type": "mf_resolve",
               "detail": "Canlı MF Taraması"
             },
             {
-              "t": "2026-12-25 13:02:59",
+              "t": "2026-12-25 13:03:08",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (30 Ürün)"
             },
             {
-              "t": "2026-12-25 13:03:00",
+              "t": "2026-12-25 13:03:09",
               "type": "mf_resolve",
               "detail": "Canlı MF Taraması"
             },
             {
-              "t": "2026-12-25 13:03:00",
+              "t": "2026-12-25 13:03:09",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (30 Ürün)"
             },
             {
-              "t": "2026-12-25 13:03:01",
+              "t": "2026-12-25 13:03:10",
               "type": "mf_resolve",
               "detail": "Canlı MF Taraması"
             },
             {
-              "t": "2026-12-25 13:03:01",
+              "t": "2026-12-25 13:03:10",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (30 Ürün)"
             },
             {
-              "t": "2026-12-25 13:03:02",
+              "t": "2026-12-25 13:03:11",
               "type": "mf_resolve",
               "detail": "Canlı MF Taraması"
             },
             {
-              "t": "2026-12-25 13:03:02",
+              "t": "2026-12-25 13:03:11",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (30 Ürün)"
             },
             {
-              "t": "2026-12-25 13:03:03",
+              "t": "2026-12-25 13:03:12",
               "type": "mf_resolve",
               "detail": "Canlı MF Taraması"
             },
             {
-              "t": "2026-12-25 13:03:03",
+              "t": "2026-12-25 13:03:12",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (30 Ürün)"
             },
             {
-              "t": "2026-12-25 13:03:04",
+              "t": "2026-12-25 13:03:13",
               "type": "mf_resolve",
               "detail": "Canlı MF Taraması"
             },
             {
-              "t": "2026-12-25 13:03:04",
+              "t": "2026-12-25 13:03:13",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (30 Ürün)"
             },
             {
-              "t": "2026-12-25 13:03:05",
+              "t": "2026-12-25 13:03:14",
               "type": "mf_resolve",
               "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-25 13:03:14",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (30 Ürün)"
             }
           ],
           "health": {
