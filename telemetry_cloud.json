@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 15:16:30",
+  "updated_at": "2026-12-25 15:19:04",
   "count": 7,
   "items": [
     {
@@ -2358,11 +2358,11 @@
       "hwid": "4F8E-903D-4844",
       "last_pc_name": "DESKTOP-T4EAUS3",
       "app_version": "1.9.36",
-      "last_seen_at": "2026-12-25 15:18:45",
-      "last_action": "[DESKTOP-T4EAUS3] Depo Fiyat Sorgulama",
+      "last_seen_at": "2026-12-25 15:19:04",
+      "last_action": "[DESKTOP-T4EAUS3] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-25",
-      "today_searches": 5,
-      "today_cart_adds": 8,
+      "today_searches": 6,
+      "today_cart_adds": 10,
       "today_smart_orders": 8,
       "total_searches": 307,
       "total_cart_adds": 998,
@@ -2450,27 +2450,17 @@
           "desk_name": "DESKTOP-T4EAUS3",
           "local_ip": "192.168.1.44",
           "app_version": "1.9.36",
-          "last_seen_at": "2026-12-25 15:18:45",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-25 15:19:04",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-25",
-          "today_searches": 5,
-          "today_cart_adds": 8,
+          "today_searches": 6,
+          "today_cart_adds": 10,
           "today_smart_orders": 8,
           "total_searches": 203,
           "total_cart_adds": 684,
           "total_smart_orders": 612,
           "total_days_used": 23,
           "recent_actions": [
-            {
-              "t": "2026-12-25 11:37:31",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-25 11:37:54",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (14 Ürün)"
-            },
             {
               "t": "2026-12-25 11:38:31",
               "type": "cart",
@@ -2535,6 +2525,16 @@
               "t": "2026-12-25 15:18:45",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-25 15:18:48",
+              "type": "search",
+              "detail": "Depo Sorgu: ENFLUVIR 12 MG 75 ML ORAL SUSP"
+            },
+            {
+              "t": "2026-12-25 15:19:02",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
