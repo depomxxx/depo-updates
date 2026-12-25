@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 08:51:17",
+  "updated_at": "2026-12-25 08:52:39",
   "count": 7,
   "items": [
     {
@@ -1130,15 +1130,15 @@
       "hwid": "D719-CEB2-1542",
       "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.33",
-      "last_seen_at": "2026-12-25 08:51:17",
-      "last_action": "Program Açık (Canlı)",
+      "last_seen_at": "2026-12-25 08:52:39",
+      "last_action": "[DESKTOP-M530BBB] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-25",
       "today_searches": 0,
       "today_cart_adds": 0,
-      "today_smart_orders": 0,
+      "today_smart_orders": 1,
       "total_searches": 2187,
       "total_cart_adds": 3243,
-      "total_smart_orders": 36203,
+      "total_smart_orders": 36204,
       "total_days_used": 45,
       "pc_count": 10,
       "devices": {
@@ -1716,22 +1716,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.113",
           "app_version": "1.9.33",
-          "last_seen_at": "2026-12-25 08:51:17",
-          "last_action": "Program Açık (Canlı)",
+          "last_seen_at": "2026-12-25 08:52:39",
+          "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-25",
           "today_searches": 0,
           "today_cart_adds": 0,
-          "today_smart_orders": 0,
+          "today_smart_orders": 1,
           "total_searches": 362,
           "total_cart_adds": 368,
-          "total_smart_orders": 375,
+          "total_smart_orders": 376,
           "total_days_used": 45,
           "recent_actions": [
-            {
-              "t": "2026-12-24 13:52:43",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-24 13:54:39",
               "type": "critical_stock",
@@ -1801,6 +1796,11 @@
               "t": "2026-12-24 17:34:11",
               "type": "cart",
               "detail": "Eczatrend Katılım: APRANAX FORT 550 MG 20 FTB. x10"
+            },
+            {
+              "t": "2026-12-25 08:51:26",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ],
           "health": {}
