@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 11:36:10",
+  "updated_at": "2026-12-25 11:36:18",
   "count": 7,
   "items": [
     {
@@ -16,14 +16,14 @@
       "hwid": "E6B1-5698-273E",
       "last_pc_name": "DESKTOP-6KFO8IF",
       "app_version": "1.9.36",
-      "last_seen_at": "2026-12-25 11:34:57",
+      "last_seen_at": "2026-12-25 11:36:18",
       "last_action": "[DESKTOP-6KFO8IF] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-25",
       "today_searches": 4,
-      "today_cart_adds": 12,
+      "today_cart_adds": 13,
       "today_smart_orders": 35,
       "total_searches": 1432,
-      "total_cart_adds": 1957,
+      "total_cart_adds": 1958,
       "total_smart_orders": 3031,
       "total_days_used": 42,
       "pc_count": 3,
@@ -34,22 +34,17 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.36",
-          "last_seen_at": "2026-12-25 11:34:57",
+          "last_seen_at": "2026-12-25 11:36:18",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-25",
           "today_searches": 0,
-          "today_cart_adds": 5,
+          "today_cart_adds": 6,
           "today_smart_orders": 15,
           "total_searches": 44,
-          "total_cart_adds": 164,
+          "total_cart_adds": 165,
           "total_smart_orders": 301,
           "total_days_used": 22,
           "recent_actions": [
-            {
-              "t": "2026-12-25 11:16:17",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-25 11:16:28",
               "type": "mf_resolve",
@@ -119,6 +114,11 @@
               "t": "2026-12-25 11:34:57",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-25 11:35:01",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
@@ -129,7 +129,7 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.36",
-          "last_seen_at": "2026-12-25 11:34:13",
+          "last_seen_at": "2026-12-25 11:36:13",
           "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-25",
           "today_searches": 4,
