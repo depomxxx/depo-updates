@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 11:31:45",
+  "updated_at": "2026-12-25 11:31:50",
   "count": 7,
   "items": [
     {
@@ -1122,20 +1122,20 @@
       "pharmacist_name": "EDA BİLGİN",
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
-      "gln_no": "8680001000000",
-      "otomasyon": "TRIA",
+      "gln_no": "8680001112258",
+      "otomasyon": "HAVAN",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
       "hwid": "D719-CEB2-1542",
       "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.36",
-      "last_seen_at": "2026-12-25 11:31:46",
+      "last_seen_at": "2026-12-25 11:31:50",
       "last_action": "[DESKTOP-M530BBB] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-25",
       "today_searches": 22,
       "today_cart_adds": 19,
-      "today_smart_orders": 115,
+      "today_smart_orders": 116,
       "total_searches": 2207,
       "total_cart_adds": 3262,
       "total_smart_orders": 36250,
@@ -1338,22 +1338,17 @@
           "desk_name": "Eda-Bilgin",
           "local_ip": "192.168.1.122",
           "app_version": "1.9.36",
-          "last_seen_at": "2026-12-25 11:31:45",
-          "last_action": "Canlı MF Taraması",
+          "last_seen_at": "2026-12-25 11:31:50",
+          "last_action": "Canlı MF Sorgulama (35 Ürün)",
           "today_date": "2026-12-25",
           "today_searches": 2,
           "today_cart_adds": 0,
-          "today_smart_orders": 68,
+          "today_smart_orders": 69,
           "total_searches": 90,
           "total_cart_adds": 64,
           "total_smart_orders": 135,
           "total_days_used": 20,
           "recent_actions": [
-            {
-              "t": "2026-12-25 11:21:35",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş (HAVAN • 40 Kalem)"
-            },
             {
               "t": "2026-12-25 11:23:13",
               "type": "smart_order",
@@ -1423,6 +1418,11 @@
               "t": "2026-12-25 11:30:59",
               "type": "mf_resolve",
               "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-25 11:31:50",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (35 Ürün)"
             }
           ],
           "health": {}
@@ -1716,7 +1716,7 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.113",
           "app_version": "1.9.36",
-          "last_seen_at": "2026-12-25 11:31:46",
+          "last_seen_at": "2026-12-25 11:31:50",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-25",
           "today_searches": 6,
