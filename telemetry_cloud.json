@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 11:27:23",
+  "updated_at": "2026-12-25 11:27:41",
   "count": 7,
   "items": [
     {
@@ -1130,13 +1130,13 @@
       "hwid": "D719-CEB2-1542",
       "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.36",
-      "last_seen_at": "2026-12-25 11:27:23",
-      "last_action": "[DESKTOP-M530BBB] Depo Fiyat Sorgulama",
+      "last_seen_at": "2026-12-25 11:27:41",
+      "last_action": "[DESKTOP-M530BBB] Depo Sorgu: LEVMONT 5/10 MG 30 FTB.",
       "today_date": "2026-12-25",
-      "today_searches": 19,
+      "today_searches": 20,
       "today_cart_adds": 17,
       "today_smart_orders": 102,
-      "total_searches": 2204,
+      "total_searches": 2205,
       "total_cart_adds": 3260,
       "total_smart_orders": 36242,
       "total_days_used": 45,
@@ -1338,7 +1338,7 @@
           "desk_name": "Eda-Bilgin",
           "local_ip": "192.168.1.122",
           "app_version": "1.9.36",
-          "last_seen_at": "2026-12-25 11:27:16",
+          "last_seen_at": "2026-12-25 11:27:35",
           "last_action": "Toplu Sipariş (HAVAN • 44 Kalem)",
           "today_date": "2026-12-25",
           "today_searches": 2,
@@ -1433,7 +1433,7 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.36",
-          "last_seen_at": "2026-12-25 11:27:12",
+          "last_seen_at": "2026-12-25 11:27:33",
           "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-25",
           "today_searches": 10,
@@ -1716,22 +1716,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.113",
           "app_version": "1.9.36",
-          "last_seen_at": "2026-12-25 11:27:23",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-25 11:27:41",
+          "last_action": "Depo Sorgu: LEVMONT 5/10 MG 30 FTB.",
           "today_date": "2026-12-25",
-          "today_searches": 3,
+          "today_searches": 4,
           "today_cart_adds": 0,
           "today_smart_orders": 4,
-          "total_searches": 365,
+          "total_searches": 366,
           "total_cart_adds": 368,
           "total_smart_orders": 379,
           "total_days_used": 45,
           "recent_actions": [
-            {
-              "t": "2026-12-24 14:11:57",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-12-24 17:25:28",
               "type": "search",
@@ -1801,6 +1796,11 @@
               "t": "2026-12-25 11:27:23",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-25 11:27:41",
+              "type": "search",
+              "detail": "Depo Sorgu: LEVMONT 5/10 MG 30 FTB."
             }
           ],
           "health": {}
