@@ -1134,10 +1134,10 @@
       "last_action": "[DESKTOP-M530BBB] Depo Sorgu: MATOFIN XR 500 MG 100 TB.",
       "today_date": "2026-12-25",
       "today_searches": 10,
-      "today_cart_adds": 9,
+      "today_cart_adds": 10,
       "today_smart_orders": 15,
       "total_searches": 2197,
-      "total_cart_adds": 3252,
+      "total_cart_adds": 3253,
       "total_smart_orders": 36218,
       "total_days_used": 45,
       "pc_count": 10,
@@ -1433,22 +1433,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.33",
-          "last_seen_at": "2026-12-25 10:55:56",
-          "last_action": "Depo Sorgu: ARVELES 50 MG 2 ML 6 AMP",
+          "last_seen_at": "2026-12-25 10:56:05",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-25",
           "today_searches": 4,
-          "today_cart_adds": 2,
+          "today_cart_adds": 3,
           "today_smart_orders": 1,
           "total_searches": 216,
-          "total_cart_adds": 809,
+          "total_cart_adds": 810,
           "total_smart_orders": 514,
           "total_days_used": 32,
           "recent_actions": [
-            {
-              "t": "2026-12-24 14:49:09",
-              "type": "search",
-              "detail": "Depo Sorgu: FLEXO 1 GR 2 ML 1 AMP."
-            },
             {
               "t": "2026-12-24 14:49:33",
               "type": "cart",
@@ -1518,6 +1513,11 @@
               "t": "2026-12-25 10:55:56",
               "type": "search",
               "detail": "Depo Sorgu: ARVELES 50 MG 2 ML 6 AMP"
+            },
+            {
+              "t": "2026-12-25 10:56:05",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
