@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 12:34:15",
+  "updated_at": "2026-12-25 12:34:26",
   "count": 7,
   "items": [
     {
@@ -1122,22 +1122,22 @@
       "pharmacist_name": "EDA BİLGİN",
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
-      "gln_no": "8680001112258",
+      "gln_no": "8680001000000",
       "otomasyon": "HAVAN",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "3E26-ADC2-F167",
-      "last_pc_name": "DESKTOP-EFDHAI4",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
       "app_version": "1.9.36",
-      "last_seen_at": "2026-12-25 12:34:15",
-      "last_action": "[DESKTOP-EFDHAI4] Canlı MF Taraması",
+      "last_seen_at": "2026-12-25 12:34:26",
+      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-25",
       "today_searches": 54,
-      "today_cart_adds": 62,
+      "today_cart_adds": 66,
       "today_smart_orders": 13861,
       "total_searches": 2239,
-      "total_cart_adds": 3305,
+      "total_cart_adds": 3309,
       "total_smart_orders": 50008,
       "total_days_used": 45,
       "pc_count": 10,
@@ -1243,7 +1243,7 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.36",
-          "last_seen_at": "2026-12-25 12:32:55",
+          "last_seen_at": "2026-12-25 12:34:26",
           "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-25",
           "today_searches": 4,
@@ -1528,37 +1528,17 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.36",
-          "last_seen_at": "2026-12-25 12:32:40",
-          "last_action": "Toplu Sepet (SELCUK): 1 Kalem",
+          "last_seen_at": "2026-12-25 12:34:13",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-25",
           "today_searches": 0,
-          "today_cart_adds": 8,
+          "today_cart_adds": 12,
           "today_smart_orders": 23,
           "total_searches": 44,
-          "total_cart_adds": 167,
+          "total_cart_adds": 171,
           "total_smart_orders": 309,
           "total_days_used": 22,
           "recent_actions": [
-            {
-              "t": "2026-12-25 11:33:13",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): ESMAX 10 MG 28 FILM TABLET ( x3"
-            },
-            {
-              "t": "2026-12-25 11:34:37",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-25 11:34:41",
-              "type": "cart",
-              "detail": "Toplu Sepet (SELCUK): 5 Kalem"
-            },
-            {
-              "t": "2026-12-25 11:34:57",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-25 11:35:01",
               "type": "cart",
@@ -1613,6 +1593,26 @@
               "t": "2026-12-25 12:32:40",
               "type": "cart",
               "detail": "Toplu Sepet (SELCUK): 1 Kalem"
+            },
+            {
+              "t": "2026-12-25 12:32:59",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-25 12:33:08",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-25 12:33:11",
+              "type": "cart",
+              "detail": "Toplu Sepet (ALLIANCE): 1 Kalem"
+            },
+            {
+              "t": "2026-12-25 12:33:11",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ]
         },
