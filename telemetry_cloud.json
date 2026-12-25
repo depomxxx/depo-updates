@@ -1127,18 +1127,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "5834-FAC9-B71F",
-      "last_pc_name": "DESKTOP-OTHNDUE",
+      "hwid": "3E26-ADC2-F167",
+      "last_pc_name": "DESKTOP-EFDHAI4",
       "app_version": "1.9.36",
-      "last_seen_at": "2026-12-25 12:19:13",
-      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-25 12:19:15",
+      "last_action": "[DESKTOP-EFDHAI4] Canlı MF Sorgulama (30 Ürün)",
       "today_date": "2026-12-25",
-      "today_searches": 50,
+      "today_searches": 51,
       "today_cart_adds": 54,
-      "today_smart_orders": 7089,
-      "total_searches": 2235,
+      "today_smart_orders": 7154,
+      "total_searches": 2236,
       "total_cart_adds": 3297,
-      "total_smart_orders": 43236,
+      "total_smart_orders": 43301,
       "total_days_used": 45,
       "pc_count": 10,
       "devices": {
@@ -1433,7 +1433,7 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.36",
-          "last_seen_at": "2026-12-25 12:18:59",
+          "last_seen_at": "2026-12-25 12:19:12",
           "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-25",
           "today_searches": 37,
@@ -1811,22 +1811,17 @@
           "desk_name": "DESKTOP-1N3LQF0",
           "local_ip": "192.168.1.123",
           "app_version": "1.9.36",
-          "last_seen_at": "2026-12-25 12:18:55",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-25 12:19:13",
+          "last_action": "Depo Sorgu: SANTADINE 6 MG 10 CAP.",
           "today_date": "2026-12-25",
-          "today_searches": 1,
+          "today_searches": 2,
           "today_cart_adds": 0,
           "today_smart_orders": 40,
-          "total_searches": 118,
+          "total_searches": 119,
           "total_cart_adds": 140,
           "total_smart_orders": 261,
           "total_days_used": 22,
           "recent_actions": [
-            {
-              "t": "2026-12-25 11:53:23",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (26 Ürün)"
-            },
             {
               "t": "2026-12-25 11:53:25",
               "type": "mf_resolve",
@@ -1896,6 +1891,11 @@
               "t": "2026-12-25 12:18:55",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-25 12:19:13",
+              "type": "search",
+              "detail": "Depo Sorgu: SANTADINE 6 MG 10 CAP."
             }
           ],
           "health": {}
@@ -1975,48 +1975,18 @@
           "desk_name": "DESKTOP-EFDHAI4",
           "local_ip": "192.168.1.127",
           "app_version": "1.9.36",
-          "last_seen_at": "2026-12-25 12:19:06",
-          "last_action": "Canlı MF Taraması",
+          "last_seen_at": "2026-12-25 12:19:15",
+          "last_action": "Canlı MF Sorgulama (30 Ürün)",
           "today_date": "2026-12-25",
           "today_searches": 0,
           "today_cart_adds": 0,
-          "today_smart_orders": 6901,
+          "today_smart_orders": 6966,
           "total_searches": 0,
           "total_cart_adds": 0,
-          "total_smart_orders": 39287,
+          "total_smart_orders": 39352,
           "total_days_used": 2,
           "recent_actions": [
             {
-              "t": "2026-12-25 12:18:47",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (30 Ürün)"
-            },
-            {
-              "t": "2026-12-25 12:18:48",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-25 12:18:48",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (30 Ürün)"
-            },
-            {
-              "t": "2026-12-25 12:18:55",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (30 Ürün)"
-            },
-            {
-              "t": "2026-12-25 12:18:55",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-25 12:18:56",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
               "t": "2026-12-25 12:18:56",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (30 Ürün)"
@@ -2058,6 +2028,36 @@
             },
             {
               "t": "2026-12-25 12:19:06",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (30 Ürün)"
+            },
+            {
+              "t": "2026-12-25 12:19:13",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (30 Ürün)"
+            },
+            {
+              "t": "2026-12-25 12:19:13",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-25 12:19:14",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-25 12:19:14",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (30 Ürün)"
+            },
+            {
+              "t": "2026-12-25 12:19:15",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-25 12:19:15",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (30 Ürün)"
             }
