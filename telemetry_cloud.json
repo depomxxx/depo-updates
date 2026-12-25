@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 12:06:46",
+  "updated_at": "2026-12-25 12:04:19",
   "count": 7,
   "items": [
     {
@@ -1122,23 +1122,23 @@
       "pharmacist_name": "EDA BİLGİN",
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
-      "gln_no": "8680001000000",
+      "gln_no": "8680001112258",
       "otomasyon": "HAVAN",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "5834-FAC9-B71F",
-      "last_pc_name": "DESKTOP-OTHNDUE",
+      "hwid": "3E26-ADC2-F167",
+      "last_pc_name": "DESKTOP-EFDHAI4",
       "app_version": "1.9.36",
-      "last_seen_at": "2026-12-25 12:04:08",
-      "last_action": "[DESKTOP-OTHNDUE] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-25 12:04:19",
+      "last_action": "[DESKTOP-EFDHAI4] Canlı MF Sorgulama (30 Ürün)",
       "today_date": "2026-12-25",
       "today_searches": 32,
-      "today_cart_adds": 29,
-      "today_smart_orders": 633,
+      "today_cart_adds": 31,
+      "today_smart_orders": 789,
       "total_searches": 2217,
-      "total_cart_adds": 3272,
-      "total_smart_orders": 36784,
+      "total_cart_adds": 3274,
+      "total_smart_orders": 36940,
       "total_days_used": 45,
       "pc_count": 10,
       "devices": {
@@ -1433,32 +1433,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.36",
-          "last_seen_at": "2026-12-25 12:04:04",
-          "last_action": "Depo Sorgu: DUXET 30 MG 28 CAP.",
+          "last_seen_at": "2026-12-25 12:04:15",
+          "last_action": "Sepete Ekle (SELCUK): DUXET 30 MG 28 CAP. x15",
           "today_date": "2026-12-25",
           "today_searches": 20,
-          "today_cart_adds": 14,
-          "today_smart_orders": 19,
+          "today_cart_adds": 16,
+          "today_smart_orders": 20,
           "total_searches": 232,
-          "total_cart_adds": 821,
-          "total_smart_orders": 532,
+          "total_cart_adds": 823,
+          "total_smart_orders": 533,
           "total_days_used": 32,
           "recent_actions": [
-            {
-              "t": "2026-12-25 12:02:30",
-              "type": "search",
-              "detail": "Depo Sorgu: IBUCOLD C 200/30/300 MG 30 FTB"
-            },
-            {
-              "t": "2026-12-25 12:02:32",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (1 Ürün)"
-            },
-            {
-              "t": "2026-12-25 12:02:40",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-25 12:02:41",
               "type": "mf_resolve",
@@ -1518,6 +1503,21 @@
               "t": "2026-12-25 12:04:04",
               "type": "search",
               "detail": "Depo Sorgu: DUXET 30 MG 28 CAP."
+            },
+            {
+              "t": "2026-12-25 12:04:07",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (35 Ürün)"
+            },
+            {
+              "t": "2026-12-25 12:04:15",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-25 12:04:15",
+              "type": "cart",
+              "detail": "Sepete Ekle (SELCUK): DUXET 30 MG 28 CAP. x15"
             }
           ],
           "health": {}
@@ -1811,7 +1811,7 @@
           "desk_name": "DESKTOP-1N3LQF0",
           "local_ip": "192.168.1.123",
           "app_version": "1.9.36",
-          "last_seen_at": "2026-12-25 12:03:52",
+          "last_seen_at": "2026-12-25 12:04:17",
           "last_action": "Canlı MF Sorgulama (3 Ürün)",
           "today_date": "2026-12-25",
           "today_searches": 0,
@@ -1975,67 +1975,17 @@
           "desk_name": "DESKTOP-EFDHAI4",
           "local_ip": "192.168.1.127",
           "app_version": "1.9.36",
-          "last_seen_at": "2026-12-25 12:04:01",
-          "last_action": "Canlı MF Taraması",
+          "last_seen_at": "2026-12-25 12:04:19",
+          "last_action": "Canlı MF Sorgulama (30 Ürün)",
           "today_date": "2026-12-25",
           "today_searches": 0,
           "today_cart_adds": 0,
-          "today_smart_orders": 450,
+          "today_smart_orders": 605,
           "total_searches": 0,
           "total_cart_adds": 0,
-          "total_smart_orders": 32836,
+          "total_smart_orders": 32991,
           "total_days_used": 2,
           "recent_actions": [
-            {
-              "t": "2026-12-25 12:03:34",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (30 Ürün)"
-            },
-            {
-              "t": "2026-12-25 12:03:35",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-25 12:03:35",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (30 Ürün)"
-            },
-            {
-              "t": "2026-12-25 12:03:40",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-25 12:03:40",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (30 Ürün)"
-            },
-            {
-              "t": "2026-12-25 12:03:41",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-25 12:03:41",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (30 Ürün)"
-            },
-            {
-              "t": "2026-12-25 12:03:42",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-25 12:03:42",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (30 Ürün)"
-            },
-            {
-              "t": "2026-12-25 12:03:59",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (30 Ürün)"
-            },
             {
               "t": "2026-12-25 12:03:59",
               "type": "mf_resolve",
@@ -2060,6 +2010,56 @@
               "t": "2026-12-25 12:04:01",
               "type": "mf_resolve",
               "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-25 12:04:15",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (30 Ürün)"
+            },
+            {
+              "t": "2026-12-25 12:04:15",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-25 12:04:16",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-25 12:04:16",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (30 Ürün)"
+            },
+            {
+              "t": "2026-12-25 12:04:17",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-25 12:04:17",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (30 Ürün)"
+            },
+            {
+              "t": "2026-12-25 12:04:18",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-25 12:04:18",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (30 Ürün)"
+            },
+            {
+              "t": "2026-12-25 12:04:19",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-25 12:04:19",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (30 Ürün)"
             }
           ],
           "health": {
