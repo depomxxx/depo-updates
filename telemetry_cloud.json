@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 17:04:57",
+  "updated_at": "2026-12-25 17:07:37",
   "count": 7,
   "items": [
     {
@@ -2358,12 +2358,12 @@
       "hwid": "4F8E-903D-4844",
       "last_pc_name": "DESKTOP-T4EAUS3",
       "app_version": "1.9.36",
-      "last_seen_at": "2026-12-25 17:05:54",
-      "last_action": "[DESKTOP-T4EAUS3] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-25 17:07:37",
+      "last_action": "[DESKTOP-T4EAUS3] Canlı MF Sorgulama (1 Ürün)",
       "today_date": "2026-12-25",
       "today_searches": 6,
       "today_cart_adds": 24,
-      "today_smart_orders": 19,
+      "today_smart_orders": 22,
       "total_searches": 307,
       "total_cart_adds": 998,
       "total_days_used": 23,
@@ -2450,32 +2450,17 @@
           "desk_name": "DESKTOP-T4EAUS3",
           "local_ip": "192.168.1.44",
           "app_version": "1.9.36",
-          "last_seen_at": "2026-12-25 17:05:54",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-25 17:07:37",
+          "last_action": "Canlı MF Sorgulama (1 Ürün)",
           "today_date": "2026-12-25",
           "today_searches": 6,
           "today_cart_adds": 24,
-          "today_smart_orders": 19,
+          "today_smart_orders": 22,
           "total_searches": 203,
           "total_cart_adds": 684,
           "total_smart_orders": 612,
           "total_days_used": 23,
           "recent_actions": [
-            {
-              "t": "2026-12-25 15:31:02",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): PAROL PLUS 30 TABLET x1"
-            },
-            {
-              "t": "2026-12-25 15:31:05",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-25 15:31:09",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (26 Ürün)"
-            },
             {
               "t": "2026-12-25 17:01:05",
               "type": "critical_stock",
@@ -2535,6 +2520,21 @@
               "t": "2026-12-25 17:05:54",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-25 17:05:55",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (BOTANIK • 44 Kalem)"
+            },
+            {
+              "t": "2026-12-25 17:05:55",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-25 17:05:57",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (1 Ürün)"
             }
           ],
           "health": {}
