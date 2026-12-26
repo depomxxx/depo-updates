@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 10:52:35",
+  "updated_at": "2026-12-26 10:52:55",
   "count": 7,
   "items": [
     {
@@ -1130,14 +1130,14 @@
       "hwid": "D719-CEB2-1542",
       "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.36",
-      "last_seen_at": "2026-12-26 10:52:35",
-      "last_action": "[DESKTOP-M530BBB] Eczatrend Katılım: PAROL PLUS 250 MG 150 ML SUSP. x10",
+      "last_seen_at": "2026-12-26 10:52:55",
+      "last_action": "[DESKTOP-M530BBB] Eczatrend Katılım: CALPOL 6 PLUS 250 MG 150 ML SU x5",
       "today_date": "2026-12-26",
       "today_searches": 0,
-      "today_cart_adds": 1,
+      "today_cart_adds": 3,
       "today_smart_orders": 1,
       "total_searches": 2241,
-      "total_cart_adds": 3360,
+      "total_cart_adds": 3362,
       "total_smart_orders": 134636,
       "total_days_used": 46,
       "pc_count": 10,
@@ -1716,27 +1716,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.113",
           "app_version": "1.9.36",
-          "last_seen_at": "2026-12-26 10:52:35",
-          "last_action": "Eczatrend Katılım: PAROL PLUS 250 MG 150 ML SUSP. x10",
+          "last_seen_at": "2026-12-26 10:52:55",
+          "last_action": "Eczatrend Katılım: CALPOL 6 PLUS 250 MG 150 ML SU x5",
           "today_date": "2026-12-26",
           "today_searches": 0,
-          "today_cart_adds": 1,
+          "today_cart_adds": 3,
           "today_smart_orders": 1,
           "total_searches": 368,
-          "total_cart_adds": 371,
+          "total_cart_adds": 373,
           "total_smart_orders": 388,
           "total_days_used": 46,
           "recent_actions": [
-            {
-              "t": "2026-12-25 11:27:23",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-25 11:27:41",
-              "type": "search",
-              "detail": "Depo Sorgu: LEVMONT 5/10 MG 30 FTB."
-            },
             {
               "t": "2026-12-25 11:28:21",
               "type": "critical_stock",
@@ -1801,6 +1791,16 @@
               "t": "2026-12-26 10:52:35",
               "type": "cart",
               "detail": "Eczatrend Katılım: PAROL PLUS 250 MG 150 ML SUSP. x10"
+            },
+            {
+              "t": "2026-12-26 10:52:49",
+              "type": "cart",
+              "detail": "Eczatrend Katılım: CALPOL 120 MG 150 ML SUSP. x15"
+            },
+            {
+              "t": "2026-12-26 10:52:55",
+              "type": "cart",
+              "detail": "Eczatrend Katılım: CALPOL 6 PLUS 250 MG 150 ML SU x5"
             }
           ],
           "health": {}
