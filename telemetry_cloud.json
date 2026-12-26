@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 18:01:10",
+  "updated_at": "2026-12-26 18:01:45",
   "count": 7,
   "items": [
     {
@@ -16,15 +16,15 @@
       "hwid": "E4F7-229A-BABD",
       "last_pc_name": "ChagriBeg",
       "app_version": "1.9.40",
-      "last_seen_at": "2026-12-26 18:00:24",
-      "last_action": "[ChagriBeg] Toplu Sipariş (HAVAN • 1000 Kalem)",
+      "last_seen_at": "2026-12-26 18:01:45",
+      "last_action": "[ChagriBeg] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-26",
       "today_searches": 1,
       "today_cart_adds": 4,
-      "today_smart_orders": 54,
+      "today_smart_orders": 55,
       "total_searches": 1433,
       "total_cart_adds": 1978,
-      "total_smart_orders": 3113,
+      "total_smart_orders": 3114,
       "total_days_used": 42,
       "pc_count": 3,
       "devices": {
@@ -223,22 +223,17 @@
           "desk_name": "ChagriBeg",
           "local_ip": "192.168.1.11",
           "app_version": "1.9.40",
-          "last_seen_at": "2026-12-26 18:00:24",
-          "last_action": "Toplu Sipariş (HAVAN • 1000 Kalem)",
+          "last_seen_at": "2026-12-26 18:01:45",
+          "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-26",
           "today_searches": 1,
           "today_cart_adds": 4,
-          "today_smart_orders": 54,
+          "today_smart_orders": 55,
           "total_searches": 134,
           "total_cart_adds": 190,
-          "total_smart_orders": 609,
+          "total_smart_orders": 610,
           "total_days_used": 32,
           "recent_actions": [
-            {
-              "t": "2026-12-26 17:40:46",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş Planlama"
-            },
             {
               "t": "2026-12-26 17:40:48",
               "type": "smart_order",
@@ -308,6 +303,11 @@
               "t": "2026-12-26 17:58:55",
               "type": "smart_order",
               "detail": "Toplu Sipariş (HAVAN • 1000 Kalem)"
+            },
+            {
+              "t": "2026-12-26 18:00:30",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ],
           "health": {}
