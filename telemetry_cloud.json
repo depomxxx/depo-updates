@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 10:52:55",
+  "updated_at": "2026-12-26 10:53:17",
   "count": 7,
   "items": [
     {
@@ -1122,22 +1122,22 @@
       "pharmacist_name": "EDA BİLGİN",
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
-      "gln_no": "8680001000000",
+      "gln_no": "8680001112258",
       "otomasyon": "HAVAN",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "8FD3-5823-91F4",
+      "last_pc_name": "Eda-Bilgin",
       "app_version": "1.9.36",
-      "last_seen_at": "2026-12-26 10:52:55",
-      "last_action": "[DESKTOP-M530BBB] Eczatrend Katılım: CALPOL 6 PLUS 250 MG 150 ML SU x5",
+      "last_seen_at": "2026-12-26 10:53:17",
+      "last_action": "[DESKTOP-M530BBB] Eczatrend Katılım: APRANAX FORT 550 MG 20 FTB. x10",
       "today_date": "2026-12-26",
       "today_searches": 0,
-      "today_cart_adds": 3,
+      "today_cart_adds": 4,
       "today_smart_orders": 1,
       "total_searches": 2241,
-      "total_cart_adds": 3362,
+      "total_cart_adds": 3363,
       "total_smart_orders": 134636,
       "total_days_used": 46,
       "pc_count": 10,
@@ -1338,7 +1338,7 @@
           "desk_name": "Eda-Bilgin",
           "local_ip": "192.168.1.122",
           "app_version": "1.9.36",
-          "last_seen_at": "2026-12-26 10:51:46",
+          "last_seen_at": "2026-12-26 10:53:17",
           "last_action": "Program Açık (Canlı)",
           "today_date": "2026-12-26",
           "today_searches": 0,
@@ -1716,22 +1716,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.113",
           "app_version": "1.9.36",
-          "last_seen_at": "2026-12-26 10:52:55",
-          "last_action": "Eczatrend Katılım: CALPOL 6 PLUS 250 MG 150 ML SU x5",
+          "last_seen_at": "2026-12-26 10:53:16",
+          "last_action": "Eczatrend Katılım: APRANAX FORT 550 MG 20 FTB. x10",
           "today_date": "2026-12-26",
           "today_searches": 0,
-          "today_cart_adds": 3,
+          "today_cart_adds": 4,
           "today_smart_orders": 1,
           "total_searches": 368,
-          "total_cart_adds": 373,
+          "total_cart_adds": 374,
           "total_smart_orders": 388,
           "total_days_used": 46,
           "recent_actions": [
-            {
-              "t": "2026-12-25 11:28:21",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-12-25 11:28:22",
               "type": "critical_stock",
@@ -1801,6 +1796,11 @@
               "t": "2026-12-26 10:52:55",
               "type": "cart",
               "detail": "Eczatrend Katılım: CALPOL 6 PLUS 250 MG 150 ML SU x5"
+            },
+            {
+              "t": "2026-12-26 10:53:07",
+              "type": "cart",
+              "detail": "Eczatrend Katılım: APRANAX FORT 550 MG 20 FTB. x10"
             }
           ],
           "health": {}
