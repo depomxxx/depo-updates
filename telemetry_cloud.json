@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 18:05:58",
+  "updated_at": "2026-12-26 18:06:02",
   "count": 7,
   "items": [
     {
@@ -16,15 +16,15 @@
       "hwid": "E4F7-229A-BABD",
       "last_pc_name": "ChagriBeg",
       "app_version": "1.9.41",
-      "last_seen_at": "2026-12-26 18:04:53",
-      "last_action": "[ChagriBeg] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-26 18:06:02",
+      "last_action": "[ChagriBeg] Depo Fiyat Sorgulama",
       "today_date": "2026-12-26",
-      "today_searches": 1,
+      "today_searches": 2,
       "today_cart_adds": 4,
-      "today_smart_orders": 55,
-      "total_searches": 1433,
+      "today_smart_orders": 58,
+      "total_searches": 1434,
       "total_cart_adds": 1978,
-      "total_smart_orders": 3114,
+      "total_smart_orders": 3117,
       "total_days_used": 42,
       "pc_count": 3,
       "devices": {
@@ -223,37 +223,17 @@
           "desk_name": "ChagriBeg",
           "local_ip": "192.168.1.11",
           "app_version": "1.9.41",
-          "last_seen_at": "2026-12-26 18:04:53",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-26 18:06:02",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-26",
-          "today_searches": 1,
+          "today_searches": 2,
           "today_cart_adds": 4,
-          "today_smart_orders": 55,
-          "total_searches": 134,
+          "today_smart_orders": 58,
+          "total_searches": 135,
           "total_cart_adds": 190,
-          "total_smart_orders": 610,
+          "total_smart_orders": 613,
           "total_days_used": 32,
           "recent_actions": [
-            {
-              "t": "2026-12-26 17:40:48",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş (HAVAN • 1000 Kalem)"
-            },
-            {
-              "t": "2026-12-26 17:40:48",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş Planlama"
-            },
-            {
-              "t": "2026-12-26 17:40:51",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş (HAVAN • 893 Kalem)"
-            },
-            {
-              "t": "2026-12-26 17:58:29",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-12-26 17:58:31",
               "type": "smart_order",
@@ -308,6 +288,26 @@
               "t": "2026-12-26 18:00:30",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-26 18:05:00",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-26 18:05:01",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-26 18:05:02",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (1 Ürün)"
+            },
+            {
+              "t": "2026-12-26 18:06:02",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
