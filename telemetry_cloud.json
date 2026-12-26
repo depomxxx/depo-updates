@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 17:25:36",
+  "updated_at": "2026-12-26 17:26:40",
   "count": 7,
   "items": [
     {
@@ -16,13 +16,13 @@
       "hwid": "E4F7-229A-BABD",
       "last_pc_name": "ChagriBeg",
       "app_version": "1.9.37",
-      "last_seen_at": "2026-12-26 17:25:20",
-      "last_action": "[ChagriBeg] Canlı MF Sorgulama (1 Ürün)",
+      "last_seen_at": "2026-12-26 17:26:40",
+      "last_action": "[ChagriBeg] Piyasa Fiyat Kıyaslama: 8697595872413",
       "today_date": "2026-12-26",
-      "today_searches": 0,
+      "today_searches": 1,
       "today_cart_adds": 0,
       "today_smart_orders": 22,
-      "total_searches": 1432,
+      "total_searches": 1433,
       "total_cart_adds": 1974,
       "total_smart_orders": 3081,
       "total_days_used": 42,
@@ -223,22 +223,17 @@
           "desk_name": "ChagriBeg",
           "local_ip": "192.168.1.11",
           "app_version": "1.9.37",
-          "last_seen_at": "2026-12-26 17:25:20",
-          "last_action": "Canlı MF Sorgulama (1 Ürün)",
+          "last_seen_at": "2026-12-26 17:26:40",
+          "last_action": "Piyasa Fiyat Kıyaslama: 8697595872413",
           "today_date": "2026-12-26",
-          "today_searches": 0,
+          "today_searches": 1,
           "today_cart_adds": 0,
           "today_smart_orders": 22,
-          "total_searches": 133,
+          "total_searches": 134,
           "total_cart_adds": 186,
           "total_smart_orders": 577,
           "total_days_used": 32,
           "recent_actions": [
-            {
-              "t": "2026-12-26 17:14:49",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş Planlama"
-            },
             {
               "t": "2026-12-26 17:14:50",
               "type": "smart_order",
@@ -308,6 +303,11 @@
               "t": "2026-12-26 17:22:03",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (1 Ürün)"
+            },
+            {
+              "t": "2026-12-26 17:26:40",
+              "type": "search",
+              "detail": "Piyasa Fiyat Kıyaslama: 8697595872413"
             }
           ],
           "health": {}
