@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 17:38:38",
+  "updated_at": "2026-12-26 17:39:05",
   "count": 7,
   "items": [
     {
@@ -16,15 +16,15 @@
       "hwid": "E4F7-229A-BABD",
       "last_pc_name": "ChagriBeg",
       "app_version": "1.9.38",
-      "last_seen_at": "2026-12-26 17:37:47",
-      "last_action": "[ChagriBeg] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-26 17:39:05",
+      "last_action": "[ChagriBeg] Toplu Sipariş Planlama",
       "today_date": "2026-12-26",
       "today_searches": 1,
       "today_cart_adds": 0,
-      "today_smart_orders": 26,
+      "today_smart_orders": 27,
       "total_searches": 1433,
       "total_cart_adds": 1974,
-      "total_smart_orders": 3085,
+      "total_smart_orders": 3086,
       "total_days_used": 42,
       "pc_count": 3,
       "devices": {
@@ -223,22 +223,17 @@
           "desk_name": "ChagriBeg",
           "local_ip": "192.168.1.11",
           "app_version": "1.9.38",
-          "last_seen_at": "2026-12-26 17:37:47",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-26 17:39:05",
+          "last_action": "Toplu Sipariş Planlama",
           "today_date": "2026-12-26",
           "today_searches": 1,
           "today_cart_adds": 0,
-          "today_smart_orders": 26,
+          "today_smart_orders": 27,
           "total_searches": 134,
           "total_cart_adds": 186,
-          "total_smart_orders": 581,
+          "total_smart_orders": 582,
           "total_days_used": 32,
           "recent_actions": [
-            {
-              "t": "2026-12-26 17:14:54",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-12-26 17:14:54",
               "type": "critical_stock",
@@ -308,6 +303,11 @@
               "t": "2026-12-26 17:34:45",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-26 17:39:05",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş Planlama"
             }
           ],
           "health": {}
