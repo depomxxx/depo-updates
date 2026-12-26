@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 18:06:24",
+  "updated_at": "2026-12-26 18:06:31",
   "count": 7,
   "items": [
     {
@@ -16,13 +16,13 @@
       "hwid": "E4F7-229A-BABD",
       "last_pc_name": "ChagriBeg",
       "app_version": "1.9.41",
-      "last_seen_at": "2026-12-26 18:06:02",
+      "last_seen_at": "2026-12-26 18:06:31",
       "last_action": "[ChagriBeg] Depo Fiyat Sorgulama",
       "today_date": "2026-12-26",
-      "today_searches": 2,
+      "today_searches": 12,
       "today_cart_adds": 4,
       "today_smart_orders": 58,
-      "total_searches": 1434,
+      "total_searches": 1444,
       "total_cart_adds": 1978,
       "total_smart_orders": 3117,
       "total_days_used": 42,
@@ -223,52 +223,17 @@
           "desk_name": "ChagriBeg",
           "local_ip": "192.168.1.11",
           "app_version": "1.9.41",
-          "last_seen_at": "2026-12-26 18:06:02",
+          "last_seen_at": "2026-12-26 18:06:31",
           "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-26",
-          "today_searches": 2,
+          "today_searches": 12,
           "today_cart_adds": 4,
           "today_smart_orders": 58,
-          "total_searches": 135,
+          "total_searches": 145,
           "total_cart_adds": 190,
           "total_smart_orders": 613,
           "total_days_used": 32,
           "recent_actions": [
-            {
-              "t": "2026-12-26 17:58:31",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş Planlama"
-            },
-            {
-              "t": "2026-12-26 17:58:32",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-26 17:58:38",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş (HAVAN • 1000 Kalem)"
-            },
-            {
-              "t": "2026-12-26 17:58:38",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş Planlama"
-            },
-            {
-              "t": "2026-12-26 17:58:44",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (15 Ürün)"
-            },
-            {
-              "t": "2026-12-26 17:58:49",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş (HAVAN • 1000 Kalem)"
-            },
-            {
-              "t": "2026-12-26 17:58:49",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş Planlama"
-            },
             {
               "t": "2026-12-26 17:58:50",
               "type": "smart_order",
@@ -306,6 +271,41 @@
             },
             {
               "t": "2026-12-26 18:06:02",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-26 18:06:05",
+              "type": "search",
+              "detail": "Depo Sorgu: KLAMOKS ES 600 MG 150 ML SUSP."
+            },
+            {
+              "t": "2026-12-26 18:06:06",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-26 18:06:07",
+              "type": "search",
+              "detail": "Depo Sorgu: REXULTI 1 MG 28 FTB"
+            },
+            {
+              "t": "2026-12-26 18:06:09",
+              "type": "search",
+              "detail": "Depo Sorgu: CITRAFLEET %0.01+3.5+10.97"
+            },
+            {
+              "t": "2026-12-26 18:06:10",
+              "type": "search",
+              "detail": "Depo Sorgu: LUSTRAL 50 MG 28 TB."
+            },
+            {
+              "t": "2026-12-26 18:06:12",
+              "type": "search",
+              "detail": "Depo Sorgu: WELLBUTRIN XL 300 MG 30 FTB"
+            },
+            {
+              "t": "2026-12-26 18:06:31",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
             }
