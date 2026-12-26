@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 08:39:24",
+  "updated_at": "2026-12-26 08:39:58",
   "count": 7,
   "items": [
     {
@@ -1122,23 +1122,23 @@
       "pharmacist_name": "EDA BİLGİN",
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
-      "gln_no": "8680001000000",
+      "gln_no": "8680001112258",
       "otomasyon": "HAVAN",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "8FD3-5823-91F4",
+      "last_pc_name": "Eda-Bilgin",
       "app_version": "1.9.36",
-      "last_seen_at": "2026-12-26 08:39:24",
-      "last_action": "Program Açık (Canlı)",
+      "last_seen_at": "2026-12-26 08:39:58",
+      "last_action": "[DESKTOP-M530BBB] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-26",
       "today_searches": 0,
       "today_cart_adds": 0,
-      "today_smart_orders": 0,
+      "today_smart_orders": 1,
       "total_searches": 2241,
       "total_cart_adds": 3359,
-      "total_smart_orders": 134635,
+      "total_smart_orders": 134636,
       "total_days_used": 46,
       "pc_count": 10,
       "devices": {
@@ -1338,7 +1338,7 @@
           "desk_name": "Eda-Bilgin",
           "local_ip": "192.168.1.122",
           "app_version": "1.9.36",
-          "last_seen_at": "2026-12-26 08:38:27",
+          "last_seen_at": "2026-12-26 08:39:58",
           "last_action": "Program Açık (Canlı)",
           "today_date": "2026-12-26",
           "today_searches": 0,
@@ -1716,22 +1716,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.113",
           "app_version": "1.9.36",
-          "last_seen_at": "2026-12-26 08:39:24",
-          "last_action": "Program Açık (Canlı)",
+          "last_seen_at": "2026-12-26 08:39:55",
+          "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-26",
           "today_searches": 0,
           "today_cart_adds": 0,
-          "today_smart_orders": 0,
+          "today_smart_orders": 1,
           "total_searches": 368,
           "total_cart_adds": 370,
-          "total_smart_orders": 387,
+          "total_smart_orders": 388,
           "total_days_used": 46,
           "recent_actions": [
-            {
-              "t": "2026-12-25 11:21:33",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-12-25 11:26:49",
               "type": "critical_stock",
@@ -1801,6 +1796,11 @@
               "t": "2026-12-25 11:29:41",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-26 08:39:28",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ],
           "health": {}
