@@ -1,11 +1,11 @@
 {
-  "version": "1.9.41",
+  "version": "1.9.42",
   "app_name": "Farma Radar",
-  "release_date": "2026-12-26 18:04:37",
+  "release_date": "2026-12-26 18:06:48",
   "mandatory": true,
-  "download_url": "https://raw.githubusercontent.com/depomxxx/depo-updates/main/update_v1.9.41.zip?t=1798297479",
+  "download_url": "https://raw.githubusercontent.com/depomxxx/depo-updates/main/update_v1.9.42.zip?t=1798297610",
   "sha256": "",
-  "package_sha256": "7c61284546810e828ff586867329a33e60bbfc8f5e9ff812dcb5af550c35e44b",
-  "size_kb": 1170.0,
-  "changelog": "v1.9.41 — Yüksek Görünürlüklü Stok Adedi Kartları (Toplu Sipariş + İade Merkezi): Toplu Sipariş stok sütunu 15px yüksek kontrastlı durum kartına dönüştürüldü (Stok 0/Eksi kırmızı, ≤7G/≤14G/≤21G renkli çerçeveli, normal stok koyu kontrastlı). İade Analiz satırlarına bağımsız 17px STOK kutusu (yakın/kısmi miad renk kodlu) eklendi ve İade Adedi kontrolcüsü büyütülerek Depo İade Sepetindeki stok/adet görünürlüğü artırıldı."
+  "package_sha256": "72aec86d0d83b3845d9bf20c4678f20cd70ddbf9d371fd8addd91b40b005f0a6",
+  "size_kb": 1170.2,
+  "changelog": "v1.9.42 — İade Sepeti Toplu Boşaltma & Depo Silme Kontrolleri: Depo İade Sepeti üst barına 'Tüm Sepeti Boşalt' butonu, canlı yüzen alt sepet çubuğuna tek tıkla 'Sepeti Boşalt' butonu ve seçili depo fişine belirgin kırmızı 'Bu Depoyu Sil' butonu (güvenli onay diyaloğu ile) eklendi."
 }
