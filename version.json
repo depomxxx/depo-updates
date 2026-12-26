@@ -1,11 +1,11 @@
 {
-  "version": "1.9.40",
+  "version": "1.9.41",
   "app_name": "Farma Radar",
-  "release_date": "2026-12-26 18:00:08",
+  "release_date": "2026-12-26 18:04:37",
   "mandatory": true,
-  "download_url": "https://raw.githubusercontent.com/depomxxx/depo-updates/main/update_v1.9.40.zip?t=1798297210",
+  "download_url": "https://raw.githubusercontent.com/depomxxx/depo-updates/main/update_v1.9.41.zip?t=1798297479",
   "sha256": "",
-  "package_sha256": "ce39bfd17ffbfee88fdacc6727070fbc6de78d7b9101e6511c0dba82ce6d740d",
-  "size_kb": 1169.7,
-  "changelog": "v1.9.40 — Kurumsal Yeni Arayüz (İade + Toplu Sipariş), Sekmeli Depo İade Sepeti ve Tam TRIA + Havan Harmanlama: Tam genişlikli 3 sekmeli İade Merkezi (İade Analiz / Depo İade Sepeti / Kayıtlı), üstte tıklanabilir Depo Sekmeleri ve canlı yüzen alt sepet çubuğu, yenilenmiş kurumsal Toplu Sipariş ekranı (açılır/kapanır detay filtreler, ferah tablo satırları), TRIA + Havan birleşik Toplu Sipariş (7G/30G/6Ay/Tükenenler) ve birleşik depo alış faturası harmanlaması (Türkçe İ/I depo eşleştirme, hatalı gelecek tarih ve hibe/takas fatura filtresi dahil)."
+  "package_sha256": "7c61284546810e828ff586867329a33e60bbfc8f5e9ff812dcb5af550c35e44b",
+  "size_kb": 1170.0,
+  "changelog": "v1.9.41 — Yüksek Görünürlüklü Stok Adedi Kartları (Toplu Sipariş + İade Merkezi): Toplu Sipariş stok sütunu 15px yüksek kontrastlı durum kartına dönüştürüldü (Stok 0/Eksi kırmızı, ≤7G/≤14G/≤21G renkli çerçeveli, normal stok koyu kontrastlı). İade Analiz satırlarına bağımsız 17px STOK kutusu (yakın/kısmi miad renk kodlu) eklendi ve İade Adedi kontrolcüsü büyütülerek Depo İade Sepetindeki stok/adet görünürlüğü artırıldı."
 }
