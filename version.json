@@ -1,11 +1,11 @@
 {
-  "version": "1.9.37",
+  "version": "1.9.38",
   "app_name": "Farma Radar",
-  "release_date": "2026-12-26 17:21:41",
+  "release_date": "2026-12-26 17:35:56",
   "mandatory": true,
-  "download_url": "https://raw.githubusercontent.com/depomxxx/depo-updates/main/update_v1.9.37.zip?t=1798294902",
+  "download_url": "https://raw.githubusercontent.com/depomxxx/depo-updates/main/update_v1.9.38.zip?t=1798295758",
   "sha256": "",
-  "package_sha256": "0a50fb7002e3ffa0b760393eecef7c8aca816c25ea11e81bdddb9278e7a5341a",
-  "size_kb": 1159.7,
-  "changelog": "v1.9.37 - Akıllı Depo İade, Kriter Oluşturucu & Kısmi Miad Modülü Havan EOS ve TRIA'da Canlı: 1) Havan EOS (MS SQL) için tam İade & MF Zarar motoru eklendi (Alis/AlisDetay gerçek KDV dahil net maliyet, KarekodluUrunHareket + Urun.Miad lot bazlı kısmi yakın miad, Alım İade geçmişi ve aktifse TRIA Geçmiş Köprüsü satış hızı birleştirmesi — ~0,76 sn). 2) TRIA (Oracle) için tam İade & MF Zarar motoru eklendi (TBL_BELGE/TBL_BELGE_DETAY AAF/KAF faturaları, TBL_MIAD_MIKTARLAR lot bazlı kısmi miad, AAIF/KAIF önceki iade tespiti ve 6 aylık satış hızı). 3) Paylaşımlı MF bozma zarar çekirdeği, dinamik otomasyon rozetleri (HAVAN + TRIA GEÇMİŞİ / HAVAN EOS / TRIA ORACLE / BOTANİK) ve TEBEOS için Hazırlanıyor durumu korundu."
+  "package_sha256": "19b86a7e10cf828ef1997f2e968d798db4edf25ad5b611b7674cfce91308cce4",
+  "size_kb": 1161.5,
+  "changelog": "Depo İade & MF Zarar Merkezi — Kurumsal Arayüz Yenilemesi (v1.9.38): 4 yüksek kontrastlı KPI kartı (İade Sepeti Alacağı + canlı havuz potansiyeli, MF Bozma Zararı, tıklanabilir Yakın & Kısmi Miad sayacı, Depo Sepeti), varsayılan kapalı Gelişmiş Kriterler paneliyle temiz tablo görünümü, depo marka renk kodlaması (Alliance/Selçuk/İSKOOP/Nevzat/Hedef/BEK), sol durum şeritli ve bütünleşik adet kontrolcülü sadeleştirilmiş ürün satırları, yenilenmiş depo bazlı iade sepeti kartları ve tüm FontAwesome/Tailwind görsel tutarlılık iyileştirmeleri."
 }
