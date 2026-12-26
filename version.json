@@ -1,11 +1,11 @@
 {
-  "version": "1.9.36",
+  "version": "1.9.37",
   "app_name": "Farma Radar",
-  "release_date": "2026-12-25 11:26:08",
+  "release_date": "2026-12-26 17:21:41",
   "mandatory": true,
-  "download_url": "https://raw.githubusercontent.com/depomxxx/depo-updates/main/update_v1.9.36.zip?t=1798187171",
+  "download_url": "https://raw.githubusercontent.com/depomxxx/depo-updates/main/update_v1.9.37.zip?t=1798294902",
   "sha256": "",
-  "package_sha256": "7bd4fafb41867bde97bcd976fa71b5d686ebdd5c5d554aa0f3e2c4b0abb3cb68",
-  "size_kb": 1144.2,
-  "changelog": "v1.9.36 - Havan Toplu Sipariş 6 Aylık Başlık & Anında Önbellek Yenileme: 1) TRIA geçmiş arşivi oluşturulduğunda, kesim tarihleri değiştirildiğinde veya ağdan yüklendiğinde Toplu Sipariş ve Kritik Stok önbellekleri anında temizlenir ve ekran otomatik yenilenir. 2) Havan EOS Toplu Sipariş 6 aylık mini ızgarasına kısa ay etiketleri (Tem, Ağu, Eyl, Eki, Kas, Bu Ay) eklendi. 3) 'Ağda TRIA Bul' sonrasında kullanıcıyı doğrudan arşiv oluşturma butonuna yönlendiren net uyarı eklendi."
+  "package_sha256": "0a50fb7002e3ffa0b760393eecef7c8aca816c25ea11e81bdddb9278e7a5341a",
+  "size_kb": 1159.7,
+  "changelog": "v1.9.37 - Akıllı Depo İade, Kriter Oluşturucu & Kısmi Miad Modülü Havan EOS ve TRIA'da Canlı: 1) Havan EOS (MS SQL) için tam İade & MF Zarar motoru eklendi (Alis/AlisDetay gerçek KDV dahil net maliyet, KarekodluUrunHareket + Urun.Miad lot bazlı kısmi yakın miad, Alım İade geçmişi ve aktifse TRIA Geçmiş Köprüsü satış hızı birleştirmesi — ~0,76 sn). 2) TRIA (Oracle) için tam İade & MF Zarar motoru eklendi (TBL_BELGE/TBL_BELGE_DETAY AAF/KAF faturaları, TBL_MIAD_MIKTARLAR lot bazlı kısmi miad, AAIF/KAIF önceki iade tespiti ve 6 aylık satış hızı). 3) Paylaşımlı MF bozma zarar çekirdeği, dinamik otomasyon rozetleri (HAVAN + TRIA GEÇMİŞİ / HAVAN EOS / TRIA ORACLE / BOTANİK) ve TEBEOS için Hazırlanıyor durumu korundu."
 }
