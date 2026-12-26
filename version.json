@@ -1,11 +1,11 @@
 {
-  "version": "1.9.38",
+  "version": "1.9.39",
   "app_name": "Farma Radar",
-  "release_date": "2026-12-26 17:35:56",
+  "release_date": "2026-12-26 17:58:11",
   "mandatory": true,
-  "download_url": "https://raw.githubusercontent.com/depomxxx/depo-updates/main/update_v1.9.38.zip?t=1798295758",
+  "download_url": "https://raw.githubusercontent.com/depomxxx/depo-updates/main/update_v1.9.39.zip?t=1798297092",
   "sha256": "",
-  "package_sha256": "19b86a7e10cf828ef1997f2e968d798db4edf25ad5b611b7674cfce91308cce4",
-  "size_kb": 1161.5,
-  "changelog": "Depo İade & MF Zarar Merkezi — Kurumsal Arayüz Yenilemesi (v1.9.38): 4 yüksek kontrastlı KPI kartı (İade Sepeti Alacağı + canlı havuz potansiyeli, MF Bozma Zararı, tıklanabilir Yakın & Kısmi Miad sayacı, Depo Sepeti), varsayılan kapalı Gelişmiş Kriterler paneliyle temiz tablo görünümü, depo marka renk kodlaması (Alliance/Selçuk/İSKOOP/Nevzat/Hedef/BEK), sol durum şeritli ve bütünleşik adet kontrolcülü sadeleştirilmiş ürün satırları, yenilenmiş depo bazlı iade sepeti kartları ve tüm FontAwesome/Tailwind görsel tutarlılık iyileştirmeleri."
+  "package_sha256": "bb4309893cffdbfc1749eb3e86105e63f5148f4d6aea556fe41843f49a391e64",
+  "size_kb": 1169.7,
+  "changelog": "v1.9.39 — Kurumsal Yeni Arayüz (İade + Toplu Sipariş), Sekmeli Depo İade Sepeti ve Tam TRIA + Havan Harmanlama: 1) İade Modülü tam genişlikli 3 sekmeli yapıya (İade Analiz / Depo İade Sepeti / Kayıtlı) geçti; toplu iade eklendiğinde her ecza deposu için tıklanabilir üst Depo Sekmeleri ve canlı yüzen alt sepet çubuğu ile tek tıkla depo değiştirme ve satır içi adet düzenleme eklendi. 2) Toplu Sipariş ekranı aynı kurumsal tasarım sistemine (mesh-gradient başlık, sadeleştirilmiş filtre barı, açılır/kapanır detay filtreler, ferah satırlar) taşındı. 3) TRIA + Havan birleşik harmanlama düzeltildi: Toplu Sipariş 7G/30G/6Ay/Tükenenler listeleri Havan+TRIA birleşik satış skoruna göre hesaplanır (30G/6Ay kırpılma hatası giderildi); İade Modülü hem Havan hem TRIA depo alış faturalarını barkod bazlı çiftlemeden birleştirip HAVAN/TRIA kaynak etiketiyle sunar."
 }
