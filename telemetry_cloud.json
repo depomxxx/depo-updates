@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 17:39:51",
+  "updated_at": "2026-12-26 17:40:08",
   "count": 7,
   "items": [
     {
@@ -16,15 +16,15 @@
       "hwid": "E4F7-229A-BABD",
       "last_pc_name": "ChagriBeg",
       "app_version": "1.9.38",
-      "last_seen_at": "2026-12-26 17:39:35",
-      "last_action": "[ChagriBeg] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-26 17:40:08",
+      "last_action": "[ChagriBeg] Toplu Sipariş Planlama",
       "today_date": "2026-12-26",
       "today_searches": 1,
-      "today_cart_adds": 1,
-      "today_smart_orders": 30,
+      "today_cart_adds": 4,
+      "today_smart_orders": 32,
       "total_searches": 1433,
-      "total_cart_adds": 1975,
-      "total_smart_orders": 3089,
+      "total_cart_adds": 1978,
+      "total_smart_orders": 3091,
       "total_days_used": 42,
       "pc_count": 3,
       "devices": {
@@ -223,37 +223,17 @@
           "desk_name": "ChagriBeg",
           "local_ip": "192.168.1.11",
           "app_version": "1.9.38",
-          "last_seen_at": "2026-12-26 17:39:35",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-26 17:40:08",
+          "last_action": "Toplu Sipariş Planlama",
           "today_date": "2026-12-26",
           "today_searches": 1,
-          "today_cart_adds": 1,
-          "today_smart_orders": 30,
+          "today_cart_adds": 4,
+          "today_smart_orders": 32,
           "total_searches": 134,
-          "total_cart_adds": 187,
-          "total_smart_orders": 585,
+          "total_cart_adds": 190,
+          "total_smart_orders": 587,
           "total_days_used": 32,
           "recent_actions": [
-            {
-              "t": "2026-12-26 17:16:10",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (35 Ürün)"
-            },
-            {
-              "t": "2026-12-26 17:16:10",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-26 17:16:32",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (35 Ürün)"
-            },
-            {
-              "t": "2026-12-26 17:22:01",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-12-26 17:22:01",
               "type": "mf_resolve",
@@ -308,6 +288,26 @@
               "t": "2026-12-26 17:39:35",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-26 17:39:37",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): LANSOR 30 MG.28 KAPSUL x10"
+            },
+            {
+              "t": "2026-12-26 17:39:49",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-26 17:39:50",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-26 17:40:08",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş Planlama"
             }
           ],
           "health": {}
