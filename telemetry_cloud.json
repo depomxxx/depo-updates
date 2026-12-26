@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 17:23:34",
+  "updated_at": "2026-12-26 17:23:40",
   "count": 7,
   "items": [
     {
@@ -16,15 +16,15 @@
       "hwid": "E4F7-229A-BABD",
       "last_pc_name": "ChagriBeg",
       "app_version": "1.9.37",
-      "last_seen_at": "2026-12-26 17:21:56",
-      "last_action": "[ChagriBeg] Canlı MF Sorgulama (35 Ürün)",
+      "last_seen_at": "2026-12-26 17:23:40",
+      "last_action": "[ChagriBeg] Canlı MF Sorgulama (1 Ürün)",
       "today_date": "2026-12-26",
       "today_searches": 0,
       "today_cart_adds": 0,
-      "today_smart_orders": 19,
+      "today_smart_orders": 22,
       "total_searches": 1432,
       "total_cart_adds": 1974,
-      "total_smart_orders": 3078,
+      "total_smart_orders": 3081,
       "total_days_used": 42,
       "pc_count": 3,
       "devices": {
@@ -223,32 +223,17 @@
           "desk_name": "ChagriBeg",
           "local_ip": "192.168.1.11",
           "app_version": "1.9.37",
-          "last_seen_at": "2026-12-26 17:21:56",
-          "last_action": "Canlı MF Sorgulama (35 Ürün)",
+          "last_seen_at": "2026-12-26 17:23:40",
+          "last_action": "Canlı MF Sorgulama (1 Ürün)",
           "today_date": "2026-12-26",
           "today_searches": 0,
           "today_cart_adds": 0,
-          "today_smart_orders": 19,
+          "today_smart_orders": 22,
           "total_searches": 133,
           "total_cart_adds": 186,
-          "total_smart_orders": 574,
+          "total_smart_orders": 577,
           "total_days_used": 32,
           "recent_actions": [
-            {
-              "t": "2026-12-26 17:14:32",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (21 Ürün)"
-            },
-            {
-              "t": "2026-12-26 17:14:44",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-26 17:14:44",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (HAVAN • 22 Kalem)"
-            },
             {
               "t": "2026-12-26 17:14:49",
               "type": "smart_order",
@@ -308,6 +293,21 @@
               "t": "2026-12-26 17:16:32",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (35 Ürün)"
+            },
+            {
+              "t": "2026-12-26 17:22:01",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-26 17:22:01",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-26 17:22:03",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (1 Ürün)"
             }
           ],
           "health": {}
