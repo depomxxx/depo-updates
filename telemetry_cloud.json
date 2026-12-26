@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 17:39:05",
+  "updated_at": "2026-12-26 17:39:35",
   "count": 7,
   "items": [
     {
@@ -16,15 +16,15 @@
       "hwid": "E4F7-229A-BABD",
       "last_pc_name": "ChagriBeg",
       "app_version": "1.9.38",
-      "last_seen_at": "2026-12-26 17:39:05",
-      "last_action": "[ChagriBeg] Toplu Sipariş Planlama",
+      "last_seen_at": "2026-12-26 17:39:35",
+      "last_action": "[ChagriBeg] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-26",
       "today_searches": 1,
-      "today_cart_adds": 0,
-      "today_smart_orders": 27,
+      "today_cart_adds": 1,
+      "today_smart_orders": 30,
       "total_searches": 1433,
-      "total_cart_adds": 1974,
-      "total_smart_orders": 3086,
+      "total_cart_adds": 1975,
+      "total_smart_orders": 3089,
       "total_days_used": 42,
       "pc_count": 3,
       "devices": {
@@ -223,37 +223,17 @@
           "desk_name": "ChagriBeg",
           "local_ip": "192.168.1.11",
           "app_version": "1.9.38",
-          "last_seen_at": "2026-12-26 17:39:05",
-          "last_action": "Toplu Sipariş Planlama",
+          "last_seen_at": "2026-12-26 17:39:35",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-26",
           "today_searches": 1,
-          "today_cart_adds": 0,
-          "today_smart_orders": 27,
+          "today_cart_adds": 1,
+          "today_smart_orders": 30,
           "total_searches": 134,
-          "total_cart_adds": 186,
-          "total_smart_orders": 582,
+          "total_cart_adds": 187,
+          "total_smart_orders": 585,
           "total_days_used": 32,
           "recent_actions": [
-            {
-              "t": "2026-12-26 17:14:54",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (HAVAN • 24 Kalem)"
-            },
-            {
-              "t": "2026-12-26 17:15:42",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş Planlama"
-            },
-            {
-              "t": "2026-12-26 17:15:48",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş (HAVAN • 1000 Kalem)"
-            },
-            {
-              "t": "2026-12-26 17:15:49",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-26 17:16:10",
               "type": "mf_resolve",
@@ -308,6 +288,26 @@
               "t": "2026-12-26 17:39:05",
               "type": "smart_order",
               "detail": "Toplu Sipariş Planlama"
+            },
+            {
+              "t": "2026-12-26 17:39:06",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş (HAVAN • 39 Kalem)"
+            },
+            {
+              "t": "2026-12-26 17:39:06",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-26 17:39:08",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (1 Ürün)"
+            },
+            {
+              "t": "2026-12-26 17:39:35",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
