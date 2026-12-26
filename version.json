@@ -1,11 +1,11 @@
 {
-  "version": "1.9.39",
+  "version": "1.9.40",
   "app_name": "Farma Radar",
-  "release_date": "2026-12-26 17:58:11",
+  "release_date": "2026-12-26 18:00:08",
   "mandatory": true,
-  "download_url": "https://raw.githubusercontent.com/depomxxx/depo-updates/main/update_v1.9.39.zip?t=1798297092",
+  "download_url": "https://raw.githubusercontent.com/depomxxx/depo-updates/main/update_v1.9.40.zip?t=1798297210",
   "sha256": "",
-  "package_sha256": "bb4309893cffdbfc1749eb3e86105e63f5148f4d6aea556fe41843f49a391e64",
+  "package_sha256": "ce39bfd17ffbfee88fdacc6727070fbc6de78d7b9101e6511c0dba82ce6d740d",
   "size_kb": 1169.7,
-  "changelog": "v1.9.39 — Kurumsal Yeni Arayüz (İade + Toplu Sipariş), Sekmeli Depo İade Sepeti ve Tam TRIA + Havan Harmanlama: 1) İade Modülü tam genişlikli 3 sekmeli yapıya (İade Analiz / Depo İade Sepeti / Kayıtlı) geçti; toplu iade eklendiğinde her ecza deposu için tıklanabilir üst Depo Sekmeleri ve canlı yüzen alt sepet çubuğu ile tek tıkla depo değiştirme ve satır içi adet düzenleme eklendi. 2) Toplu Sipariş ekranı aynı kurumsal tasarım sistemine (mesh-gradient başlık, sadeleştirilmiş filtre barı, açılır/kapanır detay filtreler, ferah satırlar) taşındı. 3) TRIA + Havan birleşik harmanlama düzeltildi: Toplu Sipariş 7G/30G/6Ay/Tükenenler listeleri Havan+TRIA birleşik satış skoruna göre hesaplanır (30G/6Ay kırpılma hatası giderildi); İade Modülü hem Havan hem TRIA depo alış faturalarını barkod bazlı çiftlemeden birleştirip HAVAN/TRIA kaynak etiketiyle sunar."
+  "changelog": "v1.9.40 — Kurumsal Yeni Arayüz (İade + Toplu Sipariş), Sekmeli Depo İade Sepeti ve Tam TRIA + Havan Harmanlama: Tam genişlikli 3 sekmeli İade Merkezi (İade Analiz / Depo İade Sepeti / Kayıtlı), üstte tıklanabilir Depo Sekmeleri ve canlı yüzen alt sepet çubuğu, yenilenmiş kurumsal Toplu Sipariş ekranı (açılır/kapanır detay filtreler, ferah tablo satırları), TRIA + Havan birleşik Toplu Sipariş (7G/30G/6Ay/Tükenenler) ve birleşik depo alış faturası harmanlaması (Türkçe İ/I depo eşleştirme, hatalı gelecek tarih ve hibe/takas fatura filtresi dahil)."
 }
