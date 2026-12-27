@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 10:20:47",
+  "updated_at": "2026-12-27 10:21:45",
   "count": 7,
   "items": [
     {
@@ -1130,11 +1130,11 @@
       "hwid": "8FD3-5823-91F4",
       "last_pc_name": "Eda-Bilgin",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-27 10:20:47",
-      "last_action": "[Eda-Bilgin] Eczatrend Katılım: LEVOPRONT FORT 60 MG 75 ML SRP x15",
+      "last_seen_at": "2026-12-27 10:21:45",
+      "last_action": "[Eda-Bilgin] Eczatrend Katılım: OLADİN GÖZ DAMLASI %0.1 5ml şi x10",
       "today_date": "2026-12-27",
       "today_searches": 0,
-      "today_cart_adds": 13,
+      "today_cart_adds": 14,
       "today_smart_orders": 1,
       "total_searches": 2493,
       "total_cart_adds": 4256,
@@ -1338,22 +1338,17 @@
           "desk_name": "Eda-Bilgin",
           "local_ip": "192.168.1.122",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-27 10:20:47",
-          "last_action": "Eczatrend Katılım: LEVOPRONT FORT 60 MG 75 ML SRP x15",
+          "last_seen_at": "2026-12-27 10:21:45",
+          "last_action": "Eczatrend Katılım: OLADİN GÖZ DAMLASI %0.1 5ml şi x10",
           "today_date": "2026-12-27",
           "today_searches": 0,
-          "today_cart_adds": 13,
+          "today_cart_adds": 14,
           "today_smart_orders": 1,
           "total_searches": 90,
           "total_cart_adds": 64,
           "total_smart_orders": 135,
           "total_days_used": 20,
           "recent_actions": [
-            {
-              "t": "2026-12-25 12:18:39",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (26 Ürün)"
-            },
             {
               "t": "2026-12-27 09:40:25",
               "type": "critical_stock",
@@ -1423,6 +1418,11 @@
               "t": "2026-12-27 10:20:47",
               "type": "cart",
               "detail": "Eczatrend Katılım: LEVOPRONT FORT 60 MG 75 ML SRP x15"
+            },
+            {
+              "t": "2026-12-27 10:21:45",
+              "type": "cart",
+              "detail": "Eczatrend Katılım: OLADİN GÖZ DAMLASI %0.1 5ml şi x10"
             }
           ],
           "health": {}
