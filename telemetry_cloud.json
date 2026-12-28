@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 11:27:34",
+  "updated_at": "2026-12-28 11:27:46",
   "count": 7,
   "items": [
     {
@@ -15,16 +15,16 @@
       "status": "AKTIF",
       "hwid": "E6B1-5698-273E",
       "last_pc_name": "DESKTOP-6KFO8IF",
-      "app_version": "1.9.36",
-      "last_seen_at": "2026-12-28 11:27:34",
-      "last_action": "Program Açık (Canlı)",
+      "app_version": "1.9.42",
+      "last_seen_at": "2026-12-28 11:27:46",
+      "last_action": "[DESKTOP-6KFO8IF] Canlı MF Taraması",
       "today_date": "2026-12-28",
       "today_searches": 0,
       "today_cart_adds": 0,
-      "today_smart_orders": 0,
+      "today_smart_orders": 2,
       "total_searches": 1447,
       "total_cart_adds": 1978,
-      "total_smart_orders": 3118,
+      "total_smart_orders": 3120,
       "total_days_used": 42,
       "pc_count": 3,
       "devices": {
@@ -33,28 +33,18 @@
           "pc_name": "DESKTOP-6KFO8IF",
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
-          "app_version": "1.9.36",
-          "last_seen_at": "2026-12-28 11:27:34",
-          "last_action": "Program Açık (Canlı)",
+          "app_version": "1.9.42",
+          "last_seen_at": "2026-12-28 11:27:46",
+          "last_action": "Canlı MF Taraması",
           "today_date": "2026-12-28",
           "today_searches": 0,
           "today_cart_adds": 0,
-          "today_smart_orders": 0,
+          "today_smart_orders": 2,
           "total_searches": 44,
           "total_cart_adds": 181,
-          "total_smart_orders": 329,
+          "total_smart_orders": 331,
           "total_days_used": 23,
           "recent_actions": [
-            {
-              "t": "2026-12-25 16:31:11",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-25 16:31:12",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (HAVAN • 74 Kalem)"
-            },
             {
               "t": "2026-12-25 16:31:12",
               "type": "mf_resolve",
@@ -119,6 +109,16 @@
               "t": "2026-12-25 17:38:26",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (5 Ürün)"
+            },
+            {
+              "t": "2026-12-28 11:27:38",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-28 11:27:40",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
             }
           ],
           "health": {}
