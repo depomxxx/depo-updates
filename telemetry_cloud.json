@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 10:31:50",
+  "updated_at": "2026-12-28 10:29:22",
   "count": 7,
   "items": [
     {
@@ -577,14 +577,14 @@
       "hwid": "F602-A07E-E462",
       "last_pc_name": "elçin",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-28 10:27:41",
-      "last_action": "[elçin] Depo Fiyat Sorgulama",
+      "last_seen_at": "2026-12-28 10:29:22",
+      "last_action": "[elçin] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-28",
-      "today_searches": 7,
-      "today_cart_adds": 0,
+      "today_searches": 8,
+      "today_cart_adds": 2,
       "today_smart_orders": 7,
-      "total_searches": 520,
-      "total_cart_adds": 889,
+      "total_searches": 521,
+      "total_cart_adds": 891,
       "total_days_used": 17,
       "total_smart_orders": 4286,
       "pc_count": 6,
@@ -613,27 +613,17 @@
           "desk_name": "elçin",
           "local_ip": "192.168.1.50",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-28 10:27:41",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-28 10:29:22",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-28",
-          "today_searches": 7,
-          "today_cart_adds": 0,
+          "today_searches": 8,
+          "today_cart_adds": 2,
           "today_smart_orders": 7,
-          "total_searches": 164,
-          "total_cart_adds": 90,
+          "total_searches": 165,
+          "total_cart_adds": 92,
           "total_smart_orders": 2058,
           "total_days_used": 17,
           "recent_actions": [
-            {
-              "t": "2026-12-24 14:34:36",
-              "type": "search",
-              "detail": "Depo Sorgu: BETASERC 16 MG 30 TB."
-            },
-            {
-              "t": "2026-12-24 14:34:37",
-              "type": "search",
-              "detail": "Depo Sorgu: HUPPEX FLY 30 KAPSÜL"
-            },
             {
               "t": "2026-12-24 15:01:16",
               "type": "search",
@@ -698,6 +688,16 @@
               "t": "2026-12-28 10:27:41",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-28 10:27:45",
+              "type": "search",
+              "detail": "Depo Sorgu: TARLUSAL 5 MG 12 TB."
+            },
+            {
+              "t": "2026-12-28 10:27:49",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
