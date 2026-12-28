@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 11:16:54",
+  "updated_at": "2026-12-28 11:17:12",
   "count": 7,
   "items": [
     {
@@ -1122,7 +1122,7 @@
       "pharmacist_name": "EDA BİLGİN",
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
-      "gln_no": "8680001112258",
+      "gln_no": "8680001000000",
       "otomasyon": "HAVAN",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
@@ -1130,15 +1130,15 @@
       "hwid": "B446-9737-94C4",
       "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-28 11:16:55",
-      "last_action": "[DESKTOP-5PFFU5S] Depo Sorgu: CADUET 5/10 MG 30 FTB.",
+      "last_seen_at": "2026-12-28 11:17:12",
+      "last_action": "[DESKTOP-5PFFU5S] Canlı MF Sorgulama (22 Ürün)",
       "today_date": "2026-12-28",
       "today_searches": 2,
       "today_cart_adds": 5,
-      "today_smart_orders": 3,
+      "today_smart_orders": 4,
       "total_searches": 2495,
       "total_cart_adds": 4261,
-      "total_smart_orders": 135184,
+      "total_smart_orders": 135185,
       "total_days_used": 47,
       "pc_count": 11,
       "devices": {
@@ -1433,22 +1433,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-28 11:16:55",
-          "last_action": "Depo Sorgu: CADUET 5/10 MG 30 FTB.",
+          "last_seen_at": "2026-12-28 11:17:12",
+          "last_action": "Canlı MF Sorgulama (22 Ürün)",
           "today_date": "2026-12-28",
           "today_searches": 2,
           "today_cart_adds": 0,
-          "today_smart_orders": 2,
+          "today_smart_orders": 3,
           "total_searches": 254,
           "total_cart_adds": 892,
-          "total_smart_orders": 547,
+          "total_smart_orders": 548,
           "total_days_used": 34,
           "recent_actions": [
-            {
-              "t": "2026-12-25 15:10:16",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-25 15:10:19",
               "type": "cart",
@@ -1518,6 +1513,11 @@
               "t": "2026-12-28 11:16:52",
               "type": "search",
               "detail": "Depo Sorgu: CADUET 5/10 MG 30 FTB."
+            },
+            {
+              "t": "2026-12-28 11:17:12",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (22 Ürün)"
             }
           ],
           "health": {}
