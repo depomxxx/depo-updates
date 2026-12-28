@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 11:49:14",
+  "updated_at": "2026-12-28 11:46:55",
   "count": 7,
   "items": [
     {
@@ -577,13 +577,13 @@
       "hwid": "F602-A07E-E462",
       "last_pc_name": "elçin",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-28 11:46:17",
+      "last_seen_at": "2026-12-28 11:46:55",
       "last_action": "[elçin] Depo Fiyat Sorgulama",
       "today_date": "2026-12-28",
-      "today_searches": 13,
+      "today_searches": 15,
       "today_cart_adds": 2,
       "today_smart_orders": 7,
-      "total_searches": 526,
+      "total_searches": 528,
       "total_cart_adds": 891,
       "total_days_used": 17,
       "total_smart_orders": 4286,
@@ -613,27 +613,17 @@
           "desk_name": "elçin",
           "local_ip": "192.168.1.50",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-28 11:46:17",
+          "last_seen_at": "2026-12-28 11:46:55",
           "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-28",
-          "today_searches": 13,
+          "today_searches": 15,
           "today_cart_adds": 2,
           "today_smart_orders": 7,
-          "total_searches": 170,
+          "total_searches": 172,
           "total_cart_adds": 92,
           "total_smart_orders": 2058,
           "total_days_used": 17,
           "recent_actions": [
-            {
-              "t": "2026-12-28 10:23:09",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-28 10:23:09",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-28 10:23:48",
               "type": "mf_resolve",
@@ -696,6 +686,16 @@
             },
             {
               "t": "2026-12-28 11:46:17",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-28 11:46:20",
+              "type": "search",
+              "detail": "Depo Sorgu: STREPSİLS HERBAL KARA MÜRVER İÇEREN PA"
+            },
+            {
+              "t": "2026-12-28 11:46:55",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
             }
