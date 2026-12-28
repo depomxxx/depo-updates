@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 10:30:14",
+  "updated_at": "2026-12-28 10:27:41",
   "count": 7,
   "items": [
     {
@@ -577,13 +577,13 @@
       "hwid": "F602-A07E-E462",
       "last_pc_name": "elçin",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-28 10:26:33",
-      "last_action": "[elçin] Depo Sorgu: REXAPIN 10 MG 28 TB",
+      "last_seen_at": "2026-12-28 10:27:41",
+      "last_action": "[elçin] Depo Fiyat Sorgulama",
       "today_date": "2026-12-28",
-      "today_searches": 6,
+      "today_searches": 7,
       "today_cart_adds": 0,
       "today_smart_orders": 7,
-      "total_searches": 519,
+      "total_searches": 520,
       "total_cart_adds": 889,
       "total_days_used": 17,
       "total_smart_orders": 4286,
@@ -613,22 +613,17 @@
           "desk_name": "elçin",
           "local_ip": "192.168.1.50",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-28 10:26:33",
-          "last_action": "Depo Sorgu: REXAPIN 10 MG 28 TB",
+          "last_seen_at": "2026-12-28 10:27:41",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-28",
-          "today_searches": 6,
+          "today_searches": 7,
           "today_cart_adds": 0,
           "today_smart_orders": 7,
-          "total_searches": 163,
+          "total_searches": 164,
           "total_cart_adds": 90,
           "total_smart_orders": 2058,
           "total_days_used": 17,
           "recent_actions": [
-            {
-              "t": "2026-12-24 14:34:32",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-24 14:34:36",
               "type": "search",
@@ -698,6 +693,11 @@
               "t": "2026-12-28 10:24:40",
               "type": "search",
               "detail": "Depo Sorgu: REXAPIN 10 MG 28 TB"
+            },
+            {
+              "t": "2026-12-28 10:27:41",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
