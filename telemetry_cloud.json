@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 09:30:38",
+  "updated_at": "2026-12-28 09:30:54",
   "count": 7,
   "items": [
     {
@@ -1122,22 +1122,22 @@
       "pharmacist_name": "EDA BİLGİN",
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
-      "gln_no": "8680001112258",
+      "gln_no": "8680001000000",
       "otomasyon": "HAVAN",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "8FD3-5823-91F4",
-      "last_pc_name": "Eda-Bilgin",
+      "hwid": "D719-CEB2-1542",
+      "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-28 09:30:38",
-      "last_action": "[DESKTOP-M530BBB] Eczatrend Katılım: B.T ENEMA 210 ML x10",
+      "last_seen_at": "2026-12-28 09:30:54",
+      "last_action": "[DESKTOP-M530BBB] Eczatrend Katılım: CEFTINEX 600 MG 10 FTB. x5",
       "today_date": "2026-12-28",
       "today_searches": 0,
-      "today_cart_adds": 4,
+      "today_cart_adds": 5,
       "today_smart_orders": 1,
       "total_searches": 2493,
-      "total_cart_adds": 4260,
+      "total_cart_adds": 4261,
       "total_smart_orders": 135182,
       "total_days_used": 47,
       "pc_count": 11,
@@ -1716,22 +1716,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.113",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-28 09:30:24",
-          "last_action": "Eczatrend Katılım: B.T ENEMA 210 ML x10",
+          "last_seen_at": "2026-12-28 09:30:54",
+          "last_action": "Eczatrend Katılım: CEFTINEX 600 MG 10 FTB. x5",
           "today_date": "2026-12-28",
           "today_searches": 0,
-          "today_cart_adds": 4,
+          "today_cart_adds": 5,
           "today_smart_orders": 1,
           "total_searches": 368,
-          "total_cart_adds": 379,
+          "total_cart_adds": 380,
           "total_smart_orders": 389,
           "total_days_used": 47,
           "recent_actions": [
-            {
-              "t": "2026-12-25 11:28:58",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (18 Ürün)"
-            },
             {
               "t": "2026-12-25 11:29:16",
               "type": "search",
@@ -1801,6 +1796,11 @@
               "t": "2026-12-28 09:29:51",
               "type": "cart",
               "detail": "Eczatrend Katılım: B.T ENEMA 210 ML x10"
+            },
+            {
+              "t": "2026-12-28 09:30:54",
+              "type": "cart",
+              "detail": "Eczatrend Katılım: CEFTINEX 600 MG 10 FTB. x5"
             }
           ],
           "health": {}
