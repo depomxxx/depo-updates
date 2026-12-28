@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 13:00:16",
+  "updated_at": "2026-12-28 13:00:22",
   "count": 7,
   "items": [
     {
@@ -1122,7 +1122,7 @@
       "pharmacist_name": "EDA BİLGİN",
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
-      "gln_no": "8680001112258",
+      "gln_no": "8680001000000",
       "otomasyon": "HAVAN",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
@@ -1130,13 +1130,13 @@
       "hwid": "B446-9737-94C4",
       "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-28 12:59:56",
-      "last_action": "[DESKTOP-5PFFU5S] Depo Sorgu: MEDIKINET 20 MG 30 RET. CAP***",
+      "last_seen_at": "2026-12-28 13:00:22",
+      "last_action": "[DESKTOP-5PFFU5S] Depo Sorgu: RANTUDIL RETARD 90 MG 10 CAP.",
       "today_date": "2026-12-28",
-      "today_searches": 4,
+      "today_searches": 6,
       "today_cart_adds": 5,
       "today_smart_orders": 4,
-      "total_searches": 2497,
+      "total_searches": 2499,
       "total_cart_adds": 4261,
       "total_smart_orders": 135185,
       "total_days_used": 47,
@@ -1433,27 +1433,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-28 12:59:56",
-          "last_action": "Depo Sorgu: MEDIKINET 20 MG 30 RET. CAP***",
+          "last_seen_at": "2026-12-28 13:00:22",
+          "last_action": "Depo Sorgu: RANTUDIL RETARD 90 MG 10 CAP.",
           "today_date": "2026-12-28",
-          "today_searches": 4,
+          "today_searches": 6,
           "today_cart_adds": 0,
           "today_smart_orders": 3,
-          "total_searches": 256,
+          "total_searches": 258,
           "total_cart_adds": 892,
           "total_smart_orders": 548,
           "total_days_used": 34,
           "recent_actions": [
-            {
-              "t": "2026-12-25 15:11:03",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): GRIPORT COLD 650 MG / 4 MG / x7"
-            },
-            {
-              "t": "2026-12-25 15:11:08",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-25 15:11:32",
               "type": "cart",
@@ -1518,6 +1508,16 @@
               "t": "2026-12-28 11:54:36",
               "type": "search",
               "detail": "Depo Sorgu: MEDIKINET 20 MG 30 RET. CAP***"
+            },
+            {
+              "t": "2026-12-28 13:00:04",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-28 13:00:22",
+              "type": "search",
+              "detail": "Depo Sorgu: RANTUDIL RETARD 90 MG 10 CAP."
             }
           ],
           "health": {}
