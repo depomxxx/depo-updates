@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 16:31:16",
+  "updated_at": "2026-12-28 16:31:19",
   "count": 7,
   "items": [
     {
@@ -1122,23 +1122,23 @@
       "pharmacist_name": "EDA BİLGİN",
       "phone": "05077034200",
       "city": "SAMSUN/İLKADIM",
-      "gln_no": "8680001000000",
-      "otomasyon": "HAVAN",
+      "gln_no": "8680001112258",
+      "otomasyon": "TRIA",
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "83F3-13F8-E632",
+      "last_pc_name": "Eskienes",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-28 16:31:08",
-      "last_action": "[DESKTOP-M530BBB] Eczatrend Katılım: CEFTINEX 600 MG 10 FTB. x5",
+      "last_seen_at": "2026-12-28 16:31:19",
+      "last_action": "[Eskienes] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-28",
       "today_searches": 8,
       "today_cart_adds": 5,
-      "today_smart_orders": 7,
+      "today_smart_orders": 9,
       "total_searches": 2501,
       "total_cart_adds": 4261,
-      "total_smart_orders": 135188,
+      "total_smart_orders": 135190,
       "total_days_used": 47,
       "pc_count": 11,
       "devices": {
@@ -1148,22 +1148,17 @@
           "desk_name": "Eskienes",
           "local_ip": "192.168.1.117",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-28 16:29:56",
+          "last_seen_at": "2026-12-28 16:31:19",
           "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-28",
           "today_searches": 0,
           "today_cart_adds": 0,
-          "today_smart_orders": 3,
+          "today_smart_orders": 5,
           "total_searches": 64,
           "total_cart_adds": 65,
-          "total_smart_orders": 79,
+          "total_smart_orders": 81,
           "total_days_used": 11,
           "recent_actions": [
-            {
-              "t": "2026-12-19 14:18:28",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş Planlama"
-            },
             {
               "t": "2026-12-19 14:18:28",
               "type": "smart_order",
@@ -1231,6 +1226,11 @@
             },
             {
               "t": "2026-12-28 16:29:02",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-28 16:30:01",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
             }
