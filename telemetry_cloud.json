@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 15:34:47",
+  "updated_at": "2026-12-28 15:35:16",
   "count": 7,
   "items": [
     {
@@ -2453,11 +2453,11 @@
       "hwid": "4F8E-903D-4844",
       "last_pc_name": "DESKTOP-T4EAUS3",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-28 15:34:47",
+      "last_seen_at": "2026-12-28 15:35:16",
       "last_action": "[DESKTOP-T4EAUS3] Depo Fiyat Sorgulama",
       "today_date": "2026-12-28",
-      "today_searches": 20,
-      "today_cart_adds": 10,
+      "today_searches": 22,
+      "today_cart_adds": 12,
       "today_smart_orders": 8,
       "total_searches": 307,
       "total_cart_adds": 998,
@@ -2545,37 +2545,17 @@
           "desk_name": "DESKTOP-T4EAUS3",
           "local_ip": "192.168.1.44",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-28 15:34:47",
+          "last_seen_at": "2026-12-28 15:35:16",
           "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-28",
-          "today_searches": 20,
-          "today_cart_adds": 10,
+          "today_searches": 22,
+          "today_cart_adds": 12,
           "today_smart_orders": 8,
           "total_searches": 203,
           "total_cart_adds": 684,
           "total_smart_orders": 612,
           "total_days_used": 23,
           "recent_actions": [
-            {
-              "t": "2026-12-28 12:24:32",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-28 12:24:35",
-              "type": "search",
-              "detail": "Depo Sorgu: STREPSİLS C VİTAMİNLİ PORTAKAL AROMALI"
-            },
-            {
-              "t": "2026-12-28 13:30:23",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-28 13:30:27",
-              "type": "search",
-              "detail": "Depo Sorgu: LUSTRAL SPECIAL 100 MG 28 TB."
-            },
             {
               "t": "2026-12-28 13:46:58",
               "type": "search",
@@ -2628,6 +2608,26 @@
             },
             {
               "t": "2026-12-28 15:34:47",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-28 15:34:50",
+              "type": "search",
+              "detail": "Depo Sorgu: AVMIGRAN 325 MG 20 TB."
+            },
+            {
+              "t": "2026-12-28 15:34:58",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-28 15:35:00",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-28 15:35:16",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
             }
