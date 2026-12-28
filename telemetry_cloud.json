@@ -577,14 +577,14 @@
       "hwid": "F602-A07E-E462",
       "last_pc_name": "elçin",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-28 16:06:16",
-      "last_action": "[elçin] Depo Fiyat Sorgulama",
+      "last_seen_at": "2026-12-28 16:08:24",
+      "last_action": "[elçin] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-28",
-      "today_searches": 19,
-      "today_cart_adds": 2,
+      "today_searches": 20,
+      "today_cart_adds": 4,
       "today_smart_orders": 7,
-      "total_searches": 532,
-      "total_cart_adds": 891,
+      "total_searches": 533,
+      "total_cart_adds": 893,
       "total_days_used": 17,
       "total_smart_orders": 4286,
       "pc_count": 6,
@@ -613,27 +613,17 @@
           "desk_name": "elçin",
           "local_ip": "192.168.1.50",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-28 16:06:16",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-28 16:08:24",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-28",
-          "today_searches": 19,
-          "today_cart_adds": 2,
+          "today_searches": 20,
+          "today_cart_adds": 4,
           "today_smart_orders": 7,
-          "total_searches": 176,
-          "total_cart_adds": 92,
+          "total_searches": 177,
+          "total_cart_adds": 94,
           "total_smart_orders": 2058,
           "total_days_used": 17,
           "recent_actions": [
-            {
-              "t": "2026-12-28 10:24:40",
-              "type": "search",
-              "detail": "Depo Sorgu: REXAPIN 10 MG 28 TB"
-            },
-            {
-              "t": "2026-12-28 10:27:41",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-28 10:27:45",
               "type": "search",
@@ -698,6 +688,16 @@
               "t": "2026-12-28 16:06:16",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-28 16:06:20",
+              "type": "search",
+              "detail": "Depo Sorgu: TANSIFA 32/5 MG 28 TB."
+            },
+            {
+              "t": "2026-12-28 16:06:24",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
