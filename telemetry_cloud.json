@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 17:30:37",
+  "updated_at": "2026-12-29 17:28:06",
   "count": 7,
   "items": [
     {
@@ -597,16 +597,16 @@
       "hwid": "4F8E-903D-4844",
       "last_pc_name": "DESKTOP-L6GG7P6",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-29 17:27:31",
-      "last_action": "[DESKTOP-L6GG7P6] Depo Sorgu: RABBY D 10 MG 28 TB.",
+      "last_seen_at": "2026-12-29 17:28:06",
+      "last_action": "[DESKTOP-L6GG7P6] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-29",
       "today_searches": 10,
-      "today_cart_adds": 24,
-      "today_smart_orders": 24,
+      "today_cart_adds": 25,
+      "today_smart_orders": 25,
       "total_searches": 545,
-      "total_cart_adds": 917,
+      "total_cart_adds": 918,
       "total_days_used": 18,
-      "total_smart_orders": 4310,
+      "total_smart_orders": 4311,
       "pc_count": 6,
       "devices": {
         "2781-74E7-11C9": {
@@ -1022,27 +1022,17 @@
           "desk_name": "DESKTOP-L6GG7P6",
           "local_ip": "192.168.1.37",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-29 17:27:31",
-          "last_action": "Depo Sorgu: RABBY D 10 MG 28 TB.",
+          "last_seen_at": "2026-12-29 17:28:06",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-29",
           "today_searches": 2,
-          "today_cart_adds": 24,
-          "today_smart_orders": 18,
+          "today_cart_adds": 25,
+          "today_smart_orders": 19,
           "total_searches": 4,
-          "total_cart_adds": 32,
-          "total_smart_orders": 28,
+          "total_cart_adds": 33,
+          "total_smart_orders": 29,
           "total_days_used": 3,
           "recent_actions": [
-            {
-              "t": "2026-12-29 17:21:42",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (8 Ürün)"
-            },
-            {
-              "t": "2026-12-29 17:21:44",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-29 17:22:00",
               "type": "cart",
@@ -1107,6 +1097,16 @@
               "t": "2026-12-29 17:27:31",
               "type": "search",
               "detail": "Depo Sorgu: RABBY D 10 MG 28 TB."
+            },
+            {
+              "t": "2026-12-29 17:27:32",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (8 Ürün)"
+            },
+            {
+              "t": "2026-12-29 17:28:06",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {
