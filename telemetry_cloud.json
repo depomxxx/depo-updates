@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 15:27:49",
+  "updated_at": "2026-12-29 15:25:28",
   "count": 7,
   "items": [
     {
@@ -597,13 +597,13 @@
       "hwid": "F602-A07E-E462",
       "last_pc_name": "elçin",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-29 15:23:27",
-      "last_action": "[elçin] Depo Fiyat Sorgulama",
+      "last_seen_at": "2026-12-29 15:25:28",
+      "last_action": "[elçin] Depo Sorgu: EXELDERM %1 30 GR KR",
       "today_date": "2026-12-29",
-      "today_searches": 5,
+      "today_searches": 6,
       "today_cart_adds": 0,
       "today_smart_orders": 6,
-      "total_searches": 540,
+      "total_searches": 541,
       "total_cart_adds": 893,
       "total_days_used": 18,
       "total_smart_orders": 4292,
@@ -633,22 +633,17 @@
           "desk_name": "elçin",
           "local_ip": "192.168.1.50",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-29 15:23:27",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-29 15:25:28",
+          "last_action": "Depo Sorgu: EXELDERM %1 30 GR KR",
           "today_date": "2026-12-29",
-          "today_searches": 5,
+          "today_searches": 6,
           "today_cart_adds": 0,
           "today_smart_orders": 6,
-          "total_searches": 184,
+          "total_searches": 185,
           "total_cart_adds": 94,
           "total_smart_orders": 2064,
           "total_days_used": 18,
           "recent_actions": [
-            {
-              "t": "2026-12-28 16:06:20",
-              "type": "search",
-              "detail": "Depo Sorgu: TANSIFA 32/5 MG 28 TB."
-            },
             {
               "t": "2026-12-28 16:06:24",
               "type": "cart",
@@ -718,6 +713,11 @@
               "t": "2026-12-29 15:23:27",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-29 15:23:30",
+              "type": "search",
+              "detail": "Depo Sorgu: EXELDERM %1 30 GR KR"
             }
           ],
           "health": {}
