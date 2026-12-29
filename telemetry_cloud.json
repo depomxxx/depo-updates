@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 11:25:31",
+  "updated_at": "2026-12-29 11:25:49",
   "count": 7,
   "items": [
     {
@@ -1127,16 +1127,16 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "D719-CEB2-1542",
+      "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-29 11:25:31",
-      "last_action": "[DESKTOP-M530BBB] Depo Sorgu: VAZKOR 5 MG 30 TB.",
+      "last_seen_at": "2026-12-29 11:25:49",
+      "last_action": "[DESKTOP-M530BBB] Depo Sorgu: ANTI-SKAB LOSYON %5 120 ML",
       "today_date": "2026-12-29",
-      "today_searches": 6,
+      "today_searches": 8,
       "today_cart_adds": 6,
       "today_smart_orders": 9,
-      "total_searches": 2509,
+      "total_searches": 2511,
       "total_cart_adds": 4269,
       "total_smart_orders": 135199,
       "total_days_used": 48,
@@ -1716,27 +1716,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.113",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-29 11:25:30",
-          "last_action": "Depo Sorgu: VAZKOR 5 MG 30 TB.",
+          "last_seen_at": "2026-12-29 11:25:49",
+          "last_action": "Depo Sorgu: ANTI-SKAB LOSYON %5 120 ML",
           "today_date": "2026-12-29",
-          "today_searches": 6,
+          "today_searches": 8,
           "today_cart_adds": 6,
           "today_smart_orders": 4,
-          "total_searches": 376,
+          "total_searches": 378,
           "total_cart_adds": 388,
           "total_smart_orders": 393,
           "total_days_used": 48,
           "recent_actions": [
-            {
-              "t": "2026-12-29 08:59:41",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-29 08:59:42",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-29 08:59:50",
               "type": "mf_resolve",
@@ -1801,6 +1791,16 @@
               "t": "2026-12-29 10:34:54",
               "type": "search",
               "detail": "Depo Sorgu: VAZKOR 5 MG 30 TB."
+            },
+            {
+              "t": "2026-12-29 11:25:31",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-29 11:25:49",
+              "type": "search",
+              "detail": "Depo Sorgu: ANTI-SKAB LOSYON %5 120 ML"
             }
           ],
           "health": {}
