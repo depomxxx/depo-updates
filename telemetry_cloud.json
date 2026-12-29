@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 08:37:22",
+  "updated_at": "2026-12-29 08:38:43",
   "count": 7,
   "items": [
     {
@@ -577,16 +577,16 @@
       "hwid": "F602-A07E-E462",
       "last_pc_name": "elçin",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-29 08:37:22",
-      "last_action": "Program Açık (Canlı)",
+      "last_seen_at": "2026-12-29 08:38:43",
+      "last_action": "[elçin] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-29",
       "today_searches": 0,
       "today_cart_adds": 0,
-      "today_smart_orders": 0,
+      "today_smart_orders": 1,
       "total_searches": 535,
       "total_cart_adds": 893,
       "total_days_used": 18,
-      "total_smart_orders": 4286,
+      "total_smart_orders": 4287,
       "pc_count": 6,
       "devices": {
         "2781-74E7-11C9": {
@@ -613,22 +613,17 @@
           "desk_name": "elçin",
           "local_ip": "192.168.1.50",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-29 08:37:22",
-          "last_action": "Program Açık (Canlı)",
+          "last_seen_at": "2026-12-29 08:38:43",
+          "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-29",
           "today_searches": 0,
           "today_cart_adds": 0,
-          "today_smart_orders": 0,
+          "today_smart_orders": 1,
           "total_searches": 179,
           "total_cart_adds": 94,
-          "total_smart_orders": 2058,
+          "total_smart_orders": 2059,
           "total_days_used": 18,
           "recent_actions": [
-            {
-              "t": "2026-12-28 11:19:30",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-28 11:19:33",
               "type": "search",
@@ -698,6 +693,11 @@
               "t": "2026-12-28 16:19:08",
               "type": "search",
               "detail": "Depo Sorgu: PIYELOSEPTYL 100 MG 30 TB."
+            },
+            {
+              "t": "2026-12-29 08:37:28",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ],
           "health": {}
