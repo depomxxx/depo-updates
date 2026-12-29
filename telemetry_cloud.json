@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 10:23:29",
+  "updated_at": "2026-12-29 10:23:51",
   "count": 7,
   "items": [
     {
@@ -1129,16 +1129,16 @@
       "status": "AKTIF",
       "hwid": "D2E4-AA57-C021",
       "last_pc_name": "DESKTOP-1N3LQF0",
-      "app_version": "1.9.36",
-      "last_seen_at": "2026-12-29 10:23:29",
-      "last_action": "[DESKTOP-M530BBB] Eczatrend Katılım: AUGMENTIN BID 1 GR 10 FTB. x10",
+      "app_version": "1.9.42",
+      "last_seen_at": "2026-12-29 10:23:51",
+      "last_action": "[DESKTOP-1N3LQF0] Canlı MF Taraması",
       "today_date": "2026-12-29",
       "today_searches": 0,
       "today_cart_adds": 4,
-      "today_smart_orders": 4,
+      "today_smart_orders": 6,
       "total_searches": 2503,
       "total_cart_adds": 4267,
-      "total_smart_orders": 135194,
+      "total_smart_orders": 135196,
       "total_days_used": 48,
       "pc_count": 11,
       "devices": {
@@ -1810,28 +1810,18 @@
           "pc_name": "DESKTOP-1N3LQF0",
           "desk_name": "DESKTOP-1N3LQF0",
           "local_ip": "192.168.1.123",
-          "app_version": "1.9.36",
-          "last_seen_at": "2026-12-29 10:23:29",
-          "last_action": "Program Açık (Canlı)",
+          "app_version": "1.9.42",
+          "last_seen_at": "2026-12-29 10:23:51",
+          "last_action": "Canlı MF Taraması",
           "today_date": "2026-12-29",
           "today_searches": 0,
           "today_cart_adds": 0,
-          "today_smart_orders": 0,
+          "today_smart_orders": 2,
           "total_searches": 121,
           "total_cart_adds": 140,
-          "total_smart_orders": 261,
+          "total_smart_orders": 263,
           "total_days_used": 23,
           "recent_actions": [
-            {
-              "t": "2026-12-25 11:53:45",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (HAVAN • 29 Kalem)"
-            },
-            {
-              "t": "2026-12-25 11:53:45",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-25 11:53:52",
               "type": "smart_order",
@@ -1896,6 +1886,16 @@
               "t": "2026-12-25 12:19:31",
               "type": "search",
               "detail": "Depo Sorgu: SANTADINE 6 MG 10 CAP."
+            },
+            {
+              "t": "2026-12-29 10:23:35",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-29 10:23:38",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
             }
           ],
           "health": {}
