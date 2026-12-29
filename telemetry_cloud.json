@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 17:25:11",
+  "updated_at": "2026-12-29 17:25:27",
   "count": 7,
   "items": [
     {
@@ -594,17 +594,17 @@
       "plan": "PRO_YILLIK",
       "expires_at": "2027-11-11",
       "status": "AKTIF",
-      "hwid": "F602-A07E-E462",
-      "last_pc_name": "elçin",
+      "hwid": "4F8E-903D-4844",
+      "last_pc_name": "DESKTOP-L6GG7P6",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-29 17:25:11",
-      "last_action": "[elçin] Depo Sorgu: BİT TARAĞI",
+      "last_seen_at": "2026-12-29 17:25:26",
+      "last_action": "[DESKTOP-L6GG7P6] Toplu Sepet (ALLIANCE): 7 Kalem",
       "today_date": "2026-12-29",
       "today_searches": 8,
-      "today_cart_adds": 20,
+      "today_cart_adds": 21,
       "today_smart_orders": 20,
       "total_searches": 543,
-      "total_cart_adds": 913,
+      "total_cart_adds": 914,
       "total_days_used": 18,
       "total_smart_orders": 4306,
       "pc_count": 6,
@@ -1022,22 +1022,17 @@
           "desk_name": "DESKTOP-L6GG7P6",
           "local_ip": "192.168.1.37",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-29 17:25:03",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-29 17:25:26",
+          "last_action": "Toplu Sepet (ALLIANCE): 7 Kalem",
           "today_date": "2026-12-29",
           "today_searches": 0,
-          "today_cart_adds": 20,
+          "today_cart_adds": 21,
           "today_smart_orders": 14,
           "total_searches": 2,
-          "total_cart_adds": 28,
+          "total_cart_adds": 29,
           "total_smart_orders": 24,
           "total_days_used": 3,
           "recent_actions": [
-            {
-              "t": "2026-12-29 17:18:14",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-29 17:18:30",
               "type": "cart",
@@ -1107,6 +1102,11 @@
               "t": "2026-12-29 17:25:03",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-29 17:25:26",
+              "type": "cart",
+              "detail": "Toplu Sepet (ALLIANCE): 7 Kalem"
             }
           ],
           "health": {
