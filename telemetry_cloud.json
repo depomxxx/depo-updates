@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 12:03:57",
+  "updated_at": "2026-12-29 12:04:07",
   "count": 7,
   "items": [
     {
@@ -16,14 +16,14 @@
       "hwid": "E6B1-5698-273E",
       "last_pc_name": "DESKTOP-6KFO8IF",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-29 12:03:02",
-      "last_action": "[DESKTOP-6KFO8IF] Canlı MF Sorgulama (25 Ürün)",
+      "last_seen_at": "2026-12-29 12:04:07",
+      "last_action": "[DESKTOP-6KFO8IF] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-29",
       "today_searches": 0,
-      "today_cart_adds": 0,
+      "today_cart_adds": 1,
       "today_smart_orders": 3,
       "total_searches": 1447,
-      "total_cart_adds": 2008,
+      "total_cart_adds": 2009,
       "total_smart_orders": 3174,
       "total_days_used": 42,
       "pc_count": 3,
@@ -34,22 +34,17 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-29 12:03:02",
-          "last_action": "Canlı MF Sorgulama (25 Ürün)",
+          "last_seen_at": "2026-12-29 12:04:07",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-29",
           "today_searches": 0,
-          "today_cart_adds": 0,
+          "today_cart_adds": 1,
           "today_smart_orders": 3,
           "total_searches": 44,
-          "total_cart_adds": 211,
+          "total_cart_adds": 212,
           "total_smart_orders": 385,
           "total_days_used": 24,
           "recent_actions": [
-            {
-              "t": "2026-12-28 16:40:44",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (5 Ürün)"
-            },
             {
               "t": "2026-12-28 16:51:48",
               "type": "cart",
@@ -119,6 +114,11 @@
               "t": "2026-12-29 11:22:17",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (25 Ürün)"
+            },
+            {
+              "t": "2026-12-29 12:04:07",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
