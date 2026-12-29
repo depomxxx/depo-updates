@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 17:27:15",
+  "updated_at": "2026-12-29 17:27:31",
   "count": 7,
   "items": [
     {
@@ -597,14 +597,14 @@
       "hwid": "4F8E-903D-4844",
       "last_pc_name": "DESKTOP-L6GG7P6",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-29 17:27:12",
-      "last_action": "[DESKTOP-L6GG7P6] Depo Fiyat Sorgulama",
+      "last_seen_at": "2026-12-29 17:27:31",
+      "last_action": "[DESKTOP-L6GG7P6] Depo Sorgu: RABBY D 10 MG 28 TB.",
       "today_date": "2026-12-29",
-      "today_searches": 9,
-      "today_cart_adds": 23,
+      "today_searches": 10,
+      "today_cart_adds": 24,
       "today_smart_orders": 24,
-      "total_searches": 544,
-      "total_cart_adds": 916,
+      "total_searches": 545,
+      "total_cart_adds": 917,
       "total_days_used": 18,
       "total_smart_orders": 4310,
       "pc_count": 6,
@@ -633,7 +633,7 @@
           "desk_name": "elçin",
           "local_ip": "192.168.1.50",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-29 17:26:42",
+          "last_seen_at": "2026-12-29 17:27:29",
           "last_action": "Depo Sorgu: BİT TARAĞI",
           "today_date": "2026-12-29",
           "today_searches": 8,
@@ -1022,27 +1022,17 @@
           "desk_name": "DESKTOP-L6GG7P6",
           "local_ip": "192.168.1.37",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-29 17:27:12",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-29 17:27:31",
+          "last_action": "Depo Sorgu: RABBY D 10 MG 28 TB.",
           "today_date": "2026-12-29",
-          "today_searches": 1,
-          "today_cart_adds": 23,
+          "today_searches": 2,
+          "today_cart_adds": 24,
           "today_smart_orders": 18,
-          "total_searches": 3,
-          "total_cart_adds": 31,
+          "total_searches": 4,
+          "total_cart_adds": 32,
           "total_smart_orders": 28,
           "total_days_used": 3,
           "recent_actions": [
-            {
-              "t": "2026-12-29 17:21:07",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-29 17:21:08",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-29 17:21:42",
               "type": "mf_resolve",
@@ -1107,6 +1097,16 @@
               "t": "2026-12-29 17:27:12",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-29 17:27:17",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-29 17:27:31",
+              "type": "search",
+              "detail": "Depo Sorgu: RABBY D 10 MG 28 TB."
             }
           ],
           "health": {
