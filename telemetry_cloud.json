@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 09:56:08",
+  "updated_at": "2026-12-29 09:57:29",
   "count": 7,
   "items": [
     {
@@ -577,13 +577,13 @@
       "hwid": "F602-A07E-E462",
       "last_pc_name": "elçin",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-29 09:55:33",
-      "last_action": "[elçin] Depo Fiyat Sorgulama",
+      "last_seen_at": "2026-12-29 09:57:29",
+      "last_action": "[elçin] Depo Sorgu: PRAMOFEN %1+0.25 50 GR KR.",
       "today_date": "2026-12-29",
-      "today_searches": 1,
+      "today_searches": 2,
       "today_cart_adds": 0,
       "today_smart_orders": 1,
-      "total_searches": 536,
+      "total_searches": 537,
       "total_cart_adds": 893,
       "total_days_used": 18,
       "total_smart_orders": 4287,
@@ -613,22 +613,17 @@
           "desk_name": "elçin",
           "local_ip": "192.168.1.50",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-29 09:55:33",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-29 09:57:29",
+          "last_action": "Depo Sorgu: PRAMOFEN %1+0.25 50 GR KR.",
           "today_date": "2026-12-29",
-          "today_searches": 1,
+          "today_searches": 2,
           "today_cart_adds": 0,
           "today_smart_orders": 1,
-          "total_searches": 180,
+          "total_searches": 181,
           "total_cart_adds": 94,
           "total_smart_orders": 2059,
           "total_days_used": 18,
           "recent_actions": [
-            {
-              "t": "2026-12-28 11:40:41",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-28 11:40:45",
               "type": "search",
@@ -698,6 +693,11 @@
               "t": "2026-12-29 09:55:33",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-29 09:55:38",
+              "type": "search",
+              "detail": "Depo Sorgu: PRAMOFEN %1+0.25 50 GR KR."
             }
           ],
           "health": {}
