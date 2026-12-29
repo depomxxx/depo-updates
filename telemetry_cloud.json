@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 14:40:01",
+  "updated_at": "2026-12-29 14:40:15",
   "count": 7,
   "items": [
     {
@@ -16,15 +16,15 @@
       "hwid": "E6B1-5698-273E",
       "last_pc_name": "DESKTOP-6KFO8IF",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-29 14:39:47",
-      "last_action": "[DESKTOP-6KFO8IF] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-29 14:40:15",
+      "last_action": "[DESKTOP-6KFO8IF] Canlı MF Sorgulama (30 Ürün)",
       "today_date": "2026-12-29",
-      "today_searches": 0,
+      "today_searches": 4,
       "today_cart_adds": 4,
-      "today_smart_orders": 12,
-      "total_searches": 1447,
+      "today_smart_orders": 15,
+      "total_searches": 1451,
       "total_cart_adds": 2012,
-      "total_smart_orders": 3183,
+      "total_smart_orders": 3186,
       "total_days_used": 42,
       "pc_count": 3,
       "devices": {
@@ -34,52 +34,17 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-29 14:39:47",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-29 14:40:15",
+          "last_action": "Canlı MF Sorgulama (30 Ürün)",
           "today_date": "2026-12-29",
-          "today_searches": 0,
+          "today_searches": 4,
           "today_cart_adds": 4,
-          "today_smart_orders": 12,
-          "total_searches": 44,
+          "today_smart_orders": 15,
+          "total_searches": 48,
           "total_cart_adds": 215,
-          "total_smart_orders": 394,
+          "total_smart_orders": 397,
           "total_days_used": 24,
           "recent_actions": [
-            {
-              "t": "2026-12-29 11:21:51",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-29 11:21:51",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-29 11:22:17",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (25 Ürün)"
-            },
-            {
-              "t": "2026-12-29 12:04:07",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-29 12:04:35",
-              "type": "cart",
-              "detail": "Toplu Sepet (ALLIANCE): 12 Kalem"
-            },
-            {
-              "t": "2026-12-29 12:04:46",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-29 12:50:24",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-12-29 12:50:24",
               "type": "critical_stock",
@@ -119,6 +84,41 @@
               "t": "2026-12-29 14:39:47",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-29 14:39:48",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (HAVAN • 51 Kalem)"
+            },
+            {
+              "t": "2026-12-29 14:39:48",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-29 14:39:57",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-29 14:40:00",
+              "type": "search",
+              "detail": "Depo Sorgu: ELOCON %0.1 30 GR POM."
+            },
+            {
+              "t": "2026-12-29 14:40:00",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-29 14:40:02",
+              "type": "search",
+              "detail": "Depo Sorgu: ELOCON %0.1 30 GR POM."
+            },
+            {
+              "t": "2026-12-29 14:40:15",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (30 Ürün)"
             }
           ],
           "health": {}
