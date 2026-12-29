@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 17:18:29",
+  "updated_at": "2026-12-29 17:16:05",
   "count": 7,
   "items": [
     {
@@ -594,17 +594,17 @@
       "plan": "PRO_YILLIK",
       "expires_at": "2027-11-11",
       "status": "AKTIF",
-      "hwid": "4F8E-903D-4844",
-      "last_pc_name": "DESKTOP-L6GG7P6",
+      "hwid": "F602-A07E-E462",
+      "last_pc_name": "elçin",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-29 17:15:23",
-      "last_action": "[DESKTOP-L6GG7P6] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-29 17:16:05",
+      "last_action": "[elçin] Depo Sorgu: BİT TARAĞI",
       "today_date": "2026-12-29",
       "today_searches": 8,
-      "today_cart_adds": 1,
+      "today_cart_adds": 4,
       "today_smart_orders": 12,
       "total_searches": 543,
-      "total_cart_adds": 894,
+      "total_cart_adds": 897,
       "total_days_used": 18,
       "total_smart_orders": 4298,
       "pc_count": 6,
@@ -633,7 +633,7 @@
           "desk_name": "elçin",
           "local_ip": "192.168.1.50",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-29 17:14:34",
+          "last_seen_at": "2026-12-29 17:16:05",
           "last_action": "Depo Sorgu: BİT TARAĞI",
           "today_date": "2026-12-29",
           "today_searches": 8,
@@ -1022,27 +1022,17 @@
           "desk_name": "DESKTOP-L6GG7P6",
           "local_ip": "192.168.1.37",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-29 17:15:23",
+          "last_seen_at": "2026-12-29 17:15:50",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-29",
           "today_searches": 0,
-          "today_cart_adds": 1,
+          "today_cart_adds": 4,
           "today_smart_orders": 6,
           "total_searches": 2,
-          "total_cart_adds": 9,
+          "total_cart_adds": 12,
           "total_smart_orders": 16,
           "total_days_used": 3,
           "recent_actions": [
-            {
-              "t": "2026-12-04 13:47:11",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-04 13:47:29",
-              "type": "search",
-              "detail": "Depo Sorgu: HIPP 3 ORGANİK COMBIOTIC DEVAM SÜTÜ 80"
-            },
             {
               "t": "2026-12-09 15:45:09",
               "type": "critical_stock",
@@ -1105,6 +1095,16 @@
             },
             {
               "t": "2026-12-29 17:15:23",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-29 17:15:26",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): LETU 2.5MG 30 FİLM TABLET x3"
+            },
+            {
+              "t": "2026-12-29 17:15:33",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
