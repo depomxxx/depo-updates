@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 10:31:28",
+  "updated_at": "2026-12-29 10:31:47",
   "count": 7,
   "items": [
     {
@@ -1130,14 +1130,14 @@
       "hwid": "D719-CEB2-1542",
       "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-29 10:31:04",
-      "last_action": "[DESKTOP-M530BBB] Depo Sorgu: DAFLON 450/50 MG 60 FTB.",
+      "last_seen_at": "2026-12-29 10:31:47",
+      "last_action": "[DESKTOP-M530BBB] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-29",
       "today_searches": 4,
-      "today_cart_adds": 4,
+      "today_cart_adds": 5,
       "today_smart_orders": 9,
       "total_searches": 2507,
-      "total_cart_adds": 4267,
+      "total_cart_adds": 4268,
       "total_smart_orders": 135199,
       "total_days_used": 48,
       "pc_count": 11,
@@ -1716,22 +1716,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.113",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-29 10:31:04",
-          "last_action": "Depo Sorgu: DAFLON 450/50 MG 60 FTB.",
+          "last_seen_at": "2026-12-29 10:31:47",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-29",
           "today_searches": 4,
-          "today_cart_adds": 4,
+          "today_cart_adds": 5,
           "today_smart_orders": 4,
           "total_searches": 374,
-          "total_cart_adds": 386,
+          "total_cart_adds": 387,
           "total_smart_orders": 393,
           "total_days_used": 48,
           "recent_actions": [
-            {
-              "t": "2026-12-28 16:46:30",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-28 16:46:48",
               "type": "search",
@@ -1801,6 +1796,11 @@
               "t": "2026-12-29 10:31:04",
               "type": "search",
               "detail": "Depo Sorgu: DAFLON 450/50 MG 60 FTB."
+            },
+            {
+              "t": "2026-12-29 10:31:47",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
