@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 14:51:03",
+  "updated_at": "2026-12-29 14:51:10",
   "count": 7,
   "items": [
     {
@@ -597,16 +597,16 @@
       "hwid": "F602-A07E-E462",
       "last_pc_name": "elçin",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-29 14:49:34",
-      "last_action": "[elçin] Canlı MF Sorgulama (30 Ürün)",
+      "last_seen_at": "2026-12-29 14:51:10",
+      "last_action": "[elçin] Canlı MF Sorgulama (19 Ürün)",
       "today_date": "2026-12-29",
       "today_searches": 4,
       "today_cart_adds": 0,
-      "today_smart_orders": 4,
+      "today_smart_orders": 6,
       "total_searches": 539,
       "total_cart_adds": 893,
       "total_days_used": 18,
-      "total_smart_orders": 4290,
+      "total_smart_orders": 4292,
       "pc_count": 6,
       "devices": {
         "2781-74E7-11C9": {
@@ -633,27 +633,17 @@
           "desk_name": "elçin",
           "local_ip": "192.168.1.50",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-29 14:49:34",
-          "last_action": "Canlı MF Sorgulama (30 Ürün)",
+          "last_seen_at": "2026-12-29 14:51:10",
+          "last_action": "Canlı MF Sorgulama (19 Ürün)",
           "today_date": "2026-12-29",
           "today_searches": 4,
           "today_cart_adds": 0,
-          "today_smart_orders": 4,
+          "today_smart_orders": 6,
           "total_searches": 183,
           "total_cart_adds": 94,
-          "total_smart_orders": 2062,
+          "total_smart_orders": 2064,
           "total_days_used": 18,
           "recent_actions": [
-            {
-              "t": "2026-12-28 14:07:33",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-28 14:07:36",
-              "type": "search",
-              "detail": "Depo Sorgu: TANSIFA 32/5 MG 28 TB."
-            },
             {
               "t": "2026-12-28 16:06:16",
               "type": "search",
@@ -718,6 +708,16 @@
               "t": "2026-12-29 14:49:34",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (30 Ürün)"
+            },
+            {
+              "t": "2026-12-29 14:49:34",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-29 14:49:50",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (19 Ürün)"
             }
           ],
           "health": {}
