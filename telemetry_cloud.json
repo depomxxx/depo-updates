@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 17:27:31",
+  "updated_at": "2026-12-29 17:27:36",
   "count": 7,
   "items": [
     {
@@ -16,15 +16,15 @@
       "hwid": "E6B1-5698-273E",
       "last_pc_name": "DESKTOP-6KFO8IF",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-29 17:27:15",
+      "last_seen_at": "2026-12-29 17:27:36",
       "last_action": "[DESKTOP-6KFO8IF] Canlı MF Sorgulama (30 Ürün)",
       "today_date": "2026-12-29",
       "today_searches": 8,
       "today_cart_adds": 18,
-      "today_smart_orders": 42,
+      "today_smart_orders": 44,
       "total_searches": 1455,
       "total_cart_adds": 2026,
-      "total_smart_orders": 3213,
+      "total_smart_orders": 3215,
       "total_days_used": 42,
       "pc_count": 3,
       "devices": {
@@ -34,27 +34,17 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-29 17:27:15",
+          "last_seen_at": "2026-12-29 17:27:36",
           "last_action": "Canlı MF Sorgulama (30 Ürün)",
           "today_date": "2026-12-29",
           "today_searches": 4,
           "today_cart_adds": 6,
-          "today_smart_orders": 27,
+          "today_smart_orders": 29,
           "total_searches": 48,
           "total_cart_adds": 217,
-          "total_smart_orders": 409,
+          "total_smart_orders": 411,
           "total_days_used": 24,
           "recent_actions": [
-            {
-              "t": "2026-12-29 14:40:02",
-              "type": "search",
-              "detail": "Depo Sorgu: ELOCON %0.1 30 GR POM."
-            },
-            {
-              "t": "2026-12-29 14:40:15",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (30 Ürün)"
-            },
             {
               "t": "2026-12-29 14:40:15",
               "type": "mf_resolve",
@@ -117,6 +107,16 @@
             },
             {
               "t": "2026-12-29 17:27:15",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (30 Ürün)"
+            },
+            {
+              "t": "2026-12-29 17:27:15",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-29 17:27:36",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (30 Ürün)"
             }
