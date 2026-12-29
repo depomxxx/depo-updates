@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 14:49:34",
+  "updated_at": "2026-12-29 14:49:47",
   "count": 7,
   "items": [
     {
@@ -8,21 +8,21 @@
       "pharmacist_name": "GAMZE ASLAN",
       "phone": "05344064108",
       "city": "SAMSUN/ATAKUM",
-      "gln_no": "8680001134861",
-      "otomasyon": "TRIA",
+      "gln_no": "8680001000000",
+      "otomasyon": "HAVAN",
       "plan": "PRO_YILLIK",
       "expires_at": "2027-10-24",
       "status": "AKTIF",
-      "hwid": "E4F7-229A-BABD",
-      "last_pc_name": "ChagriBeg",
+      "hwid": "E6B1-5698-273E",
+      "last_pc_name": "DESKTOP-6KFO8IF",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-29 14:49:24",
-      "last_action": "[ChagriBeg] Depo Fiyat Sorgulama",
+      "last_seen_at": "2026-12-29 14:49:47",
+      "last_action": "[DESKTOP-6KFO8IF] Canlı MF Sorgulama (5 Ürün)",
       "today_date": "2026-12-29",
-      "today_searches": 5,
+      "today_searches": 6,
       "today_cart_adds": 10,
       "today_smart_orders": 22,
-      "total_searches": 1452,
+      "total_searches": 1453,
       "total_cart_adds": 2018,
       "total_smart_orders": 3193,
       "total_days_used": 42,
@@ -34,7 +34,7 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-29 14:48:56",
+          "last_seen_at": "2026-12-29 14:49:47",
           "last_action": "Canlı MF Sorgulama (5 Ürün)",
           "today_date": "2026-12-29",
           "today_searches": 4,
@@ -223,22 +223,17 @@
           "desk_name": "ChagriBeg",
           "local_ip": "192.168.1.11",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-29 14:49:24",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-29 14:49:35",
+          "last_action": "Depo Sorgu: OCEAN EXTRAMAG 250 MG 30 SASE",
           "today_date": "2026-12-29",
-          "today_searches": 1,
+          "today_searches": 2,
           "today_cart_adds": 4,
           "today_smart_orders": 5,
-          "total_searches": 149,
+          "total_searches": 150,
           "total_cart_adds": 194,
           "total_smart_orders": 619,
           "total_days_used": 35,
           "recent_actions": [
-            {
-              "t": "2026-12-26 18:06:12",
-              "type": "search",
-              "detail": "Depo Sorgu: WELLBUTRIN XL 300 MG 30 FTB"
-            },
             {
               "t": "2026-12-26 18:06:31",
               "type": "search",
@@ -308,6 +303,11 @@
               "t": "2026-12-29 14:49:24",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-29 14:49:27",
+              "type": "search",
+              "detail": "Depo Sorgu: OCEAN EXTRAMAG 250 MG 30 SASE"
             }
           ],
           "health": {
