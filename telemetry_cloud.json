@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 16:52:05",
+  "updated_at": "2026-12-29 16:52:16",
   "count": 7,
   "items": [
     {
@@ -597,13 +597,13 @@
       "hwid": "F602-A07E-E462",
       "last_pc_name": "elçin",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-29 16:51:51",
-      "last_action": "[elçin] Depo Sorgu: EXELDERM %1 30 GR KR",
+      "last_seen_at": "2026-12-29 16:52:16",
+      "last_action": "[elçin] Depo Sorgu: BİT TARAĞI",
       "today_date": "2026-12-29",
-      "today_searches": 6,
+      "today_searches": 8,
       "today_cart_adds": 0,
       "today_smart_orders": 6,
-      "total_searches": 541,
+      "total_searches": 543,
       "total_cart_adds": 893,
       "total_days_used": 18,
       "total_smart_orders": 4292,
@@ -633,27 +633,17 @@
           "desk_name": "elçin",
           "local_ip": "192.168.1.50",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-29 16:51:51",
-          "last_action": "Depo Sorgu: EXELDERM %1 30 GR KR",
+          "last_seen_at": "2026-12-29 16:52:16",
+          "last_action": "Depo Sorgu: BİT TARAĞI",
           "today_date": "2026-12-29",
-          "today_searches": 6,
+          "today_searches": 8,
           "today_cart_adds": 0,
           "today_smart_orders": 6,
-          "total_searches": 185,
+          "total_searches": 187,
           "total_cart_adds": 94,
           "total_smart_orders": 2064,
           "total_days_used": 18,
           "recent_actions": [
-            {
-              "t": "2026-12-28 16:06:24",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-28 16:19:02",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-28 16:19:08",
               "type": "search",
@@ -718,6 +708,16 @@
               "t": "2026-12-29 15:23:30",
               "type": "search",
               "detail": "Depo Sorgu: EXELDERM %1 30 GR KR"
+            },
+            {
+              "t": "2026-12-29 16:52:08",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-29 16:52:16",
+              "type": "search",
+              "detail": "Depo Sorgu: BİT TARAĞI"
             }
           ],
           "health": {}
