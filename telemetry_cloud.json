@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 17:14:34",
+  "updated_at": "2026-12-29 17:14:56",
   "count": 7,
   "items": [
     {
@@ -596,17 +596,17 @@
       "status": "AKTIF",
       "hwid": "4F8E-903D-4844",
       "last_pc_name": "DESKTOP-L6GG7P6",
-      "app_version": "1.9.27",
-      "last_seen_at": "2026-12-29 17:14:34",
-      "last_action": "[elçin] Depo Sorgu: BİT TARAĞI",
+      "app_version": "1.9.42",
+      "last_seen_at": "2026-12-29 17:14:56",
+      "last_action": "[DESKTOP-L6GG7P6] Canlı MF Taraması",
       "today_date": "2026-12-29",
       "today_searches": 8,
       "today_cart_adds": 0,
-      "today_smart_orders": 6,
+      "today_smart_orders": 8,
       "total_searches": 543,
       "total_cart_adds": 893,
       "total_days_used": 18,
-      "total_smart_orders": 4292,
+      "total_smart_orders": 4294,
       "pc_count": 6,
       "devices": {
         "2781-74E7-11C9": {
@@ -633,7 +633,7 @@
           "desk_name": "elçin",
           "local_ip": "192.168.1.50",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-29 17:14:29",
+          "last_seen_at": "2026-12-29 17:14:34",
           "last_action": "Depo Sorgu: BİT TARAĞI",
           "today_date": "2026-12-29",
           "today_searches": 8,
@@ -1021,28 +1021,18 @@
           "pc_name": "DESKTOP-L6GG7P6",
           "desk_name": "DESKTOP-L6GG7P6",
           "local_ip": "192.168.1.37",
-          "app_version": "1.9.27",
-          "last_seen_at": "2026-12-29 17:14:34",
-          "last_action": "Program Açık (Canlı)",
+          "app_version": "1.9.42",
+          "last_seen_at": "2026-12-29 17:14:56",
+          "last_action": "Canlı MF Taraması",
           "today_date": "2026-12-29",
           "today_searches": 0,
           "today_cart_adds": 0,
-          "today_smart_orders": 0,
+          "today_smart_orders": 2,
           "total_searches": 2,
           "total_cart_adds": 8,
-          "total_smart_orders": 10,
+          "total_smart_orders": 12,
           "total_days_used": 3,
           "recent_actions": [
-            {
-              "t": "2026-12-04 12:14:12",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (22 Ürün)"
-            },
-            {
-              "t": "2026-12-04 12:26:08",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-12-04 12:26:08",
               "type": "mf_resolve",
@@ -1107,6 +1097,16 @@
               "t": "2026-12-09 15:47:12",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (30 Ürün)"
+            },
+            {
+              "t": "2026-12-29 17:14:40",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-29 17:14:40",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
             }
           ],
           "health": {
