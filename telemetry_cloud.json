@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 10:23:58",
+  "updated_at": "2026-12-29 10:24:12",
   "count": 7,
   "items": [
     {
@@ -1127,18 +1127,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D2E4-AA57-C021",
-      "last_pc_name": "DESKTOP-1N3LQF0",
+      "hwid": "D719-CEB2-1542",
+      "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-29 10:23:51",
-      "last_action": "[DESKTOP-1N3LQF0] Canlı MF Taraması",
+      "last_seen_at": "2026-12-29 10:24:12",
+      "last_action": "[DESKTOP-M530BBB] Depo Fiyat Sorgulama",
       "today_date": "2026-12-29",
-      "today_searches": 0,
+      "today_searches": 1,
       "today_cart_adds": 4,
-      "today_smart_orders": 6,
-      "total_searches": 2503,
+      "today_smart_orders": 8,
+      "total_searches": 2504,
       "total_cart_adds": 4267,
-      "total_smart_orders": 135196,
+      "total_smart_orders": 135198,
       "total_days_used": 48,
       "pc_count": 11,
       "devices": {
@@ -1716,22 +1716,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.113",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-29 10:23:24",
-          "last_action": "Eczatrend Katılım: AUGMENTIN BID 1 GR 10 FTB. x10",
+          "last_seen_at": "2026-12-29 10:24:12",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-29",
-          "today_searches": 0,
+          "today_searches": 1,
           "today_cart_adds": 4,
           "today_smart_orders": 4,
-          "total_searches": 370,
+          "total_searches": 371,
           "total_cart_adds": 386,
           "total_smart_orders": 393,
           "total_days_used": 48,
           "recent_actions": [
-            {
-              "t": "2026-12-28 09:26:39",
-              "type": "cart",
-              "detail": "Eczatrend Katılım: ZINCO 220 50 MG 40 CAP. x5"
-            },
             {
               "t": "2026-12-28 09:27:57",
               "type": "cart",
@@ -1801,6 +1796,11 @@
               "t": "2026-12-29 09:19:34",
               "type": "cart",
               "detail": "Eczatrend Katılım: AUGMENTIN BID 1 GR 10 FTB. x10"
+            },
+            {
+              "t": "2026-12-29 10:24:12",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
@@ -1811,27 +1811,17 @@
           "desk_name": "DESKTOP-1N3LQF0",
           "local_ip": "192.168.1.123",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-29 10:23:51",
+          "last_seen_at": "2026-12-29 10:23:57",
           "last_action": "Canlı MF Taraması",
           "today_date": "2026-12-29",
           "today_searches": 0,
           "today_cart_adds": 0,
-          "today_smart_orders": 2,
+          "today_smart_orders": 4,
           "total_searches": 121,
           "total_cart_adds": 140,
-          "total_smart_orders": 263,
+          "total_smart_orders": 265,
           "total_days_used": 23,
           "recent_actions": [
-            {
-              "t": "2026-12-25 11:53:52",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş Planlama"
-            },
-            {
-              "t": "2026-12-25 11:53:52",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş (HAVAN • 54 Kalem)"
-            },
             {
               "t": "2026-12-25 11:53:53",
               "type": "smart_order",
@@ -1894,6 +1884,16 @@
             },
             {
               "t": "2026-12-29 10:23:38",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-29 10:23:55",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-29 10:23:57",
               "type": "mf_resolve",
               "detail": "Canlı MF Taraması"
             }
