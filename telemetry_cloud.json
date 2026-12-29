@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 13:21:14",
+  "updated_at": "2026-12-29 13:24:05",
   "count": 7,
   "items": [
     {
@@ -2453,12 +2453,12 @@
       "hwid": "4F8E-903D-4844",
       "last_pc_name": "DESKTOP-T4EAUS3",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-29 13:23:32",
-      "last_action": "[DESKTOP-T4EAUS3] Canlı MF Sorgulama (25 Ürün)",
+      "last_seen_at": "2026-12-29 13:24:05",
+      "last_action": "[DESKTOP-T4EAUS3] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-29",
       "today_searches": 0,
       "today_cart_adds": 0,
-      "today_smart_orders": 3,
+      "today_smart_orders": 4,
       "total_searches": 307,
       "total_cart_adds": 998,
       "total_days_used": 23,
@@ -2545,22 +2545,17 @@
           "desk_name": "DESKTOP-T4EAUS3",
           "local_ip": "192.168.1.44",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-29 13:23:32",
-          "last_action": "Canlı MF Sorgulama (25 Ürün)",
+          "last_seen_at": "2026-12-29 13:24:05",
+          "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-29",
           "today_searches": 0,
           "today_cart_adds": 0,
-          "today_smart_orders": 3,
+          "today_smart_orders": 4,
           "total_searches": 203,
           "total_cart_adds": 684,
           "total_smart_orders": 612,
           "total_days_used": 23,
           "recent_actions": [
-            {
-              "t": "2026-12-28 16:57:52",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (6 Ürün)"
-            },
             {
               "t": "2026-12-28 17:00:01",
               "type": "cart",
@@ -2630,6 +2625,11 @@
               "t": "2026-12-29 11:40:46",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (25 Ürün)"
+            },
+            {
+              "t": "2026-12-29 13:24:05",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ],
           "health": {}
