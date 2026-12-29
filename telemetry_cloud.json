@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 09:17:18",
+  "updated_at": "2026-12-29 09:17:43",
   "count": 7,
   "items": [
     {
@@ -1130,14 +1130,14 @@
       "hwid": "D719-CEB2-1542",
       "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-29 09:17:13",
-      "last_action": "[DESKTOP-M530BBB] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-29 09:17:43",
+      "last_action": "[DESKTOP-M530BBB] Eczatrend Katılım: ZYRTEC FİLM TABLET 10 mg 20 ta x10",
       "today_date": "2026-12-29",
       "today_searches": 0,
-      "today_cart_adds": 0,
+      "today_cart_adds": 2,
       "today_smart_orders": 4,
       "total_searches": 2503,
-      "total_cart_adds": 4263,
+      "total_cart_adds": 4265,
       "total_smart_orders": 135194,
       "total_days_used": 48,
       "pc_count": 11,
@@ -1716,27 +1716,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.113",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-29 09:17:13",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-29 09:17:43",
+          "last_action": "Eczatrend Katılım: ZYRTEC FİLM TABLET 10 mg 20 ta x10",
           "today_date": "2026-12-29",
           "today_searches": 0,
-          "today_cart_adds": 0,
+          "today_cart_adds": 2,
           "today_smart_orders": 4,
           "total_searches": 370,
-          "total_cart_adds": 382,
+          "total_cart_adds": 384,
           "total_smart_orders": 393,
           "total_days_used": 48,
           "recent_actions": [
-            {
-              "t": "2026-12-26 10:53:07",
-              "type": "cart",
-              "detail": "Eczatrend Katılım: APRANAX FORT 550 MG 20 FTB. x10"
-            },
-            {
-              "t": "2026-12-26 11:04:26",
-              "type": "cart",
-              "detail": "Eczatrend Katılım: VASOSERC BID TABLET 24 mg 60 t x3"
-            },
             {
               "t": "2026-12-28 09:23:19",
               "type": "critical_stock",
@@ -1801,6 +1791,16 @@
               "t": "2026-12-29 09:15:31",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-29 09:17:30",
+              "type": "cart",
+              "detail": "Eczatrend Katılım: EVOSTEN 175 MG/5ML 200 ML SUSP x5"
+            },
+            {
+              "t": "2026-12-29 09:17:43",
+              "type": "cart",
+              "detail": "Eczatrend Katılım: ZYRTEC FİLM TABLET 10 mg 20 ta x10"
             }
           ],
           "health": {}
