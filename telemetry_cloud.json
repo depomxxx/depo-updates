@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 15:39:07",
+  "updated_at": "2026-12-29 15:41:58",
   "count": 7,
   "items": [
     {
@@ -2473,12 +2473,12 @@
       "hwid": "4F8E-903D-4844",
       "last_pc_name": "DESKTOP-T4EAUS3",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-29 15:41:28",
-      "last_action": "[DESKTOP-T4EAUS3] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-29 15:41:58",
+      "last_action": "[DESKTOP-T4EAUS3] Depo Fiyat Sorgulama",
       "today_date": "2026-12-29",
-      "today_searches": 6,
+      "today_searches": 7,
       "today_cart_adds": 4,
-      "today_smart_orders": 6,
+      "today_smart_orders": 9,
       "total_searches": 307,
       "total_cart_adds": 998,
       "total_days_used": 23,
@@ -2565,37 +2565,17 @@
           "desk_name": "DESKTOP-T4EAUS3",
           "local_ip": "192.168.1.44",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-29 15:41:28",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-29 15:41:58",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-29",
-          "today_searches": 6,
+          "today_searches": 7,
           "today_cart_adds": 4,
-          "today_smart_orders": 6,
+          "today_smart_orders": 9,
           "total_searches": 203,
           "total_cart_adds": 684,
           "total_smart_orders": 612,
           "total_days_used": 23,
           "recent_actions": [
-            {
-              "t": "2026-12-28 17:04:13",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-29 11:39:58",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-29 11:39:59",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-29 11:40:46",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (25 Ürün)"
-            },
             {
               "t": "2026-12-29 13:24:05",
               "type": "critical_stock",
@@ -2650,6 +2630,26 @@
               "t": "2026-12-29 13:27:01",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-29 15:41:32",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-29 15:41:33",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (BOTANIK • 68 Kalem)"
+            },
+            {
+              "t": "2026-12-29 15:41:33",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-29 15:41:58",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
