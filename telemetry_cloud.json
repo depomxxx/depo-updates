@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 12:17:13",
+  "updated_at": "2026-12-30 12:17:15",
   "count": 7,
   "items": [
     {
@@ -1150,13 +1150,13 @@
       "hwid": "D719-CEB2-1542",
       "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-30 12:16:57",
-      "last_action": "[DESKTOP-M530BBB] Depo Fiyat Sorgulama",
+      "last_seen_at": "2026-12-30 12:17:15",
+      "last_action": "[DESKTOP-M530BBB] Depo Sorgu: NEURONTIN 300 MG 50 CAP *",
       "today_date": "2026-12-30",
-      "today_searches": 11,
+      "today_searches": 12,
       "today_cart_adds": 5,
       "today_smart_orders": 19,
-      "total_searches": 2526,
+      "total_searches": 2527,
       "total_cart_adds": 4274,
       "total_smart_orders": 135218,
       "total_days_used": 49,
@@ -1453,7 +1453,7 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-30 12:16:37",
+          "last_seen_at": "2026-12-30 12:17:07",
           "last_action": "Depo Sorgu: DIOVAN 160 MG 28 FTB.",
           "today_date": "2026-12-30",
           "today_searches": 2,
@@ -1736,22 +1736,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.113",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-30 12:16:57",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-30 12:17:15",
+          "last_action": "Depo Sorgu: NEURONTIN 300 MG 50 CAP *",
           "today_date": "2026-12-30",
-          "today_searches": 1,
+          "today_searches": 2,
           "today_cart_adds": 2,
           "today_smart_orders": 3,
-          "total_searches": 383,
+          "total_searches": 384,
           "total_cart_adds": 390,
           "total_smart_orders": 396,
           "total_days_used": 49,
           "recent_actions": [
-            {
-              "t": "2026-12-29 10:31:47",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-29 10:34:36",
               "type": "search",
@@ -1821,6 +1816,11 @@
               "t": "2026-12-30 12:16:57",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-30 12:17:15",
+              "type": "search",
+              "detail": "Depo Sorgu: NEURONTIN 300 MG 50 CAP *"
             }
           ],
           "health": {}
