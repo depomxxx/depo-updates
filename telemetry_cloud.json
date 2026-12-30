@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 13:29:34",
+  "updated_at": "2026-12-30 13:29:36",
   "count": 7,
   "items": [
     {
@@ -8,23 +8,23 @@
       "pharmacist_name": "GAMZE ASLAN",
       "phone": "05344064108",
       "city": "SAMSUN/ATAKUM",
-      "gln_no": "8680001134861",
-      "otomasyon": "TRIA",
+      "gln_no": "8680001000000",
+      "otomasyon": "HAVAN",
       "plan": "PRO_YILLIK",
       "expires_at": "2027-10-24",
       "status": "AKTIF",
-      "hwid": "E4F7-229A-BABD",
-      "last_pc_name": "ChagriBeg",
+      "hwid": "E6B1-5698-273E",
+      "last_pc_name": "DESKTOP-6KFO8IF",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-30 13:28:58",
-      "last_action": "[ChagriBeg] Depo Sorgu: KLORHEX PLUS 30 ML ORAL SPR",
+      "last_seen_at": "2026-12-30 13:29:36",
+      "last_action": "[DESKTOP-6KFO8IF] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-30",
       "today_searches": 2,
       "today_cart_adds": 16,
-      "today_smart_orders": 29,
+      "today_smart_orders": 30,
       "total_searches": 1457,
       "total_cart_adds": 2042,
-      "total_smart_orders": 3246,
+      "total_smart_orders": 3247,
       "total_days_used": 42,
       "pc_count": 3,
       "devices": {
@@ -34,7 +34,7 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-30 13:28:54",
+          "last_seen_at": "2026-12-30 13:29:36",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-30",
           "today_searches": 0,
@@ -223,22 +223,17 @@
           "desk_name": "ChagriBeg",
           "local_ip": "192.168.1.11",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-30 13:28:58",
-          "last_action": "Depo Sorgu: KLORHEX PLUS 30 ML ORAL SPR",
+          "last_seen_at": "2026-12-30 13:29:12",
+          "last_action": "Canlı MF Sorgulama (3 Ürün)",
           "today_date": "2026-12-30",
           "today_searches": 2,
           "today_cart_adds": 0,
-          "today_smart_orders": 5,
+          "today_smart_orders": 6,
           "total_searches": 154,
           "total_cart_adds": 202,
-          "total_smart_orders": 634,
+          "total_smart_orders": 635,
           "total_days_used": 36,
           "recent_actions": [
-            {
-              "t": "2026-12-29 15:46:55",
-              "type": "cart",
-              "detail": "Toplu Sepet (NEVZAT): 3 Kalem"
-            },
             {
               "t": "2026-12-29 15:46:55",
               "type": "smart_order",
@@ -308,6 +303,11 @@
               "t": "2026-12-30 13:28:58",
               "type": "search",
               "detail": "Depo Sorgu: KLORHEX PLUS 30 ML ORAL SPR"
+            },
+            {
+              "t": "2026-12-30 13:28:58",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (3 Ürün)"
             }
           ],
           "health": {
