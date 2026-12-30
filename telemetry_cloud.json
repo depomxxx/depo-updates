@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 14:02:11",
+  "updated_at": "2026-12-30 14:02:12",
   "count": 7,
   "items": [
     {
@@ -1150,14 +1150,14 @@
       "hwid": "B446-9737-94C4",
       "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-30 14:02:11",
-      "last_action": "[DESKTOP-5PFFU5S] Sepete Ekle (ALLIANCE): KARDORITM 2,5 MG 30 FILM KAP x10",
+      "last_seen_at": "2026-12-30 14:02:13",
+      "last_action": "[DESKTOP-5PFFU5S] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-30",
       "today_searches": 14,
-      "today_cart_adds": 12,
+      "today_cart_adds": 13,
       "today_smart_orders": 27,
       "total_searches": 2529,
-      "total_cart_adds": 4281,
+      "total_cart_adds": 4282,
       "total_smart_orders": 135226,
       "total_days_used": 49,
       "pc_count": 11,
@@ -1453,22 +1453,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-30 14:02:11",
-          "last_action": "Sepete Ekle (ALLIANCE): KARDORITM 2,5 MG 30 FILM KAP x10",
+          "last_seen_at": "2026-12-30 14:02:13",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-30",
           "today_searches": 2,
-          "today_cart_adds": 7,
+          "today_cart_adds": 8,
           "today_smart_orders": 20,
           "total_searches": 262,
-          "total_cart_adds": 899,
+          "total_cart_adds": 900,
           "total_smart_orders": 568,
           "total_days_used": 36,
           "recent_actions": [
-            {
-              "t": "2026-12-30 10:26:32",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-30 10:26:50",
               "type": "search",
@@ -1538,6 +1533,11 @@
               "t": "2026-12-30 14:02:11",
               "type": "cart",
               "detail": "Sepete Ekle (ALLIANCE): KARDORITM 2,5 MG 30 FILM KAP x10"
+            },
+            {
+              "t": "2026-12-30 14:02:13",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
@@ -1736,7 +1736,7 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.113",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-30 14:01:12",
+          "last_seen_at": "2026-12-30 14:02:12",
           "last_action": "Depo Sorgu: TANSIFA PLUS 32/10/12,5 MG 28",
           "today_date": "2026-12-30",
           "today_searches": 4,
