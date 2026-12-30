@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 10:43:47",
+  "updated_at": "2026-12-30 10:46:34",
   "count": 7,
   "items": [
     {
@@ -2473,12 +2473,12 @@
       "hwid": "4F8E-903D-4844",
       "last_pc_name": "DESKTOP-T4EAUS3",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-30 10:45:46",
+      "last_seen_at": "2026-12-30 10:46:34",
       "last_action": "[DESKTOP-T4EAUS3] Depo Fiyat Sorgulama",
       "today_date": "2026-12-30",
-      "today_searches": 5,
+      "today_searches": 7,
       "today_cart_adds": 0,
-      "today_smart_orders": 2,
+      "today_smart_orders": 3,
       "total_searches": 307,
       "total_cart_adds": 998,
       "total_days_used": 23,
@@ -2565,32 +2565,17 @@
           "desk_name": "DESKTOP-T4EAUS3",
           "local_ip": "192.168.1.44",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-30 10:45:46",
+          "last_seen_at": "2026-12-30 10:46:34",
           "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-30",
-          "today_searches": 5,
+          "today_searches": 7,
           "today_cart_adds": 0,
-          "today_smart_orders": 2,
+          "today_smart_orders": 3,
           "total_searches": 203,
           "total_cart_adds": 684,
           "total_smart_orders": 612,
           "total_days_used": 23,
           "recent_actions": [
-            {
-              "t": "2026-12-29 15:41:58",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-29 15:42:02",
-              "type": "search",
-              "detail": "Depo Sorgu: PIYELOSEPTYL 100 MG 30 TB."
-            },
-            {
-              "t": "2026-12-29 15:42:03",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (30 Ürün)"
-            },
             {
               "t": "2026-12-29 15:42:04",
               "type": "mf_resolve",
@@ -2648,6 +2633,21 @@
             },
             {
               "t": "2026-12-30 10:45:46",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-30 10:45:50",
+              "type": "search",
+              "detail": "Depo Sorgu: BACTIGRAS 10*10"
+            },
+            {
+              "t": "2026-12-30 10:46:03",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (22 Ürün)"
+            },
+            {
+              "t": "2026-12-30 10:46:34",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
             }
