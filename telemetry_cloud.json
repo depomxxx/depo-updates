@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 14:02:54",
+  "updated_at": "2026-12-30 14:03:14",
   "count": 7,
   "items": [
     {
@@ -1147,17 +1147,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D2E4-AA57-C021",
-      "last_pc_name": "DESKTOP-1N3LQF0",
+      "hwid": "B446-9737-94C4",
+      "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-30 14:02:54",
-      "last_action": "[DESKTOP-1N3LQF0] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-30 14:03:14",
+      "last_action": "[DESKTOP-5PFFU5S] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-30",
       "today_searches": 14,
-      "today_cart_adds": 24,
+      "today_cart_adds": 26,
       "today_smart_orders": 27,
       "total_searches": 2529,
-      "total_cart_adds": 4293,
+      "total_cart_adds": 4295,
       "total_smart_orders": 135226,
       "total_days_used": 49,
       "pc_count": 11,
@@ -1453,22 +1453,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-30 14:02:54",
+          "last_seen_at": "2026-12-30 14:03:14",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-30",
           "today_searches": 2,
-          "today_cart_adds": 19,
+          "today_cart_adds": 21,
           "today_smart_orders": 20,
           "total_searches": 262,
-          "total_cart_adds": 911,
+          "total_cart_adds": 913,
           "total_smart_orders": 568,
           "total_days_used": 36,
           "recent_actions": [
-            {
-              "t": "2026-12-30 14:02:03",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-30 14:02:05",
               "type": "cart",
@@ -1536,6 +1531,11 @@
             },
             {
               "t": "2026-12-30 14:02:45",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-30 14:03:14",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
@@ -1736,7 +1736,7 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.113",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-30 14:02:16",
+          "last_seen_at": "2026-12-30 14:03:12",
           "last_action": "Depo Sorgu: TANSIFA PLUS 32/10/12,5 MG 28",
           "today_date": "2026-12-30",
           "today_searches": 4,
