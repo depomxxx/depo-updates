@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 12:09:19",
+  "updated_at": "2026-12-30 12:12:07",
   "count": 7,
   "items": [
     {
@@ -2473,12 +2473,12 @@
       "hwid": "4F8E-903D-4844",
       "last_pc_name": "DESKTOP-T4EAUS3",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-30 12:11:30",
-      "last_action": "[DESKTOP-T4EAUS3] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-30 12:12:07",
+      "last_action": "[DESKTOP-T4EAUS3] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-30",
       "today_searches": 8,
       "today_cart_adds": 10,
-      "today_smart_orders": 3,
+      "today_smart_orders": 4,
       "total_searches": 307,
       "total_cart_adds": 998,
       "total_days_used": 23,
@@ -2565,22 +2565,17 @@
           "desk_name": "DESKTOP-T4EAUS3",
           "local_ip": "192.168.1.44",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-30 12:11:30",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-30 12:12:07",
+          "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-30",
           "today_searches": 8,
           "today_cart_adds": 10,
-          "today_smart_orders": 3,
+          "today_smart_orders": 4,
           "total_searches": 203,
           "total_cart_adds": 684,
           "total_smart_orders": 612,
           "total_days_used": 23,
           "recent_actions": [
-            {
-              "t": "2026-12-30 10:45:02",
-              "type": "search",
-              "detail": "Depo Sorgu: BACTIGRAS 15*20"
-            },
             {
               "t": "2026-12-30 10:45:24",
               "type": "search",
@@ -2650,6 +2645,11 @@
               "t": "2026-12-30 10:50:20",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-30 12:12:07",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ],
           "health": {}
