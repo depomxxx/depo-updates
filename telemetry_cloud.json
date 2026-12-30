@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 09:03:18",
+  "updated_at": "2026-12-30 09:04:21",
   "count": 7,
   "items": [
     {
@@ -1150,14 +1150,14 @@
       "hwid": "D719-CEB2-1542",
       "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-30 09:03:15",
-      "last_action": "[DESKTOP-M530BBB] Canlı MF Sorgulama (1 Ürün)",
+      "last_seen_at": "2026-12-30 09:04:21",
+      "last_action": "[DESKTOP-M530BBB] Eczatrend Katılım: CETRYN 10 MG 20 TB. x5",
       "today_date": "2026-12-30",
       "today_searches": 2,
-      "today_cart_adds": 0,
+      "today_cart_adds": 1,
       "today_smart_orders": 6,
       "total_searches": 2517,
-      "total_cart_adds": 4269,
+      "total_cart_adds": 4270,
       "total_smart_orders": 135205,
       "total_days_used": 49,
       "pc_count": 11,
@@ -1736,22 +1736,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.113",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-30 09:03:15",
-          "last_action": "Canlı MF Sorgulama (1 Ürün)",
+          "last_seen_at": "2026-12-30 09:04:21",
+          "last_action": "Eczatrend Katılım: CETRYN 10 MG 20 TB. x5",
           "today_date": "2026-12-30",
           "today_searches": 0,
-          "today_cart_adds": 0,
+          "today_cart_adds": 1,
           "today_smart_orders": 3,
           "total_searches": 382,
-          "total_cart_adds": 388,
+          "total_cart_adds": 389,
           "total_smart_orders": 396,
           "total_days_used": 49,
           "recent_actions": [
-            {
-              "t": "2026-12-29 10:24:30",
-              "type": "search",
-              "detail": "Depo Sorgu: NORVASC 5 MG 30 TB."
-            },
             {
               "t": "2026-12-29 10:30:46",
               "type": "search",
@@ -1821,6 +1816,11 @@
               "t": "2026-12-30 09:00:29",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (1 Ürün)"
+            },
+            {
+              "t": "2026-12-30 09:04:21",
+              "type": "cart",
+              "detail": "Eczatrend Katılım: CETRYN 10 MG 20 TB. x5"
             }
           ],
           "health": {}
@@ -1831,7 +1831,7 @@
           "desk_name": "DESKTOP-1N3LQF0",
           "local_ip": "192.168.1.123",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-30 09:02:51",
+          "last_seen_at": "2026-12-30 09:03:30",
           "last_action": "Depo Sorgu: IMUNEKS SURUP  150 ML SISE",
           "today_date": "2026-12-30",
           "today_searches": 2,
