@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 14:11:18",
+  "updated_at": "2026-12-30 14:11:32",
   "count": 7,
   "items": [
     {
@@ -597,13 +597,13 @@
       "hwid": "F602-A07E-E462",
       "last_pc_name": "elçin",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-30 14:10:51",
-      "last_action": "[elçin] Depo Sorgu: DIFENAK 100 MG 10 TB.",
+      "last_seen_at": "2026-12-30 14:11:32",
+      "last_action": "[elçin] Depo Fiyat Sorgulama",
       "today_date": "2026-12-30",
-      "today_searches": 6,
+      "today_searches": 7,
       "today_cart_adds": 0,
       "today_smart_orders": 1,
-      "total_searches": 551,
+      "total_searches": 552,
       "total_cart_adds": 929,
       "total_days_used": 19,
       "total_smart_orders": 4312,
@@ -633,22 +633,17 @@
           "desk_name": "elçin",
           "local_ip": "192.168.1.50",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-30 14:10:51",
-          "last_action": "Depo Sorgu: DIFENAK 100 MG 10 TB.",
+          "last_seen_at": "2026-12-30 14:11:32",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-30",
-          "today_searches": 6,
+          "today_searches": 7,
           "today_cart_adds": 0,
           "today_smart_orders": 1,
-          "total_searches": 193,
+          "total_searches": 194,
           "total_cart_adds": 94,
           "total_smart_orders": 2065,
           "total_days_used": 19,
           "recent_actions": [
-            {
-              "t": "2026-12-29 14:49:21",
-              "type": "search",
-              "detail": "Depo Sorgu: EASYVİT EASYFİSHOİL OMEGA 3 VE VİTAMİN"
-            },
             {
               "t": "2026-12-29 14:49:34",
               "type": "mf_resolve",
@@ -718,6 +713,11 @@
               "t": "2026-12-30 13:53:40",
               "type": "search",
               "detail": "Depo Sorgu: DIFENAK 100 MG 10 TB."
+            },
+            {
+              "t": "2026-12-30 14:11:32",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
