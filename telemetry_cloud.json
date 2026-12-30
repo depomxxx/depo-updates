@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 16:37:53",
+  "updated_at": "2026-12-30 16:38:01",
   "count": 7,
   "items": [
     {
@@ -16,15 +16,15 @@
       "hwid": "E4F7-229A-BABD",
       "last_pc_name": "ChagriBeg",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-30 16:37:34",
-      "last_action": "[ChagriBeg] Canlı MF Sorgulama (30 Ürün)",
+      "last_seen_at": "2026-12-30 16:38:01",
+      "last_action": "[ChagriBeg] Depo Fiyat Sorgulama",
       "today_date": "2026-12-30",
-      "today_searches": 6,
-      "today_cart_adds": 24,
-      "today_smart_orders": 47,
-      "total_searches": 1461,
-      "total_cart_adds": 2050,
-      "total_smart_orders": 3264,
+      "today_searches": 7,
+      "today_cart_adds": 26,
+      "today_smart_orders": 49,
+      "total_searches": 1462,
+      "total_cart_adds": 2052,
+      "total_smart_orders": 3266,
       "total_days_used": 42,
       "pc_count": 3,
       "devices": {
@@ -34,7 +34,7 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-30 16:37:25",
+          "last_seen_at": "2026-12-30 16:37:54",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-30",
           "today_searches": 0,
@@ -223,42 +223,17 @@
           "desk_name": "ChagriBeg",
           "local_ip": "192.168.1.11",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-30 16:37:34",
-          "last_action": "Canlı MF Sorgulama (30 Ürün)",
+          "last_seen_at": "2026-12-30 16:38:01",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-30",
-          "today_searches": 6,
-          "today_cart_adds": 0,
-          "today_smart_orders": 11,
-          "total_searches": 158,
-          "total_cart_adds": 202,
-          "total_smart_orders": 640,
+          "today_searches": 7,
+          "today_cart_adds": 2,
+          "today_smart_orders": 13,
+          "total_searches": 159,
+          "total_cart_adds": 204,
+          "total_smart_orders": 642,
           "total_days_used": 36,
           "recent_actions": [
-            {
-              "t": "2026-12-30 13:26:57",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (2 Ürün)"
-            },
-            {
-              "t": "2026-12-30 13:28:47",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-30 13:28:47",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-30 13:28:48",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-30 13:28:58",
-              "type": "search",
-              "detail": "Depo Sorgu: KLORHEX PLUS 30 ML ORAL SPR"
-            },
             {
               "t": "2026-12-30 13:28:58",
               "type": "mf_resolve",
@@ -308,6 +283,31 @@
               "t": "2026-12-30 16:37:34",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (30 Ürün)"
+            },
+            {
+              "t": "2026-12-30 16:37:34",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-30 16:37:36",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (3 Ürün)"
+            },
+            {
+              "t": "2026-12-30 16:37:38",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-30 16:37:40",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): KLAVUNAT-BID 1000 MG 14 TB x20"
+            },
+            {
+              "t": "2026-12-30 16:38:01",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {
