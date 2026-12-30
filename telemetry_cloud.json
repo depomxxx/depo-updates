@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 16:44:22",
+  "updated_at": "2026-12-30 16:41:54",
   "count": 7,
   "items": [
     {
@@ -8,21 +8,21 @@
       "pharmacist_name": "GAMZE ASLAN",
       "phone": "05344064108",
       "city": "SAMSUN/ATAKUM",
-      "gln_no": "8680001134861",
-      "otomasyon": "TRIA",
+      "gln_no": "8680001000000",
+      "otomasyon": "HAVAN",
       "plan": "PRO_YILLIK",
       "expires_at": "2027-10-24",
       "status": "AKTIF",
-      "hwid": "E4F7-229A-BABD",
-      "last_pc_name": "ChagriBeg",
+      "hwid": "E6B1-5698-273E",
+      "last_pc_name": "DESKTOP-6KFO8IF",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-30 16:41:42",
-      "last_action": "[ChagriBeg] Depo Fiyat Sorgulama",
+      "last_seen_at": "2026-12-30 16:41:54",
+      "last_action": "[DESKTOP-6KFO8IF] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-30",
-      "today_searches": 15,
+      "today_searches": 16,
       "today_cart_adds": 30,
       "today_smart_orders": 49,
-      "total_searches": 1470,
+      "total_searches": 1471,
       "total_cart_adds": 2056,
       "total_smart_orders": 3266,
       "total_days_used": 42,
@@ -34,7 +34,7 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-30 16:40:54",
+          "last_seen_at": "2026-12-30 16:41:54",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-30",
           "today_searches": 0,
@@ -223,22 +223,17 @@
           "desk_name": "ChagriBeg",
           "local_ip": "192.168.1.11",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-30 16:41:42",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-30 16:41:47",
+          "last_action": "Depo Sorgu: AUGMENTIN BID 625 MG 14 FTB.",
           "today_date": "2026-12-30",
-          "today_searches": 15,
+          "today_searches": 16,
           "today_cart_adds": 6,
           "today_smart_orders": 13,
-          "total_searches": 167,
+          "total_searches": 168,
           "total_cart_adds": 208,
           "total_smart_orders": 642,
           "total_days_used": 36,
           "recent_actions": [
-            {
-              "t": "2026-12-30 16:37:38",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-30 16:37:40",
               "type": "cart",
@@ -308,6 +303,11 @@
               "t": "2026-12-30 16:41:42",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-30 16:41:46",
+              "type": "search",
+              "detail": "Depo Sorgu: AUGMENTIN BID 625 MG 14 FTB."
             }
           ],
           "health": {
