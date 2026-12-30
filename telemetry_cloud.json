@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 10:18:01",
+  "updated_at": "2026-12-30 10:18:09",
   "count": 7,
   "items": [
     {
@@ -1147,16 +1147,16 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "D2E4-AA57-C021",
+      "last_pc_name": "DESKTOP-1N3LQF0",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-30 10:18:01",
-      "last_action": "[DESKTOP-M530BBB] Eczatrend Katılım: DERMİFİN KREM %1 30g tüp/kutu x5",
+      "last_seen_at": "2026-12-30 10:18:09",
+      "last_action": "[DESKTOP-1N3LQF0] Depo Sorgu: DIOVAN 160 MG 28 FTB.",
       "today_date": "2026-12-30",
-      "today_searches": 3,
+      "today_searches": 4,
       "today_cart_adds": 2,
       "today_smart_orders": 19,
-      "total_searches": 2518,
+      "total_searches": 2519,
       "total_cart_adds": 4271,
       "total_smart_orders": 135218,
       "total_days_used": 49,
@@ -1831,22 +1831,17 @@
           "desk_name": "DESKTOP-1N3LQF0",
           "local_ip": "192.168.1.123",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-30 10:17:57",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-30 10:18:09",
+          "last_action": "Depo Sorgu: DIOVAN 160 MG 28 FTB.",
           "today_date": "2026-12-30",
-          "today_searches": 3,
+          "today_searches": 4,
           "today_cart_adds": 0,
           "today_smart_orders": 3,
-          "total_searches": 124,
+          "total_searches": 125,
           "total_cart_adds": 140,
           "total_smart_orders": 269,
           "total_days_used": 24,
           "recent_actions": [
-            {
-              "t": "2026-12-25 12:18:55",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-25 12:19:13",
               "type": "search",
@@ -1916,6 +1911,11 @@
               "t": "2026-12-30 10:17:51",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-30 10:18:09",
+              "type": "search",
+              "detail": "Depo Sorgu: DIOVAN 160 MG 28 FTB."
             }
           ],
           "health": {}
