@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 16:45:53",
+  "updated_at": "2026-12-30 16:43:26",
   "count": 7,
   "items": [
     {
@@ -16,14 +16,14 @@
       "hwid": "E4F7-229A-BABD",
       "last_pc_name": "ChagriBeg",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-30 16:43:01",
+      "last_seen_at": "2026-12-30 16:43:26",
       "last_action": "[ChagriBeg] Depo Fiyat Sorgulama",
       "today_date": "2026-12-30",
-      "today_searches": 19,
-      "today_cart_adds": 34,
+      "today_searches": 21,
+      "today_cart_adds": 36,
       "today_smart_orders": 49,
-      "total_searches": 1474,
-      "total_cart_adds": 2060,
+      "total_searches": 1476,
+      "total_cart_adds": 2062,
       "total_smart_orders": 3266,
       "total_days_used": 42,
       "pc_count": 3,
@@ -223,37 +223,17 @@
           "desk_name": "ChagriBeg",
           "local_ip": "192.168.1.11",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-30 16:43:01",
+          "last_seen_at": "2026-12-30 16:43:26",
           "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-30",
-          "today_searches": 19,
-          "today_cart_adds": 10,
+          "today_searches": 21,
+          "today_cart_adds": 12,
           "today_smart_orders": 13,
-          "total_searches": 171,
-          "total_cart_adds": 212,
+          "total_searches": 173,
+          "total_cart_adds": 214,
           "total_smart_orders": 642,
           "total_days_used": 36,
           "recent_actions": [
-            {
-              "t": "2026-12-30 16:40:50",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-30 16:40:55",
-              "type": "search",
-              "detail": "Depo Sorgu: AMOKLAVIN BID 1 GR 10 FTB."
-            },
-            {
-              "t": "2026-12-30 16:41:05",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-30 16:41:07",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): AMOKLAVIN-BID 1000 MG 10 TB x20"
-            },
             {
               "t": "2026-12-30 16:41:10",
               "type": "search",
@@ -306,6 +286,26 @@
             },
             {
               "t": "2026-12-30 16:43:01",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-30 16:43:07",
+              "type": "search",
+              "detail": "Depo Sorgu: AUGMENTIN BID 200 MG 70 ML SUS"
+            },
+            {
+              "t": "2026-12-30 16:43:12",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-30 16:43:15",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): AUGMENTIN-BID 200 MG 70 ML S x1"
+            },
+            {
+              "t": "2026-12-30 16:43:26",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
             }
