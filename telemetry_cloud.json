@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 09:00:13",
+  "updated_at": "2026-12-30 09:01:20",
   "count": 7,
   "items": [
     {
@@ -1147,18 +1147,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D719-CEB2-1542",
-      "last_pc_name": "DESKTOP-M530BBB",
+      "hwid": "D2E4-AA57-C021",
+      "last_pc_name": "DESKTOP-1N3LQF0",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-30 09:00:13",
+      "last_seen_at": "2026-12-30 09:01:20",
       "last_action": "[DESKTOP-1N3LQF0] Depo Sorgu: IMUNEKS SURUP  150 ML SISE",
       "today_date": "2026-12-30",
       "today_searches": 2,
       "today_cart_adds": 0,
-      "today_smart_orders": 3,
+      "today_smart_orders": 6,
       "total_searches": 2517,
       "total_cart_adds": 4269,
-      "total_smart_orders": 135202,
+      "total_smart_orders": 135205,
       "total_days_used": 49,
       "pc_count": 11,
       "devices": {
@@ -1736,32 +1736,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.113",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-30 09:00:13",
-          "last_action": "Program Açık (Canlı)",
+          "last_seen_at": "2026-12-30 09:01:09",
+          "last_action": "Canlı MF Sorgulama (1 Ürün)",
           "today_date": "2026-12-30",
           "today_searches": 0,
           "today_cart_adds": 0,
-          "today_smart_orders": 0,
+          "today_smart_orders": 3,
           "total_searches": 382,
           "total_cart_adds": 388,
-          "total_smart_orders": 393,
+          "total_smart_orders": 396,
           "total_days_used": 49,
           "recent_actions": [
-            {
-              "t": "2026-12-29 09:18:09",
-              "type": "cart",
-              "detail": "Eczatrend Katılım: ACETUDIL FORT 60 MG 20 KAP. x5"
-            },
-            {
-              "t": "2026-12-29 09:19:34",
-              "type": "cart",
-              "detail": "Eczatrend Katılım: AUGMENTIN BID 1 GR 10 FTB. x10"
-            },
-            {
-              "t": "2026-12-29 10:24:12",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-29 10:24:30",
               "type": "search",
@@ -1821,6 +1806,21 @@
               "t": "2026-12-29 11:54:21",
               "type": "search",
               "detail": "Depo Sorgu: SIMAFLEKS %3 HIPERTONIK SODYUM KLORUR "
+            },
+            {
+              "t": "2026-12-30 09:00:20",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-30 09:00:21",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-30 09:00:29",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (1 Ürün)"
             }
           ],
           "health": {}
@@ -1831,7 +1831,7 @@
           "desk_name": "DESKTOP-1N3LQF0",
           "local_ip": "192.168.1.123",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-30 08:59:49",
+          "last_seen_at": "2026-12-30 09:01:20",
           "last_action": "Depo Sorgu: IMUNEKS SURUP  150 ML SISE",
           "today_date": "2026-12-30",
           "today_searches": 2,
