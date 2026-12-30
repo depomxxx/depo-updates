@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 16:36:22",
+  "updated_at": "2026-12-30 16:39:06",
   "count": 7,
   "items": [
     {
@@ -2473,11 +2473,11 @@
       "hwid": "4F8E-903D-4844",
       "last_pc_name": "DESKTOP-T4EAUS3",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-30 16:38:38",
-      "last_action": "[DESKTOP-T4EAUS3] Depo Fiyat Sorgulama",
+      "last_seen_at": "2026-12-30 16:39:06",
+      "last_action": "[DESKTOP-T4EAUS3] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-30",
-      "today_searches": 11,
-      "today_cart_adds": 17,
+      "today_searches": 12,
+      "today_cart_adds": 18,
       "today_smart_orders": 7,
       "total_searches": 307,
       "total_cart_adds": 998,
@@ -2565,27 +2565,17 @@
           "desk_name": "DESKTOP-T4EAUS3",
           "local_ip": "192.168.1.44",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-30 16:38:38",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-30 16:39:06",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-30",
-          "today_searches": 11,
-          "today_cart_adds": 17,
+          "today_searches": 12,
+          "today_cart_adds": 18,
           "today_smart_orders": 7,
           "total_searches": 203,
           "total_cart_adds": 684,
           "total_smart_orders": 612,
           "total_days_used": 23,
           "recent_actions": [
-            {
-              "t": "2026-12-30 10:49:16",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-30 10:50:11",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-30 10:50:19",
               "type": "cart",
@@ -2650,6 +2640,16 @@
               "t": "2026-12-30 16:38:38",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-30 16:38:44",
+              "type": "search",
+              "detail": "Depo Sorgu: TYLOL HOT DAY 12 POS"
+            },
+            {
+              "t": "2026-12-30 16:39:06",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
