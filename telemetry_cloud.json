@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 10:18:45",
+  "updated_at": "2026-12-30 10:18:51",
   "count": 7,
   "items": [
     {
@@ -1150,13 +1150,13 @@
       "hwid": "D2E4-AA57-C021",
       "last_pc_name": "DESKTOP-1N3LQF0",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-30 10:18:33",
-      "last_action": "[DESKTOP-1N3LQF0] Depo Fiyat Sorgulama",
+      "last_seen_at": "2026-12-30 10:18:51",
+      "last_action": "[DESKTOP-1N3LQF0] Depo Sorgu: DIOVAN 160 MG 28 FTB.",
       "today_date": "2026-12-30",
-      "today_searches": 5,
+      "today_searches": 6,
       "today_cart_adds": 4,
       "today_smart_orders": 19,
-      "total_searches": 2520,
+      "total_searches": 2521,
       "total_cart_adds": 4273,
       "total_smart_orders": 135218,
       "total_days_used": 49,
@@ -1831,22 +1831,17 @@
           "desk_name": "DESKTOP-1N3LQF0",
           "local_ip": "192.168.1.123",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-30 10:18:33",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-30 10:18:51",
+          "last_action": "Depo Sorgu: DIOVAN 160 MG 28 FTB.",
           "today_date": "2026-12-30",
-          "today_searches": 5,
+          "today_searches": 6,
           "today_cart_adds": 2,
           "today_smart_orders": 3,
-          "total_searches": 126,
+          "total_searches": 127,
           "total_cart_adds": 142,
           "total_smart_orders": 269,
           "total_days_used": 24,
           "recent_actions": [
-            {
-              "t": "2026-12-25 12:19:31",
-              "type": "search",
-              "detail": "Depo Sorgu: SANTADINE 6 MG 10 CAP."
-            },
             {
               "t": "2026-12-29 10:23:35",
               "type": "critical_stock",
@@ -1916,6 +1911,11 @@
               "t": "2026-12-30 10:18:33",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-30 10:18:51",
+              "type": "search",
+              "detail": "Depo Sorgu: DIOVAN 160 MG 28 FTB."
             }
           ],
           "health": {}
