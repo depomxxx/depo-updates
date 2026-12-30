@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 16:34:51",
+  "updated_at": "2026-12-30 16:37:40",
   "count": 7,
   "items": [
     {
@@ -2473,10 +2473,10 @@
       "hwid": "4F8E-903D-4844",
       "last_pc_name": "DESKTOP-T4EAUS3",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-30 16:36:48",
-      "last_action": "[DESKTOP-T4EAUS3] Canlı MF Sorgulama (26 Ürün)",
+      "last_seen_at": "2026-12-30 16:37:40",
+      "last_action": "[DESKTOP-T4EAUS3] Depo Fiyat Sorgulama",
       "today_date": "2026-12-30",
-      "today_searches": 8,
+      "today_searches": 9,
       "today_cart_adds": 15,
       "today_smart_orders": 7,
       "total_searches": 307,
@@ -2565,10 +2565,10 @@
           "desk_name": "DESKTOP-T4EAUS3",
           "local_ip": "192.168.1.44",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-30 16:36:48",
-          "last_action": "Canlı MF Sorgulama (26 Ürün)",
+          "last_seen_at": "2026-12-30 16:37:40",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-30",
-          "today_searches": 8,
+          "today_searches": 9,
           "today_cart_adds": 15,
           "today_smart_orders": 7,
           "total_searches": 203,
@@ -2576,11 +2576,6 @@
           "total_smart_orders": 612,
           "total_days_used": 23,
           "recent_actions": [
-            {
-              "t": "2026-12-30 10:46:37",
-              "type": "search",
-              "detail": "Depo Sorgu: BACTIGRAS 15*20"
-            },
             {
               "t": "2026-12-30 10:46:55",
               "type": "cart",
@@ -2650,6 +2645,11 @@
               "t": "2026-12-30 12:12:34",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (26 Ürün)"
+            },
+            {
+              "t": "2026-12-30 16:37:40",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
