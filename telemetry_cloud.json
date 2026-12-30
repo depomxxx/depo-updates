@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 14:02:12",
+  "updated_at": "2026-12-30 14:02:31",
   "count": 7,
   "items": [
     {
@@ -1150,14 +1150,14 @@
       "hwid": "B446-9737-94C4",
       "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-30 14:02:13",
+      "last_seen_at": "2026-12-30 14:02:31",
       "last_action": "[DESKTOP-5PFFU5S] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-30",
       "today_searches": 14,
-      "today_cart_adds": 13,
+      "today_cart_adds": 21,
       "today_smart_orders": 27,
       "total_searches": 2529,
-      "total_cart_adds": 4282,
+      "total_cart_adds": 4290,
       "total_smart_orders": 135226,
       "total_days_used": 49,
       "pc_count": 11,
@@ -1453,57 +1453,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-30 14:02:13",
+          "last_seen_at": "2026-12-30 14:02:31",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-30",
           "today_searches": 2,
-          "today_cart_adds": 8,
+          "today_cart_adds": 16,
           "today_smart_orders": 20,
           "total_searches": 262,
-          "total_cart_adds": 900,
+          "total_cart_adds": 908,
           "total_smart_orders": 568,
           "total_days_used": 36,
           "recent_actions": [
-            {
-              "t": "2026-12-30 10:26:50",
-              "type": "search",
-              "detail": "Depo Sorgu: DIOVAN 160 MG 28 FTB."
-            },
-            {
-              "t": "2026-12-30 13:37:02",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-30 13:37:04",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş Planlama"
-            },
-            {
-              "t": "2026-12-30 13:37:05",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş (HAVAN • 99 Kalem)"
-            },
-            {
-              "t": "2026-12-30 13:37:05",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-30 13:37:58",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (35 Ürün)"
-            },
-            {
-              "t": "2026-12-30 13:37:58",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-30 13:38:28",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (19 Ürün)"
-            },
             {
               "t": "2026-12-30 14:01:52",
               "type": "cart",
@@ -1536,6 +1496,46 @@
             },
             {
               "t": "2026-12-30 14:02:13",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-30 14:02:15",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): PROGESTAN 100 MG 30 YUMUSAK  x10"
+            },
+            {
+              "t": "2026-12-30 14:02:18",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-30 14:02:19",
+              "type": "cart",
+              "detail": "Sepete Ekle (SELCUK): NEXSTEP 40 MG 28 ENTERIK KAP x10"
+            },
+            {
+              "t": "2026-12-30 14:02:21",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-30 14:02:24",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): FEMIJEL 1,5MG/2,5GR JEL 80 G x5"
+            },
+            {
+              "t": "2026-12-30 14:02:25",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-30 14:02:26",
+              "type": "cart",
+              "detail": "Sepete Ekle (SELCUK): FERROZINC 20 KAPSUL x10"
+            },
+            {
+              "t": "2026-12-30 14:02:31",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
@@ -1736,7 +1736,7 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.113",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-30 14:02:12",
+          "last_seen_at": "2026-12-30 14:02:16",
           "last_action": "Depo Sorgu: TANSIFA PLUS 32/10/12,5 MG 28",
           "today_date": "2026-12-30",
           "today_searches": 4,
