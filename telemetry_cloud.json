@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 16:41:54",
+  "updated_at": "2026-12-30 16:42:01",
   "count": 7,
   "items": [
     {
@@ -8,22 +8,22 @@
       "pharmacist_name": "GAMZE ASLAN",
       "phone": "05344064108",
       "city": "SAMSUN/ATAKUM",
-      "gln_no": "8680001000000",
-      "otomasyon": "HAVAN",
+      "gln_no": "8680001134861",
+      "otomasyon": "TRIA",
       "plan": "PRO_YILLIK",
       "expires_at": "2027-10-24",
       "status": "AKTIF",
-      "hwid": "E6B1-5698-273E",
-      "last_pc_name": "DESKTOP-6KFO8IF",
+      "hwid": "E4F7-229A-BABD",
+      "last_pc_name": "ChagriBeg",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-30 16:41:54",
-      "last_action": "[DESKTOP-6KFO8IF] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-30 16:42:01",
+      "last_action": "[ChagriBeg] Sepete Ekle (ALLIANCE): AUGMENTIN-BID 625 MG 14 TB x5",
       "today_date": "2026-12-30",
       "today_searches": 16,
-      "today_cart_adds": 30,
+      "today_cart_adds": 32,
       "today_smart_orders": 49,
       "total_searches": 1471,
-      "total_cart_adds": 2056,
+      "total_cart_adds": 2058,
       "total_smart_orders": 3266,
       "total_days_used": 42,
       "pc_count": 3,
@@ -34,7 +34,7 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-30 16:41:54",
+          "last_seen_at": "2026-12-30 16:41:58",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-30",
           "today_searches": 0,
@@ -223,27 +223,17 @@
           "desk_name": "ChagriBeg",
           "local_ip": "192.168.1.11",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-30 16:41:47",
-          "last_action": "Depo Sorgu: AUGMENTIN BID 625 MG 14 FTB.",
+          "last_seen_at": "2026-12-30 16:42:01",
+          "last_action": "Sepete Ekle (ALLIANCE): AUGMENTIN-BID 625 MG 14 TB x5",
           "today_date": "2026-12-30",
           "today_searches": 16,
-          "today_cart_adds": 6,
+          "today_cart_adds": 8,
           "today_smart_orders": 13,
           "total_searches": 168,
-          "total_cart_adds": 208,
+          "total_cart_adds": 210,
           "total_smart_orders": 642,
           "total_days_used": 36,
           "recent_actions": [
-            {
-              "t": "2026-12-30 16:37:40",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): KLAVUNAT-BID 1000 MG 14 TB x20"
-            },
-            {
-              "t": "2026-12-30 16:38:01",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-30 16:38:05",
               "type": "search",
@@ -308,6 +298,16 @@
               "t": "2026-12-30 16:41:46",
               "type": "search",
               "detail": "Depo Sorgu: AUGMENTIN BID 625 MG 14 FTB."
+            },
+            {
+              "t": "2026-12-30 16:42:00",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-30 16:42:01",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): AUGMENTIN-BID 625 MG 14 TB x5"
             }
           ],
           "health": {
