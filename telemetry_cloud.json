@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 16:53:28",
+  "updated_at": "2026-12-30 16:51:08",
   "count": 7,
   "items": [
     {
@@ -1150,13 +1150,13 @@
       "hwid": "B446-9737-94C4",
       "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-30 16:50:46",
-      "last_action": "[DESKTOP-5PFFU5S] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-30 16:51:08",
+      "last_action": "[DESKTOP-5PFFU5S] Depo Sorgu: APIDRA 100 UI 3 ML 5 PEN.",
       "today_date": "2026-12-30",
-      "today_searches": 18,
+      "today_searches": 20,
       "today_cart_adds": 37,
       "today_smart_orders": 27,
-      "total_searches": 2533,
+      "total_searches": 2535,
       "total_cart_adds": 4306,
       "total_smart_orders": 135226,
       "total_days_used": 49,
@@ -1453,27 +1453,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-30 16:50:46",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-30 16:51:08",
+          "last_action": "Depo Sorgu: APIDRA 100 UI 3 ML 5 PEN.",
           "today_date": "2026-12-30",
-          "today_searches": 6,
+          "today_searches": 8,
           "today_cart_adds": 32,
           "today_smart_orders": 20,
-          "total_searches": 266,
+          "total_searches": 268,
           "total_cart_adds": 924,
           "total_smart_orders": 568,
           "total_days_used": 36,
           "recent_actions": [
-            {
-              "t": "2026-12-30 14:02:32",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): M-FURO MANT KREM 20 GR x1"
-            },
-            {
-              "t": "2026-12-30 14:02:45",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-30 14:03:14",
               "type": "cart",
@@ -1538,6 +1528,16 @@
               "t": "2026-12-30 16:39:19",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-30 16:50:50",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-30 16:51:08",
+              "type": "search",
+              "detail": "Depo Sorgu: APIDRA 100 UI 3 ML 5 PEN."
             }
           ],
           "health": {}
