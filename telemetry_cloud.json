@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 14:29:27",
+  "updated_at": "2026-12-30 14:26:51",
   "count": 7,
   "items": [
     {
@@ -597,13 +597,13 @@
       "hwid": "F602-A07E-E462",
       "last_pc_name": "elçin",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-30 14:26:01",
-      "last_action": "[elçin] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-30 14:26:51",
+      "last_action": "[elçin] Depo Fiyat Sorgulama",
       "today_date": "2026-12-30",
-      "today_searches": 8,
+      "today_searches": 9,
       "today_cart_adds": 2,
       "today_smart_orders": 1,
-      "total_searches": 553,
+      "total_searches": 554,
       "total_cart_adds": 931,
       "total_days_used": 19,
       "total_smart_orders": 4312,
@@ -633,22 +633,17 @@
           "desk_name": "elçin",
           "local_ip": "192.168.1.50",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-30 14:26:01",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-30 14:26:51",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-30",
-          "today_searches": 8,
+          "today_searches": 9,
           "today_cart_adds": 2,
           "today_smart_orders": 1,
-          "total_searches": 195,
+          "total_searches": 196,
           "total_cart_adds": 96,
           "total_smart_orders": 2065,
           "total_days_used": 19,
           "recent_actions": [
-            {
-              "t": "2026-12-29 14:49:50",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (19 Ürün)"
-            },
             {
               "t": "2026-12-29 15:23:27",
               "type": "search",
@@ -718,6 +713,11 @@
               "t": "2026-12-30 14:12:35",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-30 14:26:51",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
