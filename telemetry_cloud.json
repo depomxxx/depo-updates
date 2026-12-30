@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 10:42:40",
+  "updated_at": "2026-12-30 10:45:24",
   "count": 7,
   "items": [
     {
@@ -2473,10 +2473,10 @@
       "hwid": "4F8E-903D-4844",
       "last_pc_name": "DESKTOP-T4EAUS3",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-30 10:45:02",
-      "last_action": "[DESKTOP-T4EAUS3] Depo Sorgu: BACTIGRAS 15*20",
+      "last_seen_at": "2026-12-30 10:45:24",
+      "last_action": "[DESKTOP-T4EAUS3] Depo Fiyat Sorgulama",
       "today_date": "2026-12-30",
-      "today_searches": 2,
+      "today_searches": 3,
       "today_cart_adds": 0,
       "today_smart_orders": 2,
       "total_searches": 307,
@@ -2565,10 +2565,10 @@
           "desk_name": "DESKTOP-T4EAUS3",
           "local_ip": "192.168.1.44",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-30 10:45:02",
-          "last_action": "Depo Sorgu: BACTIGRAS 15*20",
+          "last_seen_at": "2026-12-30 10:45:24",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-30",
-          "today_searches": 2,
+          "today_searches": 3,
           "today_cart_adds": 0,
           "today_smart_orders": 2,
           "total_searches": 203,
@@ -2576,11 +2576,6 @@
           "total_smart_orders": 612,
           "total_days_used": 23,
           "recent_actions": [
-            {
-              "t": "2026-12-29 15:41:32",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-12-29 15:41:33",
               "type": "critical_stock",
@@ -2650,6 +2645,11 @@
               "t": "2026-12-30 10:45:02",
               "type": "search",
               "detail": "Depo Sorgu: BACTIGRAS 15*20"
+            },
+            {
+              "t": "2026-12-30 10:45:24",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
