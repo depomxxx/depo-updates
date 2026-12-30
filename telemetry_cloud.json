@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 10:48:57",
+  "updated_at": "2026-12-30 10:51:44",
   "count": 7,
   "items": [
     {
@@ -2473,11 +2473,11 @@
       "hwid": "4F8E-903D-4844",
       "last_pc_name": "DESKTOP-T4EAUS3",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-30 10:50:11",
+      "last_seen_at": "2026-12-30 10:51:44",
       "last_action": "[DESKTOP-T4EAUS3] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-30",
       "today_searches": 8,
-      "today_cart_adds": 7,
+      "today_cart_adds": 10,
       "today_smart_orders": 3,
       "total_searches": 307,
       "total_cart_adds": 998,
@@ -2565,27 +2565,17 @@
           "desk_name": "DESKTOP-T4EAUS3",
           "local_ip": "192.168.1.44",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-30 10:50:11",
+          "last_seen_at": "2026-12-30 10:51:44",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-30",
           "today_searches": 8,
-          "today_cart_adds": 7,
+          "today_cart_adds": 10,
           "today_smart_orders": 3,
           "total_searches": 203,
           "total_cart_adds": 684,
           "total_smart_orders": 612,
           "total_days_used": 23,
           "recent_actions": [
-            {
-              "t": "2026-12-30 10:44:39",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-30 10:44:44",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-30 10:45:02",
               "type": "search",
@@ -2648,6 +2638,16 @@
             },
             {
               "t": "2026-12-30 10:50:11",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-30 10:50:19",
+              "type": "cart",
+              "detail": "Toplu Sepet (ISKOOP): 4 Kalem"
+            },
+            {
+              "t": "2026-12-30 10:50:20",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
