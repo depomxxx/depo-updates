@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 16:51:59",
+  "updated_at": "2026-12-30 16:52:18",
   "count": 7,
   "items": [
     {
@@ -16,13 +16,13 @@
       "hwid": "E4F7-229A-BABD",
       "last_pc_name": "ChagriBeg",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-30 16:51:58",
-      "last_action": "[ChagriBeg] Depo Fiyat Sorgulama",
+      "last_seen_at": "2026-12-30 16:52:18",
+      "last_action": "[ChagriBeg] Depo Sorgu: VITOEL D3 20000 IU 14 CAP",
       "today_date": "2026-12-30",
-      "today_searches": 31,
+      "today_searches": 34,
       "today_cart_adds": 44,
       "today_smart_orders": 49,
-      "total_searches": 1486,
+      "total_searches": 1489,
       "total_cart_adds": 2070,
       "total_smart_orders": 3266,
       "total_days_used": 42,
@@ -223,32 +223,17 @@
           "desk_name": "ChagriBeg",
           "local_ip": "192.168.1.11",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-30 16:51:58",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-30 16:52:18",
+          "last_action": "Depo Sorgu: VITOEL D3 20000 IU 14 CAP",
           "today_date": "2026-12-30",
-          "today_searches": 31,
+          "today_searches": 34,
           "today_cart_adds": 20,
           "today_smart_orders": 13,
-          "total_searches": 183,
+          "total_searches": 186,
           "total_cart_adds": 222,
           "total_smart_orders": 642,
           "total_days_used": 36,
           "recent_actions": [
-            {
-              "t": "2026-12-30 16:43:56",
-              "type": "search",
-              "detail": "Depo Sorgu: AUGMENTIN-BID 200/28 100ML SÜSPANSİYON"
-            },
-            {
-              "t": "2026-12-30 16:44:35",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-30 16:44:38",
-              "type": "search",
-              "detail": "Depo Sorgu: CEFTINEX 600 MG 14 FTB."
-            },
             {
               "t": "2026-12-30 16:44:47",
               "type": "cart",
@@ -308,6 +293,21 @@
               "t": "2026-12-30 16:51:58",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-30 16:52:02",
+              "type": "search",
+              "detail": "Depo Sorgu: COLEDAN D3 20.000 IU 14 CAP."
+            },
+            {
+              "t": "2026-12-30 16:52:16",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-30 16:52:18",
+              "type": "search",
+              "detail": "Depo Sorgu: VITOEL D3 20000 IU 14 CAP"
             }
           ],
           "health": {
