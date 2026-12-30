@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 16:15:37",
+  "updated_at": "2026-12-30 16:15:44",
   "count": 7,
   "items": [
     {
@@ -8,22 +8,22 @@
       "pharmacist_name": "GAMZE ASLAN",
       "phone": "05344064108",
       "city": "SAMSUN/ATAKUM",
-      "gln_no": "8680001134861",
-      "otomasyon": "TRIA",
+      "gln_no": "8680001000000",
+      "otomasyon": "HAVAN",
       "plan": "PRO_YILLIK",
       "expires_at": "2027-10-24",
       "status": "AKTIF",
-      "hwid": "E4F7-229A-BABD",
-      "last_pc_name": "ChagriBeg",
+      "hwid": "E6B1-5698-273E",
+      "last_pc_name": "DESKTOP-6KFO8IF",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-30 16:15:28",
-      "last_action": "[ChagriBeg] Canlı MF Sorgulama (3 Ürün)",
+      "last_seen_at": "2026-12-30 16:15:44",
+      "last_action": "[DESKTOP-6KFO8IF] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-30",
       "today_searches": 2,
-      "today_cart_adds": 20,
+      "today_cart_adds": 21,
       "today_smart_orders": 42,
       "total_searches": 1457,
-      "total_cart_adds": 2046,
+      "total_cart_adds": 2047,
       "total_smart_orders": 3259,
       "total_days_used": 42,
       "pc_count": 3,
@@ -34,22 +34,17 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-30 16:15:22",
-          "last_action": "Canlı MF Sorgulama (3 Ürün)",
+          "last_seen_at": "2026-12-30 16:15:44",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-30",
           "today_searches": 0,
-          "today_cart_adds": 20,
+          "today_cart_adds": 21,
           "today_smart_orders": 36,
           "total_searches": 48,
-          "total_cart_adds": 237,
+          "total_cart_adds": 238,
           "total_smart_orders": 449,
           "total_days_used": 25,
           "recent_actions": [
-            {
-              "t": "2026-12-30 16:06:45",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-12-30 16:06:45",
               "type": "critical_stock",
@@ -119,6 +114,11 @@
               "t": "2026-12-30 16:15:02",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (3 Ürün)"
+            },
+            {
+              "t": "2026-12-30 16:15:44",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
@@ -223,7 +223,7 @@
           "desk_name": "ChagriBeg",
           "local_ip": "192.168.1.11",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-30 16:15:28",
+          "last_seen_at": "2026-12-30 16:15:35",
           "last_action": "Canlı MF Sorgulama (3 Ürün)",
           "today_date": "2026-12-30",
           "today_searches": 2,
