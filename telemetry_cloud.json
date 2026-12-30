@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 16:53:05",
+  "updated_at": "2026-12-30 16:53:18",
   "count": 7,
   "items": [
     {
@@ -16,14 +16,14 @@
       "hwid": "E4F7-229A-BABD",
       "last_pc_name": "ChagriBeg",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-30 16:52:43",
+      "last_seen_at": "2026-12-30 16:53:18",
       "last_action": "[ChagriBeg] Depo Fiyat Sorgulama",
       "today_date": "2026-12-30",
-      "today_searches": 35,
-      "today_cart_adds": 46,
+      "today_searches": 37,
+      "today_cart_adds": 48,
       "today_smart_orders": 49,
-      "total_searches": 1490,
-      "total_cart_adds": 2072,
+      "total_searches": 1492,
+      "total_cart_adds": 2074,
       "total_smart_orders": 3266,
       "total_days_used": 42,
       "pc_count": 3,
@@ -34,7 +34,7 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-30 16:52:34",
+          "last_seen_at": "2026-12-30 16:52:54",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-30",
           "today_searches": 0,
@@ -223,37 +223,17 @@
           "desk_name": "ChagriBeg",
           "local_ip": "192.168.1.11",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-30 16:52:43",
+          "last_seen_at": "2026-12-30 16:53:18",
           "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-30",
-          "today_searches": 35,
-          "today_cart_adds": 22,
+          "today_searches": 37,
+          "today_cart_adds": 24,
           "today_smart_orders": 13,
-          "total_searches": 187,
-          "total_cart_adds": 224,
+          "total_searches": 189,
+          "total_cart_adds": 226,
           "total_smart_orders": 642,
           "total_days_used": 36,
           "recent_actions": [
-            {
-              "t": "2026-12-30 16:45:28",
-              "type": "search",
-              "detail": "Depo Sorgu: CEMPES 125 MG 100 ML SUSP."
-            },
-            {
-              "t": "2026-12-30 16:45:38",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-30 16:45:39",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): CEMPES 125 MG/5ML 100 ML SUS x5"
-            },
-            {
-              "t": "2026-12-30 16:46:05",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-30 16:46:07",
               "type": "search",
@@ -306,6 +286,26 @@
             },
             {
               "t": "2026-12-30 16:52:43",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-30 16:52:45",
+              "type": "search",
+              "detail": "Depo Sorgu: COLEDAN-D3 25000 IU ORAL DAMLA"
+            },
+            {
+              "t": "2026-12-30 16:52:53",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-30 16:52:55",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): COLEDAN-D3 25000 IU ORAL DAM x5"
+            },
+            {
+              "t": "2026-12-30 16:53:18",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
             }
