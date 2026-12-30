@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 09:06:19",
+  "updated_at": "2026-12-30 09:07:24",
   "count": 7,
   "items": [
     {
@@ -1150,14 +1150,14 @@
       "hwid": "D2E4-AA57-C021",
       "last_pc_name": "DESKTOP-1N3LQF0",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-30 09:05:53",
+      "last_seen_at": "2026-12-30 09:07:24",
       "last_action": "[DESKTOP-1N3LQF0] Depo Sorgu: IMUNEKS SURUP  150 ML SISE",
       "today_date": "2026-12-30",
       "today_searches": 2,
-      "today_cart_adds": 1,
+      "today_cart_adds": 2,
       "today_smart_orders": 6,
       "total_searches": 2517,
-      "total_cart_adds": 4270,
+      "total_cart_adds": 4271,
       "total_smart_orders": 135205,
       "total_days_used": 49,
       "pc_count": 11,
@@ -1736,22 +1736,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.113",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-30 09:05:44",
-          "last_action": "Eczatrend Katılım: CETRYN 10 MG 20 TB. x5",
+          "last_seen_at": "2026-12-30 09:07:00",
+          "last_action": "Eczatrend Katılım: DERMİFİN KREM %1 30g tüp/kutu x5",
           "today_date": "2026-12-30",
           "today_searches": 0,
-          "today_cart_adds": 1,
+          "today_cart_adds": 2,
           "today_smart_orders": 3,
           "total_searches": 382,
-          "total_cart_adds": 389,
+          "total_cart_adds": 390,
           "total_smart_orders": 396,
           "total_days_used": 49,
           "recent_actions": [
-            {
-              "t": "2026-12-29 10:30:46",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-29 10:31:04",
               "type": "search",
@@ -1821,6 +1816,11 @@
               "t": "2026-12-30 09:04:21",
               "type": "cart",
               "detail": "Eczatrend Katılım: CETRYN 10 MG 20 TB. x5"
+            },
+            {
+              "t": "2026-12-30 09:06:01",
+              "type": "cart",
+              "detail": "Eczatrend Katılım: DERMİFİN KREM %1 30g tüp/kutu x5"
             }
           ],
           "health": {}
@@ -1831,7 +1831,7 @@
           "desk_name": "DESKTOP-1N3LQF0",
           "local_ip": "192.168.1.123",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-30 09:05:53",
+          "last_seen_at": "2026-12-30 09:07:24",
           "last_action": "Depo Sorgu: IMUNEKS SURUP  150 ML SISE",
           "today_date": "2026-12-30",
           "today_searches": 2,
