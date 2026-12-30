@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 16:54:59",
+  "updated_at": "2026-12-30 16:52:34",
   "count": 7,
   "items": [
     {
@@ -8,22 +8,22 @@
       "pharmacist_name": "GAMZE ASLAN",
       "phone": "05344064108",
       "city": "SAMSUN/ATAKUM",
-      "gln_no": "8680001134861",
-      "otomasyon": "TRIA",
+      "gln_no": "8680001000000",
+      "otomasyon": "HAVAN",
       "plan": "PRO_YILLIK",
       "expires_at": "2027-10-24",
       "status": "AKTIF",
-      "hwid": "E4F7-229A-BABD",
-      "last_pc_name": "ChagriBeg",
+      "hwid": "E6B1-5698-273E",
+      "last_pc_name": "DESKTOP-6KFO8IF",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-30 16:52:18",
-      "last_action": "[ChagriBeg] Depo Sorgu: VITOEL D3 20000 IU 14 CAP",
+      "last_seen_at": "2026-12-30 16:52:34",
+      "last_action": "[DESKTOP-6KFO8IF] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-30",
       "today_searches": 34,
-      "today_cart_adds": 44,
+      "today_cart_adds": 46,
       "today_smart_orders": 49,
       "total_searches": 1489,
-      "total_cart_adds": 2070,
+      "total_cart_adds": 2072,
       "total_smart_orders": 3266,
       "total_days_used": 42,
       "pc_count": 3,
@@ -34,7 +34,7 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-30 16:51:54",
+          "last_seen_at": "2026-12-30 16:52:34",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-30",
           "today_searches": 0,
@@ -223,27 +223,17 @@
           "desk_name": "ChagriBeg",
           "local_ip": "192.168.1.11",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-30 16:52:18",
-          "last_action": "Depo Sorgu: VITOEL D3 20000 IU 14 CAP",
+          "last_seen_at": "2026-12-30 16:52:27",
+          "last_action": "Sepete Ekle (ALLIANCE): VITOEL D3 20.000 IU 14 KAP x20",
           "today_date": "2026-12-30",
           "today_searches": 34,
-          "today_cart_adds": 20,
+          "today_cart_adds": 22,
           "today_smart_orders": 13,
           "total_searches": 186,
-          "total_cart_adds": 222,
+          "total_cart_adds": 224,
           "total_smart_orders": 642,
           "total_days_used": 36,
           "recent_actions": [
-            {
-              "t": "2026-12-30 16:44:47",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-30 16:44:50",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): CEFTINEX 600 MG 14 FILM TB x10"
-            },
             {
               "t": "2026-12-30 16:45:26",
               "type": "search",
@@ -308,6 +298,16 @@
               "t": "2026-12-30 16:52:18",
               "type": "search",
               "detail": "Depo Sorgu: VITOEL D3 20000 IU 14 CAP"
+            },
+            {
+              "t": "2026-12-30 16:52:26",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-30 16:52:27",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): VITOEL D3 20.000 IU 14 KAP x20"
             }
           ],
           "health": {
