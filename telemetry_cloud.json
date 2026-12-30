@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 13:36:58",
+  "updated_at": "2026-12-30 13:37:08",
   "count": 7,
   "items": [
     {
@@ -1147,18 +1147,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "D2E4-AA57-C021",
+      "last_pc_name": "DESKTOP-1N3LQF0",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-30 13:36:58",
-      "last_action": "[DESKTOP-5PFFU5S] Depo Sorgu: DIOVAN 160 MG 28 FTB.",
+      "last_seen_at": "2026-12-30 13:37:08",
+      "last_action": "[DESKTOP-1N3LQF0] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-30",
       "today_searches": 14,
       "today_cart_adds": 5,
-      "today_smart_orders": 20,
+      "today_smart_orders": 24,
       "total_searches": 2529,
       "total_cart_adds": 4274,
-      "total_smart_orders": 135219,
+      "total_smart_orders": 135223,
       "total_days_used": 49,
       "pc_count": 11,
       "devices": {
@@ -1453,37 +1453,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-30 13:36:58",
-          "last_action": "Depo Sorgu: DIOVAN 160 MG 28 FTB.",
+          "last_seen_at": "2026-12-30 13:37:05",
+          "last_action": "Canlı MF Taraması",
           "today_date": "2026-12-30",
           "today_searches": 2,
           "today_cart_adds": 0,
-          "today_smart_orders": 13,
+          "today_smart_orders": 17,
           "total_searches": 262,
           "total_cart_adds": 892,
-          "total_smart_orders": 561,
+          "total_smart_orders": 565,
           "total_days_used": 36,
           "recent_actions": [
-            {
-              "t": "2026-12-28 13:00:40",
-              "type": "search",
-              "detail": "Depo Sorgu: RANTUDIL RETARD 90 MG 10 CAP."
-            },
-            {
-              "t": "2026-12-30 09:20:27",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-30 09:20:28",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-30 09:20:30",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş Planlama"
-            },
             {
               "t": "2026-12-30 09:20:30",
               "type": "smart_order",
@@ -1538,6 +1518,26 @@
               "t": "2026-12-30 10:26:50",
               "type": "search",
               "detail": "Depo Sorgu: DIOVAN 160 MG 28 FTB."
+            },
+            {
+              "t": "2026-12-30 13:37:02",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-30 13:37:04",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş Planlama"
+            },
+            {
+              "t": "2026-12-30 13:37:05",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş (HAVAN • 99 Kalem)"
+            },
+            {
+              "t": "2026-12-30 13:37:05",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
             }
           ],
           "health": {}
@@ -1831,7 +1831,7 @@
           "desk_name": "DESKTOP-1N3LQF0",
           "local_ip": "192.168.1.123",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-30 13:36:40",
+          "last_seen_at": "2026-12-30 13:37:08",
           "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-30",
           "today_searches": 8,
