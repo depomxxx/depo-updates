@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 16:44:25",
+  "updated_at": "2026-12-30 16:44:35",
   "count": 7,
   "items": [
     {
@@ -13,16 +13,16 @@
       "plan": "PRO_YILLIK",
       "expires_at": "2027-10-24",
       "status": "AKTIF",
-      "hwid": "E6B1-5698-273E",
-      "last_pc_name": "DESKTOP-6KFO8IF",
+      "hwid": "E4F7-229A-BABD",
+      "last_pc_name": "ChagriBeg",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-30 16:43:54",
-      "last_action": "[DESKTOP-6KFO8IF] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-30 16:44:35",
+      "last_action": "[ChagriBeg] Depo Fiyat Sorgulama",
       "today_date": "2026-12-30",
-      "today_searches": 23,
+      "today_searches": 25,
       "today_cart_adds": 36,
       "today_smart_orders": 49,
-      "total_searches": 1478,
+      "total_searches": 1480,
       "total_cart_adds": 2062,
       "total_smart_orders": 3266,
       "total_days_used": 42,
@@ -223,27 +223,17 @@
           "desk_name": "ChagriBeg",
           "local_ip": "192.168.1.11",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-30 16:43:53",
+          "last_seen_at": "2026-12-30 16:44:35",
           "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2026-12-30",
-          "today_searches": 23,
+          "today_searches": 25,
           "today_cart_adds": 12,
           "today_smart_orders": 13,
-          "total_searches": 175,
+          "total_searches": 177,
           "total_cart_adds": 214,
           "total_smart_orders": 642,
           "total_days_used": 36,
           "recent_actions": [
-            {
-              "t": "2026-12-30 16:41:42",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-30 16:41:46",
-              "type": "search",
-              "detail": "Depo Sorgu: AUGMENTIN BID 625 MG 14 FTB."
-            },
             {
               "t": "2026-12-30 16:42:00",
               "type": "cart",
@@ -306,6 +296,16 @@
             },
             {
               "t": "2026-12-30 16:43:53",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-30 16:43:56",
+              "type": "search",
+              "detail": "Depo Sorgu: AUGMENTIN-BID 200/28 100ML SÜSPANSİYON"
+            },
+            {
+              "t": "2026-12-30 16:44:35",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
             }
