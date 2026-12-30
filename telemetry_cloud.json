@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 14:02:08",
+  "updated_at": "2026-12-30 14:02:11",
   "count": 7,
   "items": [
     {
@@ -1150,14 +1150,14 @@
       "hwid": "B446-9737-94C4",
       "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-30 14:01:52",
-      "last_action": "[DESKTOP-5PFFU5S] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-30 14:02:11",
+      "last_action": "[DESKTOP-5PFFU5S] Sepete Ekle (ALLIANCE): KARDORITM 2,5 MG 30 FILM KAP x10",
       "today_date": "2026-12-30",
       "today_searches": 14,
-      "today_cart_adds": 6,
+      "today_cart_adds": 12,
       "today_smart_orders": 27,
       "total_searches": 2529,
-      "total_cart_adds": 4275,
+      "total_cart_adds": 4281,
       "total_smart_orders": 135226,
       "total_days_used": 49,
       "pc_count": 11,
@@ -1453,42 +1453,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-30 14:01:52",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-30 14:02:11",
+          "last_action": "Sepete Ekle (ALLIANCE): KARDORITM 2,5 MG 30 FILM KAP x10",
           "today_date": "2026-12-30",
           "today_searches": 2,
-          "today_cart_adds": 1,
+          "today_cart_adds": 7,
           "today_smart_orders": 20,
           "total_searches": 262,
-          "total_cart_adds": 893,
+          "total_cart_adds": 899,
           "total_smart_orders": 568,
           "total_days_used": 36,
           "recent_actions": [
-            {
-              "t": "2026-12-30 09:20:48",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş (HAVAN • 823 Kalem)"
-            },
-            {
-              "t": "2026-12-30 09:20:49",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-30 09:21:51",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (35 Ürün)"
-            },
-            {
-              "t": "2026-12-30 09:21:52",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-30 09:22:52",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (35 Ürün)"
-            },
             {
               "t": "2026-12-30 10:26:32",
               "type": "search",
@@ -1538,6 +1513,31 @@
               "t": "2026-12-30 14:01:52",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-30 14:02:01",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): TRANKO-BUSKAS 10+10 20 TABLE x40"
+            },
+            {
+              "t": "2026-12-30 14:02:03",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-30 14:02:05",
+              "type": "cart",
+              "detail": "Sepete Ekle (SELCUK): GYNO FERRO SANOL 100MG/0,5 M x20"
+            },
+            {
+              "t": "2026-12-30 14:02:08",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-30 14:02:11",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): KARDORITM 2,5 MG 30 FILM KAP x10"
             }
           ],
           "health": {}
