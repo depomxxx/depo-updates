@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 16:16:40",
+  "updated_at": "2026-12-30 16:17:06",
   "count": 7,
   "items": [
     {
@@ -8,22 +8,22 @@
       "pharmacist_name": "GAMZE ASLAN",
       "phone": "05344064108",
       "city": "SAMSUN/ATAKUM",
-      "gln_no": "8680001000000",
-      "otomasyon": "HAVAN",
+      "gln_no": "8680001134861",
+      "otomasyon": "TRIA",
       "plan": "PRO_YILLIK",
       "expires_at": "2027-10-24",
       "status": "AKTIF",
-      "hwid": "E6B1-5698-273E",
-      "last_pc_name": "DESKTOP-6KFO8IF",
+      "hwid": "E4F7-229A-BABD",
+      "last_pc_name": "ChagriBeg",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-30 16:15:44",
-      "last_action": "[DESKTOP-6KFO8IF] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-30 16:17:06",
+      "last_action": "[ChagriBeg] Canlı MF Sorgulama (3 Ürün)",
       "today_date": "2026-12-30",
       "today_searches": 2,
-      "today_cart_adds": 21,
+      "today_cart_adds": 24,
       "today_smart_orders": 42,
       "total_searches": 1457,
-      "total_cart_adds": 2047,
+      "total_cart_adds": 2050,
       "total_smart_orders": 3259,
       "total_days_used": 42,
       "pc_count": 3,
@@ -34,27 +34,17 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-30 16:15:44",
+          "last_seen_at": "2026-12-30 16:17:03",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-30",
           "today_searches": 0,
-          "today_cart_adds": 21,
+          "today_cart_adds": 24,
           "today_smart_orders": 36,
           "total_searches": 48,
-          "total_cart_adds": 238,
+          "total_cart_adds": 241,
           "total_smart_orders": 449,
           "total_days_used": 25,
           "recent_actions": [
-            {
-              "t": "2026-12-30 16:06:45",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (HAVAN • 70 Kalem)"
-            },
-            {
-              "t": "2026-12-30 16:06:45",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-30 16:07:22",
               "type": "mf_resolve",
@@ -117,6 +107,16 @@
             },
             {
               "t": "2026-12-30 16:15:44",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-30 16:15:50",
+              "type": "cart",
+              "detail": "Toplu Sepet (ALLIANCE): 2 Kalem"
+            },
+            {
+              "t": "2026-12-30 16:15:52",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
@@ -223,7 +223,7 @@
           "desk_name": "ChagriBeg",
           "local_ip": "192.168.1.11",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-30 16:15:35",
+          "last_seen_at": "2026-12-30 16:17:06",
           "last_action": "Canlı MF Sorgulama (3 Ürün)",
           "today_date": "2026-12-30",
           "today_searches": 2,
