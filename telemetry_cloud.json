@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 12:42:59",
+  "updated_at": "2026-12-30 12:43:00",
   "count": 7,
   "items": [
     {
@@ -1150,15 +1150,15 @@
       "hwid": "D719-CEB2-1542",
       "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-30 12:42:42",
-      "last_action": "[DESKTOP-M530BBB] Depo Fiyat Sorgulama",
+      "last_seen_at": "2026-12-30 12:43:00",
+      "last_action": "[DESKTOP-M530BBB] Depo Sorgu: TANSIFA PLUS 32/10/12,5 MG 28",
       "today_date": "2026-12-30",
-      "today_searches": 13,
+      "today_searches": 14,
       "today_cart_adds": 5,
-      "today_smart_orders": 19,
-      "total_searches": 2528,
+      "today_smart_orders": 20,
+      "total_searches": 2529,
       "total_cart_adds": 4274,
-      "total_smart_orders": 135218,
+      "total_smart_orders": 135219,
       "total_days_used": 49,
       "pc_count": 11,
       "devices": {
@@ -1736,22 +1736,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.113",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-30 12:42:42",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-30 12:43:00",
+          "last_action": "Depo Sorgu: TANSIFA PLUS 32/10/12,5 MG 28",
           "today_date": "2026-12-30",
-          "today_searches": 3,
+          "today_searches": 4,
           "today_cart_adds": 2,
           "today_smart_orders": 3,
-          "total_searches": 385,
+          "total_searches": 386,
           "total_cart_adds": 390,
           "total_smart_orders": 396,
           "total_days_used": 49,
           "recent_actions": [
-            {
-              "t": "2026-12-29 10:34:54",
-              "type": "search",
-              "detail": "Depo Sorgu: VAZKOR 5 MG 30 TB."
-            },
             {
               "t": "2026-12-29 11:25:31",
               "type": "search",
@@ -1821,6 +1816,11 @@
               "t": "2026-12-30 12:42:42",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-30 12:43:00",
+              "type": "search",
+              "detail": "Depo Sorgu: TANSIFA PLUS 32/10/12,5 MG 28"
             }
           ],
           "health": {}
@@ -1831,22 +1831,17 @@
           "desk_name": "DESKTOP-1N3LQF0",
           "local_ip": "192.168.1.123",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-30 12:42:36",
-          "last_action": "Depo Sorgu: MATOFIN XR 500 MG 100 TB.",
+          "last_seen_at": "2026-12-30 12:42:54",
+          "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-30",
           "today_searches": 8,
           "today_cart_adds": 3,
-          "today_smart_orders": 3,
+          "today_smart_orders": 4,
           "total_searches": 129,
           "total_cart_adds": 143,
-          "total_smart_orders": 269,
+          "total_smart_orders": 270,
           "total_days_used": 24,
           "recent_actions": [
-            {
-              "t": "2026-12-29 10:23:57",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-29 10:24:28",
               "type": "mf_resolve",
@@ -1916,6 +1911,11 @@
               "t": "2026-12-30 11:23:08",
               "type": "search",
               "detail": "Depo Sorgu: MATOFIN XR 500 MG 100 TB."
+            },
+            {
+              "t": "2026-12-30 12:42:53",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ],
           "health": {}
