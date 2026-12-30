@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 16:36:50",
+  "updated_at": "2026-12-30 16:37:07",
   "count": 7,
   "items": [
     {
@@ -16,15 +16,15 @@
       "hwid": "E4F7-229A-BABD",
       "last_pc_name": "ChagriBeg",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-30 16:36:43",
-      "last_action": "[ChagriBeg] Depo Sorgu: KLAVUNAT BID 1 GR 14 FTB.",
+      "last_seen_at": "2026-12-30 16:37:07",
+      "last_action": "[ChagriBeg] Canlı MF Sorgulama (30 Ürün)",
       "today_date": "2026-12-30",
       "today_searches": 4,
       "today_cart_adds": 24,
-      "today_smart_orders": 42,
+      "today_smart_orders": 45,
       "total_searches": 1459,
       "total_cart_adds": 2050,
-      "total_smart_orders": 3259,
+      "total_smart_orders": 3262,
       "total_days_used": 42,
       "pc_count": 3,
       "devices": {
@@ -34,7 +34,7 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-30 16:35:54",
+          "last_seen_at": "2026-12-30 16:36:54",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-30",
           "today_searches": 0,
@@ -223,32 +223,17 @@
           "desk_name": "ChagriBeg",
           "local_ip": "192.168.1.11",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-30 16:36:43",
-          "last_action": "Depo Sorgu: KLAVUNAT BID 1 GR 14 FTB.",
+          "last_seen_at": "2026-12-30 16:37:07",
+          "last_action": "Canlı MF Sorgulama (30 Ürün)",
           "today_date": "2026-12-30",
           "today_searches": 4,
           "today_cart_adds": 0,
-          "today_smart_orders": 6,
+          "today_smart_orders": 9,
           "total_searches": 156,
           "total_cart_adds": 202,
-          "total_smart_orders": 635,
+          "total_smart_orders": 638,
           "total_days_used": 36,
           "recent_actions": [
-            {
-              "t": "2026-12-29 15:46:56",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-29 15:46:57",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-29 15:46:57",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (1 Ürün)"
-            },
             {
               "t": "2026-12-29 15:47:00",
               "type": "cart",
@@ -308,6 +293,21 @@
               "t": "2026-12-30 16:34:10",
               "type": "search",
               "detail": "Depo Sorgu: KLAVUNAT BID 1 GR 14 FTB."
+            },
+            {
+              "t": "2026-12-30 16:36:46",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-30 16:36:47",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-30 16:37:07",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (30 Ürün)"
             }
           ],
           "health": {
