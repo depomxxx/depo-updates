@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 14:12:23",
+  "updated_at": "2026-12-30 14:12:35",
   "count": 7,
   "items": [
     {
@@ -597,14 +597,14 @@
       "hwid": "F602-A07E-E462",
       "last_pc_name": "elçin",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-30 14:11:32",
-      "last_action": "[elçin] Depo Fiyat Sorgulama",
+      "last_seen_at": "2026-12-30 14:12:35",
+      "last_action": "[elçin] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-30",
-      "today_searches": 7,
-      "today_cart_adds": 0,
+      "today_searches": 8,
+      "today_cart_adds": 1,
       "today_smart_orders": 1,
-      "total_searches": 552,
-      "total_cart_adds": 929,
+      "total_searches": 553,
+      "total_cart_adds": 930,
       "total_days_used": 19,
       "total_smart_orders": 4312,
       "pc_count": 6,
@@ -633,27 +633,17 @@
           "desk_name": "elçin",
           "local_ip": "192.168.1.50",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-30 14:11:32",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-30 14:12:35",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-30",
-          "today_searches": 7,
-          "today_cart_adds": 0,
+          "today_searches": 8,
+          "today_cart_adds": 1,
           "today_smart_orders": 1,
-          "total_searches": 194,
-          "total_cart_adds": 94,
+          "total_searches": 195,
+          "total_cart_adds": 95,
           "total_smart_orders": 2065,
           "total_days_used": 19,
           "recent_actions": [
-            {
-              "t": "2026-12-29 14:49:34",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (30 Ürün)"
-            },
-            {
-              "t": "2026-12-29 14:49:34",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-29 14:49:50",
               "type": "mf_resolve",
@@ -718,6 +708,16 @@
               "t": "2026-12-30 14:11:32",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-30 14:11:36",
+              "type": "search",
+              "detail": "Depo Sorgu: ARYPEZ 10 MG 28 TB"
+            },
+            {
+              "t": "2026-12-30 14:12:35",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
