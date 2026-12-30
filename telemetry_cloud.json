@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 13:37:58",
+  "updated_at": "2026-12-30 13:38:01",
   "count": 7,
   "items": [
     {
@@ -1147,18 +1147,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "D719-CEB2-1542",
+      "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-30 13:37:58",
-      "last_action": "[DESKTOP-5PFFU5S] Canlı MF Sorgulama (35 Ürün)",
+      "last_seen_at": "2026-12-30 13:38:01",
+      "last_action": "[DESKTOP-M530BBB] Depo Sorgu: TANSIFA PLUS 32/10/12,5 MG 28",
       "today_date": "2026-12-30",
       "today_searches": 14,
       "today_cart_adds": 5,
-      "today_smart_orders": 25,
+      "today_smart_orders": 26,
       "total_searches": 2529,
       "total_cart_adds": 4274,
-      "total_smart_orders": 135224,
+      "total_smart_orders": 135225,
       "total_days_used": 49,
       "pc_count": 11,
       "devices": {
@@ -1454,21 +1454,16 @@
           "local_ip": "192.168.1.114",
           "app_version": "1.9.42",
           "last_seen_at": "2026-12-30 13:37:58",
-          "last_action": "Canlı MF Sorgulama (35 Ürün)",
+          "last_action": "Canlı MF Taraması",
           "today_date": "2026-12-30",
           "today_searches": 2,
           "today_cart_adds": 0,
-          "today_smart_orders": 18,
+          "today_smart_orders": 19,
           "total_searches": 262,
           "total_cart_adds": 892,
-          "total_smart_orders": 566,
+          "total_smart_orders": 567,
           "total_days_used": 36,
           "recent_actions": [
-            {
-              "t": "2026-12-30 09:20:31",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-30 09:20:36",
               "type": "mf_resolve",
@@ -1538,6 +1533,11 @@
               "t": "2026-12-30 13:37:58",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (35 Ürün)"
+            },
+            {
+              "t": "2026-12-30 13:37:58",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
             }
           ],
           "health": {}
@@ -1736,7 +1736,7 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.113",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-30 13:37:12",
+          "last_seen_at": "2026-12-30 13:38:01",
           "last_action": "Depo Sorgu: TANSIFA PLUS 32/10/12,5 MG 28",
           "today_date": "2026-12-30",
           "today_searches": 4,
