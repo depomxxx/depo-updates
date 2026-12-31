@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 14:28:02",
+  "updated_at": "2026-12-31 14:25:49",
   "count": 7,
   "items": [
     {
@@ -8,23 +8,23 @@
       "pharmacist_name": "GAMZE ASLAN",
       "phone": "05344064108",
       "city": "SAMSUN/ATAKUM",
-      "gln_no": "8680001000000",
-      "otomasyon": "HAVAN",
+      "gln_no": "8680001134861",
+      "otomasyon": "TRIA",
       "plan": "PRO_YILLIK",
       "expires_at": "2027-10-24",
       "status": "AKTIF",
-      "hwid": "E6B1-5698-273E",
-      "last_pc_name": "DESKTOP-6KFO8IF",
+      "hwid": "E4F7-229A-BABD",
+      "last_pc_name": "ChagriBeg",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-31 14:25:20",
-      "last_action": "[DESKTOP-6KFO8IF] Canlı MF Sorgulama (30 Ürün)",
+      "last_seen_at": "2026-12-31 14:25:49",
+      "last_action": "[ChagriBeg] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-31",
       "today_searches": 0,
-      "today_cart_adds": 19,
-      "today_smart_orders": 14,
+      "today_cart_adds": 23,
+      "today_smart_orders": 16,
       "total_searches": 1493,
-      "total_cart_adds": 2096,
-      "total_smart_orders": 3280,
+      "total_cart_adds": 2100,
+      "total_smart_orders": 3282,
       "total_days_used": 42,
       "pc_count": 3,
       "devices": {
@@ -34,42 +34,17 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-31 14:25:20",
-          "last_action": "Canlı MF Sorgulama (30 Ürün)",
+          "last_seen_at": "2026-12-31 14:25:38",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-31",
           "today_searches": 0,
-          "today_cart_adds": 5,
-          "today_smart_orders": 9,
+          "today_cart_adds": 9,
+          "today_smart_orders": 11,
           "total_searches": 48,
-          "total_cart_adds": 246,
-          "total_smart_orders": 458,
+          "total_cart_adds": 250,
+          "total_smart_orders": 460,
           "total_days_used": 26,
           "recent_actions": [
-            {
-              "t": "2026-12-30 16:15:44",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-30 16:15:50",
-              "type": "cart",
-              "detail": "Toplu Sepet (ALLIANCE): 2 Kalem"
-            },
-            {
-              "t": "2026-12-30 16:15:52",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-31 12:38:08",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-31 12:38:10",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-31 12:38:35",
               "type": "mf_resolve",
@@ -119,6 +94,31 @@
               "t": "2026-12-31 14:25:20",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (30 Ürün)"
+            },
+            {
+              "t": "2026-12-31 14:25:21",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-31 14:25:23",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-31 14:25:24",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (4 Ürün)"
+            },
+            {
+              "t": "2026-12-31 14:25:25",
+              "type": "cart",
+              "detail": "Toplu Sepet (ALLIANCE): 1 Kalem"
+            },
+            {
+              "t": "2026-12-31 14:25:31",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
@@ -223,7 +223,7 @@
           "desk_name": "ChagriBeg",
           "local_ip": "192.168.1.11",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-31 14:24:30",
+          "last_seen_at": "2026-12-31 14:25:49",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-31",
           "today_searches": 0,
