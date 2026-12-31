@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 11:16:47",
+  "updated_at": "2026-12-31 11:17:08",
   "count": 7,
   "items": [
     {
@@ -1150,15 +1150,15 @@
       "hwid": "D2E4-AA57-C021",
       "last_pc_name": "DESKTOP-1N3LQF0",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-31 11:16:47",
-      "last_action": "[DESKTOP-M530BBB] Depo Sorgu: TANTUM VERDE DUO FORTE SPR.",
+      "last_seen_at": "2026-12-31 11:17:08",
+      "last_action": "[DESKTOP-1N3LQF0] Toplu Sipariş Planlama",
       "today_date": "2026-12-31",
       "today_searches": 4,
       "today_cart_adds": 3,
-      "today_smart_orders": 4,
+      "today_smart_orders": 7,
       "total_searches": 2539,
       "total_cart_adds": 4309,
-      "total_smart_orders": 135230,
+      "total_smart_orders": 135233,
       "total_days_used": 50,
       "pc_count": 11,
       "devices": {
@@ -1831,32 +1831,17 @@
           "desk_name": "DESKTOP-1N3LQF0",
           "local_ip": "192.168.1.123",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-31 11:16:47",
-          "last_action": "Program Açık (Canlı)",
+          "last_seen_at": "2026-12-31 11:17:08",
+          "last_action": "Toplu Sipariş Planlama",
           "today_date": "2026-12-31",
           "today_searches": 0,
           "today_cart_adds": 0,
-          "today_smart_orders": 0,
+          "today_smart_orders": 3,
           "total_searches": 129,
           "total_cart_adds": 143,
-          "total_smart_orders": 270,
+          "total_smart_orders": 273,
           "total_days_used": 25,
           "recent_actions": [
-            {
-              "t": "2026-12-29 10:24:28",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (19 Ürün)"
-            },
-            {
-              "t": "2026-12-30 08:53:21",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-30 08:53:24",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-30 08:53:33",
               "type": "mf_resolve",
@@ -1916,6 +1901,21 @@
               "t": "2026-12-30 12:42:53",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-31 11:16:55",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-31 11:16:57",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-31 11:17:08",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş Planlama"
             }
           ],
           "health": {}
