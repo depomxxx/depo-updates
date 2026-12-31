@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 10:31:11",
+  "updated_at": "2026-12-31 10:31:35",
   "count": 7,
   "items": [
     {
@@ -1150,13 +1150,13 @@
       "hwid": "D719-CEB2-1542",
       "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-31 10:31:11",
-      "last_action": "[DESKTOP-M530BBB] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-31 10:31:35",
+      "last_action": "[DESKTOP-M530BBB] Depo Sorgu: EKSOFED 30 MG 150 ML SRP.*",
       "today_date": "2026-12-31",
-      "today_searches": 0,
+      "today_searches": 2,
       "today_cart_adds": 1,
       "today_smart_orders": 4,
-      "total_searches": 2535,
+      "total_searches": 2537,
       "total_cart_adds": 4307,
       "total_smart_orders": 135230,
       "total_days_used": 50,
@@ -1736,27 +1736,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.113",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-31 10:31:11",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-31 10:31:35",
+          "last_action": "Depo Sorgu: EKSOFED 30 MG 150 ML SRP.*",
           "today_date": "2026-12-31",
-          "today_searches": 0,
+          "today_searches": 2,
           "today_cart_adds": 1,
           "today_smart_orders": 4,
-          "total_searches": 386,
+          "total_searches": 388,
           "total_cart_adds": 391,
           "total_smart_orders": 400,
           "total_days_used": 50,
           "recent_actions": [
-            {
-              "t": "2026-12-29 11:54:21",
-              "type": "search",
-              "detail": "Depo Sorgu: SIMAFLEKS %3 HIPERTONIK SODYUM KLORUR "
-            },
-            {
-              "t": "2026-12-30 09:00:20",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-12-30 09:00:21",
               "type": "mf_resolve",
@@ -1821,6 +1811,16 @@
               "t": "2026-12-31 10:31:11",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-31 10:31:17",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-31 10:31:35",
+              "type": "search",
+              "detail": "Depo Sorgu: EKSOFED 30 MG 150 ML SRP.*"
             }
           ],
           "health": {}
