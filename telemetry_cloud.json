@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 11:25:19",
+  "updated_at": "2026-12-31 11:26:06",
   "count": 7,
   "items": [
     {
@@ -1150,14 +1150,14 @@
       "hwid": "D2E4-AA57-C021",
       "last_pc_name": "DESKTOP-1N3LQF0",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-31 11:25:11",
+      "last_seen_at": "2026-12-31 11:26:06",
       "last_action": "[DESKTOP-1N3LQF0] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-31",
       "today_searches": 4,
-      "today_cart_adds": 23,
+      "today_cart_adds": 27,
       "today_smart_orders": 11,
       "total_searches": 2539,
-      "total_cart_adds": 4329,
+      "total_cart_adds": 4333,
       "total_smart_orders": 135237,
       "total_days_used": 50,
       "pc_count": 11,
@@ -1736,7 +1736,7 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.113",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-31 11:24:53",
+          "last_seen_at": "2026-12-31 11:25:20",
           "last_action": "Depo Sorgu: TANTUM VERDE DUO FORTE SPR.",
           "today_date": "2026-12-31",
           "today_searches": 4,
@@ -1831,37 +1831,17 @@
           "desk_name": "DESKTOP-1N3LQF0",
           "local_ip": "192.168.1.123",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-31 11:25:11",
+          "last_seen_at": "2026-12-31 11:26:06",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-31",
           "today_searches": 0,
-          "today_cart_adds": 20,
+          "today_cart_adds": 24,
           "today_smart_orders": 7,
           "total_searches": 129,
-          "total_cart_adds": 163,
+          "total_cart_adds": 167,
           "total_smart_orders": 277,
           "total_days_used": 25,
           "recent_actions": [
-            {
-              "t": "2026-12-31 11:17:46",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (21 Ürün)"
-            },
-            {
-              "t": "2026-12-31 11:22:57",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-31 11:23:00",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-31 11:23:30",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): REFLOR 250 MG 10 KAPSUL x5"
-            },
             {
               "t": "2026-12-31 11:23:40",
               "type": "cart",
@@ -1914,6 +1894,26 @@
             },
             {
               "t": "2026-12-31 11:25:11",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-31 11:25:12",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): IBURAMIN ZERO 24 FTB x20"
+            },
+            {
+              "t": "2026-12-31 11:25:20",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-31 11:25:21",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): GRIBEX COLD & FLU 200 MG/30  x2"
+            },
+            {
+              "t": "2026-12-31 11:26:06",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
