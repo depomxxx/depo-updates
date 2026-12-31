@@ -1150,15 +1150,15 @@
       "hwid": "D2E4-AA57-C021",
       "last_pc_name": "DESKTOP-1N3LQF0",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-31 11:17:18",
-      "last_action": "[DESKTOP-1N3LQF0] Canlı MF Taraması",
+      "last_seen_at": "2026-12-31 11:17:44",
+      "last_action": "[DESKTOP-1N3LQF0] Canlı MF Sorgulama (23 Ürün)",
       "today_date": "2026-12-31",
       "today_searches": 4,
       "today_cart_adds": 3,
-      "today_smart_orders": 9,
+      "today_smart_orders": 10,
       "total_searches": 2539,
       "total_cart_adds": 4309,
-      "total_smart_orders": 135235,
+      "total_smart_orders": 135236,
       "total_days_used": 50,
       "pc_count": 11,
       "devices": {
@@ -1736,7 +1736,7 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.113",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-31 11:17:18",
+          "last_seen_at": "2026-12-31 11:17:20",
           "last_action": "Depo Sorgu: TANTUM VERDE DUO FORTE SPR.",
           "today_date": "2026-12-31",
           "today_searches": 4,
@@ -1831,22 +1831,17 @@
           "desk_name": "DESKTOP-1N3LQF0",
           "local_ip": "192.168.1.123",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-31 11:17:18",
-          "last_action": "Canlı MF Taraması",
+          "last_seen_at": "2026-12-31 11:17:44",
+          "last_action": "Canlı MF Sorgulama (23 Ürün)",
           "today_date": "2026-12-31",
           "today_searches": 0,
           "today_cart_adds": 0,
-          "today_smart_orders": 5,
+          "today_smart_orders": 6,
           "total_searches": 129,
           "total_cart_adds": 143,
-          "total_smart_orders": 275,
+          "total_smart_orders": 276,
           "total_days_used": 25,
           "recent_actions": [
-            {
-              "t": "2026-12-30 08:58:12",
-              "type": "search",
-              "detail": "Depo Sorgu: IMUNEKS SURUP  150 ML SISE"
-            },
             {
               "t": "2026-12-30 10:17:51",
               "type": "search",
@@ -1916,6 +1911,11 @@
               "t": "2026-12-31 11:17:09",
               "type": "mf_resolve",
               "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-31 11:17:44",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (23 Ürün)"
             }
           ],
           "health": {}
