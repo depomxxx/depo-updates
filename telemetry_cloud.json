@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 09:02:54",
+  "updated_at": "2026-12-31 09:03:41",
   "count": 7,
   "items": [
     {
@@ -1150,15 +1150,15 @@
       "hwid": "D719-CEB2-1542",
       "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-31 09:01:57",
-      "last_action": "Program Açık (Canlı)",
+      "last_seen_at": "2026-12-31 09:03:41",
+      "last_action": "[DESKTOP-M530BBB] Canlı MF Sorgulama (1 Ürün)",
       "today_date": "2026-12-31",
       "today_searches": 0,
       "today_cart_adds": 0,
-      "today_smart_orders": 0,
+      "today_smart_orders": 3,
       "total_searches": 2535,
       "total_cart_adds": 4306,
-      "total_smart_orders": 135226,
+      "total_smart_orders": 135229,
       "total_days_used": 50,
       "pc_count": 11,
       "devices": {
@@ -1736,32 +1736,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.113",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-31 09:01:57",
-          "last_action": "Program Açık (Canlı)",
+          "last_seen_at": "2026-12-31 09:03:41",
+          "last_action": "Canlı MF Sorgulama (1 Ürün)",
           "today_date": "2026-12-31",
           "today_searches": 0,
           "today_cart_adds": 0,
-          "today_smart_orders": 0,
+          "today_smart_orders": 3,
           "total_searches": 386,
           "total_cart_adds": 390,
-          "total_smart_orders": 396,
+          "total_smart_orders": 399,
           "total_days_used": 50,
           "recent_actions": [
-            {
-              "t": "2026-12-29 11:25:31",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-29 11:25:49",
-              "type": "search",
-              "detail": "Depo Sorgu: ANTI-SKAB LOSYON %5 120 ML"
-            },
-            {
-              "t": "2026-12-29 11:52:40",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-29 11:52:58",
               "type": "search",
@@ -1821,6 +1806,21 @@
               "t": "2026-12-30 12:43:00",
               "type": "search",
               "detail": "Depo Sorgu: TANSIFA PLUS 32/10/12,5 MG 28"
+            },
+            {
+              "t": "2026-12-31 09:02:01",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-31 09:02:04",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-31 09:02:12",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (1 Ürün)"
             }
           ],
           "health": {}
