@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 11:17:08",
+  "updated_at": "2026-12-31 11:17:18",
   "count": 7,
   "items": [
     {
@@ -1150,15 +1150,15 @@
       "hwid": "D2E4-AA57-C021",
       "last_pc_name": "DESKTOP-1N3LQF0",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-31 11:17:08",
-      "last_action": "[DESKTOP-1N3LQF0] Toplu Sipariş Planlama",
+      "last_seen_at": "2026-12-31 11:17:18",
+      "last_action": "[DESKTOP-1N3LQF0] Canlı MF Taraması",
       "today_date": "2026-12-31",
       "today_searches": 4,
       "today_cart_adds": 3,
-      "today_smart_orders": 7,
+      "today_smart_orders": 9,
       "total_searches": 2539,
       "total_cart_adds": 4309,
-      "total_smart_orders": 135233,
+      "total_smart_orders": 135235,
       "total_days_used": 50,
       "pc_count": 11,
       "devices": {
@@ -1736,7 +1736,7 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.113",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-31 11:16:20",
+          "last_seen_at": "2026-12-31 11:17:18",
           "last_action": "Depo Sorgu: TANTUM VERDE DUO FORTE SPR.",
           "today_date": "2026-12-31",
           "today_searches": 4,
@@ -1831,27 +1831,17 @@
           "desk_name": "DESKTOP-1N3LQF0",
           "local_ip": "192.168.1.123",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-31 11:17:08",
-          "last_action": "Toplu Sipariş Planlama",
+          "last_seen_at": "2026-12-31 11:17:18",
+          "last_action": "Canlı MF Taraması",
           "today_date": "2026-12-31",
           "today_searches": 0,
           "today_cart_adds": 0,
-          "today_smart_orders": 3,
+          "today_smart_orders": 5,
           "total_searches": 129,
           "total_cart_adds": 143,
-          "total_smart_orders": 273,
+          "total_smart_orders": 275,
           "total_days_used": 25,
           "recent_actions": [
-            {
-              "t": "2026-12-30 08:53:33",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (1 Ürün)"
-            },
-            {
-              "t": "2026-12-30 08:57:54",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-30 08:58:12",
               "type": "search",
@@ -1916,6 +1906,16 @@
               "t": "2026-12-31 11:17:08",
               "type": "smart_order",
               "detail": "Toplu Sipariş Planlama"
+            },
+            {
+              "t": "2026-12-31 11:17:08",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş (HAVAN • 42 Kalem)"
+            },
+            {
+              "t": "2026-12-31 11:17:09",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
             }
           ],
           "health": {}
