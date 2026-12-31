@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 11:28:21",
+  "updated_at": "2026-12-31 11:28:40",
   "count": 7,
   "items": [
     {
@@ -1150,15 +1150,15 @@
       "hwid": "D2E4-AA57-C021",
       "last_pc_name": "DESKTOP-1N3LQF0",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-31 11:28:20",
-      "last_action": "[DESKTOP-1N3LQF0] Canlı MF Sorgulama (35 Ürün)",
+      "last_seen_at": "2026-12-31 11:28:40",
+      "last_action": "[DESKTOP-1N3LQF0] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-31",
       "today_searches": 4,
-      "today_cart_adds": 33,
-      "today_smart_orders": 21,
+      "today_cart_adds": 36,
+      "today_smart_orders": 22,
       "total_searches": 2539,
-      "total_cart_adds": 4339,
-      "total_smart_orders": 135247,
+      "total_cart_adds": 4342,
+      "total_smart_orders": 135248,
       "total_days_used": 50,
       "pc_count": 11,
       "devices": {
@@ -1831,37 +1831,17 @@
           "desk_name": "DESKTOP-1N3LQF0",
           "local_ip": "192.168.1.123",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-31 11:28:20",
-          "last_action": "Canlı MF Sorgulama (35 Ürün)",
+          "last_seen_at": "2026-12-31 11:28:40",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-31",
           "today_searches": 0,
-          "today_cart_adds": 30,
-          "today_smart_orders": 17,
+          "today_cart_adds": 33,
+          "today_smart_orders": 18,
           "total_searches": 129,
-          "total_cart_adds": 173,
-          "total_smart_orders": 287,
+          "total_cart_adds": 176,
+          "total_smart_orders": 288,
           "total_days_used": 25,
           "recent_actions": [
-            {
-              "t": "2026-12-31 11:26:06",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-31 11:26:40",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş Planlama"
-            },
-            {
-              "t": "2026-12-31 11:26:40",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş (HAVAN • 43 Kalem)"
-            },
-            {
-              "t": "2026-12-31 11:26:40",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-31 11:26:42",
               "type": "mf_resolve",
@@ -1916,6 +1896,26 @@
               "t": "2026-12-31 11:28:20",
               "type": "mf_resolve",
               "detail": "Canlı MF Sorgulama (35 Ürün)"
+            },
+            {
+              "t": "2026-12-31 11:28:21",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-31 11:28:31",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-31 11:28:33",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): ENFLUVIR 75 MG 10 KAP x30"
+            },
+            {
+              "t": "2026-12-31 11:28:40",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
