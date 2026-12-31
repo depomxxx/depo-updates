@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 17:36:55",
+  "updated_at": "2026-12-31 17:37:00",
   "count": 7,
   "items": [
     {
@@ -1150,13 +1150,13 @@
       "hwid": "B446-9737-94C4",
       "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-31 17:36:42",
-      "last_action": "[DESKTOP-5PFFU5S] Depo Fiyat Sorgulama",
+      "last_seen_at": "2026-12-31 17:37:00",
+      "last_action": "[DESKTOP-5PFFU5S] Depo Sorgu: TIOFIX DISC 18 MCG 60 DOZ",
       "today_date": "2026-12-31",
-      "today_searches": 17,
+      "today_searches": 18,
       "today_cart_adds": 93,
       "today_smart_orders": 62,
-      "total_searches": 2556,
+      "total_searches": 2557,
       "total_cart_adds": 4459,
       "total_smart_orders": 135408,
       "total_days_used": 50,
@@ -1453,22 +1453,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-31 17:36:42",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-31 17:37:00",
+          "last_action": "Depo Sorgu: TIOFIX DISC 18 MCG 60 DOZ",
           "today_date": "2026-12-31",
-          "today_searches": 7,
+          "today_searches": 8,
           "today_cart_adds": 8,
           "today_smart_orders": 7,
-          "total_searches": 275,
+          "total_searches": 276,
           "total_cart_adds": 932,
           "total_smart_orders": 575,
           "total_days_used": 37,
           "recent_actions": [
-            {
-              "t": "2026-12-31 11:58:14",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (29 Ürün)"
-            },
             {
               "t": "2026-12-31 11:58:17",
               "type": "cart",
@@ -1538,6 +1533,11 @@
               "t": "2026-12-31 17:36:42",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-31 17:37:00",
+              "type": "search",
+              "detail": "Depo Sorgu: TIOFIX DISC 18 MCG 60 DOZ"
             }
           ],
           "health": {}
