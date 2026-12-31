@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 17:32:01",
+  "updated_at": "2026-12-31 17:34:40",
   "count": 7,
   "items": [
     {
@@ -2473,12 +2473,12 @@
       "hwid": "4F8E-903D-4844",
       "last_pc_name": "DESKTOP-T4EAUS3",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-31 17:34:17",
-      "last_action": "[DESKTOP-T4EAUS3] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-31 17:34:40",
+      "last_action": "[DESKTOP-T4EAUS3] Canlı MF Sorgulama (30 Ürün)",
       "today_date": "2026-12-31",
       "today_searches": 12,
-      "today_cart_adds": 42,
-      "today_smart_orders": 20,
+      "today_cart_adds": 44,
+      "today_smart_orders": 22,
       "total_searches": 307,
       "total_cart_adds": 998,
       "total_days_used": 23,
@@ -2565,37 +2565,17 @@
           "desk_name": "DESKTOP-T4EAUS3",
           "local_ip": "192.168.1.44",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-31 17:34:17",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-31 17:34:40",
+          "last_action": "Canlı MF Sorgulama (30 Ürün)",
           "today_date": "2026-12-31",
           "today_searches": 12,
-          "today_cart_adds": 42,
-          "today_smart_orders": 20,
+          "today_cart_adds": 44,
+          "today_smart_orders": 22,
           "total_searches": 203,
           "total_cart_adds": 684,
           "total_smart_orders": 612,
           "total_days_used": 23,
           "recent_actions": [
-            {
-              "t": "2026-12-31 17:13:50",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-31 17:14:07",
-              "type": "cart",
-              "detail": "Toplu Sepet (ISKOOP): 2 Kalem"
-            },
-            {
-              "t": "2026-12-31 17:14:13",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-31 17:15:13",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-31 17:15:22",
               "type": "cart",
@@ -2650,6 +2630,26 @@
               "t": "2026-12-31 17:34:17",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-31 17:34:17",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-31 17:34:28",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-31 17:34:30",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): VICKS VAPORUB BUHARLAŞAN MER x3"
+            },
+            {
+              "t": "2026-12-31 17:34:40",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (30 Ürün)"
             }
           ],
           "health": {}
