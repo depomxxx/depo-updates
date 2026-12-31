@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 09:34:43",
+  "updated_at": "2026-12-31 09:35:02",
   "count": 7,
   "items": [
     {
@@ -597,13 +597,13 @@
       "hwid": "F602-A07E-E462",
       "last_pc_name": "elçin",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-31 09:34:43",
-      "last_action": "[elçin] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2026-12-31 09:35:02",
+      "last_action": "[elçin] Depo Sorgu: FOTEROL B 100/6 MCG AERO 120 D",
       "today_date": "2026-12-31",
-      "today_searches": 0,
+      "today_searches": 2,
       "today_cart_adds": 0,
       "today_smart_orders": 1,
-      "total_searches": 557,
+      "total_searches": 559,
       "total_cart_adds": 933,
       "total_days_used": 20,
       "total_smart_orders": 4321,
@@ -633,27 +633,17 @@
           "desk_name": "elçin",
           "local_ip": "192.168.1.35",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-31 09:34:43",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2026-12-31 09:35:02",
+          "last_action": "Depo Sorgu: FOTEROL B 100/6 MCG AERO 120 D",
           "today_date": "2026-12-31",
-          "today_searches": 0,
+          "today_searches": 2,
           "today_cart_adds": 0,
           "today_smart_orders": 1,
-          "total_searches": 199,
+          "total_searches": 201,
           "total_cart_adds": 98,
           "total_smart_orders": 2074,
           "total_days_used": 20,
           "recent_actions": [
-            {
-              "t": "2026-12-30 14:12:35",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-30 14:26:51",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-30 14:26:56",
               "type": "search",
@@ -718,6 +708,16 @@
               "t": "2026-12-31 08:42:45",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-31 09:34:56",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-31 09:35:02",
+              "type": "search",
+              "detail": "Depo Sorgu: FOTEROL B 100/6 MCG AERO 120 D"
             }
           ],
           "health": {}
