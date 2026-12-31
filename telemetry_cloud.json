@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 10:39:52",
+  "updated_at": "2026-12-31 10:43:07",
   "count": 7,
   "items": [
     {
@@ -2473,11 +2473,11 @@
       "hwid": "4F8E-903D-4844",
       "last_pc_name": "DESKTOP-T4EAUS3",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-31 10:41:27",
-      "last_action": "[DESKTOP-T4EAUS3] Depo Fiyat Sorgulama",
+      "last_seen_at": "2026-12-31 10:43:07",
+      "last_action": "[DESKTOP-T4EAUS3] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-31",
-      "today_searches": 3,
-      "today_cart_adds": 0,
+      "today_searches": 4,
+      "today_cart_adds": 2,
       "today_smart_orders": 3,
       "total_searches": 307,
       "total_cart_adds": 998,
@@ -2565,27 +2565,17 @@
           "desk_name": "DESKTOP-T4EAUS3",
           "local_ip": "192.168.1.44",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-31 10:41:27",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-31 10:43:07",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-31",
-          "today_searches": 3,
-          "today_cart_adds": 0,
+          "today_searches": 4,
+          "today_cart_adds": 2,
           "today_smart_orders": 3,
           "total_searches": 203,
           "total_cart_adds": 684,
           "total_smart_orders": 612,
           "total_days_used": 23,
           "recent_actions": [
-            {
-              "t": "2026-12-30 17:14:29",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-30 17:15:20",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-30 17:15:23",
               "type": "search",
@@ -2650,6 +2640,16 @@
               "t": "2026-12-31 10:41:27",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-31 10:41:30",
+              "type": "search",
+              "detail": "Depo Sorgu: NEPITIN 600 MG 50 FTB *"
+            },
+            {
+              "t": "2026-12-31 10:41:42",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
