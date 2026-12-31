@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 08:42:40",
+  "updated_at": "2026-12-31 08:44:01",
   "count": 7,
   "items": [
     {
@@ -597,16 +597,16 @@
       "hwid": "F602-A07E-E462",
       "last_pc_name": "elçin",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-31 08:42:40",
-      "last_action": "Program Açık (Canlı)",
+      "last_seen_at": "2026-12-31 08:44:01",
+      "last_action": "[elçin] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-31",
       "today_searches": 0,
       "today_cart_adds": 0,
-      "today_smart_orders": 0,
+      "today_smart_orders": 1,
       "total_searches": 557,
       "total_cart_adds": 933,
       "total_days_used": 20,
-      "total_smart_orders": 4320,
+      "total_smart_orders": 4321,
       "pc_count": 6,
       "devices": {
         "2781-74E7-11C9": {
@@ -633,22 +633,17 @@
           "desk_name": "elçin",
           "local_ip": "192.168.1.35",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-31 08:42:40",
-          "last_action": "Program Açık (Canlı)",
+          "last_seen_at": "2026-12-31 08:44:01",
+          "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-31",
           "today_searches": 0,
           "today_cart_adds": 0,
-          "today_smart_orders": 0,
+          "today_smart_orders": 1,
           "total_searches": 199,
           "total_cart_adds": 98,
-          "total_smart_orders": 2073,
+          "total_smart_orders": 2074,
           "total_days_used": 20,
           "recent_actions": [
-            {
-              "t": "2026-12-30 14:11:36",
-              "type": "search",
-              "detail": "Depo Sorgu: ARYPEZ 10 MG 28 TB"
-            },
             {
               "t": "2026-12-30 14:12:35",
               "type": "cart",
@@ -718,6 +713,11 @@
               "t": "2026-12-30 15:26:50",
               "type": "search",
               "detail": "Depo Sorgu: FLIXOTIDE 2 MG 2 ML 10 FLK."
+            },
+            {
+              "t": "2026-12-31 08:42:45",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ],
           "health": {}
