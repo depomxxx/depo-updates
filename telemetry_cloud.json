@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 13:10:40",
+  "updated_at": "2026-12-31 13:10:51",
   "count": 7,
   "items": [
     {
@@ -16,14 +16,14 @@
       "hwid": "E4F7-229A-BABD",
       "last_pc_name": "ChagriBeg",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-31 13:10:25",
+      "last_seen_at": "2026-12-31 13:10:51",
       "last_action": "[ChagriBeg] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-31",
       "today_searches": 0,
-      "today_cart_adds": 9,
+      "today_cart_adds": 10,
       "today_smart_orders": 10,
       "total_searches": 1493,
-      "total_cart_adds": 2086,
+      "total_cart_adds": 2087,
       "total_smart_orders": 3276,
       "total_days_used": 42,
       "pc_count": 3,
@@ -34,7 +34,7 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-31 13:10:23",
+          "last_seen_at": "2026-12-31 13:10:50",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-31",
           "today_searches": 0,
@@ -223,22 +223,17 @@
           "desk_name": "ChagriBeg",
           "local_ip": "192.168.1.11",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-31 13:10:25",
+          "last_seen_at": "2026-12-31 13:10:51",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-31",
           "today_searches": 0,
-          "today_cart_adds": 4,
+          "today_cart_adds": 5,
           "today_smart_orders": 5,
           "total_searches": 190,
-          "total_cart_adds": 233,
+          "total_cart_adds": 234,
           "total_smart_orders": 647,
           "total_days_used": 37,
           "recent_actions": [
-            {
-              "t": "2026-12-30 16:52:53",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-30 16:52:55",
               "type": "cart",
@@ -306,6 +301,11 @@
             },
             {
               "t": "2026-12-31 13:09:09",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-31 13:10:51",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
