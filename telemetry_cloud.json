@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 14:40:49",
+  "updated_at": "2026-12-31 14:40:58",
   "count": 7,
   "items": [
     {
@@ -8,22 +8,22 @@
       "pharmacist_name": "GAMZE ASLAN",
       "phone": "05344064108",
       "city": "SAMSUN/ATAKUM",
-      "gln_no": "8680001000000",
-      "otomasyon": "HAVAN",
+      "gln_no": "8680001134861",
+      "otomasyon": "TRIA",
       "plan": "PRO_YILLIK",
       "expires_at": "2027-10-24",
       "status": "AKTIF",
-      "hwid": "E6B1-5698-273E",
-      "last_pc_name": "DESKTOP-6KFO8IF",
+      "hwid": "E4F7-229A-BABD",
+      "last_pc_name": "ChagriBeg",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-31 14:40:49",
-      "last_action": "[DESKTOP-6KFO8IF] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-31 14:40:58",
+      "last_action": "[ChagriBeg] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-31",
       "today_searches": 0,
-      "today_cart_adds": 34,
+      "today_cart_adds": 35,
       "today_smart_orders": 22,
       "total_searches": 1493,
-      "total_cart_adds": 2111,
+      "total_cart_adds": 2112,
       "total_smart_orders": 3288,
       "total_days_used": 42,
       "pc_count": 3,
@@ -34,22 +34,17 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-31 14:40:49",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-31 14:40:53",
+          "last_action": "Toplu Sepet (ALLIANCE): 1 Kalem",
           "today_date": "2026-12-31",
           "today_searches": 0,
-          "today_cart_adds": 20,
+          "today_cart_adds": 21,
           "today_smart_orders": 17,
           "total_searches": 48,
-          "total_cart_adds": 261,
+          "total_cart_adds": 262,
           "total_smart_orders": 466,
           "total_days_used": 26,
           "recent_actions": [
-            {
-              "t": "2026-12-31 14:25:24",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (4 Ürün)"
-            },
             {
               "t": "2026-12-31 14:25:25",
               "type": "cart",
@@ -119,6 +114,11 @@
               "t": "2026-12-31 14:40:49",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-31 14:40:53",
+              "type": "cart",
+              "detail": "Toplu Sepet (ALLIANCE): 1 Kalem"
             }
           ],
           "health": {}
@@ -223,7 +223,7 @@
           "desk_name": "ChagriBeg",
           "local_ip": "192.168.1.11",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-31 14:40:30",
+          "last_seen_at": "2026-12-31 14:40:58",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-31",
           "today_searches": 0,
