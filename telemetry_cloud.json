@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 17:23:17",
+  "updated_at": "2026-12-31 17:23:19",
   "count": 7,
   "items": [
     {
@@ -8,24 +8,24 @@
       "pharmacist_name": "GAMZE ASLAN",
       "phone": "05344064108",
       "city": "SAMSUN/ATAKUM",
-      "gln_no": "8680001134861",
-      "otomasyon": "TRIA",
+      "gln_no": "8680001000000",
+      "otomasyon": "HAVAN",
       "plan": "PRO_YILLIK",
       "expires_at": "2027-10-24",
       "status": "AKTIF",
-      "hwid": "E4F7-229A-BABD",
-      "last_pc_name": "ChagriBeg",
+      "hwid": "E6B1-5698-273E",
+      "last_pc_name": "DESKTOP-6KFO8IF",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-31 17:23:05",
-      "last_action": "[ChagriBeg] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-31 17:23:19",
+      "last_action": "[DESKTOP-6KFO8IF] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-31",
       "today_searches": 0,
       "today_cart_adds": 47,
-      "today_smart_orders": 28,
+      "today_smart_orders": 29,
       "total_searches": 1493,
       "total_cart_adds": 2124,
-      "total_smart_orders": 3294,
-      "total_days_used": 42,
+      "total_smart_orders": 3295,
+      "total_days_used": 43,
       "pc_count": 3,
       "devices": {
         "E6B1-5698-273E": {
@@ -34,7 +34,7 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-31 17:22:50",
+          "last_seen_at": "2026-12-31 17:23:19",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-31",
           "today_searches": 0,
@@ -129,22 +129,17 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.36",
-          "last_seen_at": "2026-12-25 18:24:25",
+          "last_seen_at": "2026-12-31 17:23:10",
           "last_action": "Günün Çıkışları / Kritik Stok",
-          "today_date": "2026-12-25",
-          "today_searches": 4,
-          "today_cart_adds": 7,
-          "today_smart_orders": 20,
+          "today_date": "2026-12-31",
+          "today_searches": 0,
+          "today_cart_adds": 0,
+          "today_smart_orders": 1,
           "total_searches": 1255,
           "total_cart_adds": 1607,
-          "total_smart_orders": 2175,
-          "total_days_used": 42,
+          "total_smart_orders": 2176,
+          "total_days_used": 43,
           "recent_actions": [
-            {
-              "t": "2026-12-25 09:51:13",
-              "type": "cart",
-              "detail": "Toplu Sepet (SELCUK): 2 Kalem"
-            },
             {
               "t": "2026-12-25 09:51:15",
               "type": "cart",
@@ -212,6 +207,11 @@
             },
             {
               "t": "2026-12-25 11:27:12",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2026-12-31 17:23:10",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
             }
