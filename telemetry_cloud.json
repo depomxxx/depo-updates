@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 11:23:59",
+  "updated_at": "2026-12-31 11:24:27",
   "count": 7,
   "items": [
     {
@@ -1150,14 +1150,14 @@
       "hwid": "D2E4-AA57-C021",
       "last_pc_name": "DESKTOP-1N3LQF0",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-31 11:23:59",
+      "last_seen_at": "2026-12-31 11:24:27",
       "last_action": "[DESKTOP-1N3LQF0] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-31",
       "today_searches": 4,
-      "today_cart_adds": 15,
+      "today_cart_adds": 21,
       "today_smart_orders": 11,
       "total_searches": 2539,
-      "total_cart_adds": 4321,
+      "total_cart_adds": 4327,
       "total_smart_orders": 135237,
       "total_days_used": 50,
       "pc_count": 11,
@@ -1736,7 +1736,7 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.113",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-31 11:23:22",
+          "last_seen_at": "2026-12-31 11:24:20",
           "last_action": "Depo Sorgu: TANTUM VERDE DUO FORTE SPR.",
           "today_date": "2026-12-31",
           "today_searches": 4,
@@ -1831,47 +1831,17 @@
           "desk_name": "DESKTOP-1N3LQF0",
           "local_ip": "192.168.1.123",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-31 11:23:59",
+          "last_seen_at": "2026-12-31 11:24:27",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-31",
           "today_searches": 0,
-          "today_cart_adds": 12,
+          "today_cart_adds": 18,
           "today_smart_orders": 7,
           "total_searches": 129,
-          "total_cart_adds": 155,
+          "total_cart_adds": 161,
           "total_smart_orders": 277,
           "total_days_used": 25,
           "recent_actions": [
-            {
-              "t": "2026-12-30 11:23:08",
-              "type": "search",
-              "detail": "Depo Sorgu: MATOFIN XR 500 MG 100 TB."
-            },
-            {
-              "t": "2026-12-30 12:42:53",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-31 11:16:55",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-31 11:16:57",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-31 11:17:08",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş Planlama"
-            },
-            {
-              "t": "2026-12-31 11:17:08",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş (HAVAN • 42 Kalem)"
-            },
             {
               "t": "2026-12-31 11:17:09",
               "type": "mf_resolve",
@@ -1914,6 +1884,36 @@
             },
             {
               "t": "2026-12-31 11:23:56",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-31 11:24:02",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): SULINEX 150 MG XR 28 TB (SNR x5"
+            },
+            {
+              "t": "2026-12-31 11:24:06",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-31 11:24:08",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): MUCOVIT-C 900/300 MG 30 EFF  x2"
+            },
+            {
+              "t": "2026-12-31 11:24:12",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-31 11:24:13",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): ILIADIN %0.025 DAMLA x1"
+            },
+            {
+              "t": "2026-12-31 11:24:27",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
