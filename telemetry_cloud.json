@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 11:26:50",
+  "updated_at": "2026-12-31 11:26:58",
   "count": 7,
   "items": [
     {
@@ -1150,15 +1150,15 @@
       "hwid": "D2E4-AA57-C021",
       "last_pc_name": "DESKTOP-1N3LQF0",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-31 11:26:40",
-      "last_action": "[DESKTOP-1N3LQF0] Toplu Sipariş Planlama",
+      "last_seen_at": "2026-12-31 11:26:58",
+      "last_action": "[DESKTOP-1N3LQF0] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-31",
       "today_searches": 4,
-      "today_cart_adds": 28,
-      "today_smart_orders": 12,
+      "today_cart_adds": 31,
+      "today_smart_orders": 15,
       "total_searches": 2539,
-      "total_cart_adds": 4334,
-      "total_smart_orders": 135238,
+      "total_cart_adds": 4337,
+      "total_smart_orders": 135241,
       "total_days_used": 50,
       "pc_count": 11,
       "devices": {
@@ -1831,47 +1831,17 @@
           "desk_name": "DESKTOP-1N3LQF0",
           "local_ip": "192.168.1.123",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-31 11:26:40",
-          "last_action": "Toplu Sipariş Planlama",
+          "last_seen_at": "2026-12-31 11:26:58",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-31",
           "today_searches": 0,
-          "today_cart_adds": 25,
-          "today_smart_orders": 8,
+          "today_cart_adds": 28,
+          "today_smart_orders": 11,
           "total_searches": 129,
-          "total_cart_adds": 168,
-          "total_smart_orders": 278,
+          "total_cart_adds": 171,
+          "total_smart_orders": 281,
           "total_days_used": 25,
           "recent_actions": [
-            {
-              "t": "2026-12-31 11:23:45",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): ARIPA 5 MG 28 TB x6"
-            },
-            {
-              "t": "2026-12-31 11:23:56",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-31 11:24:02",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): SULINEX 150 MG XR 28 TB (SNR x5"
-            },
-            {
-              "t": "2026-12-31 11:24:06",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-31 11:24:08",
-              "type": "cart",
-              "detail": "Sepete Ekle (ALLIANCE): MUCOVIT-C 900/300 MG 30 EFF  x2"
-            },
-            {
-              "t": "2026-12-31 11:24:12",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-31 11:24:13",
               "type": "cart",
@@ -1916,6 +1886,36 @@
               "t": "2026-12-31 11:26:40",
               "type": "smart_order",
               "detail": "Toplu Sipariş Planlama"
+            },
+            {
+              "t": "2026-12-31 11:26:40",
+              "type": "smart_order",
+              "detail": "Toplu Sipariş (HAVAN • 43 Kalem)"
+            },
+            {
+              "t": "2026-12-31 11:26:40",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-31 11:26:42",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (1 Ürün)"
+            },
+            {
+              "t": "2026-12-31 11:26:53",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-31 11:26:55",
+              "type": "cart",
+              "detail": "Sepete Ekle (ALLIANCE): NETIRA TEK DOZ %0,3 GOZ DAML x2"
+            },
+            {
+              "t": "2026-12-31 11:26:58",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
