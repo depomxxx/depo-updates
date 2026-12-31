@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 13:09:52",
+  "updated_at": "2026-12-31 13:10:23",
   "count": 7,
   "items": [
     {
@@ -8,22 +8,22 @@
       "pharmacist_name": "GAMZE ASLAN",
       "phone": "05344064108",
       "city": "SAMSUN/ATAKUM",
-      "gln_no": "8680001134861",
-      "otomasyon": "TRIA",
+      "gln_no": "8680001000000",
+      "otomasyon": "HAVAN",
       "plan": "PRO_YILLIK",
       "expires_at": "2027-10-24",
       "status": "AKTIF",
-      "hwid": "E4F7-229A-BABD",
-      "last_pc_name": "ChagriBeg",
+      "hwid": "E6B1-5698-273E",
+      "last_pc_name": "DESKTOP-6KFO8IF",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-31 13:09:02",
-      "last_action": "[ChagriBeg] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-31 13:10:23",
+      "last_action": "[DESKTOP-6KFO8IF] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-31",
       "today_searches": 0,
-      "today_cart_adds": 6,
+      "today_cart_adds": 9,
       "today_smart_orders": 10,
       "total_searches": 1493,
-      "total_cart_adds": 2083,
+      "total_cart_adds": 2086,
       "total_smart_orders": 3276,
       "total_days_used": 42,
       "pc_count": 3,
@@ -34,7 +34,7 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-31 13:08:52",
+          "last_seen_at": "2026-12-31 13:10:23",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-31",
           "today_searches": 0,
@@ -223,27 +223,17 @@
           "desk_name": "ChagriBeg",
           "local_ip": "192.168.1.11",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-31 13:09:02",
+          "last_seen_at": "2026-12-31 13:10:05",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-31",
           "today_searches": 0,
-          "today_cart_adds": 1,
+          "today_cart_adds": 4,
           "today_smart_orders": 5,
           "total_searches": 190,
-          "total_cart_adds": 230,
+          "total_cart_adds": 233,
           "total_smart_orders": 647,
           "total_days_used": 37,
           "recent_actions": [
-            {
-              "t": "2026-12-30 16:52:43",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-30 16:52:45",
-              "type": "search",
-              "detail": "Depo Sorgu: COLEDAN-D3 25000 IU ORAL DAMLA"
-            },
             {
               "t": "2026-12-30 16:52:53",
               "type": "cart",
@@ -306,6 +296,16 @@
             },
             {
               "t": "2026-12-31 13:09:02",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-31 13:09:04",
+              "type": "cart",
+              "detail": "Sepete Ekle (NEVZAT): ENFLUVIR 12 MG/ML ORAL SUSP  x5"
+            },
+            {
+              "t": "2026-12-31 13:09:09",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
