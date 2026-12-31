@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 14:24:54",
+  "updated_at": "2026-12-31 14:24:59",
   "count": 7,
   "items": [
     {
@@ -16,15 +16,15 @@
       "hwid": "E6B1-5698-273E",
       "last_pc_name": "DESKTOP-6KFO8IF",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-31 14:24:36",
-      "last_action": "[DESKTOP-6KFO8IF] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-31 14:24:59",
+      "last_action": "[DESKTOP-6KFO8IF] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-31",
       "today_searches": 0,
       "today_cart_adds": 19,
-      "today_smart_orders": 10,
+      "today_smart_orders": 11,
       "total_searches": 1493,
       "total_cart_adds": 2096,
-      "total_smart_orders": 3276,
+      "total_smart_orders": 3277,
       "total_days_used": 42,
       "pc_count": 3,
       "devices": {
@@ -34,22 +34,17 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-31 14:24:36",
-          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "last_seen_at": "2026-12-31 14:24:59",
+          "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-31",
           "today_searches": 0,
           "today_cart_adds": 5,
-          "today_smart_orders": 5,
+          "today_smart_orders": 6,
           "total_searches": 48,
           "total_cart_adds": 246,
-          "total_smart_orders": 454,
+          "total_smart_orders": 455,
           "total_days_used": 26,
           "recent_actions": [
-            {
-              "t": "2026-12-30 16:15:00",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-12-30 16:15:00",
               "type": "critical_stock",
@@ -119,6 +114,11 @@
               "t": "2026-12-31 12:44:22",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-31 14:24:59",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ],
           "health": {}
