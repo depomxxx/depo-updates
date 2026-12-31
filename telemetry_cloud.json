@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 17:10:56",
+  "updated_at": "2026-12-31 17:13:35",
   "count": 7,
   "items": [
     {
@@ -2473,11 +2473,11 @@
       "hwid": "4F8E-903D-4844",
       "last_pc_name": "DESKTOP-T4EAUS3",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-31 17:13:16",
-      "last_action": "[DESKTOP-T4EAUS3] Depo Sorgu: APTAMIL PROSYNEO 3 400GR ÇOCUK DEVAM S",
+      "last_seen_at": "2026-12-31 17:13:35",
+      "last_action": "[DESKTOP-T4EAUS3] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-31",
       "today_searches": 12,
-      "today_cart_adds": 17,
+      "today_cart_adds": 18,
       "today_smart_orders": 19,
       "total_searches": 307,
       "total_cart_adds": 998,
@@ -2565,22 +2565,17 @@
           "desk_name": "DESKTOP-T4EAUS3",
           "local_ip": "192.168.1.44",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-31 17:13:16",
-          "last_action": "Depo Sorgu: APTAMIL PROSYNEO 3 400GR ÇOCUK DEVAM S",
+          "last_seen_at": "2026-12-31 17:13:35",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-31",
           "today_searches": 12,
-          "today_cart_adds": 17,
+          "today_cart_adds": 18,
           "today_smart_orders": 19,
           "total_searches": 203,
           "total_cart_adds": 684,
           "total_smart_orders": 612,
           "total_days_used": 23,
           "recent_actions": [
-            {
-              "t": "2026-12-31 16:07:36",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-31 16:07:42",
               "type": "cart",
@@ -2650,6 +2645,11 @@
               "t": "2026-12-31 16:58:06",
               "type": "search",
               "detail": "Depo Sorgu: APTAMIL PROSYNEO 3 400GR ÇOCUK DEVAM S"
+            },
+            {
+              "t": "2026-12-31 17:13:35",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
