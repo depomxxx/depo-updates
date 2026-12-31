@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 12:00:09",
+  "updated_at": "2026-12-31 12:01:14",
   "count": 7,
   "items": [
     {
@@ -1147,17 +1147,17 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "B446-9737-94C4",
-      "last_pc_name": "DESKTOP-5PFFU5S",
+      "hwid": "D719-CEB2-1542",
+      "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-31 11:59:49",
-      "last_action": "[DESKTOP-5PFFU5S] Depo Sorgu: STREPSILS BAL LIMON 24 PASTIL",
+      "last_seen_at": "2026-12-31 12:01:15",
+      "last_action": "[DESKTOP-M530BBB] Depo Sorgu: TANTUM VERDE DUO FORTE SPR.",
       "today_date": "2026-12-31",
       "today_searches": 10,
-      "today_cart_adds": 56,
+      "today_cart_adds": 58,
       "today_smart_orders": 30,
       "total_searches": 2545,
-      "total_cart_adds": 4362,
+      "total_cart_adds": 4364,
       "total_smart_orders": 135256,
       "total_days_used": 50,
       "pc_count": 11,
@@ -1453,27 +1453,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-31 11:59:49",
-          "last_action": "Depo Sorgu: STREPSILS BAL LIMON 24 PASTIL",
+          "last_seen_at": "2026-12-31 12:00:59",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-31",
           "today_searches": 6,
-          "today_cart_adds": 6,
+          "today_cart_adds": 8,
           "today_smart_orders": 7,
           "total_searches": 274,
-          "total_cart_adds": 930,
+          "total_cart_adds": 932,
           "total_smart_orders": 575,
           "total_days_used": 37,
           "recent_actions": [
-            {
-              "t": "2026-12-31 11:57:37",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-31 11:57:39",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-31 11:57:57",
               "type": "search",
@@ -1538,6 +1528,16 @@
               "t": "2026-12-31 11:59:49",
               "type": "search",
               "detail": "Depo Sorgu: STREPSILS BAL LIMON 24 PASTIL"
+            },
+            {
+              "t": "2026-12-31 11:59:59",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-31 12:00:01",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
@@ -1736,7 +1736,7 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.113",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-31 11:59:43",
+          "last_seen_at": "2026-12-31 12:01:15",
           "last_action": "Depo Sorgu: TANTUM VERDE DUO FORTE SPR.",
           "today_date": "2026-12-31",
           "today_searches": 4,
@@ -1831,7 +1831,7 @@
           "desk_name": "DESKTOP-1N3LQF0",
           "local_ip": "192.168.1.123",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-31 11:59:43",
+          "last_seen_at": "2026-12-31 12:01:14",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2026-12-31",
           "today_searches": 0,
