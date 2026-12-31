@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 11:59:43",
+  "updated_at": "2026-12-31 11:59:49",
   "count": 7,
   "items": [
     {
@@ -1147,16 +1147,16 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D2E4-AA57-C021",
-      "last_pc_name": "DESKTOP-1N3LQF0",
+      "hwid": "B446-9737-94C4",
+      "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-31 11:59:43",
-      "last_action": "[DESKTOP-1N3LQF0] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2026-12-31 11:59:49",
+      "last_action": "[DESKTOP-5PFFU5S] Depo Sorgu: STREPSILS BAL LIMON 24 PASTIL",
       "today_date": "2026-12-31",
-      "today_searches": 9,
+      "today_searches": 10,
       "today_cart_adds": 56,
       "today_smart_orders": 30,
-      "total_searches": 2544,
+      "total_searches": 2545,
       "total_cart_adds": 4362,
       "total_smart_orders": 135256,
       "total_days_used": 50,
@@ -1453,22 +1453,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-31 11:59:38",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2026-12-31 11:59:49",
+          "last_action": "Depo Sorgu: STREPSILS BAL LIMON 24 PASTIL",
           "today_date": "2026-12-31",
-          "today_searches": 5,
+          "today_searches": 6,
           "today_cart_adds": 6,
           "today_smart_orders": 7,
-          "total_searches": 273,
+          "total_searches": 274,
           "total_cart_adds": 930,
           "total_smart_orders": 575,
           "total_days_used": 37,
           "recent_actions": [
-            {
-              "t": "2026-12-31 11:57:33",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-12-31 11:57:37",
               "type": "mf_resolve",
@@ -1538,6 +1533,11 @@
               "t": "2026-12-31 11:59:31",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2026-12-31 11:59:49",
+              "type": "search",
+              "detail": "Depo Sorgu: STREPSILS BAL LIMON 24 PASTIL"
             }
           ],
           "health": {}
