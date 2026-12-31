@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 10:30:46",
+  "updated_at": "2026-12-31 10:31:11",
   "count": 7,
   "items": [
     {
@@ -1150,15 +1150,15 @@
       "hwid": "D719-CEB2-1542",
       "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.42",
-      "last_seen_at": "2026-12-31 10:30:20",
-      "last_action": "[DESKTOP-M530BBB] Eczatrend Katılım: DIAFURYL FORT 200 MG 16 CAP. x5",
+      "last_seen_at": "2026-12-31 10:31:11",
+      "last_action": "[DESKTOP-M530BBB] Günün Çıkışları / Kritik Stok",
       "today_date": "2026-12-31",
       "today_searches": 0,
       "today_cart_adds": 1,
-      "today_smart_orders": 3,
+      "today_smart_orders": 4,
       "total_searches": 2535,
       "total_cart_adds": 4307,
-      "total_smart_orders": 135229,
+      "total_smart_orders": 135230,
       "total_days_used": 50,
       "pc_count": 11,
       "devices": {
@@ -1736,22 +1736,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.113",
           "app_version": "1.9.42",
-          "last_seen_at": "2026-12-31 10:30:20",
-          "last_action": "Eczatrend Katılım: DIAFURYL FORT 200 MG 16 CAP. x5",
+          "last_seen_at": "2026-12-31 10:31:11",
+          "last_action": "Günün Çıkışları / Kritik Stok",
           "today_date": "2026-12-31",
           "today_searches": 0,
           "today_cart_adds": 1,
-          "today_smart_orders": 3,
+          "today_smart_orders": 4,
           "total_searches": 386,
           "total_cart_adds": 391,
-          "total_smart_orders": 399,
+          "total_smart_orders": 400,
           "total_days_used": 50,
           "recent_actions": [
-            {
-              "t": "2026-12-29 11:53:07",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-29 11:54:21",
               "type": "search",
@@ -1821,6 +1816,11 @@
               "t": "2026-12-31 09:07:20",
               "type": "cart",
               "detail": "Eczatrend Katılım: DIAFURYL FORT 200 MG 16 CAP. x5"
+            },
+            {
+              "t": "2026-12-31 10:31:11",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             }
           ],
           "health": {}
