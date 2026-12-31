@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 17:22:58",
+  "updated_at": "2026-12-31 17:23:01",
   "count": 7,
   "items": [
     {
@@ -1147,18 +1147,18 @@
       "plan": "KURUMSAL_SINIRSIZ",
       "expires_at": "2031-10-26",
       "status": "AKTIF",
-      "hwid": "D2E4-AA57-C021",
-      "last_pc_name": "DESKTOP-1N3LQF0",
-      "app_version": "1.9.42",
-      "last_seen_at": "2026-12-31 17:22:28",
-      "last_action": "[DESKTOP-1N3LQF0] Depo Sorgu: DIAMICRON MR 30 MG 60 TB.",
+      "hwid": "5834-FAC9-B71F",
+      "last_pc_name": "DESKTOP-OTHNDUE",
+      "app_version": "1.9.36",
+      "last_seen_at": "2026-12-31 17:23:01",
+      "last_action": "[DESKTOP-6KFO8IF] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2026-12-31",
       "today_searches": 12,
-      "today_cart_adds": 58,
-      "today_smart_orders": 31,
-      "total_searches": 2547,
-      "total_cart_adds": 4364,
-      "total_smart_orders": 135257,
+      "today_cart_adds": 91,
+      "today_smart_orders": 54,
+      "total_searches": 2551,
+      "total_cart_adds": 4457,
+      "total_smart_orders": 135400,
       "total_days_used": 50,
       "pc_count": 11,
       "devices": {
@@ -1263,16 +1263,16 @@
           "desk_name": "DESKTOP-OTHNDUE",
           "local_ip": "192.168.1.107",
           "app_version": "1.9.36",
-          "last_seen_at": "2026-12-25 18:24:25",
-          "last_action": "Günün Çıkışları / Kritik Stok",
-          "today_date": "2026-12-25",
-          "today_searches": 4,
-          "today_cart_adds": 7,
-          "today_smart_orders": 20,
+          "last_seen_at": "2026-12-31 17:23:01",
+          "last_action": "Program Açık (Canlı)",
+          "today_date": "2026-12-31",
+          "today_searches": 0,
+          "today_cart_adds": 0,
+          "today_smart_orders": 0,
           "total_searches": 1255,
           "total_cart_adds": 1607,
           "total_smart_orders": 2175,
-          "total_days_used": 42,
+          "total_days_used": 43,
           "recent_actions": [
             {
               "t": "2026-12-25 09:51:13",
@@ -1547,92 +1547,92 @@
           "pc_name": "DESKTOP-6KFO8IF",
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
-          "app_version": "1.9.36",
-          "last_seen_at": "2026-12-25 18:24:02",
-          "last_action": "Canlı MF Sorgulama (5 Ürün)",
-          "today_date": "2026-12-25",
+          "app_version": "1.9.42",
+          "last_seen_at": "2026-12-31 17:22:50",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
+          "today_date": "2026-12-31",
           "today_searches": 0,
-          "today_cart_adds": 22,
-          "today_smart_orders": 43,
-          "total_searches": 44,
-          "total_cart_adds": 181,
-          "total_smart_orders": 329,
-          "total_days_used": 22,
+          "today_cart_adds": 33,
+          "today_smart_orders": 23,
+          "total_searches": 48,
+          "total_cart_adds": 274,
+          "total_smart_orders": 472,
+          "total_days_used": 26,
           "recent_actions": [
             {
-              "t": "2026-12-25 16:31:11",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-25 16:31:12",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (HAVAN • 74 Kalem)"
-            },
-            {
-              "t": "2026-12-25 16:31:12",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-25 16:31:13",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (1 Ürün)"
-            },
-            {
-              "t": "2026-12-25 17:37:41",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-25 17:37:41",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları Yenileme (HAVAN • 86 Kalem)"
-            },
-            {
-              "t": "2026-12-25 17:37:41",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-25 17:38:01",
+              "t": "2026-12-31 14:40:49",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             },
             {
-              "t": "2026-12-25 17:38:02",
+              "t": "2026-12-31 14:40:53",
               "type": "cart",
-              "detail": "Toplu Sepet (SELCUK): 1 Kalem"
+              "detail": "Toplu Sepet (ALLIANCE): 1 Kalem"
             },
             {
-              "t": "2026-12-25 17:38:02",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (30 Ürün)"
-            },
-            {
-              "t": "2026-12-25 17:38:02",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
-            {
-              "t": "2026-12-25 17:38:05",
+              "t": "2026-12-31 14:41:01",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             },
             {
-              "t": "2026-12-25 17:38:22",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (30 Ürün)"
+              "t": "2026-12-31 15:56:13",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
             },
             {
-              "t": "2026-12-25 17:38:22",
+              "t": "2026-12-31 15:56:13",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları Yenileme (HAVAN • 71 Kalem)"
+            },
+            {
+              "t": "2026-12-31 15:56:13",
               "type": "mf_resolve",
               "detail": "Canlı MF Taraması"
             },
             {
-              "t": "2026-12-25 17:38:26",
+              "t": "2026-12-31 15:56:31",
               "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (5 Ürün)"
+              "detail": "Canlı MF Sorgulama (30 Ürün)"
+            },
+            {
+              "t": "2026-12-31 15:56:32",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2026-12-31 15:56:47",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Sorgulama (24 Ürün)"
+            },
+            {
+              "t": "2026-12-31 15:58:48",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-31 15:59:11",
+              "type": "cart",
+              "detail": "Toplu Sepet (ALLIANCE): 12 Kalem"
+            },
+            {
+              "t": "2026-12-31 15:59:15",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-31 16:00:04",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2026-12-31 16:00:08",
+              "type": "cart",
+              "detail": "Toplu Sepet (ISKOOP): 1 Kalem"
+            },
+            {
+              "t": "2026-12-31 16:00:22",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ]
         },
