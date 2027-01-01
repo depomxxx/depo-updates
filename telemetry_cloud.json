@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 17:11:00",
+  "updated_at": "2027-01-01 17:11:23",
   "count": 7,
   "items": [
     {
@@ -597,16 +597,16 @@
       "hwid": "9165-06D5-DD9D",
       "last_pc_name": "DESKTOP-4OF47NP",
       "app_version": "1.9.42",
-      "last_seen_at": "2027-01-01 17:11:00",
-      "last_action": "[DESKTOP-4OF47NP] Günün Çıkışları / Kritik Stok",
+      "last_seen_at": "2027-01-01 17:11:22",
+      "last_action": "[DESKTOP-4OF47NP] Depo Sorgu: LUSTRAL SPECIAL 100 MG 28 TB.",
       "today_date": "2027-01-01",
-      "today_searches": 0,
+      "today_searches": 2,
       "today_cart_adds": 0,
-      "today_smart_orders": 1,
-      "total_searches": 563,
+      "today_smart_orders": 2,
+      "total_searches": 565,
       "total_cart_adds": 935,
       "total_days_used": 20,
-      "total_smart_orders": 11556,
+      "total_smart_orders": 11557,
       "pc_count": 6,
       "devices": {
         "2781-74E7-11C9": {
@@ -917,32 +917,17 @@
           "desk_name": "DESKTOP-4OF47NP",
           "local_ip": "192.168.1.24",
           "app_version": "1.9.42",
-          "last_seen_at": "2027-01-01 17:11:00",
-          "last_action": "Günün Çıkışları / Kritik Stok",
+          "last_seen_at": "2027-01-01 17:11:22",
+          "last_action": "Depo Sorgu: LUSTRAL SPECIAL 100 MG 28 TB.",
           "today_date": "2027-01-01",
-          "today_searches": 0,
+          "today_searches": 2,
           "today_cart_adds": 0,
-          "today_smart_orders": 1,
-          "total_searches": 2,
+          "today_smart_orders": 2,
+          "total_searches": 4,
           "total_cart_adds": 0,
-          "total_smart_orders": 109,
+          "total_smart_orders": 110,
           "total_days_used": 5,
           "recent_actions": [
-            {
-              "t": "2026-12-01 10:06:54",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-01 10:07:26",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
-            {
-              "t": "2026-12-01 10:07:42",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-01 10:07:42",
               "type": "mf_resolve",
@@ -1002,6 +987,21 @@
               "t": "2027-01-01 17:10:53",
               "type": "critical_stock",
               "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2027-01-01 17:11:02",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2027-01-01 17:11:10",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2027-01-01 17:11:22",
+              "type": "search",
+              "detail": "Depo Sorgu: LUSTRAL SPECIAL 100 MG 28 TB."
             }
           ],
           "health": {
