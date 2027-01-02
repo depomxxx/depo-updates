@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 11:19:20",
+  "updated_at": "2027-01-02 11:20:51",
   "count": 7,
   "items": [
     {
@@ -1150,14 +1150,14 @@
       "hwid": "D719-CEB2-1542",
       "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.42",
-      "last_seen_at": "2027-01-02 11:19:20",
-      "last_action": "[DESKTOP-M530BBB] Depo Sorgu: CORALAN 7.5 MG 56 FTB.",
+      "last_seen_at": "2027-01-02 11:20:51",
+      "last_action": "[DESKTOP-M530BBB] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2027-01-02",
       "today_searches": 6,
-      "today_cart_adds": 5,
+      "today_cart_adds": 7,
       "today_smart_orders": 3,
       "total_searches": 2563,
-      "total_cart_adds": 4464,
+      "total_cart_adds": 4466,
       "total_smart_orders": 135411,
       "total_days_used": 51,
       "pc_count": 11,
@@ -1736,22 +1736,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.42",
-          "last_seen_at": "2027-01-02 11:19:20",
-          "last_action": "Depo Sorgu: CORALAN 7.5 MG 56 FTB.",
+          "last_seen_at": "2027-01-02 11:20:51",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2027-01-02",
           "today_searches": 6,
-          "today_cart_adds": 5,
+          "today_cart_adds": 7,
           "today_smart_orders": 3,
           "total_searches": 396,
-          "total_cart_adds": 398,
+          "total_cart_adds": 400,
           "total_smart_orders": 403,
           "total_days_used": 51,
           "recent_actions": [
-            {
-              "t": "2026-12-31 10:45:01",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-31 10:45:19",
               "type": "search",
@@ -1821,6 +1816,11 @@
               "t": "2027-01-02 11:19:20",
               "type": "search",
               "detail": "Depo Sorgu: CORALAN 7.5 MG 56 FTB."
+            },
+            {
+              "t": "2027-01-02 11:19:30",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
