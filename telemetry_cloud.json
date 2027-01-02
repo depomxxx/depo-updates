@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 11:37:42",
+  "updated_at": "2027-01-02 11:38:09",
   "count": 7,
   "items": [
     {
@@ -1150,15 +1150,15 @@
       "hwid": "B446-9737-94C4",
       "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.42",
-      "last_seen_at": "2027-01-02 11:37:42",
-      "last_action": "[DESKTOP-M530BBB] Sepete Ürün / Sipariş Aktarımı",
+      "last_seen_at": "2027-01-02 11:38:09",
+      "last_action": "[DESKTOP-5PFFU5S] Depo Sorgu: NUTRIVIGOR MUZ 220 ML.",
       "today_date": "2027-01-02",
-      "today_searches": 6,
+      "today_searches": 8,
       "today_cart_adds": 7,
-      "today_smart_orders": 3,
-      "total_searches": 2563,
+      "today_smart_orders": 5,
+      "total_searches": 2565,
       "total_cart_adds": 4466,
-      "total_smart_orders": 135411,
+      "total_smart_orders": 135413,
       "total_days_used": 51,
       "pc_count": 11,
       "devices": {
@@ -1453,37 +1453,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.42",
-          "last_seen_at": "2027-01-02 11:37:42",
-          "last_action": "Program Açık (Canlı)",
+          "last_seen_at": "2027-01-02 11:38:09",
+          "last_action": "Depo Sorgu: NUTRIVIGOR MUZ 220 ML.",
           "today_date": "2027-01-02",
-          "today_searches": 0,
+          "today_searches": 2,
           "today_cart_adds": 0,
-          "today_smart_orders": 0,
-          "total_searches": 276,
+          "today_smart_orders": 2,
+          "total_searches": 278,
           "total_cart_adds": 932,
-          "total_smart_orders": 575,
+          "total_smart_orders": 577,
           "total_days_used": 38,
           "recent_actions": [
-            {
-              "t": "2026-12-31 11:58:17",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
-            {
-              "t": "2026-12-31 11:58:17",
-              "type": "cart",
-              "detail": "Sepete Ekle (SELCUK): DIAMICRON MR 30 MG 60 TB. x10"
-            },
-            {
-              "t": "2026-12-31 11:58:27",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş Planlama"
-            },
-            {
-              "t": "2026-12-31 11:58:27",
-              "type": "smart_order",
-              "detail": "Toplu Sipariş (HAVAN • 53 Kalem)"
-            },
             {
               "t": "2026-12-31 11:58:28",
               "type": "mf_resolve",
@@ -1538,6 +1518,26 @@
               "t": "2026-12-31 17:37:00",
               "type": "search",
               "detail": "Depo Sorgu: TIOFIX DISC 18 MCG 60 DOZ"
+            },
+            {
+              "t": "2027-01-02 11:37:48",
+              "type": "critical_stock",
+              "detail": "Günün Çıkışları / Kritik Stok"
+            },
+            {
+              "t": "2027-01-02 11:37:51",
+              "type": "mf_resolve",
+              "detail": "Canlı MF Taraması"
+            },
+            {
+              "t": "2027-01-02 11:37:51",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2027-01-02 11:38:09",
+              "type": "search",
+              "detail": "Depo Sorgu: NUTRIVIGOR MUZ 220 ML."
             }
           ],
           "health": {}
@@ -1736,7 +1736,7 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.42",
-          "last_seen_at": "2027-01-02 11:37:31",
+          "last_seen_at": "2027-01-02 11:37:47",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2027-01-02",
           "today_searches": 6,
