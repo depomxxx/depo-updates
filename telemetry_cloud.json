@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 11:38:21",
+  "updated_at": "2027-01-02 11:38:38",
   "count": 7,
   "items": [
     {
@@ -1150,14 +1150,14 @@
       "hwid": "B446-9737-94C4",
       "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.42",
-      "last_seen_at": "2027-01-02 11:38:09",
-      "last_action": "[DESKTOP-5PFFU5S] Depo Sorgu: NUTRIVIGOR MUZ 220 ML.",
+      "last_seen_at": "2027-01-02 11:38:38",
+      "last_action": "[DESKTOP-5PFFU5S] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2027-01-02",
       "today_searches": 8,
-      "today_cart_adds": 7,
+      "today_cart_adds": 8,
       "today_smart_orders": 5,
       "total_searches": 2565,
-      "total_cart_adds": 4466,
+      "total_cart_adds": 4467,
       "total_smart_orders": 135413,
       "total_days_used": 51,
       "pc_count": 11,
@@ -1453,22 +1453,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.42",
-          "last_seen_at": "2027-01-02 11:38:09",
-          "last_action": "Depo Sorgu: NUTRIVIGOR MUZ 220 ML.",
+          "last_seen_at": "2027-01-02 11:38:38",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2027-01-02",
           "today_searches": 2,
-          "today_cart_adds": 0,
+          "today_cart_adds": 1,
           "today_smart_orders": 2,
           "total_searches": 278,
-          "total_cart_adds": 932,
+          "total_cart_adds": 933,
           "total_smart_orders": 577,
           "total_days_used": 38,
           "recent_actions": [
-            {
-              "t": "2026-12-31 11:58:28",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Taraması"
-            },
             {
               "t": "2026-12-31 11:58:28",
               "type": "mf_resolve",
@@ -1538,6 +1533,11 @@
               "t": "2027-01-02 11:38:09",
               "type": "search",
               "detail": "Depo Sorgu: NUTRIVIGOR MUZ 220 ML."
+            },
+            {
+              "t": "2027-01-02 11:38:38",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
