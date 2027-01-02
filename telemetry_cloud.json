@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 11:29:47",
+  "updated_at": "2027-01-02 11:30:46",
   "count": 7,
   "items": [
     {
@@ -16,14 +16,14 @@
       "hwid": "E6B1-5698-273E",
       "last_pc_name": "DESKTOP-6KFO8IF",
       "app_version": "1.9.42",
-      "last_seen_at": "2027-01-02 11:28:51",
+      "last_seen_at": "2027-01-02 11:30:46",
       "last_action": "[DESKTOP-6KFO8IF] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2027-01-02",
       "today_searches": 0,
-      "today_cart_adds": 6,
+      "today_cart_adds": 7,
       "today_smart_orders": 5,
       "total_searches": 1497,
-      "total_cart_adds": 2132,
+      "total_cart_adds": 2133,
       "total_smart_orders": 3307,
       "total_days_used": 43,
       "pc_count": 3,
@@ -34,22 +34,17 @@
           "desk_name": "DESKTOP-6KFO8IF",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.42",
-          "last_seen_at": "2027-01-02 11:28:51",
+          "last_seen_at": "2027-01-02 11:30:46",
           "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2027-01-02",
           "today_searches": 0,
-          "today_cart_adds": 6,
+          "today_cart_adds": 7,
           "today_smart_orders": 5,
           "total_searches": 48,
-          "total_cart_adds": 280,
+          "total_cart_adds": 281,
           "total_smart_orders": 477,
           "total_days_used": 27,
           "recent_actions": [
-            {
-              "t": "2026-12-31 15:56:47",
-              "type": "mf_resolve",
-              "detail": "Canlı MF Sorgulama (24 Ürün)"
-            },
             {
               "t": "2026-12-31 15:58:48",
               "type": "cart",
@@ -117,6 +112,11 @@
             },
             {
               "t": "2027-01-02 11:28:11",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2027-01-02 11:29:02",
               "type": "cart",
               "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
