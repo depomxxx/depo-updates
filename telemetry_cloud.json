@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 10:58:45",
+  "updated_at": "2027-01-02 10:59:03",
   "count": 7,
   "items": [
     {
@@ -1150,13 +1150,13 @@
       "hwid": "D719-CEB2-1542",
       "last_pc_name": "DESKTOP-M530BBB",
       "app_version": "1.9.42",
-      "last_seen_at": "2027-01-02 10:58:45",
-      "last_action": "[DESKTOP-M530BBB] Depo Fiyat Sorgulama",
+      "last_seen_at": "2027-01-02 10:59:03",
+      "last_action": "[DESKTOP-M530BBB] Depo Sorgu: FLESSI 5 MG 30 FTB",
       "today_date": "2027-01-02",
-      "today_searches": 3,
+      "today_searches": 4,
       "today_cart_adds": 3,
       "today_smart_orders": 3,
-      "total_searches": 2560,
+      "total_searches": 2561,
       "total_cart_adds": 4462,
       "total_smart_orders": 135411,
       "total_days_used": 51,
@@ -1736,22 +1736,17 @@
           "desk_name": "DESKTOP-M530BBB",
           "local_ip": "192.168.1.104",
           "app_version": "1.9.42",
-          "last_seen_at": "2027-01-02 10:58:45",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2027-01-02 10:59:03",
+          "last_action": "Depo Sorgu: FLESSI 5 MG 30 FTB",
           "today_date": "2027-01-02",
-          "today_searches": 3,
+          "today_searches": 4,
           "today_cart_adds": 3,
           "today_smart_orders": 3,
-          "total_searches": 393,
+          "total_searches": 394,
           "total_cart_adds": 396,
           "total_smart_orders": 403,
           "total_days_used": 51,
           "recent_actions": [
-            {
-              "t": "2026-12-31 10:31:11",
-              "type": "critical_stock",
-              "detail": "Günün Çıkışları / Kritik Stok"
-            },
             {
               "t": "2026-12-31 10:31:17",
               "type": "search",
@@ -1821,6 +1816,11 @@
               "t": "2027-01-02 10:58:45",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2027-01-02 10:59:03",
+              "type": "search",
+              "detail": "Depo Sorgu: FLESSI 5 MG 30 FTB"
             }
           ],
           "health": {}
