@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 11:39:14",
+  "updated_at": "2027-01-02 11:39:39",
   "count": 7,
   "items": [
     {
@@ -1150,14 +1150,14 @@
       "hwid": "B446-9737-94C4",
       "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.42",
-      "last_seen_at": "2027-01-02 11:39:14",
-      "last_action": "[DESKTOP-5PFFU5S] Depo Sorgu: SELECTRA 25 MG 28 FTB.",
+      "last_seen_at": "2027-01-02 11:39:39",
+      "last_action": "[DESKTOP-5PFFU5S] Depo Fiyat Sorgulama",
       "today_date": "2027-01-02",
-      "today_searches": 10,
-      "today_cart_adds": 10,
+      "today_searches": 11,
+      "today_cart_adds": 12,
       "today_smart_orders": 6,
-      "total_searches": 2567,
-      "total_cart_adds": 4469,
+      "total_searches": 2568,
+      "total_cart_adds": 4471,
       "total_smart_orders": 135414,
       "total_days_used": 51,
       "pc_count": 11,
@@ -1453,32 +1453,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.42",
-          "last_seen_at": "2027-01-02 11:39:14",
-          "last_action": "Depo Sorgu: SELECTRA 25 MG 28 FTB.",
+          "last_seen_at": "2027-01-02 11:39:39",
+          "last_action": "Depo Fiyat Sorgulama",
           "today_date": "2027-01-02",
-          "today_searches": 4,
-          "today_cart_adds": 3,
+          "today_searches": 5,
+          "today_cart_adds": 5,
           "today_smart_orders": 3,
-          "total_searches": 280,
-          "total_cart_adds": 935,
+          "total_searches": 281,
+          "total_cart_adds": 937,
           "total_smart_orders": 578,
           "total_days_used": 38,
           "recent_actions": [
-            {
-              "t": "2026-12-31 11:59:31",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
-            {
-              "t": "2026-12-31 11:59:49",
-              "type": "search",
-              "detail": "Depo Sorgu: STREPSILS BAL LIMON 24 PASTIL"
-            },
-            {
-              "t": "2026-12-31 11:59:59",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-31 12:00:01",
               "type": "cart",
@@ -1538,6 +1523,21 @@
               "t": "2027-01-02 11:39:14",
               "type": "search",
               "detail": "Depo Sorgu: SELECTRA 25 MG 28 FTB."
+            },
+            {
+              "t": "2027-01-02 11:39:27",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
+            },
+            {
+              "t": "2027-01-02 11:39:28",
+              "type": "cart",
+              "detail": "Sepete Ekle (NEVZAT): SELECTRA 25 MG 28 TB. x20"
+            },
+            {
+              "t": "2027-01-02 11:39:39",
+              "type": "search",
+              "detail": "Depo Fiyat Sorgulama"
             }
           ],
           "health": {}
