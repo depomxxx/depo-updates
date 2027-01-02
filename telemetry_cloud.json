@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 11:39:02",
+  "updated_at": "2027-01-02 11:39:14",
   "count": 7,
   "items": [
     {
@@ -1150,13 +1150,13 @@
       "hwid": "B446-9737-94C4",
       "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.42",
-      "last_seen_at": "2027-01-02 11:39:03",
-      "last_action": "[DESKTOP-5PFFU5S] Depo Fiyat Sorgulama",
+      "last_seen_at": "2027-01-02 11:39:14",
+      "last_action": "[DESKTOP-5PFFU5S] Depo Sorgu: SELECTRA 25 MG 28 FTB.",
       "today_date": "2027-01-02",
-      "today_searches": 9,
+      "today_searches": 10,
       "today_cart_adds": 10,
       "today_smart_orders": 6,
-      "total_searches": 2566,
+      "total_searches": 2567,
       "total_cart_adds": 4469,
       "total_smart_orders": 135414,
       "total_days_used": 51,
@@ -1453,22 +1453,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.42",
-          "last_seen_at": "2027-01-02 11:39:03",
-          "last_action": "Depo Fiyat Sorgulama",
+          "last_seen_at": "2027-01-02 11:39:14",
+          "last_action": "Depo Sorgu: SELECTRA 25 MG 28 FTB.",
           "today_date": "2027-01-02",
-          "today_searches": 3,
+          "today_searches": 4,
           "today_cart_adds": 3,
           "today_smart_orders": 3,
-          "total_searches": 279,
+          "total_searches": 280,
           "total_cart_adds": 935,
           "total_smart_orders": 578,
           "total_days_used": 38,
           "recent_actions": [
-            {
-              "t": "2026-12-31 11:58:53",
-              "type": "cart",
-              "detail": "Sepete Ürün / Sipariş Aktarımı"
-            },
             {
               "t": "2026-12-31 11:59:31",
               "type": "search",
@@ -1538,6 +1533,11 @@
               "t": "2027-01-02 11:38:56",
               "type": "search",
               "detail": "Depo Fiyat Sorgulama"
+            },
+            {
+              "t": "2027-01-02 11:39:14",
+              "type": "search",
+              "detail": "Depo Sorgu: SELECTRA 25 MG 28 FTB."
             }
           ],
           "health": {}
