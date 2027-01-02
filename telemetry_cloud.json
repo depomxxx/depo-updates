@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 11:49:53",
+  "updated_at": "2027-01-02 11:50:22",
   "count": 7,
   "items": [
     {
@@ -1150,14 +1150,14 @@
       "hwid": "B446-9737-94C4",
       "last_pc_name": "DESKTOP-5PFFU5S",
       "app_version": "1.9.42",
-      "last_seen_at": "2027-01-02 11:49:53",
-      "last_action": "[DESKTOP-5PFFU5S] Depo Sorgu: GYREX 200 MG 30 FTB.",
+      "last_seen_at": "2027-01-02 11:50:22",
+      "last_action": "[DESKTOP-5PFFU5S] Sepete Ürün / Sipariş Aktarımı",
       "today_date": "2027-01-02",
       "today_searches": 12,
-      "today_cart_adds": 12,
+      "today_cart_adds": 13,
       "today_smart_orders": 6,
       "total_searches": 2569,
-      "total_cart_adds": 4471,
+      "total_cart_adds": 4472,
       "total_smart_orders": 135414,
       "total_days_used": 51,
       "pc_count": 11,
@@ -1453,22 +1453,17 @@
           "desk_name": "DESKTOP-5PFFU5S",
           "local_ip": "192.168.1.114",
           "app_version": "1.9.42",
-          "last_seen_at": "2027-01-02 11:49:53",
-          "last_action": "Depo Sorgu: GYREX 200 MG 30 FTB.",
+          "last_seen_at": "2027-01-02 11:50:22",
+          "last_action": "Sepete Ürün / Sipariş Aktarımı",
           "today_date": "2027-01-02",
           "today_searches": 6,
-          "today_cart_adds": 5,
+          "today_cart_adds": 6,
           "today_smart_orders": 3,
           "total_searches": 282,
-          "total_cart_adds": 937,
+          "total_cart_adds": 938,
           "total_smart_orders": 578,
           "total_days_used": 38,
           "recent_actions": [
-            {
-              "t": "2026-12-31 17:36:42",
-              "type": "search",
-              "detail": "Depo Fiyat Sorgulama"
-            },
             {
               "t": "2026-12-31 17:37:00",
               "type": "search",
@@ -1538,6 +1533,11 @@
               "t": "2027-01-02 11:39:57",
               "type": "search",
               "detail": "Depo Sorgu: GYREX 200 MG 30 FTB."
+            },
+            {
+              "t": "2027-01-02 11:50:22",
+              "type": "cart",
+              "detail": "Sepete Ürün / Sipariş Aktarımı"
             }
           ],
           "health": {}
